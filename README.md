@@ -139,11 +139,11 @@ resterait à faire — le plan de travail s'en charge.
 
 | Couche | Couverture | Source |
 |---|---|---|
-| Benchmarks | 972 mesures, 14 classements, modèles des 12 derniers mois | Epoch AI (jeu daté) + tbench.ai pour Terminal-Bench 4.1 |
-| dont coût réellement mesuré | 299 mesures | même source, colonne de coût d'exécution |
-| dont effort de raisonnement connu | 689 mesures | même source, colonne de protocole |
-| Modèles | 162, 11 fournisseurs | identités issues des mesures, jamais inventées |
-| Tarifs API | 81 tarifs relevés, couvrant 118 modèles · 44 sans tarif éditeur | page tarifaire officielle du fournisseur, ou son annonce quand le modèle n'y figure pas encore |
+| Benchmarks | 1 079 mesures, 14 classements, modèles des 12 derniers mois | Epoch AI (jeu daté) + tbench.ai pour Terminal-Bench 4.1 |
+| dont coût réellement mesuré | 316 mesures | même source, colonne de coût d'exécution |
+| dont effort de raisonnement connu | 786 mesures | même source, colonne de protocole |
+| Modèles | 172, 11 fournisseurs | identités issues des mesures, jamais inventées |
+| Tarifs API | 88 tarifs relevés, couvrant 127 modèles · 34 sans tarif éditeur | page tarifaire officielle du fournisseur, ou son annonce quand le modèle n'y figure pas encore |
 | Forfaits d'abonnement | 30 paliers, 9 éditeurs | page tarifaire officielle |
 | Harnais et passerelles | 98 fiches, dont 95 vivantes publiées | documentation ou tarifs de l'éditeur |
 | OCR | 50 fiches (38 modèles, 6 moteurs, 6 chaînes de conversion), 219 scores sur 6 vues de benchmark | fiche Hugging Face ou dépôt de l'éditeur ; classements officiels des benchmarks |

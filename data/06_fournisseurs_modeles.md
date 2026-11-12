@@ -10,28 +10,29 @@
 - **Pays :** US
 - **Tarifs :** [https://claude.com/pricing](https://claude.com/pricing)
 - **Documentation :** [https://docs.claude.com/en/docs/about-claude/models](https://docs.claude.com/en/docs/about-claude/models)
-- **Modèles au catalogue :** 24 · **tarifés :** 18
+- **Modèles au catalogue :** 24 · **tarifés :** 19
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
-| Claude Haiku 5.5 | $0.1 | $0.01 | $0.5 | 1000k | 2026-10-23 |
-| Claude Haiku 4.5 | $1 | $0.1 | $5 | 200k | 2026-09-15 |
-| Claude Sonnet 5 | $2 | $0.2 | $10 | 1000k | 2026-09-15 |
-| Claude Sonnet 5.5 | $2 | $0.1 | $10 | 1000k | 2026-10-23 |
-| Claude Sonnet 4.5 | $3 | $0.3 | $15 | — | 2026-09-15 |
-| Claude Sonnet 4.6 | $3 | $0.3 | $15 | — | 2026-09-15 |
-| Claude Sonnet 4.6 (32k thinking) | $3 | $0.3 | $15 | — | 2026-09-15 |
-| Claude Opus 5.5 | $4 | $0.2 | $20 | 1000k | 2026-10-23 |
-| Claude Opus 4.6 | $5 | $0.5 | $25 | — | 2026-09-15 |
-| Claude Opus 4.6 (120k thinking) | $5 | $0.5 | $25 | — | 2026-09-15 |
-| Claude Opus 4.6 (32k thinking) | $5 | $0.5 | $25 | — | 2026-09-15 |
-| Claude Opus 4.6 (64k thinking) | $5 | $0.5 | $25 | — | 2026-09-15 |
-| Claude Opus 4.7 | $5 | $0.5 | $25 | — | 2026-09-15 |
-| Claude Opus 4.8 | $5 | $0.5 | $25 | — | 2026-09-15 |
-| Claude Opus 4.8 | $5 | $0.5 | $25 | — | 2026-09-15 |
-| Claude Opus 5 | $5 | $0.5 | $25 | 1000k | 2026-09-15 |
-| Claude Fable 5 | $10 | $1 | $50 | 1000k | 2026-09-15 |
-| Claude Fable 5.1 | $10 | $0.25 | $50 | 1000k | 2026-10-23 |
+| Claude Haiku 5.5 | $0.1 | $0.01 | $0.5 | 1000k | 2026-11-12 |
+| Claude Haiku 4.5 | $1 | $0.1 | $5 | 200k | 2026-11-12 |
+| Claude Sonnet 5 | $2 | $0.2 | $10 | 1000k | 2026-11-12 |
+| Claude Sonnet 5.5 | $2 | $0.1 | $10 | 1000k | 2026-11-12 |
+| Claude Sonnet 4.5 | $3 | $0.3 | $15 | — | 2026-11-12 |
+| Claude Sonnet 4.6 | $3 | $0.3 | $15 | — | 2026-11-12 |
+| Claude Sonnet 4.6 (32k thinking) | $3 | $0.3 | $15 | — | 2026-11-12 |
+| Claude Opus 5.5 | $4 | $0.2 | $20 | 1000k | 2026-11-12 |
+| Claude Opus 4.6 | $5 | $0.5 | $25 | — | 2026-11-12 |
+| Claude Opus 4.6 (120k thinking) | $5 | $0.5 | $25 | — | 2026-11-12 |
+| Claude Opus 4.6 (32k thinking) | $5 | $0.5 | $25 | — | 2026-11-12 |
+| Claude Opus 4.6 (64k thinking) | $5 | $0.5 | $25 | — | 2026-11-12 |
+| Claude Opus 4.7 | $5 | $0.5 | $25 | — | 2026-11-12 |
+| Claude Opus 4.8 | $5 | $0.5 | $25 | — | 2026-11-12 |
+| Claude Opus 4.8 | $5 | $0.5 | $25 | — | 2026-11-12 |
+| Claude Opus 5 | $5 | $0.5 | $25 | 1000k | 2026-11-12 |
+| Claude Fable 5.2 | $8 | $0.2 | $40 | 1000k | 2026-11-12 |
+| Claude Fable 5 | $10 | $1 | $50 | 1000k | 2026-11-12 |
+| Claude Fable 5.1 | $10 | $0.25 | $50 | 1000k | 2026-11-12 |
 
 **Meilleurs scores mesurés**
 
@@ -51,45 +52,45 @@
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
-| GPT-6 Luna | $0.1 | $0.01 | $0.5 | 1050k | 2026-09-15 |
-| GPT-6 Luna (none) | $0.1 | $0.01 | $0.5 | 1050k | 2026-09-15 |
-| GPT-5.4 nano | $0.2 | $0.02 | $1.25 | — | 2026-09-15 |
-| GPT-5.4 nano (high) | $0.2 | $0.02 | $1.25 | — | 2026-09-15 |
-| GPT-5.4 nano (no thinking) | $0.2 | $0.02 | $1.25 | — | 2026-09-15 |
-| GPT-5.6 Luna | $0.2 | $0.02 | $1.2 | 1050k | 2026-09-15 |
-| GPT-5.6 Luna (none) | $0.2 | $0.02 | $1.2 | 1050k | 2026-09-15 |
-| GPT-5.4 mini | $0.75 | $0.075 | $4.5 | — | 2026-09-15 |
-| GPT-5.4 mini (high) | $0.75 | $0.075 | $4.5 | — | 2026-09-15 |
-| GPT-5.4 mini (none) | $0.75 | $0.075 | $4.5 | — | 2026-09-15 |
-| GPT-6.1 Terra | $1 | $0.05 | $5 | — | 2026-10-28 |
-| GPT-6.1 Terra (none) | $1 | $0.05 | $5 | — | 2026-10-28 |
-| GPT-5.1 | $1.25 | $0.125 | $10 | — | 2026-09-15 |
-| GPT-5.1 (high) | $1.25 | $0.125 | $10 | — | 2026-09-15 |
-| GPT-5.1 (no thinking) | $1.25 | $0.125 | $10 | — | 2026-09-15 |
-| GPT-5.2 | $1.75 | $0.175 | $14 | — | 2026-09-15 |
-| GPT-5.2 (high) | $1.75 | $0.175 | $14 | — | 2026-09-15 |
-| GPT-5.2 (none) | $1.75 | $0.175 | $14 | — | 2026-09-15 |
-| GPT-5.6 Terra | $2 | $0.2 | $12 | 1050k | 2026-09-15 |
-| GPT-5.6 Terra (none) | $2 | $0.2 | $12 | 1050k | 2026-09-15 |
-| GPT-6 Sol | $2 | $0.2 | $10 | 1050k | 2026-09-15 |
-| GPT-6 Sol (none) | $2 | $0.2 | $10 | 1050k | 2026-09-15 |
-| GPT-6.1 Sol | $2 | $0.1 | $10 | 1050k | 2026-09-15 |
-| GPT-5.4 | $2.5 | $0.25 | $15 | — | 2026-09-15 |
-| GPT-5.4 (high) | $2.5 | $0.25 | $15 | — | 2026-09-15 |
-| GPT-5.4 (none) | $2.5 | $0.25 | $15 | — | 2026-09-15 |
-| GPT-5.6 Sol | $4 | $0.4 | $20 | 1050k | 2026-09-15 |
-| GPT-5.6 Sol (none) | $4 | $0.4 | $20 | 1050k | 2026-09-15 |
-| GPT-5.6 Sol (pro, max) | $4 | $0.4 | $20 | 1050k | 2026-09-15 |
-| GPT-5.5 | $5 | $0.5 | $30 | — | 2026-09-15 |
-| GPT-5.5 (no thinking) | $5 | $0.5 | $30 | — | 2026-09-15 |
-| GPT-6 Astra | $10 | $1 | $50 | 1050k | 2026-09-15 |
-| GPT-6 Astra (none) | $10 | $1 | $50 | 1050k | 2026-09-15 |
-| GPT-5 Pro | $15 | — | $120 | — | 2026-09-15 |
-| GPT-5.2 Pro | $21 | — | $168 | — | 2026-09-15 |
-| GPT-5.2 Pro | $21 | — | $168 | — | 2026-09-15 |
-| GPT-5.4 Pro | $30 | — | $180 | — | 2026-09-15 |
-| GPT-5.4 Pro | $30 | — | $180 | — | 2026-09-15 |
-| GPT-5.5 Pro | $30 | — | $180 | — | 2026-09-15 |
+| GPT-6 Luna | $0.1 | $0.01 | $0.5 | 1050k | 2026-11-12 |
+| GPT-6 Luna (none) | $0.1 | $0.01 | $0.5 | 1050k | 2026-11-12 |
+| GPT-5.4 nano | $0.2 | $0.02 | $1.25 | — | 2026-11-12 |
+| GPT-5.4 nano (high) | $0.2 | $0.02 | $1.25 | — | 2026-11-12 |
+| GPT-5.4 nano (no thinking) | $0.2 | $0.02 | $1.25 | — | 2026-11-12 |
+| GPT-5.6 Luna | $0.2 | $0.02 | $1.2 | 1050k | 2026-11-12 |
+| GPT-5.6 Luna (none) | $0.2 | $0.02 | $1.2 | 1050k | 2026-11-12 |
+| GPT-5.4 mini | $0.75 | $0.075 | $4.5 | — | 2026-11-12 |
+| GPT-5.4 mini (high) | $0.75 | $0.075 | $4.5 | — | 2026-11-12 |
+| GPT-5.4 mini (none) | $0.75 | $0.075 | $4.5 | — | 2026-11-12 |
+| GPT-6.1 Terra | $1 | $0.05 | $5 | 1050k | 2026-11-12 |
+| GPT-6.1 Terra (none) | $1 | $0.05 | $5 | 1050k | 2026-11-12 |
+| GPT-5.1 | $1.25 | $0.125 | $10 | — | 2026-11-12 |
+| GPT-5.1 (high) | $1.25 | $0.125 | $10 | — | 2026-11-12 |
+| GPT-5.1 (no thinking) | $1.25 | $0.125 | $10 | — | 2026-11-12 |
+| GPT-5.2 | $1.75 | $0.175 | $14 | — | 2026-11-12 |
+| GPT-5.2 (high) | $1.75 | $0.175 | $14 | — | 2026-11-12 |
+| GPT-5.2 (none) | $1.75 | $0.175 | $14 | — | 2026-11-12 |
+| GPT-5.6 Terra | $2 | $0.2 | $12 | 1050k | 2026-11-12 |
+| GPT-5.6 Terra (none) | $2 | $0.2 | $12 | 1050k | 2026-11-12 |
+| GPT-6 Sol | $2 | $0.2 | $10 | 1050k | 2026-11-12 |
+| GPT-6 Sol (none) | $2 | $0.2 | $10 | 1050k | 2026-11-12 |
+| GPT-6.1 Sol | $2 | $0.1 | $10 | 1050k | 2026-11-12 |
+| GPT-5.4 | $2.5 | $0.25 | $15 | — | 2026-11-12 |
+| GPT-5.4 (high) | $2.5 | $0.25 | $15 | — | 2026-11-12 |
+| GPT-5.4 (none) | $2.5 | $0.25 | $15 | — | 2026-11-12 |
+| GPT-5.6 Sol | $4 | $0.4 | $20 | 1050k | 2026-11-12 |
+| GPT-5.6 Sol (none) | $4 | $0.4 | $20 | 1050k | 2026-11-12 |
+| GPT-5.6 Sol (pro, max) | $4 | $0.4 | $20 | 1050k | 2026-11-12 |
+| GPT-5.5 | $5 | $0.5 | $30 | — | 2026-11-12 |
+| GPT-5.5 (no thinking) | $5 | $0.5 | $30 | — | 2026-11-12 |
+| GPT-6 Astra | $10 | $1 | $50 | 1050k | 2026-11-12 |
+| GPT-6 Astra (none) | $10 | $1 | $50 | 1050k | 2026-11-12 |
+| GPT-5 Pro | $15 | — | $120 | — | 2026-11-12 |
+| GPT-5.2 Pro | $21 | — | $168 | — | 2026-11-12 |
+| GPT-5.2 Pro | $21 | — | $168 | — | 2026-11-12 |
+| GPT-5.4 Pro | $30 | — | $180 | — | 2026-11-12 |
+| GPT-5.4 Pro | $30 | — | $180 | — | 2026-11-12 |
+| GPT-5.5 Pro | $30 | — | $180 | — | 2026-11-12 |
 
 **Meilleurs scores mesurés**
 
@@ -103,17 +104,19 @@
 ## Google DeepMind
 
 - **Pays :** US
-- **Tarifs :** [https://ai.google.dev/gemini-api/docs/pricing](https://ai.google.dev/gemini-api/docs/pricing)
+- **Tarifs :** [https://aistudio.google.com/docs/pricing](https://aistudio.google.com/docs/pricing)
 - **Documentation :** [https://ai.google.dev/gemini-api/docs/models](https://ai.google.dev/gemini-api/docs/models)
-- **Modèles au catalogue :** 14 · **tarifés :** 5
+- **Modèles au catalogue :** 15 · **tarifés :** 7
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
-| Gemini 3.5 Flash-Lite | $0.3 | $0.03 | $2.5 | 1000k | 2026-10-23 |
-| Gemini 3.6 Flash | $0.75 | $0.075 | $3.75 | — | 2026-10-23 |
-| Gemini 3.8 Flash | $0.75 | $0.075 | $3.75 | 1000k | 2026-10-23 |
-| Gemini 3.1 Pro | $2 | $0.2 | $12 | 1000k | 2026-10-23 |
-| Gemini 4 Argon | $2 | $0.1 | $10 | 1048k | 2026-10-23 |
+| Gemini 3.5 Flash-Lite | $0.3 | $0.03 | $2.5 | 1000k | 2026-11-12 |
+| Gemini 3.6 Flash | $0.75 | $0.075 | $3.75 | — | 2026-11-12 |
+| Gemini 3.8 Flash | $0.75 | $0.075 | $3.75 | 1000k | 2026-11-12 |
+| Gemini 4 Hydrogen | $1.5 | $0.075 | $7.5 | 1048k | 2026-11-12 |
+| Gemini 3.1 Pro | $2 | $0.2 | $12 | 1000k | 2026-11-12 |
+| Gemini 4 Argon | $2 | $0.1 | $10 | 1048k | 2026-11-12 |
+| Gemini 4 Carbon | $2 | $0.1 | $10 | 1048k | 2026-11-12 |
 
 **Meilleurs scores mesurés**
 
@@ -133,15 +136,15 @@
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
-| DeepSeek Flash | $0.3 | $0.006 | $1.2 | 1000k | 2026-10-23 |
-| DeepSeek V4.1 Flash (high) | $0.3 | $0.006 | $1.2 | 1000k | 2026-10-23 |
-| DeepSeek V4.1 Flash 1017 (high) | $0.3 | $0.006 | $1.2 | 1000k | 2026-10-23 |
-| DeepSeek V4.1 Flash 1017 (none) | $0.3 | $0.006 | $1.2 | 1000k | 2026-10-23 |
-| DeepSeek V4.1 Flash (none) | $0.3 | $0.006 | $1.2 | 1000k | 2026-10-23 |
-| DeepSeek V4-Pro | $1.32 | $0.044 | $3.96 | 1000k | 2026-10-23 |
-| DeepSeek V4 Pro 0813 (high) | $1.32 | $0.044 | $3.96 | 1000k | 2026-10-23 |
-| DeepSeek V4 Pro 0813 (none) | $1.32 | $0.044 | $3.96 | 1000k | 2026-10-23 |
-| DeepSeek v4 Pro (unknown thinking) | $1.32 | $0.044 | $3.96 | 1000k | 2026-10-23 |
+| DeepSeek Flash | $0.3 | $0.006 | $1.2 | 1000k | 2026-11-12 |
+| DeepSeek V4.1 Flash (high) | $0.3 | $0.006 | $1.2 | 1000k | 2026-11-12 |
+| DeepSeek V4.1 Flash 1017 (high) | $0.3 | $0.006 | $1.2 | 1000k | 2026-11-12 |
+| DeepSeek V4.1 Flash 1017 (none) | $0.3 | $0.006 | $1.2 | 1000k | 2026-11-12 |
+| DeepSeek V4.1 Flash (none) | $0.3 | $0.006 | $1.2 | 1000k | 2026-11-12 |
+| DeepSeek V4-Pro | $1.32 | $0.044 | $3.96 | 1000k | 2026-11-12 |
+| DeepSeek V4 Pro 0813 (high) | $1.32 | $0.044 | $3.96 | 1000k | 2026-11-12 |
+| DeepSeek V4 Pro 0813 (none) | $1.32 | $0.044 | $3.96 | 1000k | 2026-11-12 |
+| DeepSeek v4 Pro (unknown thinking) | $1.32 | $0.044 | $3.96 | 1000k | 2026-11-12 |
 
 **Meilleurs scores mesurés**
 
@@ -161,20 +164,20 @@
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
-| Qwen3.7-Flash | $0.03 | — | $0.13 | 1000k | 2026-09-15 |
-| Qwen3.7 Flash | $0.03 | — | $0.13 | 1000k | 2026-09-15 |
-| Qwen3.5-Flash | $0.1 | — | $0.4 | 1000k | 2026-09-15 |
-| Qwen3.8-Flash | $0.15 | — | $0.47 | 1000k | 2026-09-15 |
-| Qwen3.6-Flash | $0.25 | — | $1.5 | 1000k | 2026-09-15 |
-| Qwen3.5-Plus | $0.4 | — | $2.4 | 1000k | 2026-09-15 |
-| Qwen3.7-Plus | $0.4 | — | $1.6 | 1000k | 2026-09-15 |
-| Qwen3.7 Plus | $0.4 | — | $1.6 | 1000k | 2026-09-15 |
-| Qwen3.6-Plus | $0.5 | — | $3 | 1000k | 2026-09-15 |
+| Qwen3.7-Flash | $0.03 | — | $0.13 | 1000k | 2026-11-12 |
+| Qwen3.7 Flash | $0.03 | — | $0.13 | 1000k | 2026-11-12 |
+| Qwen3.5-Flash | $0.1 | — | $0.4 | 1000k | 2026-11-12 |
+| Qwen3.8-Flash | $0.15 | — | $0.47 | 1000k | 2026-11-12 |
+| Qwen3.6-Flash | $0.25 | — | $1.5 | 1000k | 2026-11-12 |
+| Qwen3.5-Plus | $0.4 | — | $2.4 | 1000k | 2026-11-12 |
+| Qwen3.7-Plus | $0.4 | — | $1.6 | 1000k | 2026-11-12 |
+| Qwen3.7 Plus | $0.4 | — | $1.6 | 1000k | 2026-11-12 |
+| Qwen3.6-Plus | $0.5 | — | $3 | 1000k | 2026-11-12 |
 | Qwen3-Max | $1.2 | — | $6 | — | 2026-09-15 |
 | Qwen3.6-Max (preview) | $1.3 | — | $7.8 | — | 2026-09-15 |
-| Qwen3.8-Max | $2 | — | $6 | 1000k | 2026-09-15 |
-| Qwen3.8 Max (0902) (unknown) | $2 | — | $6 | 1000k | 2026-09-15 |
-| Qwen3.7-Max | $2.5 | — | $7.5 | 1000k | 2026-09-15 |
+| Qwen3.8-Max | $2 | — | $6 | 1000k | 2026-11-12 |
+| Qwen3.8 Max (0902) (unknown) | $2 | — | $6 | 1000k | 2026-11-12 |
+| Qwen3.7-Max | $2.5 | — | $7.5 | 1000k | 2026-11-12 |
 
 **Meilleurs scores mesurés**
 
@@ -194,14 +197,14 @@
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
-| Ministral 3 3B | $0.1 | — | $0.1 | — | 2026-09-15 |
-| Ministral 3 8B | $0.15 | — | $0.15 | — | 2026-09-15 |
-| Mistral Small 4 | $0.15 | — | $0.6 | 256k | 2026-09-15 |
-| Ministral 3 14B | $0.2 | — | $0.2 | — | 2026-09-15 |
-| Codestral | $0.3 | — | $0.9 | — | 2026-09-15 |
+| Ministral 3 3B | $0.1 | — | $0.1 | — | 2026-11-12 |
+| Ministral 3 8B | $0.15 | — | $0.15 | — | 2026-11-12 |
+| Mistral Small 4 | $0.15 | — | $0.6 | 256k | 2026-11-12 |
+| Ministral 3 14B | $0.2 | — | $0.2 | — | 2026-11-12 |
+| Codestral | $0.3 | — | $0.9 | — | 2026-11-12 |
 | Mistral Large 3 | $0.5 | — | $1.5 | 256k | 2026-09-15 |
-| Mistral Large 4 | $1.36 | $0.14 | $4.18 | 1000k | 2026-10-23 |
-| Mistral Large 4 Preview (high) | $1.36 | $0.14 | $4.18 | 1000k | 2026-10-23 |
+| Mistral Large 4 | $0.7 | $0.07 | $2.1 | 1000k | 2026-11-12 |
+| Mistral Large 4 Preview (high) | $0.7 | $0.07 | $2.1 | 1000k | 2026-11-12 |
 | Mistral Medium 3.5 | $1.5 | — | $7.5 | 256k | 2026-09-15 |
 
 **Meilleurs scores mesurés**
@@ -217,14 +220,16 @@
 - **Pays :** CN
 - **Tarifs :** [https://platform.kimi.ai/docs/pricing](https://platform.kimi.ai/docs/pricing)
 - **Documentation :** [https://platform.moonshot.ai/docs](https://platform.moonshot.ai/docs)
-- **Modèles au catalogue :** 8 · **tarifés :** 4
+- **Modèles au catalogue :** 9 · **tarifés :** 6
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
-| Kimi K2.6 | $0.95 | $0.16 | $4 | 262k | 2026-10-23 |
-| Kimi K2.7 Code | $0.95 | $0.19 | $4 | 262k | 2026-10-23 |
-| Kimi K2.7 Code Highspeed | $1.9 | $0.38 | $8 | 262k | 2026-10-23 |
-| Kimi K3 | $3 | $0.3 | $15 | 1048k | 2026-10-23 |
+| Kimi K2.6 | $0.95 | $0.16 | $4 | 262k | 2026-11-12 |
+| Kimi K2.7 Code | $0.95 | $0.19 | $4 | 262k | 2026-11-12 |
+| Kimi K2.7 Code Highspeed | $1.9 | $0.38 | $8 | 262k | 2026-11-12 |
+| Kimi K3.1 Pro | $2 | $0.2 | $10 | 1048k | 2026-11-12 |
+| Kimi K3 | $3 | $0.3 | $15 | 1048k | 2026-11-12 |
+| Kimi K3.1 Pro Highspeed | $4 | $0.2 | $20 | 1048k | 2026-11-12 |
 
 **Meilleurs scores mesurés**
 
@@ -244,15 +249,15 @@
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
-| GLM-4.7-Flash | gratuit | gratuit | gratuit | 200k | 2026-10-23 |
-| GLM-5.3-Flash | $0.15 | $0.03 | $0.5 | 1000k | 2026-10-23 |
-| GLM-5.3-FlashX | $0.37 | $0.075 | $1.25 | 1000k | 2026-10-23 |
-| GLM-4.7 | $0.6 | $0.11 | $2.2 | 200k | 2026-10-23 |
-| GLM-5 | $1 | $0.2 | $3.2 | 200k | 2026-10-23 |
-| GLM-5.1 | $1.4 | $0.26 | $4.4 | 200k | 2026-10-23 |
-| GLM-5.2 | $1.4 | $0.26 | $4.4 | 1000k | 2026-10-23 |
-| GLM-5.2 | $1.4 | $0.26 | $4.4 | 1000k | 2026-10-23 |
-| GLM-5.3 | $1.4 | $0.26 | $4.4 | 1000k | 2026-10-23 |
+| GLM-4.7-Flash | gratuit | gratuit | gratuit | 200k | 2026-11-12 |
+| GLM-5.3-Flash | $0.15 | $0.03 | $0.5 | 1000k | 2026-11-12 |
+| GLM-5.3-FlashX | $0.37 | $0.075 | $1.25 | 1000k | 2026-11-12 |
+| GLM-4.7 | $0.6 | $0.11 | $2.2 | 200k | 2026-11-12 |
+| GLM-5 | $1 | $0.2 | $3.2 | 200k | 2026-11-12 |
+| GLM-5.1 | $1.4 | $0.26 | $4.4 | 200k | 2026-11-12 |
+| GLM-5.2 | $1.4 | $0.26 | $4.4 | 1000k | 2026-11-12 |
+| GLM-5.2 | $1.4 | $0.26 | $4.4 | 1000k | 2026-11-12 |
+| GLM-5.3 | $1.4 | $0.26 | $4.4 | 1000k | 2026-11-12 |
 
 **Meilleurs scores mesurés**
 
@@ -272,12 +277,12 @@
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
-| Grok Build 0.1 | $1 | — | $2 | 256k | 2026-09-15 |
-| Grok 4.20 (raisonnement) | $1.25 | — | $2.5 | 1000k | 2026-09-15 |
-| Grok 4.3 | $1.25 | — | $2.5 | 1000k | 2026-09-15 |
-| Grok 4.5 | $2 | — | $6 | 500k | 2026-09-15 |
-| Grok 4.6 | $2 | — | $6 | 500k | 2026-09-15 |
-| Grok 4.7 | $2 | — | $6 | 500k | 2026-09-15 |
+| Grok Build 0.1 | $1 | — | $2 | 256k | 2026-11-12 |
+| Grok 4.20 (raisonnement) | $1.25 | — | $2.5 | 1000k | 2026-11-12 |
+| Grok 4.3 | $1.25 | — | $2.5 | 1000k | 2026-11-12 |
+| Grok 4.5 | $2 | — | $6 | 500k | 2026-11-12 |
+| Grok 4.6 | $2 | — | $6 | 500k | 2026-11-12 |
+| Grok 4.7 | $2 | — | $6 | 500k | 2026-11-12 |
 
 **Meilleurs scores mesurés**
 
@@ -293,14 +298,15 @@
 - **Pays :** US
 - **Tarifs :** [https://developer.meta.com/ai/models/muse-spark/](https://developer.meta.com/ai/models/muse-spark/)
 - **Documentation :** [https://llama.developer.meta.com/docs](https://llama.developer.meta.com/docs)
-- **Modèles au catalogue :** 8 · **tarifés :** 4
+- **Modèles au catalogue :** 8 · **tarifés :** 5
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
+| Muse Ember 1.0 | $0.1 | $0.004 | $0.5 | 1000k | 2026-11-12 |
 | Muse Spark 1.1 | $1.25 | $0.15 | $4.25 | 1000k | 2026-10-23 |
 | Muse Spark 1.2 | $1.25 | $0.15 | $4.25 | 1000k | 2026-10-23 |
-| Muse Spark 1.3 | $1.25 | $0.15 | $4.25 | 1000k | 2026-10-23 |
-| Muse Wonder 1.0 | $4 | $0.2 | $20 | 1048k | 2026-10-23 |
+| Muse Spark 1.3 | $1.25 | $0.15 | $4.25 | 1000k | 2026-11-12 |
+| Muse Wonder 1.0 | $4 | $0.2 | $20 | 1048k | 2026-11-12 |
 
 **Meilleurs scores mesurés**
 
@@ -316,13 +322,14 @@
 - **Pays :** CN
 - **Tarifs :** [https://platform.minimax.io/docs/guides/pricing-paygo](https://platform.minimax.io/docs/guides/pricing-paygo)
 - **Documentation :** [https://platform.minimax.io/docs](https://platform.minimax.io/docs)
-- **Modèles au catalogue :** 4 · **tarifés :** 3
+- **Modèles au catalogue :** 5 · **tarifés :** 4
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
+| MiniMax-M3.1-Flash | $0.15 | $0.015 | $0.6 | 1000k | 2026-11-12 |
 | MiniMax-M2.7 | $0.3 | $0.06 | $1.2 | — | 2026-09-15 |
-| MiniMax-M3 | $0.3 | $0.06 | $1.2 | 1000k | 2026-09-15 |
-| MiniMax-M3_none | $0.3 | $0.06 | $1.2 | 1000k | 2026-09-15 |
+| MiniMax-M3 | $0.3 | $0.06 | $1.2 | 1000k | 2026-11-12 |
+| MiniMax-M3_none | $0.3 | $0.06 | $1.2 | 1000k | 2026-11-12 |
 
 **Meilleurs scores mesurés**
 
