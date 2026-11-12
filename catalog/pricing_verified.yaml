@@ -934,7 +934,6 @@ no_public_price:
   - deepseek-reasoner
   - deepseek-v4-flash
   - deepseek-v4-flash-0731
-  - kimi-k2-thinking-turbo
   - kimi-k2.5
   - grok-4-20
   - muse-spark

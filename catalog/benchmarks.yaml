@@ -1,12 +1,12 @@
 _generated:
   by: pipeline/epoch_ingest.py --registry
-  'on': '2026-10-28'
+  'on': '2026-11-12'
   upstream: Epoch AI — Capabilities & Benchmarking (CC-BY 4.0)
   upstream_url: https://epoch.ai/benchmarks
   warning: Fichier généré. Éditer CURATION dans pipeline/epoch_ingest.py, pas ce fichier.
 tracked:
-- id: terminal_bench_4_0
-  name: Terminal-Bench 4.0
+- id: terminal_bench_4_1
+  name: Terminal-Bench 4.1
   domain: agentic_cli
   tier: reference
   track: true
@@ -19,7 +19,7 @@ tracked:
   score_ceiling: 1.0
   superseded_by: null
   epoch_source_file: null
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   provenance: independent_leaderboard
 - id: gpqa_diamond
   name: GPQA diamond
@@ -352,7 +352,7 @@ rejected:
   reason: Langage de simulation physique très spécialisé, peu représentatif du développement courant.
 - benchmark: Terminal Bench
   reason: 'Terminal-Bench 2.0 : plus aucune soumission depuis mai 2026 (dernier modèle GPT-5.5). Remplacé
-    par Terminal-Bench 4.0, relevé sur tbench.ai.'
+    par Terminal-Bench 4.1 (ex-4.0), relevé sur tbench.ai.'
 - benchmark: TextQuests
   reason: Aucune mesure dans l'export Epoch.
 - benchmark: The Agent Company

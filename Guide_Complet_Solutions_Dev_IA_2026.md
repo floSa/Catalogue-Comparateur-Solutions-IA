@@ -1,6 +1,6 @@
 # Tandem — guide de référence
 
-**Édition Octobre 2026** · document généré le 2026-11-06 depuis `catalog/` · prochaine révision prévue le 2027-03-15
+**Édition Octobre 2026** · document généré le 2026-11-12 depuis `catalog/` · prochaine révision prévue le 2027-03-15
 
 > [!NOTE]
 > Ce document est **généré**. Toute correction se fait dans `catalog/`, puis `python3 pipeline/build_guide.py`.
@@ -10,9 +10,9 @@
 
 | Couche | Couverture |
 | :-- | :-- |
-| Mesures de benchmark | 972 sur 14 benchmarks |
-| Modèles au catalogue | 162 |
-| Tarifs API relevés sur page officielle | 118 / 162 |
+| Mesures de benchmark | 1 079 sur 14 benchmarks |
+| Modèles au catalogue | 169 |
+| Tarifs API relevés sur page officielle | 120 / 169 |
 | Forfaits d'abonnement relevés | 30 |
 | Harnais re-vérifiés | 98 / 98 |
 | Taux de change USD→EUR | 0.8666 — vérifié |
@@ -289,6 +289,7 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 | DeepSeek | **DeepSeek Flash** | Flash ultra-économique | 1000k | $0.3 | $0.006 | $1.2 | 0,26 € | 1,04 € | 2026-10-23 |
 | DeepSeek | **DeepSeek V4.1 Flash (high)** | Flash ultra-économique | 1000k | $0.3 | $0.006 | $1.2 | 0,26 € | 1,04 € | 2026-10-23 |
 | DeepSeek | **DeepSeek V4.1 Flash 1017 (high)** | Flash ultra-économique | 1000k | $0.3 | $0.006 | $1.2 | 0,26 € | 1,04 € | 2026-10-23 |
+| DeepSeek | **DeepSeek V4.1 Flash 1017 (none)** | Flash ultra-économique | 1000k | $0.3 | $0.006 | $1.2 | 0,26 € | 1,04 € | 2026-10-23 |
 | DeepSeek | **DeepSeek V4.1 Flash (none)** | Flash ultra-économique | 1000k | $0.3 | $0.006 | $1.2 | 0,26 € | 1,04 € | 2026-10-23 |
 | Google DeepMind | **Gemini 3.5 Flash-Lite** | Ultra-économique | 1000k | $0.3 | $0.03 | $2.5 | 0,26 € | 2,17 € | 2026-10-23 |
 | MiniMax | **MiniMax-M2.7** | — | — | $0.3 | $0.06 | $1.2 | 0,26 € | 1,04 € | 2026-09-15 |
@@ -311,6 +312,7 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 | Moonshot | **Kimi K2.7 Code** | Dédié développement logiciel | 262k | $0.95 | $0.19 | $4 | 0,82 € | 3,47 € | 2026-10-23 |
 | Anthropic | **Claude Haiku 4.5** | Flash / économique | 200k | $1 | $0.1 | $5 | 0,87 € | 4,33 € | 2026-09-15 |
 | OpenAI | **GPT-6.1 Terra** | Intermédiaire génération courante | — | $1 | $0.05 | $5 | 0,87 € | 4,33 € | 2026-10-28 |
+| OpenAI | **GPT-6.1 Terra (none)** | Intermédiaire génération courante | — | $1 | $0.05 | $5 | 0,87 € | 4,33 € | 2026-10-28 |
 | xAI | **Grok Build 0.1** | Dédié développement logiciel | 256k | $1 | — | $2 | 0,87 € | 1,73 € | 2026-09-15 |
 | Z.ai (Zhipu AI) | **GLM-5** | — | 200k | $1 | $0.2 | $3.2 | 0,87 € | 2,77 € | 2026-10-23 |
 | Alibaba | **Qwen3-Max** | — | — | $1.2 | — | $6 | 1,04 € | 5,20 € | 2026-09-15 |
@@ -328,7 +330,7 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 | DeepSeek | **DeepSeek V4 Pro 0813 (none)** | Flagship raisonnement | 1000k | $1.32 | $0.044 | $3.96 | 1,14 € | 3,43 € | 2026-10-23 |
 | DeepSeek | **DeepSeek v4 Pro (unknown thinking)** | Flagship raisonnement | 1000k | $1.32 | $0.044 | $3.96 | 1,14 € | 3,43 € | 2026-10-23 |
 | Mistral AI | **Mistral Large 4** | Flagship multimodal, poids ouverts | 1000k | $1.36 | $0.14 | $4.18 | 1,18 € | 3,62 € | 2026-10-23 |
-| Mistral AI | **Mistral Large 4 (high)** | Flagship multimodal, poids ouverts | 1000k | $1.36 | $0.14 | $4.18 | 1,18 € | 3,62 € | 2026-10-23 |
+| Mistral AI | **Mistral Large 4 Preview (high)** | Flagship multimodal, poids ouverts | 1000k | $1.36 | $0.14 | $4.18 | 1,18 € | 3,62 € | 2026-10-23 |
 | Z.ai (Zhipu AI) | **GLM-5.1** | — | 200k | $1.4 | $0.26 | $4.4 | 1,21 € | 3,81 € | 2026-10-23 |
 | Z.ai (Zhipu AI) | **GLM-5.2** | — | 1000k | $1.4 | $0.26 | $4.4 | 1,21 € | 3,81 € | 2026-10-23 |
 | Z.ai (Zhipu AI) | **GLM-5.2** | — | 1000k | $1.4 | $0.26 | $4.4 | 1,21 € | 3,81 € | 2026-10-23 |
@@ -410,6 +412,8 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 - **DeepSeek V4.1 Flash (high)** — L'alias `deepseek-flash` sert DeepSeek-V4.1-Flash-1017 depuis le 17/10/2026.
 - **DeepSeek V4.1 Flash 1017 (high)** — heures creuses : $0.15 en entrée, $0.6 en sortie (01:00-04:00 et 06:00-10:00, lundi-vendredi).
 - **DeepSeek V4.1 Flash 1017 (high)** — L'alias `deepseek-flash` sert DeepSeek-V4.1-Flash-1017 depuis le 17/10/2026.
+- **DeepSeek V4.1 Flash 1017 (none)** — heures creuses : $0.15 en entrée, $0.6 en sortie (01:00-04:00 et 06:00-10:00, lundi-vendredi).
+- **DeepSeek V4.1 Flash 1017 (none)** — L'alias `deepseek-flash` sert DeepSeek-V4.1-Flash-1017 depuis le 17/10/2026.
 - **DeepSeek V4.1 Flash (none)** — heures creuses : $0.15 en entrée, $0.6 en sortie (01:00-04:00 et 06:00-10:00, lundi-vendredi).
 - **DeepSeek V4.1 Flash (none)** — L'alias `deepseek-flash` sert DeepSeek-V4.1-Flash-1017 depuis le 17/10/2026.
 - **Gemini 3.1 Pro** — Tarif ≤200k tokens. Au-delà : 4,00 / 0,40 / 18,00.
@@ -424,7 +428,7 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 - **MiniMax-M3_none** — MiniMax affiche « permanent 50% off » : ce tarif est promotionnel. (jusqu'au ?).
 - **MiniMax-M3_none** — Tarif ≤512k tokens d'entrée. Au-delà : 0,60 / 0,12 / 2,40.
 - **Mistral Large 4** — Préversion publique depuis le 06/10/2026 (version v26.10). Le tarif promotionnel relevé le 08/10 (0,68 / 2,09) n'est plus affiché. (jusqu'au ?).
-- **Mistral Large 4 (high)** — Préversion publique depuis le 06/10/2026 (version v26.10). Le tarif promotionnel relevé le 08/10 (0,68 / 2,09) n'est plus affiché. (jusqu'au ?).
+- **Mistral Large 4 Preview (high)** — Préversion publique depuis le 06/10/2026 (version v26.10). Le tarif promotionnel relevé le 08/10 (0,68 / 2,09) n'est plus affiché. (jusqu'au ?).
 - **Kimi K3** — Écriture en cache facturée 3,00 $ (TTL 5 min, par défaut) ou 6,00 $ (TTL 1 h).
 - **Grok 4.20 (raisonnement)** — Tarif <200k tokens. Au-delà : 2,50 / 5,00.
 - **Grok 4.3** — Tarif <200k tokens. Au-delà : 2,50 / 5,00.
@@ -443,28 +447,28 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 
 | Benchmark | Ce qu'il mesure | Meilleur score | Modèle | Harnais |
 | :-- | :-- | --: | :-- | :-- |
-| **CursorBench** | Demandes réelles de développeurs tirées des sessions Cursor, notées par de | 57.8% | `claude-opus-5-5_max` | Cursor |
-| **GPQA diamond** | Questions scientifiques de niveau doctorat, hors de portée d'une recherche | 96.4% | `gemini-4-argon_high` | — |
+| **CursorBench** | Demandes réelles de développeurs tirées des sessions Cursor, notées par de | 60.4% | `gemini-4-carbon_high` | Cursor |
+| **GPQA diamond** | Questions scientifiques de niveau doctorat, hors de portée d'une recherche | 96.5% | `gemini-4-carbon_high` | — |
 | **HLE** | Humanity's Last Exam : questions expertes volontairement très difficiles. | 54.8% | `gpt-6-astra_unknown` | — |
-| **Terminal-Bench 4.0** | Tâches multi-étapes en ligne de commande : navigation, exécution, vérifica | 64.8% | `claude-opus-5-5_max` | Claude Code |
-| **APEX-Agents** | Tâches de banque d'affaires, de conseil et de droit dans un environnement  | 82.4% | `gemini-4-argon_unknown` | — |
+| **Terminal-Bench 4.1** | Tâches multi-étapes en ligne de commande : navigation, exécution, vérifica | 65.8% | `claude-opus-5-5_max` | Claude Code |
+| **APEX-Agents** | Tâches de banque d'affaires, de conseil et de droit dans un environnement  | 84.2% | `gemini-4-carbon_unknown` | — |
 | **ARC-AGI-2** | Raisonnement abstrait sur grilles, résistant à la mémorisation. | 95.0% | `gpt-6-astra_max` | — |
 | **DeepSWE** | Ingénierie logicielle sur tâches longues. | 74.1% | `gpt-6-astra_xhigh` | mini-swe-agent |
 | **FrontierCode** | Modifications de code sur de vrais dépôts, notées sur leur acceptabilité p | 54.6% | `claude-opus-5-5_medium` | claude-code |
-| **FrontierSWE** | Projets d'ingénierie de plusieurs heures (implémentation, performance, rec | 65.5% | `gpt-6-astra_max` | proximus |
+| **FrontierSWE** | Projets d'ingénierie de plusieurs heures (implémentation, performance, rec | 69.9% | `claude-fable-5-2_max` | proximus |
 | **GDP.pdf** | Questions précises sur des PDF professionnels (baux, plans, fiches techniq | 35.0% | `gpt-6.1-sol_max` | — |
-| **MirrorCode** | Réécrire de zéro un programme entier à partir de son seul comportement. | 77.4% | `claude-opus-5-5_max` | — |
-| **Remote Labor Index** | Capacité à accomplir des missions freelance réellement rémunérées. | 21.2% | `claude-opus-5-5_unknown` | — |
-| **SciCode** | Implémentation de code scientifique à partir d'énoncés de recherche. | 66.9% | `claude-opus-5-5_max` | — |
+| **MirrorCode** | Réécrire de zéro un programme entier à partir de son seul comportement. | 97.8% | `claude-sonnet-5-5_max` | — |
+| **Remote Labor Index** | Capacité à accomplir des missions freelance réellement rémunérées. | 41.3% | `claude-fable-5-2_unknown` | — |
+| **SciCode** | Implémentation de code scientifique à partir d'énoncés de recherche. | 67.7% | `claude-fable-5-2_max` | — |
 | **WeirdML v3** | Un agent explore des données inconnues et construit seul des chaînes d'app | 42.2% | `gpt-6-astra_xhigh` | Codex CLI |
 
 > [!IMPORTANT]
 > **Égalités statistiques.** Sur les benchmarks suivants, les deux premiers ne sont pas séparés au seuil de 95 % : les classer l'un devant l'autre est une erreur de lecture.
 >
-> - **GPQA diamond** — `gemini-4-argon_high` et `gpt-6-astra_max` (écart 0.006, intervalle 0.036)
-> - **MirrorCode** — `claude-opus-5-5_max` et `claude-fable-5-1_high` (écart 0.041, intervalle 0.243)
+> - **GPQA diamond** — `gemini-4-carbon_high` et `gemini-4-argon_high` (écart 0.001, intervalle 0.033)
+> - **MirrorCode** — `claude-sonnet-5-5_max` et `claude-opus-5-5_max` (écart 0.022, intervalle 0.058)
 > - **DeepSWE** — `gpt-6-astra_xhigh` et `gemini-3.8-flash_high` (écart 0.003, intervalle 0.032)
-> - **Terminal-Bench 4.0** — `claude-opus-5-5_max` et `claude-sonnet-5-5_max` (écart 0.030, intervalle 0.043)
+> - **Terminal-Bench 4.1** — `claude-opus-5-5_max` et `claude-sonnet-5-5_max` (écart 0.018, intervalle 0.043)
 
 ### 7.2 Coût mesuré et effort de raisonnement
 
@@ -474,12 +478,15 @@ Benchmark de référence sur cet axe : **CursorBench**, mesuré sous un harnais 
 
 | Modèle | Effort le plus bas | Effort le plus haut | Gain | Surcoût |
 | :-- | :-- | :-- | --: | --: |
+| `gemini-4-carbon` | low — 58.6% à $11.89 | high — 60.4% à $9.22 | +1.8 pts | ×0.8 |
+| `claude-fable-5-2` | low — 53.2% à $3.94 | max — 60.0% à $32.79 | +6.8 pts | ×8.3 |
 | `claude-opus-5-5` | low — 43.7% à $1.17 | max — 57.8% à $13.43 | +14.1 pts | ×11.5 |
 | `claude-sonnet-5-5` | low — 35.8% à $0.37 | max — 55.5% à $7.05 | +19.7 pts | ×19.1 |
 | `gemini-4-argon` | minimal — 48.8% à $3.54 | high — 52.9% à $4.57 | +4.1 pts | ×1.3 |
 | `claude-fable-5-1` | low — 45.1% à $5.44 | max — 51.8% à $17.28 | +6.7 pts | ×3.2 |
 | `muse-wonder-1.0` | minimal — 34.2% à $0.84 | max — 50.4% à $5.25 | +16.2 pts | ×6.2 |
 | `claude-haiku-5-5` | low — 30.9% à $0.08 | max — 48.4% à $1.12 | +17.5 pts | ×14.0 |
+| `deepseek-v4.1-flash-1017` | low — 44.9% à $0.60 | max — 47.7% à $0.98 | +2.8 pts | ×1.6 |
 | `claude-opus-5` | low — 40.7% à $4.87 | max — 46.6% à $11.95 | +5.9 pts | ×2.5 |
 | `grok-4.7` | low — 33.1% à $1.58 | xhigh — 46.3% à $6.01 | +13.2 pts | ×3.8 |
 | `glm-5.3` | low — 33.3% à $2.04 | max — 42.6% à $5.05 | +9.3 pts | ×2.5 |

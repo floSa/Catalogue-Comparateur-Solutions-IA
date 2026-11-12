@@ -938,8 +938,8 @@ const aCout=b=>D.scores.some(s=>s.b===b&&s.c>0);
 const nbHarnais=b=>new Set(D.scores.filter(s=>s.b===b&&s.h).map(s=>s.h.toLowerCase())).size;
 bench_tri.forEach(b=>bsel.add(new Option(b.name+
   [aCout(b.name)&&'coût',nbHarnais(b.name)>1&&'harnais'].filter(Boolean).map(x=>' · '+x).join(''),b.name)));
-bsel.value=bench_tri.some(b=>b.name==='Terminal-Bench 4.0')
-  ?'Terminal-Bench 4.0':bench_tri[0]?.name;
+bsel.value=bench_tri.some(b=>b.name==='Terminal-Bench 4.1')
+  ?'Terminal-Bench 4.1':bench_tri[0]?.name;
 const lsel=$('#lab');
 [...new Set(D.scores.map(s=>s.o))].sort().forEach(o=>lsel.add(new Option(o,o)));
 ['#bench','#lab','#llic','#eff','#bud','#top'].forEach(q=>habiller($(q)));

@@ -1,12 +1,183 @@
 _generated:
   by: pipeline/epoch_ingest.py --scores
-  'on': '2026-10-28'
+  'on': '2026-11-12'
   upstream: Epoch AI — Capabilities & Benchmarking (CC-BY 4.0)
   upstream_url: https://epoch.ai/benchmarks
-  filter: modèles publiés à partir du 2025-10-28
-  since: '2025-10-28'
+  filter: modèles publiés à partir du 2025-11-12
+  since: '2025-11-12'
   warning: Fichier généré. Ne pas éditer à la main.
 scores:
+- benchmark: GPQA diamond
+  model_version: claude-fable-5-2_max
+  model_base: claude-fable-5-2
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: Anthropic
+  harness: null
+  harness_org: null
+  score: 0.9388
+  unit: fraction
+  raw_score: null
+  stderr: 0.0163
+  protocol: null
+  model_released_on: '2026-11-09'
+  run_date: '2026-11-06'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: GPQA diamond
+  model_version: kimi-k3.1-pro-together_max
+  model_base: kimi-k3.1-pro-together
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: Moonshot
+  harness: null
+  harness_org: null
+  score: 0.9419
+  unit: fraction
+  raw_score: null
+  stderr: 0.0144
+  protocol: null
+  model_released_on: '2026-10-23'
+  run_date: '2026-11-06'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F2bhYPjF6VRWc5CeERGq8g5.eval
+- benchmark: GPQA diamond
+  model_version: gemini-4-carbon_high
+  model_base: gemini-4-carbon
+  effort: high
+  cost_usd: null
+  model_display: null
+  organization: Google DeepMind
+  harness: null
+  harness_org: null
+  score: 0.9653
+  unit: fraction
+  raw_score: null
+  stderr: 0.0121
+  protocol: null
+  model_released_on: '2026-10-28'
+  run_date: '2026-11-02'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: GPQA diamond
+  model_version: doubao-seed-evolving_high
+  model_base: doubao-seed-evolving
+  effort: high
+  cost_usd: null
+  model_display: null
+  organization: ByteDance
+  harness: null
+  harness_org: null
+  score: 0.9312
+  unit: fraction
+  raw_score: null
+  stderr: 0.0157
+  protocol: null
+  model_released_on: '2026-11-02'
+  run_date: '2026-11-02'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FKWK3fWVchTtVXd4kAEhwK5.eval
+- benchmark: GPQA diamond
+  model_version: mistral-large-4-0-oss_high
+  model_base: mistral-large-4-0-oss
+  effort: high
+  cost_usd: null
+  model_display: null
+  organization: Mistral AI
+  harness: null
+  harness_org: null
+  score: 0.9015
+  unit: fraction
+  raw_score: null
+  stderr: 0.0181
+  protocol: null
+  model_released_on: '2026-10-29'
+  run_date: '2026-11-02'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbrFy5AcCtkxoccgJToWYmR.eval
+- benchmark: GPQA diamond
+  model_version: doubao-seed-2.1-turbo-260628_high
+  model_base: doubao-seed-2.1-turbo-260628
+  effort: high
+  cost_usd: null
+  model_display: null
+  organization: ByteDance
+  harness: null
+  harness_org: null
+  score: 0.8958
+  unit: fraction
+  raw_score: null
+  stderr: 0.0179
+  protocol: null
+  model_released_on: '2026-06-23'
+  run_date: '2026-10-30'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FeMBLN26MgdzXLL6XgwmKB9.eval
+- benchmark: GPQA diamond
+  model_version: doubao-seed-2.0-lite-260428_high
+  model_base: doubao-seed-2.0-lite-260428
+  effort: high
+  cost_usd: null
+  model_display: null
+  organization: ByteDance
+  harness: null
+  harness_org: null
+  score: 0.8813
+  unit: fraction
+  raw_score: null
+  stderr: 0.0194
+  protocol: null
+  model_released_on: '2026-04-28'
+  run_date: '2026-10-28'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTJUDw6vaSyDFKZ2UacuD5L.eval
+- benchmark: GPQA diamond
+  model_version: doubao-seed-2.0-pro-260215_high
+  model_base: doubao-seed-2.0-pro-260215
+  effort: high
+  cost_usd: null
+  model_display: null
+  organization: ByteDance
+  harness: null
+  harness_org: null
+  score: 0.8819
+  unit: fraction
+  raw_score: null
+  stderr: 0.0194
+  protocol: null
+  model_released_on: '2026-02-14'
+  run_date: '2026-10-28'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F2z8ecBVZbXKHtpyFyxpJyB.eval
+- benchmark: GPQA diamond
+  model_version: doubao-seed-2.1-pro-260628_high
+  model_base: doubao-seed-2.1-pro-260628
+  effort: high
+  cost_usd: null
+  model_display: null
+  organization: ByteDance
+  harness: null
+  harness_org: null
+  score: 0.8933
+  unit: fraction
+  raw_score: null
+  stderr: 0.0184
+  protocol: null
+  model_released_on: '2026-06-23'
+  run_date: '2026-10-28'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F7RKgYb6sU9XB5RVBRQ3nCB.eval
 - benchmark: GPQA diamond
   model_version: gpt-6.1-terra_max
   model_base: gpt-6.1-terra
@@ -25,7 +196,7 @@ scores:
   run_date: '2026-10-26'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F5Jm2Rvv9sNx7M8nodinFAp.eval
 - benchmark: GPQA diamond
   model_version: deepseek-v4.1-flash-1017_max
   model_base: deepseek-v4.1-flash-1017
@@ -44,7 +215,7 @@ scores:
   run_date: '2026-10-19'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FZK85PJtsCSeQJgV8dA4R4G.eval
 - benchmark: GPQA diamond
   model_version: Muse-Spark-Open-816B-A42B_xhigh
   model_base: Muse-Spark-Open-816B-A42B
@@ -63,7 +234,7 @@ scores:
   run_date: '2026-10-15'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJnKpor8c3EKWGvmyjLFVzH.eval
 - benchmark: GPQA diamond
   model_version: gemini-4-argon_high
   model_base: gemini-4-argon
@@ -82,7 +253,7 @@ scores:
   run_date: '2026-10-13'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FQEouTvczNsxgkR4i7i8wBF.eval
 - benchmark: GPQA diamond
   model_version: mistral-large-4-0_high
   model_base: mistral-large-4-0
@@ -101,7 +272,7 @@ scores:
   run_date: '2026-10-12'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FEkx5phukyiJhAcQodMfS2p.eval
 - benchmark: GPQA diamond
   model_version: deepseek-v4.1-flash_max
   model_base: deepseek-v4.1-flash
@@ -120,7 +291,7 @@ scores:
   run_date: '2026-10-09'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FZU5ebpDaDPiDZLgv7cG8B9.eval
 - benchmark: GPQA diamond
   model_version: claude-haiku-5-5_max
   model_base: claude-haiku-5-5
@@ -139,7 +310,7 @@ scores:
   run_date: '2026-10-09'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FZEKWTGJiWFscHimMkiUmec.eval
 - benchmark: GPQA diamond
   model_version: gpt-6.1-sol_max
   model_base: gpt-6.1-sol
@@ -158,7 +329,7 @@ scores:
   run_date: '2026-09-29'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FLspviLnbeZ82WCngWp6rwR.eval
 - benchmark: GPQA diamond
   model_version: claude-sonnet-5-5_max
   model_base: claude-sonnet-5-5
@@ -177,7 +348,7 @@ scores:
   run_date: '2026-09-29'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FQPk8jbJvo4986sbWtdte6J.eval
 - benchmark: GPQA diamond
   model_version: gpt-6-luna_max
   model_base: gpt-6-luna
@@ -196,7 +367,7 @@ scores:
   run_date: '2026-09-22'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F7F3QFMAkwnCV62HcvxP96q.eval
 - benchmark: GPQA diamond
   model_version: grok-4.7_xhigh
   model_base: grok-4.7
@@ -215,7 +386,7 @@ scores:
   run_date: '2026-09-22'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FhxAhYJfXdPNanxatXpG5hC.eval
 - benchmark: GPQA diamond
   model_version: gpt-6-sol_max
   model_base: gpt-6-sol
@@ -234,7 +405,7 @@ scores:
   run_date: '2026-09-22'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FaJD7ZfFftu2cZoToJhhzF7.eval
 - benchmark: GPQA diamond
   model_version: claude-opus-5-5_max
   model_base: claude-opus-5-5
@@ -253,7 +424,7 @@ scores:
   run_date: '2026-09-22'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F6gmbahPSxHf9xVhAYqpnhi.eval
 - benchmark: GPQA diamond
   model_version: qwen3.8-max-0902_xhigh
   model_base: qwen3.8-max-0902
@@ -272,7 +443,7 @@ scores:
   run_date: '2026-09-02'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVzeQXKBH9maR2nDcZJ8b7S.eval
 - benchmark: GPQA diamond
   model_version: gemini-3.8-flash_high
   model_base: gemini-3.8-flash
@@ -291,7 +462,7 @@ scores:
   run_date: '2026-09-02'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FBr3mjs2GrYcCwX9AMwcihU.eval
 - benchmark: GPQA diamond
   model_version: glm-4.7-flash_none
   model_base: glm-4.7-flash
@@ -348,26 +519,7 @@ scores:
   run_date: '2026-08-30'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: GPQA diamond
-  model_version: granite-4.0-1b
-  model_base: granite-4.0-1b
-  effort: null
-  cost_usd: null
-  model_display: null
-  organization: null
-  harness: null
-  harness_org: null
-  score: 0.2399
-  unit: fraction
-  raw_score: null
-  stderr: 0.0162
-  protocol: null
-  model_released_on: '2025-10-28'
-  run_date: '2026-08-28'
-  provenance: independent_run
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FoWiE4CniV7k5adL5wDh5r8.eval
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F3h8STJpG2VzY9LiBUzwotv.eval
 - benchmark: GPQA diamond
   model_version: qwen3.5-35b-a3b_none
   model_base: qwen3.5-35b-a3b
@@ -406,25 +558,6 @@ scores:
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
   evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FRWjuCuVGvaRd4vDjJJ6aP2.eval
-- benchmark: GPQA diamond
-  model_version: granite-4.0-350m
-  model_base: granite-4.0-350m
-  effort: null
-  cost_usd: null
-  model_display: null
-  organization: null
-  harness: null
-  harness_org: null
-  score: 0.1124
-  unit: fraction
-  raw_score: null
-  stderr: 0.0091
-  protocol: null
-  model_released_on: '2025-10-28'
-  run_date: '2026-08-28'
-  provenance: independent_run
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FF6xZSehzKjpybEh8JkGwni.eval
 - benchmark: GPQA diamond
   model_version: qwen3.5-9B_none
   model_base: qwen3.5-9B
@@ -481,7 +614,7 @@ scores:
   run_date: '2026-08-26'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJvt5BNr4ERbE9QGgMcEbmT.eval
 - benchmark: GPQA diamond
   model_version: glm-5.3_max
   model_base: glm-5.3
@@ -500,7 +633,7 @@ scores:
   run_date: '2026-08-24'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FdLDBahYBTGRNjbsXA5pyr3.eval
 - benchmark: GPQA diamond
   model_version: deepseek-v4-pro-0813_max
   model_base: deepseek-v4-pro-0813
@@ -519,7 +652,7 @@ scores:
   run_date: '2026-08-18'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FnEJGtXGN588zynPkynZkxz.eval
 - benchmark: GPQA diamond
   model_version: gemini-3.7-flash_high
   model_base: gemini-3.7-flash
@@ -538,7 +671,7 @@ scores:
   run_date: '2026-08-14'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FXyVL3VffJ6UboY97vxpohL.eval
 - benchmark: GPQA diamond
   model_version: inkling-small_xhigh
   model_base: inkling-small
@@ -557,7 +690,7 @@ scores:
   run_date: '2026-08-14'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FjTHw5SET8usd7emYPjEDjS.eval
 - benchmark: GPQA diamond
   model_version: grok-4.6_xhigh
   model_base: grok-4.6
@@ -576,7 +709,7 @@ scores:
   run_date: '2026-08-14'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F9YJf2nviwjM6WVhw8qeJta.eval
 - benchmark: GPQA diamond
   model_version: grok-4.6_high
   model_base: grok-4.6
@@ -595,7 +728,7 @@ scores:
   run_date: '2026-08-12'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FhnP6Z88x8bPEBRZ2PW6kps.eval
 - benchmark: GPQA diamond
   model_version: nemotron-3-ultra
   model_base: nemotron-3-ultra
@@ -1811,7 +1944,7 @@ scores:
   run_date: '2026-08-05'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FdfmiZmjAcNkLuAJL4z65eb.eval
 - benchmark: GPQA diamond
   model_version: qwen3.8-max_xhigh
   model_base: qwen3.8-max
@@ -1830,7 +1963,7 @@ scores:
   run_date: '2026-08-04'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTEVNDC9QXBh7PQvX9kHZip.eval
 - benchmark: GPQA diamond
   model_version: gpt-5.5-instant
   model_base: gpt-5.5-instant
@@ -1849,7 +1982,7 @@ scores:
   run_date: '2026-08-02'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FWPVhgi8NT9grAT7kfipT9G.eval
 - benchmark: GPQA diamond
   model_version: deepseek-v4-flash-0731_max
   model_base: deepseek-v4-flash-0731
@@ -1868,7 +2001,7 @@ scores:
   run_date: '2026-08-02'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FEDFusDaaFkh5n2MqKNxMBD.eval
 - benchmark: GPQA diamond
   model_version: gemini-3.6-flash_high
   model_base: gemini-3.6-flash
@@ -1887,7 +2020,7 @@ scores:
   run_date: '2026-08-02'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F86SY5JbPB49xXhHFQW6tHu.eval
 - benchmark: GPQA diamond
   model_version: claude-opus-5_max
   model_base: claude-opus-5
@@ -1906,7 +2039,7 @@ scores:
   run_date: '2026-07-24'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FD3mtasTumfvjR4fjmnHWRy.eval
 - benchmark: GPQA diamond
   model_version: kimi-k3_max
   model_base: kimi-k3
@@ -1925,7 +2058,7 @@ scores:
   run_date: '2026-07-16'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FB8MaPUe3EYwUZASsNqE7C9.eval
 - benchmark: GPQA diamond
   model_version: deepseek-chat
   model_base: deepseek-chat
@@ -2115,7 +2248,7 @@ scores:
   run_date: '2026-07-13'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FSTxFZiSPAPScUuENvXBWLc.eval
 - benchmark: GPQA diamond
   model_version: gpt-5.6-terra_max
   model_base: gpt-5.6-terra
@@ -2134,7 +2267,7 @@ scores:
   run_date: '2026-07-09'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F4bLcFNu5zF6YuZf3qVKoHE.eval
 - benchmark: GPQA diamond
   model_version: gpt-5.6-luna_max
   model_base: gpt-5.6-luna
@@ -2153,7 +2286,7 @@ scores:
   run_date: '2026-07-09'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FLWkDtkmd3TNmLzMhfZD5HW.eval
 - benchmark: GPQA diamond
   model_version: gpt-5.6-sol_max
   model_base: gpt-5.6-sol
@@ -2172,7 +2305,7 @@ scores:
   run_date: '2026-07-09'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FnuKCgZReCBsXKCkNj9bK37.eval
 - benchmark: GPQA diamond
   model_version: grok-4.5_high
   model_base: grok-4.5
@@ -2191,7 +2324,7 @@ scores:
   run_date: '2026-07-08'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F9kSgmUd9vh4CBXz3tJhctN.eval
 - benchmark: GPQA diamond
   model_version: claude-sonnet-5_xhigh
   model_base: claude-sonnet-5
@@ -2210,7 +2343,7 @@ scores:
   run_date: '2026-07-01'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FHhiYxEx3Bf8YDPUh34K4DC.eval
 - benchmark: GPQA diamond
   model_version: glm-5.2_max
   model_base: glm-5.2
@@ -2229,7 +2362,7 @@ scores:
   run_date: '2026-06-24'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fc5kpB4axzmygRywWqBKFmv.eval
 - benchmark: GPQA diamond
   model_version: grok-4.3_high
   model_base: grok-4.3
@@ -2248,7 +2381,7 @@ scores:
   run_date: '2026-06-17'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVw7spGUnJyf3vuzSjTcj2F.eval
 - benchmark: GPQA diamond
   model_version: deepseek-v4-pro_max
   model_base: deepseek-v4-pro
@@ -2267,7 +2400,7 @@ scores:
   run_date: '2026-06-16'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FLuZUnhD5rBLjRw36DaqfvZ.eval
 - benchmark: GPQA diamond
   model_version: claude-opus-4-8_max
   model_base: claude-opus-4-8
@@ -2286,7 +2419,7 @@ scores:
   run_date: '2026-06-07'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FdqgqP2uEPswfECCVj2Kbr9.eval
 - benchmark: GPQA diamond
   model_version: gemini-3.5-flash_high
   model_base: gemini-3.5-flash
@@ -2862,25 +2995,6 @@ scores:
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
   evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FCSVtMksEVjBNsGJGjW4GcQ.eval
-- benchmark: GPQA diamond
-  model_version: kimi-k2-thinking-turbo
-  model_base: kimi-k2-thinking-turbo
-  effort: null
-  cost_usd: null
-  model_display: null
-  organization: Moonshot
-  harness: null
-  harness_org: null
-  score: 0.8422
-  unit: fraction
-  raw_score: null
-  stderr: 0.0209
-  protocol: null
-  model_released_on: '2025-11-06'
-  run_date: '2025-11-11'
-  provenance: independent_run
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FmuGecFpAg9wHd6gexWJ99L.eval
 - benchmark: HLE
   model_version: gpt-6-astra_unknown
   model_base: gpt-6-astra
@@ -2924,7 +3038,7 @@ scores:
   model_base: gemini-3.1-pro-preview
   effort: null
   cost_usd: null
-  model_display: Gemini 3.1 Pro Preview (thinking high)
+  model_display: gemini-3.1-pro-preview (thinking high)
   organization: Google DeepMind
   harness: null
   harness_org: null
@@ -2981,7 +3095,7 @@ scores:
   model_base: gpt-5.4-pro-2026-03-05
   effort: null
   cost_usd: null
-  model_display: GPT-5.4 Pro
+  model_display: gpt-5.4-pro-2026-03-05
   organization: OpenAI
   harness: null
   harness_org: null
@@ -3057,7 +3171,7 @@ scores:
   model_base: claude-opus-4-7
   effort: null
   cost_usd: null
-  model_display: Claude Opus 4.7
+  model_display: claude-opus-4-7
   organization: Anthropic
   harness: null
   harness_org: null
@@ -4899,6 +5013,277 @@ scores:
   provenance: independent_leaderboard
   source_url: https://cursor.com/cursorbench
   evidence_url: null
+- benchmark: CursorBench
+  model_version: deepseek-v4.1-flash-1017_max
+  model_base: deepseek-v4.1-flash-1017
+  effort: max
+  cost_usd: 0.98
+  model_display: DeepSeek V4.1 Flash 1017 Max
+  organization: DeepSeek
+  harness: Cursor
+  harness_org: null
+  score: 0.477
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '537047'
+    Steps per task: '187'
+  model_released_on: '2026-10-17'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: deepseek-v4.1-flash-1017_medium
+  model_base: deepseek-v4.1-flash-1017
+  effort: medium
+  cost_usd: 0.8
+  model_display: DeepSeek V4.1 Flash 1017 Medium
+  organization: DeepSeek
+  harness: Cursor
+  harness_org: null
+  score: 0.463
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '398255'
+    Steps per task: '189'
+  model_released_on: '2026-10-17'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: deepseek-v4.1-flash-1017_high
+  model_base: deepseek-v4.1-flash-1017
+  effort: high
+  cost_usd: 0.77
+  model_display: DeepSeek V4.1 Flash 1017 High
+  organization: DeepSeek
+  harness: Cursor
+  harness_org: null
+  score: 0.456
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '385196'
+    Steps per task: '186'
+  model_released_on: '2026-10-17'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: deepseek-v4.1-flash-1017_low
+  model_base: deepseek-v4.1-flash-1017
+  effort: low
+  cost_usd: 0.6
+  model_display: DeepSeek V4.1 Flash 1017 Low
+  organization: DeepSeek
+  harness: Cursor
+  harness_org: null
+  score: 0.449
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '290651'
+    Steps per task: '161'
+  model_released_on: '2026-10-17'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: gemini-4-carbon_high
+  model_base: gemini-4-carbon
+  effort: high
+  cost_usd: 9.22
+  model_display: Gemini 4 Carbon High
+  organization: Google DeepMind
+  harness: Cursor
+  harness_org: null
+  score: 0.604
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '39960'
+    Steps per task: '71'
+  model_released_on: '2026-10-28'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: gemini-4-carbon_medium
+  model_base: gemini-4-carbon
+  effort: medium
+  cost_usd: 8.49
+  model_display: Gemini 4 Carbon Medium
+  organization: Google DeepMind
+  harness: Cursor
+  harness_org: null
+  score: 0.601
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '37067'
+    Steps per task: '67'
+  model_released_on: '2026-10-28'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: claude-fable-5-2_max
+  model_base: claude-fable-5-2
+  effort: max
+  cost_usd: 32.79
+  model_display: Fable 5.2 Max
+  organization: Anthropic
+  harness: Cursor
+  harness_org: null
+  score: 0.6
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '352794'
+    Steps per task: '218'
+  model_released_on: '2026-11-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: gemini-4-carbon_low
+  model_base: gemini-4-carbon
+  effort: low
+  cost_usd: 11.89
+  model_display: Gemini 4 Carbon Low
+  organization: Google DeepMind
+  harness: Cursor
+  harness_org: null
+  score: 0.586
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '42663'
+    Steps per task: '124'
+  model_released_on: '2026-10-28'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: claude-fable-5-2_high
+  model_base: claude-fable-5-2
+  effort: high
+  cost_usd: 9.7
+  model_display: Fable 5.2 High
+  organization: Anthropic
+  harness: Cursor
+  harness_org: null
+  score: 0.569
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '99259'
+    Steps per task: '69'
+  model_released_on: '2026-11-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: claude-fable-5-2_xhigh
+  model_base: claude-fable-5-2
+  effort: xhigh
+  cost_usd: 15.48
+  model_display: Fable 5.2 Extra High
+  organization: Anthropic
+  harness: Cursor
+  harness_org: null
+  score: 0.563
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '161251'
+    Steps per task: '108'
+  model_released_on: '2026-11-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: claude-fable-5-2_medium
+  model_base: claude-fable-5-2
+  effort: medium
+  cost_usd: 4.66
+  model_display: Fable 5.2 Medium
+  organization: Anthropic
+  harness: Cursor
+  harness_org: null
+  score: 0.548
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '44103'
+    Steps per task: '35'
+  model_released_on: '2026-11-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: claude-fable-5-2_low
+  model_base: claude-fable-5-2
+  effort: low
+  cost_usd: 3.94
+  model_display: Fable 5.2 Low
+  organization: Anthropic
+  harness: Cursor
+  harness_org: null
+  score: 0.532
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '36616'
+    Steps per task: '30'
+  model_released_on: '2026-11-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: APEX-Agents
+  model_version: gemini-4-carbon_unknown
+  model_base: gemini-4-carbon
+  effort: null
+  cost_usd: null
+  model_display: Gemini 4 Carbon
+  organization: Google DeepMind
+  harness: null
+  harness_org: null
+  score: 0.842
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-28'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
 - benchmark: APEX-Agents
   model_version: gemini-4-argon_unknown
   model_base: gemini-4-argon
@@ -4914,6 +5299,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-09-30'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: APEX-Agents
+  model_version: claude-fable-5-2_unknown
+  model_base: claude-fable-5-2
+  effort: null
+  cost_usd: null
+  model_display: Fable 5.2
+  organization: Anthropic
+  harness: null
+  harness_org: null
+  score: 0.801
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-09'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -4957,6 +5361,25 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: APEX-Agents
+  model_version: deepseek-v4.1-flash-1017_max
+  model_base: deepseek-v4.1-flash-1017
+  effort: max
+  cost_usd: null
+  model_display: DeepSeek-V4.1-Flash-1017
+  organization: DeepSeek
+  harness: null
+  harness_org: null
+  score: 0.698
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-17'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: APEX-Agents
   model_version: claude-fable-5-1_unknown
   model_base: claude-fable-5-1
   effort: null
@@ -4971,6 +5394,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-09-01'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: APEX-Agents
+  model_version: gpt-6.1-terra_max
+  model_base: gpt-6.1-terra
+  effort: max
+  cost_usd: null
+  model_display: GPT-6.1 Terra
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.683
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-26'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -4995,6 +5437,25 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: APEX-Agents
+  model_version: muse-wonder-1.0_max
+  model_base: muse-wonder-1.0
+  effort: max
+  cost_usd: null
+  model_display: Muse Wonder 1.0
+  organization: Meta AI
+  harness: null
+  harness_org: null
+  score: 0.661
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-12'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: APEX-Agents
   model_version: claude-opus-5_max
   model_base: claude-opus-5
   effort: max
@@ -5009,6 +5470,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-07-24'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: APEX-Agents
+  model_version: kimi-k3.1-pro_unknown
+  model_base: kimi-k3.1-pro
+  effort: null
+  cost_usd: null
+  model_display: Kimi K3.1 Pro
+  organization: Moonshot
+  harness: null
+  harness_org: null
+  score: 0.655
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-23'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -5066,6 +5546,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-09-02'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: APEX-Agents
+  model_version: muse-ember-1.0_unknown
+  model_base: muse-ember-1.0
+  effort: null
+  cost_usd: null
+  model_display: Muse Ember
+  organization: Meta AI
+  harness: null
+  harness_org: null
+  score: 0.643
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-09'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -5394,6 +5893,25 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: APEX-Agents
+  model_version: mistral-large-4-0_high
+  model_base: mistral-large-4-0
+  effort: high
+  cost_usd: null
+  model_display: Mistral Large 4
+  organization: Mistral AI
+  harness: null
+  harness_org: null
+  score: 0.516
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-06'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: APEX-Agents
   model_version: gpt-5.6-sol_promax
   model_base: gpt-5.6-sol
   effort: null
@@ -5446,6 +5964,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-05-28'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: APEX-Agents
+  model_version: beam-1.0_max
+  model_base: beam-1.0
+  effort: max
+  cost_usd: null
+  model_display: Beam
+  organization: Reflection
+  harness: null
+  harness_org: null
+  score: 0.488
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-05'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -5541,6 +6078,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-07-21'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: APEX-Agents
+  model_version: inkling-2-small_unknown
+  model_base: inkling-2-small
+  effort: null
+  cost_usd: null
+  model_display: Inkling 2 Small
+  organization: Thinking Machines
+  harness: null
+  harness_org: null
+  score: 0.468
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-05'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -6152,7 +6708,7 @@ scores:
   cost_usd: null
   model_display: Gemini 4 Argon
   organization: Google DeepMind
-  harness: chisel
+  harness: devin-cli
   harness_org: null
   score: 0.4755
   unit: fraction
@@ -6252,7 +6808,7 @@ scores:
   cost_usd: null
   model_display: DeepSeek V4.1 Flash
   organization: DeepSeek
-  harness: chisel
+  harness: devin-cli
   harness_org: null
   score: 0.4387
   unit: fraction
@@ -6272,7 +6828,7 @@ scores:
   cost_usd: null
   model_display: Gemini 3.7 Flash
   organization: Google DeepMind
-  harness: chisel
+  harness: devin-cli
   harness_org: null
   score: 0.4359
   unit: fraction
@@ -6392,7 +6948,7 @@ scores:
   cost_usd: null
   model_display: SWE-1.7
   organization: Cognition
-  harness: chisel
+  harness: devin-cli
   harness_org: null
   score: 0.4199
   unit: fraction
@@ -6432,7 +6988,7 @@ scores:
   cost_usd: null
   model_display: Gemini 3.8 Flash
   organization: Google DeepMind
-  harness: chisel
+  harness: devin-cli
   harness_org: null
   score: 0.4119
   unit: fraction
@@ -6452,7 +7008,7 @@ scores:
   cost_usd: null
   model_display: GLM 5.3
   organization: Z.ai (Zhipu AI)
-  harness: chisel
+  harness: devin-cli
   harness_org: null
   score: 0.4014
   unit: fraction
@@ -6532,7 +7088,7 @@ scores:
   cost_usd: null
   model_display: Gemini 3.6 Flash
   organization: Google DeepMind
-  harness: chisel
+  harness: devin-cli
   harness_org: null
   score: 0.3437
   unit: fraction
@@ -6552,7 +7108,7 @@ scores:
   cost_usd: null
   model_display: GLM 5.3 Flash
   organization: Z.ai (Zhipu AI)
-  harness: chisel
+  harness: devin-cli
   harness_org: null
   score: 0.3183
   unit: fraction
@@ -6592,7 +7148,7 @@ scores:
   cost_usd: null
   model_display: DeepSeek V4 Pro 0813
   organization: DeepSeek
-  harness: chisel
+  harness: devin-cli
   harness_org: null
   score: 0.2855
   unit: fraction
@@ -6732,7 +7288,7 @@ scores:
   cost_usd: null
   model_display: DeepSeek V4 Flash 0731
   organization: DeepSeek
-  harness: chisel
+  harness: devin-cli
   harness_org: null
   score: 0.188
   unit: fraction
@@ -6832,7 +7388,7 @@ scores:
   cost_usd: null
   model_display: Nemotron 3 Ultra
   organization: Nvidia
-  harness: chisel
+  harness: devin-cli
   harness_org: null
   score: 0.1361
   unit: fraction
@@ -6912,7 +7468,7 @@ scores:
   cost_usd: null
   model_display: SWE-1.6
   organization: Cognition
-  harness: chisel
+  harness: devin-cli
   harness_org: null
   score: 0.0939
   unit: fraction
@@ -6932,7 +7488,7 @@ scores:
   cost_usd: null
   model_display: Mistral 3.5 Medium
   organization: Mistral AI
-  harness: chisel
+  harness: devin-cli
   harness_org: null
   score: 0.08
   unit: fraction
@@ -6944,6 +7500,215 @@ scores:
   run_date: null
   provenance: independent_leaderboard
   source_url: https://cognition.com/frontiercode
+  evidence_url: null
+- benchmark: MirrorCode
+  model_version: claude-fable-5_max
+  model_base: claude-fable-5
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: Anthropic
+  harness: null
+  harness_org: null
+  score: 0.7
+  unit: fraction
+  raw_score: null
+  stderr: 0.1044
+  protocol: null
+  model_released_on: '2026-06-09'
+  run_date: '2026-10-30'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: MirrorCode
+  model_version: claude-opus-5-5_max
+  model_base: claude-opus-5-5
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: Anthropic
+  harness: null
+  harness_org: null
+  score: 0.9556
+  unit: fraction
+  raw_score: null
+  stderr: 0.0255
+  protocol: null
+  model_released_on: '2026-09-22'
+  run_date: '2026-10-30'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: MirrorCode
+  model_version: gpt-6.1-terra_max
+  model_base: gpt-6.1-terra
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.7667
+  unit: fraction
+  raw_score: null
+  stderr: 0.0932
+  protocol: null
+  model_released_on: '2026-10-26'
+  run_date: '2026-10-30'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: MirrorCode
+  model_version: gpt-6-sol_max
+  model_base: gpt-6-sol
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.4889
+  unit: fraction
+  raw_score: null
+  stderr: 0.1121
+  protocol: null
+  model_released_on: '2026-09-22'
+  run_date: '2026-10-29'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: MirrorCode
+  model_version: grok-4.7_xhigh
+  model_base: grok-4.7
+  effort: xhigh
+  cost_usd: null
+  model_display: null
+  organization: xAI
+  harness: null
+  harness_org: null
+  score: 0.5444
+  unit: fraction
+  raw_score: null
+  stderr: 0.1144
+  protocol: null
+  model_released_on: '2026-09-21'
+  run_date: '2026-10-29'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: MirrorCode
+  model_version: gpt-5.4-2026-03-05_xhigh
+  model_base: gpt-5.4-2026-03-05
+  effort: xhigh
+  cost_usd: null
+  model_display: null
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.2333
+  unit: fraction
+  raw_score: null
+  stderr: 0.081
+  protocol: null
+  model_released_on: '2026-03-05'
+  run_date: '2026-10-29'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: MirrorCode
+  model_version: gpt-6-astra_max
+  model_base: gpt-6-astra
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.6
+  unit: fraction
+  raw_score: null
+  stderr: 0.1182
+  protocol: null
+  model_released_on: '2026-09-03'
+  run_date: '2026-10-29'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FFGZUtmNQZpZtk8ft5uCJkA.eval
+- benchmark: MirrorCode
+  model_version: gpt-5.5_xhigh
+  model_base: gpt-5.5
+  effort: xhigh
+  cost_usd: null
+  model_display: null
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.2333
+  unit: fraction
+  raw_score: null
+  stderr: 0.1013
+  protocol: null
+  model_released_on: '2026-04-23'
+  run_date: '2026-10-29'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: MirrorCode
+  model_version: gpt-5.2-2025-12-11_xhigh
+  model_base: gpt-5.2-2025-12-11
+  effort: xhigh
+  cost_usd: null
+  model_display: null
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.3222
+  unit: fraction
+  raw_score: null
+  stderr: 0.0996
+  protocol: null
+  model_released_on: '2025-12-11'
+  run_date: '2026-10-21'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: MirrorCode
+  model_version: glm-5.2_max
+  model_base: glm-5.2
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: Z.ai (Zhipu AI)
+  harness: null
+  harness_org: null
+  score: 0.3667
+  unit: fraction
+  raw_score: null
+  stderr: 0.1152
+  protocol: null
+  model_released_on: '2026-06-16'
+  run_date: '2026-10-21'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: MirrorCode
+  model_version: deepseek-v4.1-flash_max
+  model_base: deepseek-v4.1-flash
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: DeepSeek
+  harness: null
+  harness_org: null
+  score: 0.6444
+  unit: fraction
+  raw_score: null
+  stderr: 0.1137
+  protocol: null
+  model_released_on: '2026-09-09'
+  run_date: '2026-10-21'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: MirrorCode
   model_version: gemini-3.7-flash_high
@@ -6963,7 +7728,7 @@ scores:
   run_date: '2026-10-21'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Feeq6feqZLzfjfVsx4aeAWL.eval
 - benchmark: MirrorCode
   model_version: grok-4.5_high
   model_base: grok-4.5
@@ -6979,6 +7744,82 @@ scores:
   stderr: 0.1072
   protocol: null
   model_released_on: '2026-07-08'
+  run_date: '2026-10-21'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FfiqzdAtVJVP9wdMT2QFeUn.eval
+- benchmark: MirrorCode
+  model_version: gpt-5.6-luna_max
+  model_base: gpt-5.6-luna
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.2111
+  unit: fraction
+  raw_score: null
+  stderr: 0.0982
+  protocol: null
+  model_released_on: '2026-07-09'
+  run_date: '2026-10-21'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: MirrorCode
+  model_version: qwen3.8-max-0902_xhigh
+  model_base: qwen3.8-max-0902
+  effort: xhigh
+  cost_usd: null
+  model_display: null
+  organization: Alibaba
+  harness: null
+  harness_org: null
+  score: 0.4778
+  unit: fraction
+  raw_score: null
+  stderr: 0.1027
+  protocol: null
+  model_released_on: '2026-09-01'
+  run_date: '2026-10-21'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FWPxarSzywRZJNbqmd4gMDK.eval
+- benchmark: MirrorCode
+  model_version: claude-haiku-5-5_max
+  model_base: claude-haiku-5-5
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: Anthropic
+  harness: null
+  harness_org: null
+  score: 0.7889
+  unit: fraction
+  raw_score: null
+  stderr: 0.0805
+  protocol: null
+  model_released_on: '2026-10-07'
+  run_date: '2026-10-21'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FifSAAMJA9S73m6pAyRWxUD.eval
+- benchmark: MirrorCode
+  model_version: gemini-3.6-flash_high
+  model_base: gemini-3.6-flash
+  effort: high
+  cost_usd: null
+  model_display: null
+  organization: Google DeepMind
+  harness: null
+  harness_org: null
+  score: 0.2333
+  unit: fraction
+  raw_score: null
+  stderr: 0.0932
+  protocol: null
+  model_released_on: '2026-07-21'
   run_date: '2026-10-21'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
@@ -7001,6 +7842,63 @@ scores:
   run_date: '2026-10-21'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FHoz4Uioui4GNZaLD6fiAvD.eval
+- benchmark: MirrorCode
+  model_version: claude-opus-4-6_max
+  model_base: claude-opus-4-6
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: Anthropic
+  harness: null
+  harness_org: null
+  score: 0.3333
+  unit: fraction
+  raw_score: null
+  stderr: 0.1003
+  protocol: null
+  model_released_on: '2026-02-05'
+  run_date: '2026-10-21'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FQ8sNp4aYrjtYQgVS3BRDTd.eval
+- benchmark: MirrorCode
+  model_version: mistral-large-4-0_high
+  model_base: mistral-large-4-0
+  effort: high
+  cost_usd: null
+  model_display: null
+  organization: Mistral AI
+  harness: null
+  harness_org: null
+  score: 0.2778
+  unit: fraction
+  raw_score: null
+  stderr: 0.0886
+  protocol: null
+  model_released_on: '2026-10-06'
+  run_date: '2026-10-21'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: MirrorCode
+  model_version: claude-sonnet-5_max
+  model_base: claude-sonnet-5
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: Anthropic
+  harness: null
+  harness_org: null
+  score: 0.6333
+  unit: fraction
+  raw_score: null
+  stderr: 0.1069
+  protocol: null
+  model_released_on: '2026-06-30'
+  run_date: '2026-10-21'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: MirrorCode
   model_version: gpt-6-luna_max
@@ -7020,7 +7918,140 @@ scores:
   run_date: '2026-10-21'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FWQ4gVVhGBfWoRkRwUvNYgs.eval
+- benchmark: MirrorCode
+  model_version: qwen3.8-max_xhigh
+  model_base: qwen3.8-max
+  effort: xhigh
+  cost_usd: null
+  model_display: null
+  organization: Alibaba
+  harness: null
+  harness_org: null
+  score: 0.5222
+  unit: fraction
+  raw_score: null
+  stderr: 0.1089
+  protocol: null
+  model_released_on: '2026-08-02'
+  run_date: '2026-10-21'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FRQRuLNXoCHzNMEbJCcUVVD.eval
+- benchmark: MirrorCode
+  model_version: claude-opus-4-8_max
+  model_base: claude-opus-4-8
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: Anthropic
+  harness: null
+  harness_org: null
+  score: 0.6556
+  unit: fraction
+  raw_score: null
+  stderr: 0.1085
+  protocol: null
+  model_released_on: '2026-05-28'
+  run_date: '2026-10-21'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F2Nf4PQvFjvbixGhtQXGQoS.eval
+- benchmark: MirrorCode
+  model_version: muse-spark-1.3_max
+  model_base: muse-spark-1.3
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: Meta AI
+  harness: null
+  harness_org: null
+  score: 0.5444
+  unit: fraction
+  raw_score: null
+  stderr: 0.1085
+  protocol: null
+  model_released_on: '2026-09-02'
+  run_date: '2026-10-20'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
   evidence_url: null
+- benchmark: MirrorCode
+  model_version: gpt-5.6-terra_max
+  model_base: gpt-5.6-terra
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.4111
+  unit: fraction
+  raw_score: null
+  stderr: 0.1237
+  protocol: null
+  model_released_on: '2026-07-09'
+  run_date: '2026-10-20'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVubr2UGkJt5WdCCxePP6bL.eval
+- benchmark: MirrorCode
+  model_version: claude-opus-5_max
+  model_base: claude-opus-5
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: Anthropic
+  harness: null
+  harness_org: null
+  score: 0.8778
+  unit: fraction
+  raw_score: null
+  stderr: 0.0718
+  protocol: null
+  model_released_on: '2026-07-24'
+  run_date: '2026-10-20'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FmNbPPJ3qiGSKnpqRsbxeKv.eval
+- benchmark: MirrorCode
+  model_version: deepseek-v4-pro-0813_max
+  model_base: deepseek-v4-pro-0813
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: DeepSeek
+  harness: null
+  harness_org: null
+  score: 0.3333
+  unit: fraction
+  raw_score: null
+  stderr: 0.1003
+  protocol: null
+  model_released_on: '2026-08-13'
+  run_date: '2026-10-20'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F4sSMLxWLPihKZSUFVUjwTh.eval
+- benchmark: MirrorCode
+  model_version: muse-wonder-1.0_max
+  model_base: muse-wonder-1.0
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: Meta AI
+  harness: null
+  harness_org: null
+  score: 0.4556
+  unit: fraction
+  raw_score: null
+  stderr: 0.106
+  protocol: null
+  model_released_on: '2026-10-12'
+  run_date: '2026-10-14'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F4SF6nvuJows76zkypDWF3b.eval
 - benchmark: MirrorCode
   model_version: gemini-4-argon_high
   model_base: gemini-4-argon
@@ -7039,20 +8070,58 @@ scores:
   run_date: '2026-10-14'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: null
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fh7xMzFUTMGSGqUSKUpxkUW.eval
 - benchmark: MirrorCode
-  model_version: claude-opus-5-5_max
-  model_base: claude-opus-5-5
+  model_version: gpt-6.1-sol_max
+  model_base: gpt-6.1-sol
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.6111
+  unit: fraction
+  raw_score: null
+  stderr: 0.1135
+  protocol: null
+  model_released_on: '2026-09-29'
+  run_date: '2026-10-05'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FjGPEpcBgJ4gakLdxgAqbR8.eval
+- benchmark: MirrorCode
+  model_version: claude-sonnet-5-5_max
+  model_base: claude-sonnet-5-5
   effort: max
   cost_usd: null
   model_display: null
   organization: Anthropic
   harness: null
   harness_org: null
-  score: 0.774
+  score: 0.9778
   unit: fraction
   raw_score: null
-  stderr: 0.0831
+  stderr: 0.0151
+  protocol: null
+  model_released_on: '2026-09-28'
+  run_date: '2026-10-05'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FUTD5SC5v2BgiwNauF9YrFo.eval
+- benchmark: MirrorCode
+  model_version: claude-opus-5-5_high
+  model_base: claude-opus-5-5
+  effort: high
+  cost_usd: null
+  model_display: null
+  organization: Anthropic
+  harness: null
+  harness_org: null
+  score: 0.7889
+  unit: fraction
+  raw_score: null
+  stderr: 0.0788
   protocol: null
   model_released_on: '2026-09-22'
   run_date: '2026-09-22'
@@ -7078,6 +8147,63 @@ scores:
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
+- benchmark: MirrorCode
+  model_version: claude-fable-5-1_max
+  model_base: claude-fable-5-1
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: Anthropic
+  harness: null
+  harness_org: null
+  score: 0.9333
+  unit: fraction
+  raw_score: null
+  stderr: 0.0392
+  protocol: null
+  model_released_on: '2026-09-01'
+  run_date: '2026-09-09'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fj3QzF2QVnNghvyFneqEuiu.eval
+- benchmark: MirrorCode
+  model_version: kimi-k3_max
+  model_base: kimi-k3
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: Moonshot
+  harness: null
+  harness_org: null
+  score: 0.5444
+  unit: fraction
+  raw_score: null
+  stderr: 0.1144
+  protocol: null
+  model_released_on: '2026-07-16'
+  run_date: '2026-09-03'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbeEmcaWF8wxsWTLD5bMYxi.eval
+- benchmark: MirrorCode
+  model_version: gemini-3.8-flash_high
+  model_base: gemini-3.8-flash
+  effort: high
+  cost_usd: null
+  model_display: null
+  organization: Google DeepMind
+  harness: null
+  harness_org: null
+  score: 0.3889
+  unit: fraction
+  raw_score: null
+  stderr: 0.1192
+  protocol: null
+  model_released_on: '2026-09-02'
+  run_date: '2026-09-02'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FFi32v8c7rD82qhgYVcsz7g.eval
 - benchmark: MirrorCode
   model_version: gpt-6-astra_high
   model_base: gpt-6-astra
@@ -7330,7 +8456,7 @@ scores:
   model_base: kimi-k2.6
   effort: null
   cost_usd: null
-  model_display: Kimi K2.6
+  model_display: Kimi K2.6 (Thinking on)
   organization: Moonshot
   harness: null
   harness_org: null
@@ -7672,7 +8798,7 @@ scores:
   model_base: gpt-5.6-sol
   effort: max
   cost_usd: null
-  model_display: GPT 5.6 Sol (Max)
+  model_display: GPT 5.6 Sol (Max reasoning)
   organization: OpenAI
   harness: null
   harness_org: null
@@ -8333,6 +9459,25 @@ scores:
   source_url: https://surgehq.ai/benchmarks/gdp-pdf
   evidence_url: null
 - benchmark: Remote Labor Index
+  model_version: claude-fable-5-2_unknown
+  model_base: claude-fable-5-2
+  effort: null
+  cost_usd: null
+  model_display: Fable 5.2
+  organization: Anthropic
+  harness: null
+  harness_org: null
+  score: 0.413
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: Remote Labor Index
   model_version: claude-opus-5-5_unknown
   model_base: claude-opus-5-5
   effort: null
@@ -8390,6 +9535,25 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: Remote Labor Index
+  model_version: gemini-4-argon_unknown
+  model_base: gemini-4-argon
+  effort: null
+  cost_usd: null
+  model_display: Gemini Argon 4
+  organization: Google DeepMind
+  harness: null
+  harness_org: null
+  score: 0.1708
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-09-30'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: Remote Labor Index
   model_version: claude-fable-5
   model_base: claude-fable-5
   effort: null
@@ -8413,11 +9577,11 @@ scores:
   model_base: claude-fable-5
   effort: null
   cost_usd: null
-  model_display: Fable-5
+  model_display: Fable 5
   organization: Anthropic
   harness: null
   harness_org: null
-  score: 0.158
+  score: 0.1583
   unit: fraction
   raw_score: null
   stderr: null
@@ -8720,7 +9884,7 @@ scores:
   score: 0.0754
   unit: fraction
   raw_score: null
-  stderr: 0.007
+  stderr: 0.0069
   protocol:
     Harness version: kimi_code:2.0.0
     Runs: '72'
@@ -8764,7 +9928,7 @@ scores:
   score: 0.0651
   unit: fraction
   raw_score: null
-  stderr: 0.0079
+  stderr: 0.0078
   protocol:
     Harness version: claude_code:2.1.270
     Runs: '42'
@@ -8786,7 +9950,7 @@ scores:
   score: 0.0595
   unit: fraction
   raw_score: null
-  stderr: 0.0091
+  stderr: 0.009
   protocol:
     Harness version: opencode:1.18.30
     Runs: '30'
@@ -8830,7 +9994,7 @@ scores:
   score: 0.312
   unit: fraction
   raw_score: null
-  stderr: 0.0062
+  stderr: 0.0061
   protocol:
     Harness version: claude_code:2.1.280
     Runs: '77'
@@ -8976,19 +10140,19 @@ scores:
   model_version: gemini-4-argon_high
   model_base: gemini-4-argon
   effort: high
-  cost_usd: 17.8383
+  cost_usd: 16.2075
   model_display: Gemini 4 Argon (high)
   organization: Google DeepMind
   harness: Gemini CLI
   harness_org: null
-  score: 0.2022
+  score: 0.2026
   unit: fraction
   raw_score: null
-  stderr: 0.009
+  stderr: 0.0079
   protocol:
     Harness version: gemini_cli:0.62.0
-    Runs: '68'
-    Max performance: '0.41356765000000006'
+    Runs: '71'
+    Max performance: '0.41378376363636366'
   model_released_on: '2026-09-30'
   run_date: null
   provenance: independent_leaderboard
@@ -8998,19 +10162,19 @@ scores:
   model_version: muse-wonder-1.0_xhigh
   model_base: muse-wonder-1.0
   effort: xhigh
-  cost_usd: 11.0229
+  cost_usd: 10.9871
   model_display: Muse Wonder (xhigh)
   organization: Meta AI
   harness: Codex CLI
   harness_org: null
-  score: 0.1519
+  score: 0.1517
   unit: fraction
   raw_score: null
-  stderr: 0.0062
+  stderr: 0.0057
   protocol:
     Harness version: codex_cli:0.162.1
-    Runs: '104'
-    Max performance: '0.25181421428571427'
+    Runs: '119'
+    Max performance: '0.24933100243506492'
   model_released_on: '2026-10-12'
   run_date: null
   provenance: independent_leaderboard
@@ -9104,6 +10268,72 @@ scores:
   provenance: independent_leaderboard
   source_url: https://htihle.github.io/weirdml.html
   evidence_url: null
+- benchmark: WeirdML v3
+  model_version: deepseek-v4.1-flash-1017_high
+  model_base: deepseek-v4.1-flash-1017
+  effort: high
+  cost_usd: 0.879
+  model_display: DeepSeek V4.1 Flash 1017 (high, InferenceNet)
+  organization: DeepSeek
+  harness: Codex CLI
+  harness_org: null
+  score: 0.0919
+  unit: fraction
+  raw_score: null
+  stderr: 0.0061
+  protocol:
+    Harness version: codex_cli:0.162.1
+    Runs: '71'
+    Max performance: '0.19923384318181822'
+  model_released_on: '2026-10-17'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://htihle.github.io/weirdml.html
+  evidence_url: null
+- benchmark: WeirdML v3
+  model_version: gpt-6.1-terra_xhigh
+  model_base: gpt-6.1-terra
+  effort: xhigh
+  cost_usd: 2.8607
+  model_display: GPT-6.1 Terra (xhigh)
+  organization: OpenAI
+  harness: Codex CLI
+  harness_org: null
+  score: 0.2809
+  unit: fraction
+  raw_score: null
+  stderr: 0.0077
+  protocol:
+    Harness version: codex_cli:0.164.0
+    Runs: '98'
+    Max performance: '0.40448174731404957'
+  model_released_on: '2026-10-26'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://htihle.github.io/weirdml.html
+  evidence_url: null
+- benchmark: WeirdML v3
+  model_version: kimi-k3.1-pro_xhigh
+  model_base: kimi-k3.1-pro
+  effort: xhigh
+  cost_usd: 10.0245
+  model_display: Kimi K3.1 Pro (xhigh, Fireworks)
+  organization: Moonshot
+  harness: Kimi Code
+  harness_org: null
+  score: 0.0989
+  unit: fraction
+  raw_score: null
+  stderr: 0.0073
+  protocol:
+    Harness version: kimi_code:2.1.1
+    Runs: '60'
+    Max performance: '0.1890915'
+  model_released_on: '2026-10-23'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://htihle.github.io/weirdml.html
+  evidence_url: null
 - benchmark: ARC-AGI-2
   model_version: gpt-6-astra_max
   model_base: gpt-6-astra
@@ -9138,6 +10368,44 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-09-29'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
+  model_version: gemini-4-carbon_medium
+  model_base: gemini-4-carbon
+  effort: medium
+  cost_usd: null
+  model_display: Gemini 4 Carbon (Medium)
+  organization: Google DeepMind
+  harness: null
+  harness_org: null
+  score: 0.9417
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-28'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
+  model_version: claude-fable-5-2_xhigh
+  model_base: claude-fable-5-2
+  effort: xhigh
+  cost_usd: null
+  model_display: Claude Fable 5.2 (XHigh)
+  organization: Anthropic
+  harness: null
+  harness_org: null
+  score: 0.9375
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-09'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -9219,6 +10487,25 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
+  model_version: claude-fable-5-2_max
+  model_base: claude-fable-5-2
+  effort: max
+  cost_usd: null
+  model_display: Claude Fable 5.2 (Max)
+  organization: Anthropic
+  harness: null
+  harness_org: null
+  score: 0.925
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
   model_version: gpt-6-astra_high
   model_base: gpt-6-astra
   effort: high
@@ -9252,6 +10539,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-09-03'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
+  model_version: gemini-4-carbon_high
+  model_base: gemini-4-carbon
+  effort: high
+  cost_usd: null
+  model_display: Gemini 4 Carbon (High)
+  organization: Google DeepMind
+  harness: null
+  harness_org: null
+  score: 0.9208
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-28'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -9352,6 +10658,25 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
+  model_version: claude-fable-5-2_high
+  model_base: claude-fable-5-2
+  effort: high
+  cost_usd: null
+  model_display: Claude Fable 5.2 (High)
+  organization: Anthropic
+  harness: null
+  harness_org: null
+  score: 0.9042
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
   model_version: gpt-5.6-sol_xhigh
   model_base: gpt-5.6-sol
   effort: xhigh
@@ -9442,6 +10767,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-09-22'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
+  model_version: claude-fable-5-2_medium
+  model_base: claude-fable-5-2
+  effort: medium
+  cost_usd: null
+  model_display: Claude Fable 5.2 (Medium)
+  organization: Anthropic
+  harness: null
+  harness_org: null
+  score: 0.8958
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-09'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -9632,6 +10976,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-09-29'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
+  model_version: claude-fable-5-2_low
+  model_base: claude-fable-5-2
+  effort: low
+  cost_usd: null
+  model_display: Claude Fable 5.2 (Low)
+  organization: Anthropic
+  harness: null
+  harness_org: null
+  score: 0.8667
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-09'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -9846,6 +11209,25 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
+  model_version: claude-sonnet-5-5_xhigh
+  model_base: claude-sonnet-5-5
+  effort: xhigh
+  cost_usd: null
+  model_display: Claude Sonnet 5.5 (XHigh)
+  organization: Anthropic
+  harness: null
+  harness_org: null
+  score: 0.8389
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-09-28'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
   model_version: gpt-5.4-pro-2026-03-05_xhigh
   model_base: gpt-5.4-pro-2026-03-05
   effort: xhigh
@@ -9941,6 +11323,25 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
+  model_version: inkling-2-small_xhigh
+  model_base: inkling-2-small
+  effort: xhigh
+  cost_usd: null
+  model_display: Inkling 2 Small (XHigh)
+  organization: Thinking Machines
+  harness: null
+  harness_org: null
+  score: 0.8167
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-05'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
   model_version: claude-fable-5-1_low
   model_base: claude-fable-5-1
   effort: low
@@ -9974,6 +11375,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-09-22'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
+  model_version: deepseek-v4.1-flash-1017_max
+  model_base: deepseek-v4.1-flash-1017
+  effort: max
+  cost_usd: null
+  model_display: DeepSeek V4.1 Flash 1017 (Max)
+  organization: DeepSeek
+  harness: null
+  harness_org: null
+  score: 0.7806
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-17'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -10188,6 +11608,25 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
+  model_version: deepseek-v4.1-flash-1017_low
+  model_base: deepseek-v4.1-flash-1017
+  effort: low
+  cost_usd: null
+  model_display: DeepSeek V4.1 Flash 1017 (Low)
+  organization: DeepSeek
+  harness: null
+  harness_org: null
+  score: 0.7361
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-17'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
   model_version: deepseek-v4.1-flash_max
   model_base: deepseek-v4.1-flash
   effort: max
@@ -10361,6 +11800,25 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
+  model_version: deepseek-v4.1-flash-1017_high
+  model_base: deepseek-v4.1-flash-1017
+  effort: high
+  cost_usd: null
+  model_display: DeepSeek V4.1 Flash 1017 (High)
+  organization: DeepSeek
+  harness: null
+  harness_org: null
+  score: 0.6861
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-17'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
   model_version: claude-opus-4-7_high
   model_base: claude-opus-4-7
   effort: high
@@ -10451,6 +11909,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-09-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
+  model_version: claude-sonnet-5-5_high
+  model_base: claude-sonnet-5-5
+  effort: high
+  cost_usd: null
+  model_display: Claude Sonnet 5.5 (High)
+  organization: Anthropic
+  harness: null
+  harness_org: null
+  score: 0.6736
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-09-28'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -10990,6 +12467,25 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
+  model_version: Muse-Spark-Open-816B-A42B_xhigh
+  model_base: Muse-Spark-Open-816B-A42B
+  effort: xhigh
+  cost_usd: null
+  model_display: Muse Spark Open (XHigh)
+  organization: Meta AI
+  harness: null
+  harness_org: null
+  score: 0.575
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-15'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
   model_version: deepseek-v4-pro-0813_low
   model_base: deepseek-v4-pro-0813
   effort: low
@@ -11237,6 +12733,25 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
+  model_version: gemini-4-carbon_low
+  model_base: gemini-4-carbon
+  effort: low
+  cost_usd: null
+  model_display: Gemini 4 Carbon (Low)
+  organization: Google DeepMind
+  harness: null
+  harness_org: null
+  score: 0.4958
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-28'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
   model_version: gpt-5.6-luna_xhigh
   model_base: gpt-5.6-luna
   effort: xhigh
@@ -11270,6 +12785,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-07-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
+  model_version: Muse-Spark-Open-816B-A42B_high
+  model_base: Muse-Spark-Open-816B-A42B
+  effort: high
+  cost_usd: null
+  model_display: Muse Spark Open (High)
+  organization: Meta AI
+  harness: null
+  harness_org: null
+  score: 0.475
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-15'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -11580,6 +13114,25 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
+  model_version: claude-sonnet-5-5_medium
+  model_base: claude-sonnet-5-5
+  effort: medium
+  cost_usd: null
+  model_display: Claude Sonnet 5.5 (Medium)
+  organization: Anthropic
+  harness: null
+  harness_org: null
+  score: 0.3278
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-09-28'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
   model_version: gpt-6-sol_low
   model_base: gpt-6-sol
   effort: low
@@ -11751,6 +13304,25 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
+  model_version: Muse-Spark-Open-816B-A42B_medium
+  model_base: Muse-Spark-Open-816B-A42B
+  effort: medium
+  cost_usd: null
+  model_display: Muse Spark Open (Medium)
+  organization: Meta AI
+  harness: null
+  harness_org: null
+  score: 0.275
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-15'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
   model_version: gpt-5.2-2025-12-11_medium
   model_base: gpt-5.2-2025-12-11
   effort: medium
@@ -11765,6 +13337,44 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2025-12-11'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
+  model_version: claude-sonnet-5-5_low
+  model_base: claude-sonnet-5-5
+  effort: low
+  cost_usd: null
+  model_display: Claude Sonnet 5.5 (Low)
+  organization: Anthropic
+  harness: null
+  harness_org: null
+  score: 0.2403
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-09-28'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
+  model_version: beam-1.0_xhigh
+  model_base: beam-1.0
+  effort: xhigh
+  cost_usd: null
+  model_display: Beam 1.0 (XHigh)
+  organization: Reflection
+  harness: null
+  harness_org: null
+  score: 0.2347
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-05'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -11823,6 +13433,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-06-16'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
+  model_version: beam-1.0_high
+  model_base: beam-1.0
+  effort: high
+  cost_usd: null
+  model_display: Beam 1.0 (High)
+  organization: Reflection
+  harness: null
+  harness_org: null
+  score: 0.2
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-05'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -12057,6 +13686,25 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
+  model_version: Muse-Spark-Open-816B-A42B_low
+  model_base: Muse-Spark-Open-816B-A42B
+  effort: low
+  cost_usd: null
+  model_display: Muse Spark Open (Low)
+  organization: Meta AI
+  harness: null
+  harness_org: null
+  score: 0.1222
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-15'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
   model_version: kimi-k2.5
   model_base: kimi-k2.5
   effort: null
@@ -12204,6 +13852,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2025-11-13'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
+  model_version: beam-1.0_medium
+  model_base: beam-1.0
+  effort: medium
+  cost_usd: null
+  model_display: Beam 1.0 (Medium)
+  organization: Reflection
+  harness: null
+  harness_org: null
+  score: 0.0639
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-05'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -12456,6 +14123,25 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
+  model_version: beam-1.0_low
+  model_base: beam-1.0
+  effort: low
+  cost_usd: null
+  model_display: Beam 1.0 (Low)
+  organization: Reflection
+  harness: null
+  harness_org: null
+  score: 0.0278
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-05'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
   model_version: claude-haiku-5-5_low
   model_base: claude-haiku-5-5
   effort: low
@@ -12508,6 +14194,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-07-31'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
+  model_version: deepseek-v4.1-flash-1017_none
+  model_base: deepseek-v4.1-flash-1017
+  effort: null
+  cost_usd: null
+  model_display: DeepSeek V4.1 Flash 1017 (None)
+  organization: DeepSeek
+  harness: null
+  harness_org: null
+  score: 0.0208
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-17'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -12802,7 +14507,7 @@ scores:
   model_base: claude-fable-5
   effort: max
   cost_usd: null
-  model_display: Claude Fable 5 (Adaptive Reasoning, Max Effort, Opus 4.8 Fallback)
+  model_display: Claude Fable 5 (Max, Opus 4.8 Fallback)
   organization: Anthropic
   harness: null
   harness_org: null
@@ -14626,7 +16331,7 @@ scores:
   model_base: claude-fable-5-1
   effort: max
   cost_usd: null
-  model_display: Claude Fable 5.1 (Adaptive Reasoning, Max Effort, Default Fallback)
+  model_display: Claude Fable 5.1 (Max, Default Fallback)
   organization: Anthropic
   harness: null
   harness_org: null
@@ -14645,7 +16350,7 @@ scores:
   model_base: claude-fable-5-1
   effort: xhigh
   cost_usd: null
-  model_display: Claude Fable 5.1 (Adaptive Reasoning, Xhigh Effort, Default Fallback)
+  model_display: Claude Fable 5.1 (Xhigh, Default Fallback)
   organization: Anthropic
   harness: null
   harness_org: null
@@ -14683,11 +16388,11 @@ scores:
   model_base: claude-fable-5-1
   effort: high
   cost_usd: null
-  model_display: Claude Fable 5.1 (Adaptive Reasoning, High Effort, Default Fallback)
+  model_display: Claude Fable 5.1 (High, Default Fallback)
   organization: Anthropic
   harness: null
   harness_org: null
-  score: 0.5764
+  score: 0.5868
   unit: fraction
   raw_score: null
   stderr: null
@@ -14759,11 +16464,11 @@ scores:
   model_base: claude-fable-5-1
   effort: low
   cost_usd: null
-  model_display: Claude Fable 5.1 (Adaptive Reasoning, Low Effort, Default Fallback)
+  model_display: Claude Fable 5.1 (Low, Default Fallback)
   organization: Anthropic
   harness: null
   harness_org: null
-  score: 0.5567
+  score: 0.5671
   unit: fraction
   raw_score: null
   stderr: null
@@ -14778,11 +16483,11 @@ scores:
   model_base: claude-fable-5-1
   effort: medium
   cost_usd: null
-  model_display: Claude Fable 5.1 (Adaptive Reasoning, Medium Effort, Default Fallback)
+  model_display: Claude Fable 5.1 (Medium, Default Fallback)
   organization: Anthropic
   harness: null
   harness_org: null
-  score: 0.5532
+  score: 0.5637
   unit: fraction
   raw_score: null
   stderr: null
@@ -14968,7 +16673,7 @@ scores:
   model_base: deepseek-v4-pro-0813
   effort: max
   cost_usd: null
-  model_display: DeepSeek V4 Pro 0813 (Reasoning, Max Effort)
+  model_display: DeepSeek V4 Pro 0813 (Max)
   organization: DeepSeek
   harness: null
   harness_org: null
@@ -15025,7 +16730,7 @@ scores:
   model_base: glm-5.3-flash
   effort: null
   cost_usd: null
-  model_display: GLM 5.3 Flash
+  model_display: GLM-5.3-Flash
   organization: Z.ai (Zhipu AI)
   harness: null
   harness_org: null
@@ -15424,7 +17129,7 @@ scores:
   model_base: claude-opus-5-5
   effort: max
   cost_usd: null
-  model_display: Claude Opus 5.5 (Adaptive Reasoning, Max Effort, Default Fallback)
+  model_display: Claude Opus 5.5 (Max, Default Fallback)
   organization: Anthropic
   harness: null
   harness_org: null
@@ -15443,7 +17148,7 @@ scores:
   model_base: claude-opus-5-5
   effort: xhigh
   cost_usd: null
-  model_display: Claude Opus 5.5 (Adaptive Reasoning, Xhigh Effort, Default Fallback)
+  model_display: Claude Opus 5.5 (Xhigh, Default Fallback)
   organization: Anthropic
   harness: null
   harness_org: null
@@ -15462,7 +17167,7 @@ scores:
   model_base: claude-sonnet-5-5
   effort: max
   cost_usd: null
-  model_display: Claude Sonnet 5.5 (Adaptive Reasoning, Max Effort, Default Fallback)
+  model_display: Claude Sonnet 5.5 (Max, Default Fallback)
   organization: Anthropic
   harness: null
   harness_org: null
@@ -15481,7 +17186,7 @@ scores:
   model_base: claude-sonnet-5-5
   effort: xhigh
   cost_usd: null
-  model_display: Claude Sonnet 5.5 (Adaptive Reasoning, Xhigh Effort, Default Fallback)
+  model_display: Claude Sonnet 5.5 (Xhigh, Default Fallback)
   organization: Anthropic
   harness: null
   harness_org: null
@@ -15500,7 +17205,7 @@ scores:
   model_base: claude-sonnet-5-5
   effort: high
   cost_usd: null
-  model_display: Claude Sonnet 5.5 (Adaptive Reasoning, High Effort, Default Fallback)
+  model_display: Claude Sonnet 5.5 (High, Default Fallback)
   organization: Anthropic
   harness: null
   harness_org: null
@@ -15519,7 +17224,7 @@ scores:
   model_base: claude-sonnet-5-5
   effort: medium
   cost_usd: null
-  model_display: Claude Sonnet 5.5 (Adaptive Reasoning, Medium Effort, Default Fallback)
+  model_display: Claude Sonnet 5.5 (Medium, Default Fallback)
   organization: Anthropic
   harness: null
   harness_org: null
@@ -15538,7 +17243,7 @@ scores:
   model_base: claude-sonnet-5-5
   effort: low
   cost_usd: null
-  model_display: Claude Sonnet 5.5 (Adaptive Reasoning, Low Effort, Default Fallback)
+  model_display: Claude Sonnet 5.5 (Low, Default Fallback)
   organization: Anthropic
   harness: null
   harness_org: null
@@ -16384,6 +18089,329 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-10-15'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://artificialanalysis.ai/evaluations/scicode
+  evidence_url: null
+- benchmark: SciCode
+  model_version: gemini-4-carbon_high
+  model_base: gemini-4-carbon
+  effort: high
+  cost_usd: null
+  model_display: Gemini 4 Carbon (High)
+  organization: Google DeepMind
+  harness: null
+  harness_org: null
+  score: 0.6424
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-28'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://artificialanalysis.ai/evaluations/scicode
+  evidence_url: null
+- benchmark: SciCode
+  model_version: kimi-k3.1-pro_unknown
+  model_base: kimi-k3.1-pro
+  effort: null
+  cost_usd: null
+  model_display: Kimi K3.1 Pro
+  organization: Moonshot
+  harness: null
+  harness_org: null
+  score: 0.6076
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-23'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://artificialanalysis.ai/evaluations/scicode
+  evidence_url: null
+- benchmark: SciCode
+  model_version: deepseek-v4.1-flash-1017_max
+  model_base: deepseek-v4.1-flash-1017
+  effort: max
+  cost_usd: null
+  model_display: DeepSeek V4.1 Flash 1017 (Max)
+  organization: DeepSeek
+  harness: null
+  harness_org: null
+  score: 0.559
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-17'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://artificialanalysis.ai/evaluations/scicode
+  evidence_url: null
+- benchmark: SciCode
+  model_version: gpt-6.1-terra_max
+  model_base: gpt-6.1-terra
+  effort: max
+  cost_usd: null
+  model_display: GPT-6.1 Terra (Max)
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.5509
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-26'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://artificialanalysis.ai/evaluations/scicode
+  evidence_url: null
+- benchmark: SciCode
+  model_version: gpt-6.1-terra_xhigh
+  model_base: gpt-6.1-terra
+  effort: xhigh
+  cost_usd: null
+  model_display: GPT-6.1 Terra (Xhigh)
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.5336
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-26'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://artificialanalysis.ai/evaluations/scicode
+  evidence_url: null
+- benchmark: SciCode
+  model_version: gpt-6.1-terra_low
+  model_base: gpt-6.1-terra
+  effort: low
+  cost_usd: null
+  model_display: GPT-6.1 Terra (Low)
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.5243
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-26'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://artificialanalysis.ai/evaluations/scicode
+  evidence_url: null
+- benchmark: SciCode
+  model_version: gpt-6.1-terra_medium
+  model_base: gpt-6.1-terra
+  effort: medium
+  cost_usd: null
+  model_display: GPT-6.1 Terra (Medium)
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.5162
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-26'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://artificialanalysis.ai/evaluations/scicode
+  evidence_url: null
+- benchmark: SciCode
+  model_version: gpt-6.1-terra_high
+  model_base: gpt-6.1-terra
+  effort: high
+  cost_usd: null
+  model_display: GPT-6.1 Terra (High)
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.5162
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-26'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://artificialanalysis.ai/evaluations/scicode
+  evidence_url: null
+- benchmark: SciCode
+  model_version: gpt-6.1-terra_none
+  model_base: gpt-6.1-terra
+  effort: null
+  cost_usd: null
+  model_display: GPT-6.1 Terra (Non-reasoning)
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.478
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-26'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://artificialanalysis.ai/evaluations/scicode
+  evidence_url: null
+- benchmark: SciCode
+  model_version: inkling-2-small_unknown
+  model_base: inkling-2-small
+  effort: null
+  cost_usd: null
+  model_display: Inkling 2 Small
+  organization: Thinking Machines
+  harness: null
+  harness_org: null
+  score: 0.5231
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-05'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://artificialanalysis.ai/evaluations/scicode
+  evidence_url: null
+- benchmark: SciCode
+  model_version: beam-1.0_unknown
+  model_base: beam-1.0
+  effort: null
+  cost_usd: null
+  model_display: Beam 1.0
+  organization: Reflection
+  harness: null
+  harness_org: null
+  score: 0.485
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-05'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://artificialanalysis.ai/evaluations/scicode
+  evidence_url: null
+- benchmark: SciCode
+  model_version: deepseek-v4.1-flash-1017_none
+  model_base: deepseek-v4.1-flash-1017
+  effort: null
+  cost_usd: null
+  model_display: DeepSeek V4.1 Flash 1017 (Non-reasoning)
+  organization: DeepSeek
+  harness: null
+  harness_org: null
+  score: 0.3854
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-10-17'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://artificialanalysis.ai/evaluations/scicode
+  evidence_url: null
+- benchmark: SciCode
+  model_version: claude-fable-5-2_max
+  model_base: claude-fable-5-2
+  effort: max
+  cost_usd: null
+  model_display: Claude Fable 5.2 (Max, Default Fallback)
+  organization: Anthropic
+  harness: null
+  harness_org: null
+  score: 0.6771
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://artificialanalysis.ai/evaluations/scicode
+  evidence_url: null
+- benchmark: SciCode
+  model_version: claude-fable-5-2_xhigh
+  model_base: claude-fable-5-2
+  effort: xhigh
+  cost_usd: null
+  model_display: Claude Fable 5.2 (Xhigh, Default Fallback)
+  organization: Anthropic
+  harness: null
+  harness_org: null
+  score: 0.6562
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://artificialanalysis.ai/evaluations/scicode
+  evidence_url: null
+- benchmark: SciCode
+  model_version: claude-fable-5-2_medium
+  model_base: claude-fable-5-2
+  effort: medium
+  cost_usd: null
+  model_display: Claude Fable 5.2 (Medium, Default Fallback)
+  organization: Anthropic
+  harness: null
+  harness_org: null
+  score: 0.5972
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://artificialanalysis.ai/evaluations/scicode
+  evidence_url: null
+- benchmark: SciCode
+  model_version: claude-fable-5-2_high
+  model_base: claude-fable-5-2
+  effort: high
+  cost_usd: null
+  model_display: Claude Fable 5.2 (High, Default Fallback)
+  organization: Anthropic
+  harness: null
+  harness_org: null
+  score: 0.5949
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://artificialanalysis.ai/evaluations/scicode
+  evidence_url: null
+- benchmark: SciCode
+  model_version: claude-fable-5-2_low
+  model_base: claude-fable-5-2
+  effort: low
+  cost_usd: null
+  model_display: Claude Fable 5.2 (Low, Default Fallback)
+  organization: Anthropic
+  harness: null
+  harness_org: null
+  score: 0.5775
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-09'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://artificialanalysis.ai/evaluations/scicode
@@ -17976,208 +20004,24 @@ scores:
   source_url: https://deepswe.datacurve.ai/
   evidence_url: null
 - benchmark: FrontierSWE
-  model_version: claude-fable-5-1_max
-  model_base: claude-fable-5-1
+  model_version: claude-fable-5-2_max
+  model_base: claude-fable-5-2
   effort: max
-  cost_usd: 138.55
-  model_display: Claude Fable 5.1
+  cost_usd: 168.78
+  model_display: Claude Fable 5.2
   organization: Anthropic
   harness: proximus
   harness_org: null
-  score: 0.5629
+  score: 0.6994
   unit: fraction
   raw_score: null
   stderr: null
   protocol:
     Aggregation: Mean@5
-    Best@5: '0.6665000000000001'
-    Worst@5: '0.4447'
-    Average duration (hours): '11.62'
-  model_released_on: '2026-09-01'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://www.frontierswe.com/
-  evidence_url: null
-- benchmark: FrontierSWE
-  model_version: gpt-5.6-sol_max
-  model_base: gpt-5.6-sol
-  effort: max
-  cost_usd: 179.64
-  model_display: GPT-5.6
-  organization: OpenAI
-  harness: proximus
-  harness_org: null
-  score: 0.322
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Aggregation: Mean@5
-    Best@5: '0.44170000000000004'
-    Worst@5: '0.222'
-    Average duration (hours): '8.6'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://www.frontierswe.com/
-  evidence_url: null
-- benchmark: FrontierSWE
-  model_version: glm-5.3_max
-  model_base: glm-5.3
-  effort: max
-  cost_usd: 97.22
-  model_display: GLM-5.3
-  organization: Z.ai (Zhipu AI)
-  harness: proximus
-  harness_org: null
-  score: 0.3018
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Aggregation: Mean@5
-    Best@5: '0.40640000000000004'
-    Worst@5: '0.1772'
-    Average duration (hours): '17.04'
-  model_released_on: '2026-08-14'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://www.frontierswe.com/
-  evidence_url: null
-- benchmark: FrontierSWE
-  model_version: kimi-k3_max
-  model_base: kimi-k3
-  effort: max
-  cost_usd: 109.71
-  model_display: Kimi K3
-  organization: Moonshot
-  harness: proximus
-  harness_org: null
-  score: 0.2587
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Aggregation: Mean@5
-    Best@5: '0.3755'
-    Worst@5: '0.1387'
-    Average duration (hours): '18.4'
-  model_released_on: '2026-07-16'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://www.frontierswe.com/
-  evidence_url: null
-- benchmark: FrontierSWE
-  model_version: grok-4.6_xhigh
-  model_base: grok-4.6
-  effort: xhigh
-  cost_usd: 243.43
-  model_display: Grok 4.6
-  organization: xAI
-  harness: proximus
-  harness_org: null
-  score: 0.2529
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Aggregation: Mean@5
-    Best@5: '0.3729'
-    Worst@5: '0.1286'
-    Average duration (hours): '13.8'
-  model_released_on: '2026-08-12'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://www.frontierswe.com/
-  evidence_url: null
-- benchmark: FrontierSWE
-  model_version: gemini-3.7-flash_high
-  model_base: gemini-3.7-flash
-  effort: high
-  cost_usd: 34.14
-  model_display: Gemini 3.7 Flash
-  organization: Google DeepMind
-  harness: proximus
-  harness_org: null
-  score: 0.2026
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Aggregation: Mean@5
-    Best@5: '0.3123'
-    Worst@5: '0.1028'
-    Average duration (hours): '7.87'
-  model_released_on: '2026-08-13'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://www.frontierswe.com/
-  evidence_url: null
-- benchmark: FrontierSWE
-  model_version: qwen3.8-max_xhigh
-  model_base: qwen3.8-max
-  effort: xhigh
-  cost_usd: 55.14
-  model_display: Qwen3.8-Max
-  organization: Alibaba
-  harness: proximus
-  harness_org: null
-  score: 0.1581
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Aggregation: Mean@5
-    Best@5: '0.2427'
-    Worst@5: '0.087'
-    Average duration (hours): '18.48'
-  model_released_on: '2026-08-02'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://www.frontierswe.com/
-  evidence_url: null
-- benchmark: FrontierSWE
-  model_version: muse-spark-1.2_xhigh
-  model_base: muse-spark-1.2
-  effort: xhigh
-  cost_usd: 27.81
-  model_display: Muse Spark 1.2
-  organization: Meta AI
-  harness: proximus
-  harness_org: null
-  score: 0.1197
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Aggregation: Mean@5
-    Best@5: '0.18359999999999999'
-    Worst@5: '0.0684'
-    Average duration (hours): '4.59'
-  model_released_on: '2026-08-05'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://www.frontierswe.com/
-  evidence_url: null
-- benchmark: FrontierSWE
-  model_version: Inkling_xhigh
-  model_base: Inkling
-  effort: xhigh
-  cost_usd: 9.15
-  model_display: Inkling
-  organization: Thinking Machines
-  harness: proximus
-  harness_org: null
-  score: 0.0412
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Aggregation: Mean@5
-    Best@5: '0.1079'
-    Worst@5: '0.0013000000000000002'
-    Average duration (hours): '1.16'
-  model_released_on: '2026-07-15'
+    Best@5: '0.7919'
+    Worst@5: '0.6204999999999999'
+    Average duration (hours): '16.52'
+  model_released_on: '2026-11-09'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://www.frontierswe.com/
@@ -18201,6 +20045,121 @@ scores:
     Worst@5: '0.5511'
     Average duration (hours): '12.1'
   model_released_on: '2026-09-03'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://www.frontierswe.com/
+  evidence_url: null
+- benchmark: FrontierSWE
+  model_version: claude-opus-5-5_max
+  model_base: claude-opus-5-5
+  effort: max
+  cost_usd: 98.87
+  model_display: Claude Opus 5.5
+  organization: Anthropic
+  harness: proximus
+  harness_org: null
+  score: 0.6233
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Aggregation: Mean@5
+    Best@5: '0.7152'
+    Worst@5: '0.5199'
+    Average duration (hours): '14.25'
+  model_released_on: '2026-09-22'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://www.frontierswe.com/
+  evidence_url: null
+- benchmark: FrontierSWE
+  model_version: claude-sonnet-5-5_max
+  model_base: claude-sonnet-5-5
+  effort: max
+  cost_usd: 110.45
+  model_display: Claude Sonnet 5.5
+  organization: Anthropic
+  harness: proximus
+  harness_org: null
+  score: 0.6189
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Aggregation: Mean@5
+    Best@5: '0.7169'
+    Worst@5: '0.5093'
+    Average duration (hours): '16.01'
+  model_released_on: '2026-09-28'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://www.frontierswe.com/
+  evidence_url: null
+- benchmark: FrontierSWE
+  model_version: gemini-4-carbon_high
+  model_base: gemini-4-carbon
+  effort: high
+  cost_usd: 61.93
+  model_display: Gemini 4 Carbon
+  organization: Google DeepMind
+  harness: proximus
+  harness_org: null
+  score: 0.612
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Aggregation: Mean@5
+    Best@5: '0.6668999999999999'
+    Worst@5: '0.5617'
+    Average duration (hours): '12.58'
+  model_released_on: '2026-10-28'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://www.frontierswe.com/
+  evidence_url: null
+- benchmark: FrontierSWE
+  model_version: claude-fable-5-1_max
+  model_base: claude-fable-5-1
+  effort: max
+  cost_usd: 138.55
+  model_display: Claude Fable 5.1
+  organization: Anthropic
+  harness: proximus
+  harness_org: null
+  score: 0.5629
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Aggregation: Mean@5
+    Best@5: '0.6665000000000001'
+    Worst@5: '0.4447'
+    Average duration (hours): '11.62'
+  model_released_on: '2026-09-01'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://www.frontierswe.com/
+  evidence_url: null
+- benchmark: FrontierSWE
+  model_version: gemini-4-argon_high
+  model_base: gemini-4-argon
+  effort: high
+  cost_usd: 129.36
+  model_display: Gemini 4 Argon
+  organization: Google DeepMind
+  harness: proximus
+  harness_org: null
+  score: 0.5496
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Aggregation: Mean@5
+    Best@5: '0.643'
+    Worst@5: '0.44450000000000006'
+    Average duration (hours): '10.56'
+  model_released_on: '2026-09-30'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://www.frontierswe.com/
@@ -18252,47 +20211,70 @@ scores:
   source_url: https://www.frontierswe.com/
   evidence_url: null
 - benchmark: FrontierSWE
-  model_version: gemini-3.8-flash_high
-  model_base: gemini-3.8-flash
-  effort: high
-  cost_usd: 38.75
-  model_display: Gemini 3.8 Flash
-  organization: Google DeepMind
+  model_version: claude-haiku-5-5_max
+  model_base: claude-haiku-5-5
+  effort: max
+  cost_usd: 20.55
+  model_display: Claude Haiku 5.5
+  organization: Anthropic
   harness: proximus
   harness_org: null
-  score: 0.1963
+  score: 0.4377
   unit: fraction
   raw_score: null
   stderr: null
   protocol:
     Aggregation: Mean@5
-    Best@5: '0.3164'
-    Worst@5: '0.0951'
-    Average duration (hours): '7.18'
-  model_released_on: '2026-09-02'
+    Best@5: '0.5275'
+    Worst@5: '0.34490000000000004'
+    Average duration (hours): '12.42'
+  model_released_on: '2026-10-07'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://www.frontierswe.com/
   evidence_url: null
 - benchmark: FrontierSWE
-  model_version: claude-opus-5-5_max
-  model_base: claude-opus-5-5
+  model_version: gpt-5.6-sol_max
+  model_base: gpt-5.6-sol
   effort: max
-  cost_usd: 98.87
-  model_display: Claude Opus 5.5
-  organization: Anthropic
+  cost_usd: 179.64
+  model_display: GPT-5.6 Sol
+  organization: OpenAI
   harness: proximus
   harness_org: null
-  score: 0.6233
+  score: 0.322
   unit: fraction
   raw_score: null
   stderr: null
   protocol:
     Aggregation: Mean@5
-    Best@5: '0.7152'
-    Worst@5: '0.5199'
-    Average duration (hours): '14.25'
-  model_released_on: '2026-09-22'
+    Best@5: '0.44170000000000004'
+    Worst@5: '0.222'
+    Average duration (hours): '8.6'
+  model_released_on: '2026-07-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://www.frontierswe.com/
+  evidence_url: null
+- benchmark: FrontierSWE
+  model_version: glm-5.3_max
+  model_base: glm-5.3
+  effort: max
+  cost_usd: 97.22
+  model_display: GLM-5.3
+  organization: Z.ai (Zhipu AI)
+  harness: proximus
+  harness_org: null
+  score: 0.3018
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Aggregation: Mean@5
+    Best@5: '0.40640000000000004'
+    Worst@5: '0.1772'
+    Average duration (hours): '17.09'
+  model_released_on: '2026-08-14'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://www.frontierswe.com/
@@ -18321,47 +20303,116 @@ scores:
   source_url: https://www.frontierswe.com/
   evidence_url: null
 - benchmark: FrontierSWE
-  model_version: claude-sonnet-5-5_max
-  model_base: claude-sonnet-5-5
+  model_version: kimi-k3_max
+  model_base: kimi-k3
   effort: max
-  cost_usd: 110.45
-  model_display: Claude Sonnet 5.5
-  organization: Anthropic
+  cost_usd: 109.71
+  model_display: Kimi K3
+  organization: Moonshot
   harness: proximus
   harness_org: null
-  score: 0.6189
+  score: 0.2587
   unit: fraction
   raw_score: null
   stderr: null
   protocol:
     Aggregation: Mean@5
-    Best@5: '0.7169'
-    Worst@5: '0.5093'
-    Average duration (hours): '16.01'
-  model_released_on: '2026-09-28'
+    Best@5: '0.3755'
+    Worst@5: '0.1387'
+    Average duration (hours): '18.47'
+  model_released_on: '2026-07-16'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://www.frontierswe.com/
   evidence_url: null
 - benchmark: FrontierSWE
-  model_version: gemini-4-argon_high
-  model_base: gemini-4-argon
-  effort: high
-  cost_usd: 129.36
-  model_display: Gemini 4 Argon
-  organization: Google DeepMind
+  model_version: muse-spark-1.3_max
+  model_base: muse-spark-1.3
+  effort: max
+  cost_usd: 243.34
+  model_display: Muse Spark 1.3
+  organization: Meta AI
   harness: proximus
   harness_org: null
-  score: 0.5496
+  score: 0.258
   unit: fraction
   raw_score: null
   stderr: null
   protocol:
     Aggregation: Mean@5
-    Best@5: '0.643'
-    Worst@5: '0.44450000000000006'
-    Average duration (hours): '10.56'
-  model_released_on: '2026-09-30'
+    Best@5: '0.4092'
+    Worst@5: '0.1259'
+    Average duration (hours): '16.97'
+  model_released_on: '2026-09-02'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://www.frontierswe.com/
+  evidence_url: null
+- benchmark: FrontierSWE
+  model_version: grok-4.6_xhigh
+  model_base: grok-4.6
+  effort: xhigh
+  cost_usd: 243.43
+  model_display: Grok 4.6
+  organization: xAI
+  harness: proximus
+  harness_org: null
+  score: 0.2529
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Aggregation: Mean@5
+    Best@5: '0.3729'
+    Worst@5: '0.1286'
+    Average duration (hours): '13.76'
+  model_released_on: '2026-08-12'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://www.frontierswe.com/
+  evidence_url: null
+- benchmark: FrontierSWE
+  model_version: gemini-3.7-flash_high
+  model_base: gemini-3.7-flash
+  effort: high
+  cost_usd: 34.14
+  model_display: Gemini 3.7 Flash
+  organization: Google DeepMind
+  harness: proximus
+  harness_org: null
+  score: 0.2026
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Aggregation: Mean@5
+    Best@5: '0.3123'
+    Worst@5: '0.1028'
+    Average duration (hours): '7.88'
+  model_released_on: '2026-08-13'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://www.frontierswe.com/
+  evidence_url: null
+- benchmark: FrontierSWE
+  model_version: gemini-3.8-flash_high
+  model_base: gemini-3.8-flash
+  effort: high
+  cost_usd: 38.75
+  model_display: Gemini 3.8 Flash
+  organization: Google DeepMind
+  harness: proximus
+  harness_org: null
+  score: 0.1963
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Aggregation: Mean@5
+    Best@5: '0.3164'
+    Worst@5: '0.0951'
+    Average duration (hours): '7.28'
+  model_released_on: '2026-09-02'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://www.frontierswe.com/
@@ -18413,52 +20464,75 @@ scores:
   source_url: https://www.frontierswe.com/
   evidence_url: null
 - benchmark: FrontierSWE
-  model_version: claude-haiku-5-5_max
-  model_base: claude-haiku-5-5
-  effort: max
-  cost_usd: 20.55
-  model_display: Claude Haiku 5.5
-  organization: Anthropic
+  model_version: qwen3.8-max_xhigh
+  model_base: qwen3.8-max
+  effort: xhigh
+  cost_usd: 55.14
+  model_display: Qwen3.8-Max
+  organization: Alibaba
   harness: proximus
   harness_org: null
-  score: 0.4377
+  score: 0.1581
   unit: fraction
   raw_score: null
   stderr: null
   protocol:
     Aggregation: Mean@5
-    Best@5: '0.5275'
-    Worst@5: '0.34490000000000004'
-    Average duration (hours): '12.42'
-  model_released_on: '2026-10-07'
+    Best@5: '0.2427'
+    Worst@5: '0.087'
+    Average duration (hours): '18.43'
+  model_released_on: '2026-08-02'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://www.frontierswe.com/
   evidence_url: null
 - benchmark: FrontierSWE
-  model_version: muse-spark-1.3_max
-  model_base: muse-spark-1.3
-  effort: max
-  cost_usd: 243.34
-  model_display: Muse Spark 1.3
+  model_version: muse-spark-1.2_xhigh
+  model_base: muse-spark-1.2
+  effort: xhigh
+  cost_usd: 27.81
+  model_display: Muse Spark 1.2
   organization: Meta AI
   harness: proximus
   harness_org: null
-  score: 0.258
+  score: 0.1197
   unit: fraction
   raw_score: null
   stderr: null
   protocol:
     Aggregation: Mean@5
-    Best@5: '0.4092'
-    Worst@5: '0.1259'
-    Average duration (hours): '16.97'
-  model_released_on: '2026-09-02'
+    Best@5: '0.18359999999999999'
+    Worst@5: '0.0684'
+    Average duration (hours): '4.59'
+  model_released_on: '2026-08-05'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://www.frontierswe.com/
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
+- benchmark: FrontierSWE
+  model_version: Inkling_xhigh
+  model_base: Inkling
+  effort: xhigh
+  cost_usd: 9.15
+  model_display: Inkling
+  organization: Thinking Machines
+  harness: proximus
+  harness_org: null
+  score: 0.0412
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Aggregation: Mean@5
+    Best@5: '0.1079'
+    Worst@5: '0.0013000000000000002'
+    Average duration (hours): '1.16'
+  model_released_on: '2026-07-15'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://www.frontierswe.com/
+  evidence_url: null
+- benchmark: Terminal-Bench 4.1
   model_version: claude-opus-5-5_max
   model_base: claude-opus-5-5
   effort: max
@@ -18467,19 +20541,19 @@ scores:
   organization: Anthropic
   harness: Claude Code
   harness_org: Anthropic
-  score: 0.6485
+  score: 0.6576
   unit: fraction
-  raw_score: 64.85
+  raw_score: 65.76
   stderr: 0.0159
   protocol:
     Trials: '330'
-    Pass@5: '0.7879'
+    Pass@5: '0.803'
   model_released_on: '2026-09-22'
-  run_date: '2026-10-06'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
+- benchmark: Terminal-Bench 4.1
   model_version: claude-sonnet-5-5_max
   model_base: claude-sonnet-5-5
   effort: max
@@ -18488,40 +20562,19 @@ scores:
   organization: Anthropic
   harness: Claude Code
   harness_org: Anthropic
-  score: 0.6182
+  score: 0.6394
   unit: fraction
-  raw_score: 61.82
-  stderr: 0.015
+  raw_score: 63.94
+  stderr: 0.0153
   protocol:
     Trials: '330'
-    Pass@5: '0.7727'
+    Pass@5: '0.803'
   model_released_on: '2026-09-28'
-  run_date: '2026-10-06'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
-  model_version: gpt-6-astra_max
-  model_base: gpt-6-astra
-  effort: max
-  cost_usd: 9.9005
-  model_display: GPT-6 Astra
-  organization: OpenAI
-  harness: Codex
-  harness_org: OpenAI
-  score: 0.5818
-  unit: fraction
-  raw_score: 58.18
-  stderr: 0.0142
-  protocol:
-    Trials: '330'
-    Pass@5: '0.7121'
-  model_released_on: '2026-09-03'
-  run_date: '2026-09-03'
-  provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
-  evidence_url: null
-- benchmark: Terminal-Bench 4.0
+- benchmark: Terminal-Bench 4.1
   model_version: gpt-6.1-sol_max
   model_base: gpt-6.1-sol
   effort: max
@@ -18530,61 +20583,40 @@ scores:
   organization: OpenAI
   harness: Codex
   harness_org: OpenAI
-  score: 0.5818
+  score: 0.6091
   unit: fraction
-  raw_score: 58.18
-  stderr: 0.0159
+  raw_score: 60.91
+  stderr: 0.0152
   protocol:
     Trials: '330'
     Pass@5: '0.7424'
   model_released_on: '2026-09-29'
-  run_date: '2026-10-06'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
-  model_version: claude-fable-5-1_max
-  model_base: claude-fable-5-1
-  effort: max
-  cost_usd: 18.9197
-  model_display: Fable 5.1
-  organization: Anthropic
-  harness: Claude Code
-  harness_org: Anthropic
-  score: 0.5788
-  unit: fraction
-  raw_score: 57.88
-  stderr: 0.0192
-  protocol:
-    Trials: '330'
-    Pass@5: '0.7879'
-  model_released_on: '2026-09-01'
-  run_date: '2026-09-03'
-  provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
-  evidence_url: null
-- benchmark: Terminal-Bench 4.0
-  model_version: gpt-6-astra_xhigh
+- benchmark: Terminal-Bench 4.1
+  model_version: gpt-6-astra_max
   model_base: gpt-6-astra
-  effort: xhigh
-  cost_usd: 7.1228
+  effort: max
+  cost_usd: 9.9005
   model_display: GPT-6 Astra
   organization: OpenAI
   harness: Codex
   harness_org: OpenAI
-  score: 0.5788
+  score: 0.603
   unit: fraction
-  raw_score: 57.88
-  stderr: 0.0139
+  raw_score: 60.3
+  stderr: 0.0144
   protocol:
     Trials: '330'
-    Pass@5: '0.697'
+    Pass@5: '0.7273'
   model_released_on: '2026-09-03'
-  run_date: '2026-09-03'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
+- benchmark: Terminal-Bench 4.1
   model_version: gpt-6-astra_high
   model_base: gpt-6-astra
   effort: high
@@ -18593,19 +20625,40 @@ scores:
   organization: OpenAI
   harness: Codex
   harness_org: OpenAI
-  score: 0.5788
+  score: 0.6
   unit: fraction
-  raw_score: 57.88
-  stderr: 0.0152
+  raw_score: 60
+  stderr: 0.0142
   protocol:
     Trials: '330'
     Pass@5: '0.7121'
   model_released_on: '2026-09-03'
-  run_date: '2026-09-03'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
+- benchmark: Terminal-Bench 4.1
+  model_version: gpt-6-astra_xhigh
+  model_base: gpt-6-astra
+  effort: xhigh
+  cost_usd: 7.1228
+  model_display: GPT-6 Astra
+  organization: OpenAI
+  harness: Codex
+  harness_org: OpenAI
+  score: 0.597
+  unit: fraction
+  raw_score: 59.7
+  stderr: 0.0137
+  protocol:
+    Trials: '330'
+    Pass@5: '0.697'
+  model_released_on: '2026-09-03'
+  run_date: '2026-11-03'
+  provenance: independent_leaderboard
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
+  evidence_url: null
+- benchmark: Terminal-Bench 4.1
   model_version: claude-fable-5-1_xhigh
   model_base: claude-fable-5-1
   effort: xhigh
@@ -18614,40 +20667,40 @@ scores:
   organization: Anthropic
   harness: Claude Code
   harness_org: Anthropic
-  score: 0.5788
+  score: 0.5758
   unit: fraction
-  raw_score: 57.88
-  stderr: 0.0171
+  raw_score: 57.58
+  stderr: 0.0169
   protocol:
     Trials: '330'
-    Pass@5: '0.7576'
+    Pass@5: '0.7424'
   model_released_on: '2026-09-01'
-  run_date: '2026-09-17'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
-  model_version: claude-fable-5-1_high
+- benchmark: Terminal-Bench 4.1
+  model_version: claude-fable-5-1_max
   model_base: claude-fable-5-1
-  effort: high
-  cost_usd: 12.0769
+  effort: max
+  cost_usd: 18.9197
   model_display: Fable 5.1
   organization: Anthropic
   harness: Claude Code
   harness_org: Anthropic
-  score: 0.5455
+  score: 0.5727
   unit: fraction
-  raw_score: 54.55
-  stderr: 0.0176
+  raw_score: 57.27
+  stderr: 0.0195
   protocol:
     Trials: '330'
-    Pass@5: '0.7576'
+    Pass@5: '0.7879'
   model_released_on: '2026-09-01'
-  run_date: '2026-09-17'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
+- benchmark: Terminal-Bench 4.1
   model_version: gpt-6-astra_medium
   model_base: gpt-6-astra
   effort: medium
@@ -18656,19 +20709,40 @@ scores:
   organization: OpenAI
   harness: Codex
   harness_org: OpenAI
-  score: 0.5424
+  score: 0.5515
   unit: fraction
-  raw_score: 54.24
+  raw_score: 55.15
   stderr: 0.0136
   protocol:
     Trials: '330'
-    Pass@5: '0.6667'
+    Pass@5: '0.6818'
   model_released_on: '2026-09-03'
-  run_date: '2026-09-03'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
+- benchmark: Terminal-Bench 4.1
+  model_version: claude-fable-5-1_high
+  model_base: claude-fable-5-1
+  effort: high
+  cost_usd: 12.0769
+  model_display: Fable 5.1
+  organization: Anthropic
+  harness: Claude Code
+  harness_org: Anthropic
+  score: 0.5485
+  unit: fraction
+  raw_score: 54.85
+  stderr: 0.0174
+  protocol:
+    Trials: '330'
+    Pass@5: '0.7576'
+  model_released_on: '2026-09-01'
+  run_date: '2026-11-03'
+  provenance: independent_leaderboard
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
+  evidence_url: null
+- benchmark: Terminal-Bench 4.1
   model_version: claude-fable-5-1_medium
   model_base: claude-fable-5-1
   effort: medium
@@ -18685,11 +20759,11 @@ scores:
     Trials: '330'
     Pass@5: '0.7121'
   model_released_on: '2026-09-01'
-  run_date: '2026-09-17'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
+- benchmark: Terminal-Bench 4.1
   model_version: claude-opus-5_xhigh
   model_base: claude-opus-5
   effort: xhigh
@@ -18698,19 +20772,19 @@ scores:
   organization: Anthropic
   harness: Claude Code
   harness_org: Anthropic
-  score: 0.5394
+  score: 0.5333
   unit: fraction
-  raw_score: 53.94
-  stderr: 0.0162
+  raw_score: 53.33
+  stderr: 0.0158
   protocol:
     Trials: '330'
-    Pass@5: '0.697'
+    Pass@5: '0.6818'
   model_released_on: '2026-07-24'
-  run_date: '2026-09-17'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
+- benchmark: Terminal-Bench 4.1
   model_version: claude-opus-5_max
   model_base: claude-opus-5
   effort: max
@@ -18719,19 +20793,19 @@ scores:
   organization: Anthropic
   harness: Claude Code
   harness_org: Anthropic
-  score: 0.5182
+  score: 0.5212
   unit: fraction
-  raw_score: 51.82
+  raw_score: 52.12
   stderr: 0.0173
   protocol:
     Trials: '330'
     Pass@5: '0.697'
   model_released_on: '2026-07-24'
-  run_date: '2026-08-27'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
+- benchmark: Terminal-Bench 4.1
   model_version: gpt-6-astra_low
   model_base: gpt-6-astra
   effort: low
@@ -18740,40 +20814,19 @@ scores:
   organization: OpenAI
   harness: Codex
   harness_org: OpenAI
-  score: 0.5061
+  score: 0.5091
   unit: fraction
-  raw_score: 50.61
-  stderr: 0.014
+  raw_score: 50.91
+  stderr: 0.0142
   protocol:
     Trials: '330'
     Pass@5: '0.6364'
   model_released_on: '2026-09-03'
-  run_date: '2026-09-03'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
-  model_version: claude-opus-5_high
-  model_base: claude-opus-5
-  effort: high
-  cost_usd: 14.1281
-  model_display: Opus 5
-  organization: Anthropic
-  harness: Claude Code
-  harness_org: Anthropic
-  score: 0.503
-  unit: fraction
-  raw_score: 50.3
-  stderr: 0.019
-  protocol:
-    Trials: '330'
-    Pass@5: '0.7424'
-  model_released_on: '2026-07-24'
-  run_date: '2026-09-17'
-  provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
-  evidence_url: null
-- benchmark: Terminal-Bench 4.0
+- benchmark: Terminal-Bench 4.1
   model_version: gpt-6-sol_max
   model_base: gpt-6-sol
   effort: max
@@ -18782,24 +20835,66 @@ scores:
   organization: OpenAI
   harness: Codex
   harness_org: OpenAI
-  score: 0.4939
+  score: 0.503
   unit: fraction
-  raw_score: 49.39
+  raw_score: 50.3
   stderr: 0.0165
   protocol:
     Trials: '330'
     Pass@5: '0.6667'
   model_released_on: '2026-09-22'
-  run_date: '2026-10-06'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
+- benchmark: Terminal-Bench 4.1
+  model_version: claude-opus-5_high
+  model_base: claude-opus-5
+  effort: high
+  cost_usd: 14.1281
+  model_display: Opus 5
+  organization: Anthropic
+  harness: Claude Code
+  harness_org: Anthropic
+  score: 0.497
+  unit: fraction
+  raw_score: 49.7
+  stderr: 0.0188
+  protocol:
+    Trials: '330'
+    Pass@5: '0.7273'
+  model_released_on: '2026-07-24'
+  run_date: '2026-11-03'
+  provenance: independent_leaderboard
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
+  evidence_url: null
+- benchmark: Terminal-Bench 4.1
   model_version: claude-opus-5_medium
   model_base: claude-opus-5
   effort: medium
   cost_usd: 9.6715
   model_display: Opus 5
+  organization: Anthropic
+  harness: Claude Code
+  harness_org: Anthropic
+  score: 0.4515
+  unit: fraction
+  raw_score: 45.15
+  stderr: 0.0196
+  protocol:
+    Trials: '330'
+    Pass@5: '0.697'
+  model_released_on: '2026-07-24'
+  run_date: '2026-11-03'
+  provenance: independent_leaderboard
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
+  evidence_url: null
+- benchmark: Terminal-Bench 4.1
+  model_version: claude-fable-5_max
+  model_base: claude-fable-5
+  effort: max
+  cost_usd: 22.0152
+  model_display: Fable 5
   organization: Anthropic
   harness: Claude Code
   harness_org: Anthropic
@@ -18809,34 +20904,13 @@ scores:
   stderr: 0.0195
   protocol:
     Trials: '330'
-    Pass@5: '0.697'
-  model_released_on: '2026-07-24'
-  run_date: '2026-09-17'
-  provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
-  evidence_url: null
-- benchmark: Terminal-Bench 4.0
-  model_version: claude-fable-5_max
-  model_base: claude-fable-5
-  effort: max
-  cost_usd: 22.0152
-  model_display: Fable 5
-  organization: Anthropic
-  harness: Claude Code
-  harness_org: Anthropic
-  score: 0.4455
-  unit: fraction
-  raw_score: 44.55
-  stderr: 0.0196
-  protocol:
-    Trials: '330'
     Pass@5: '0.6818'
   model_released_on: '2026-06-09'
-  run_date: '2026-08-27'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
+- benchmark: Terminal-Bench 4.1
   model_version: claude-fable-5-1_low
   model_base: claude-fable-5-1
   effort: low
@@ -18853,11 +20927,11 @@ scores:
     Trials: '330'
     Pass@5: '0.6515'
   model_released_on: '2026-09-01'
-  run_date: '2026-09-17'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
+- benchmark: Terminal-Bench 4.1
   model_version: glm-5.3_max
   model_base: glm-5.3
   effort: max
@@ -18866,19 +20940,19 @@ scores:
   organization: Z.ai (Zhipu AI)
   harness: Claude Code
   harness_org: Anthropic
-  score: 0.4182
+  score: 0.4121
   unit: fraction
-  raw_score: 41.82
-  stderr: 0.0165
+  raw_score: 41.21
+  stderr: 0.0167
   protocol:
     Trials: '330'
     Pass@5: '0.5758'
   model_released_on: '2026-08-14'
-  run_date: '2026-08-27'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
+- benchmark: Terminal-Bench 4.1
   model_version: grok-4.7_xhigh
   model_base: grok-4.7
   effort: xhigh
@@ -18887,19 +20961,19 @@ scores:
   organization: xAI
   harness: Grok Build
   harness_org: xAI
-  score: 0.3758
+  score: 0.3879
   unit: fraction
-  raw_score: 37.58
-  stderr: 0.0181
+  raw_score: 38.79
+  stderr: 0.0183
   protocol:
     Trials: '330'
-    Pass@5: '0.6061'
+    Pass@5: '0.6212'
   model_released_on: '2026-09-21'
-  run_date: '2026-09-21'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
+- benchmark: Terminal-Bench 4.1
   model_version: gpt-5.6-sol_max
   model_base: gpt-5.6-sol
   effort: max
@@ -18908,19 +20982,19 @@ scores:
   organization: OpenAI
   harness: Codex
   harness_org: OpenAI
-  score: 0.3727
+  score: 0.3848
   unit: fraction
-  raw_score: 37.27
-  stderr: 0.0193
+  raw_score: 38.48
+  stderr: 0.0195
   protocol:
     Trials: '330'
-    Pass@5: '0.6061'
+    Pass@5: '0.6212'
   model_released_on: '2026-06-26'
-  run_date: '2026-08-27'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
+- benchmark: Terminal-Bench 4.1
   model_version: glm-5.3-flash_unknown
   model_base: glm-5.3-flash
   effort: null
@@ -18929,19 +21003,19 @@ scores:
   organization: Z.ai (Zhipu AI)
   harness: Claude Code
   harness_org: Anthropic
-  score: 0.3576
+  score: 0.3545
   unit: fraction
-  raw_score: 35.76
-  stderr: 0.0181
+  raw_score: 35.45
+  stderr: 0.0182
   protocol:
     Trials: '330'
     Pass@5: '0.5606'
   model_released_on: '2026-08-26'
-  run_date: '2026-10-06'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
+- benchmark: Terminal-Bench 4.1
   model_version: claude-opus-5_low
   model_base: claude-opus-5
   effort: low
@@ -18953,16 +21027,16 @@ scores:
   score: 0.3485
   unit: fraction
   raw_score: 34.85
-  stderr: 0.0201
+  stderr: 0.02
   protocol:
     Trials: '330'
-    Pass@5: '0.6212'
+    Pass@5: '0.6061'
   model_released_on: '2026-07-24'
-  run_date: '2026-09-17'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
+- benchmark: Terminal-Bench 4.1
   model_version: qwen3.8-max-0902_max
   model_base: qwen3.8-max-0902
   effort: max
@@ -18974,16 +21048,16 @@ scores:
   score: 0.2697
   unit: fraction
   raw_score: 26.97
-  stderr: 0.0193
+  stderr: 0.0197
   protocol:
     Trials: '330'
-    Pass@5: '0.5303'
+    Pass@5: '0.5455'
   model_released_on: '2026-09-02'
-  run_date: '2026-10-06'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
+- benchmark: Terminal-Bench 4.1
   model_version: claude-opus-4-8_max
   model_base: claude-opus-4-8
   effort: max
@@ -18995,16 +21069,16 @@ scores:
   score: 0.2364
   unit: fraction
   raw_score: 23.64
-  stderr: 0.0182
+  stderr: 0.0183
   protocol:
     Trials: '330'
     Pass@5: '0.4697'
   model_released_on: '2026-05-28'
-  run_date: '2026-08-27'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
+- benchmark: Terminal-Bench 4.1
   model_version: gpt-5.6-terra_max
   model_base: gpt-5.6-terra
   effort: max
@@ -19021,11 +21095,11 @@ scores:
     Trials: '330'
     Pass@5: '0.4394'
   model_released_on: '2026-06-26'
-  run_date: '2026-08-27'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
+- benchmark: Terminal-Bench 4.1
   model_version: grok-4.6_high
   model_base: grok-4.6
   effort: high
@@ -19034,19 +21108,19 @@ scores:
   organization: xAI
   harness: Grok Build
   harness_org: xAI
-  score: 0.203
+  score: 0.197
   unit: fraction
-  raw_score: 20.3
+  raw_score: 19.7
   stderr: 0.0158
   protocol:
     Trials: '330'
     Pass@5: '0.3939'
   model_released_on: '2026-08-12'
-  run_date: '2026-08-27'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
+- benchmark: Terminal-Bench 4.1
   model_version: gemini-3.8-flash_high
   model_base: gemini-3.8-flash
   effort: high
@@ -19055,19 +21129,19 @@ scores:
   organization: Google DeepMind
   harness: mini-SWE-agent
   harness_org: SWE-agent
-  score: 0.1909
+  score: 0.1818
   unit: fraction
-  raw_score: 19.09
+  raw_score: 18.18
   stderr: 0.0171
   protocol:
     Trials: '330'
     Pass@5: '0.4394'
   model_released_on: '2026-09-02'
-  run_date: '2026-09-03'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
+- benchmark: Terminal-Bench 4.1
   model_version: gpt-5.6-luna_max
   model_base: gpt-5.6-luna
   effort: max
@@ -19076,19 +21150,19 @@ scores:
   organization: OpenAI
   harness: Codex
   harness_org: OpenAI
-  score: 0.1727
+  score: 0.1758
   unit: fraction
-  raw_score: 17.27
-  stderr: 0.0145
+  raw_score: 17.58
+  stderr: 0.0148
   protocol:
     Trials: '330'
-    Pass@5: '0.3333'
+    Pass@5: '0.3485'
   model_released_on: '2026-06-26'
-  run_date: '2026-08-27'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
+- benchmark: Terminal-Bench 4.1
   model_version: gpt-6-luna_max
   model_base: gpt-6-luna
   effort: max
@@ -19097,19 +21171,19 @@ scores:
   organization: OpenAI
   harness: Codex
   harness_org: OpenAI
-  score: 0.1636
+  score: 0.1515
   unit: fraction
-  raw_score: 16.36
-  stderr: 0.0139
+  raw_score: 15.15
+  stderr: 0.0136
   protocol:
     Trials: '330'
-    Pass@5: '0.303'
+    Pass@5: '0.2879'
   model_released_on: '2026-09-22'
-  run_date: '2026-10-06'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
+- benchmark: Terminal-Bench 4.1
   model_version: muse-spark-1.3_xhigh
   model_base: muse-spark-1.3
   effort: xhigh
@@ -19118,19 +21192,40 @@ scores:
   organization: Meta AI
   harness: Muse Code
   harness_org: Meta
-  score: 0.1455
+  score: 0.1485
   unit: fraction
-  raw_score: 14.55
-  stderr: 0.015
+  raw_score: 14.85
+  stderr: 0.0153
   protocol:
     Trials: '330'
-    Pass@5: '0.3333'
+    Pass@5: '0.3485'
   model_released_on: '2026-09-02'
-  run_date: '2026-10-06'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
+- benchmark: Terminal-Bench 4.1
+  model_version: gemini-3.7-flash_high
+  model_base: gemini-3.7-flash
+  effort: high
+  cost_usd: 3.8238
+  model_display: Gemini 3.7 Flash
+  organization: Google DeepMind
+  harness: mini-SWE-agent
+  harness_org: SWE-agent
+  score: 0.1242
+  unit: fraction
+  raw_score: 12.42
+  stderr: 0.0129
+  protocol:
+    Trials: '330'
+    Pass@5: '0.2727'
+  model_released_on: '2026-08-13'
+  run_date: '2026-11-03'
+  provenance: independent_leaderboard
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
+  evidence_url: null
+- benchmark: Terminal-Bench 4.1
   model_version: grok-4.5_high
   model_base: grok-4.5
   effort: high
@@ -19147,11 +21242,11 @@ scores:
     Trials: '330'
     Pass@5: '0.2727'
   model_released_on: '2026-07-16'
-  run_date: '2026-08-27'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
-- benchmark: Terminal-Bench 4.0
+- benchmark: Terminal-Bench 4.1
   model_version: claude-sonnet-5_max
   model_base: claude-sonnet-5
   effort: max
@@ -19160,36 +21255,15 @@ scores:
   organization: Anthropic
   harness: Claude Code
   harness_org: Anthropic
-  score: 0.1242
+  score: 0.1212
   unit: fraction
-  raw_score: 12.42
-  stderr: 0.0156
+  raw_score: 12.12
+  stderr: 0.0153
   protocol:
     Trials: '330'
-    Pass@5: '0.3485'
+    Pass@5: '0.3333'
   model_released_on: '2026-06-30'
-  run_date: '2026-08-27'
+  run_date: '2026-11-03'
   provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
-  evidence_url: null
-- benchmark: Terminal-Bench 4.0
-  model_version: gemini-3.7-flash_high
-  model_base: gemini-3.7-flash
-  effort: high
-  cost_usd: 3.8238
-  model_display: Gemini 3.7 Flash
-  organization: Google DeepMind
-  harness: mini-SWE-agent
-  harness_org: SWE-agent
-  score: 0.1121
-  unit: fraction
-  raw_score: 11.21
-  stderr: 0.0125
-  protocol:
-    Trials: '330'
-    Pass@5: '0.2576'
-  model_released_on: '2026-08-13'
-  run_date: '2026-09-03'
-  provenance: independent_leaderboard
-  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.0
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
