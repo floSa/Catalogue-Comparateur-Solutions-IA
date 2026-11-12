@@ -97,7 +97,7 @@ python3 pipeline/worklist.py
 | Commande | Rôle |
 |---|---|
 | `python3 pipeline/worklist.py` | Plan de travail — **commencer ici** |
-| `python3 pipeline/epoch_ingest.py --force-download` | Rafraîchit les benchmarks (Epoch AI + Terminal-Bench 4.0) |
+| `python3 pipeline/epoch_ingest.py --force-download` | Rafraîchit les benchmarks (Epoch AI + Terminal-Bench 4.1) |
 | `python3 pipeline/seed_catalog.py` | Détecte les nouveaux modèles mesurés |
 | `python3 pipeline/apply_pricing.py` | Injecte les tarifs relevés à la main |
 | `python3 pipeline/crosscheck_aa.py` | Recoupe avec une seconde source |
@@ -139,7 +139,7 @@ resterait à faire — le plan de travail s'en charge.
 
 | Couche | Couverture | Source |
 |---|---|---|
-| Benchmarks | 972 mesures, 14 classements, modèles des 12 derniers mois | Epoch AI (jeu daté) + tbench.ai pour Terminal-Bench 4.0 |
+| Benchmarks | 972 mesures, 14 classements, modèles des 12 derniers mois | Epoch AI (jeu daté) + tbench.ai pour Terminal-Bench 4.1 |
 | dont coût réellement mesuré | 299 mesures | même source, colonne de coût d'exécution |
 | dont effort de raisonnement connu | 689 mesures | même source, colonne de protocole |
 | Modèles | 162, 11 fournisseurs | identités issues des mesures, jamais inventées |
@@ -174,7 +174,7 @@ Deux chantiers restent ouverts, et le plan de travail les rappelle à chaque ex�
   affiche les trous en pointillés.
 - Le validateur **interdit de titrer sur un vainqueur** quand les deux premiers d'un
   classement ne sont pas séparés statistiquement — c'est actuellement le cas sur
-  Terminal-Bench 4.0, DeepSWE et GPQA diamond.
+  Terminal-Bench 4.1, DeepSWE et GPQA diamond.
 - **Le coût par tâche de benchmark n'est pas le coût d'une journée de développement.**
 - Rien sur la latence perçue, l'ergonomie du harnais ni la qualité durable du code produit.
 

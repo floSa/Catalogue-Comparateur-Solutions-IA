@@ -11,7 +11,7 @@ Deux modes :
   --registry   (re)génère catalog/benchmarks.yaml depuis benchmark_metadata.csv
   --scores     génère catalog/scores.yaml pour les benchmarks marqués track: true
 
-Terminal-Bench 4.0 n'est pas relayé par Epoch : il est lu sur tbench.ai par
+Terminal-Bench 4.1 n'est pas relayé par Epoch : il est lu sur tbench.ai par
 `tbench_ingest.py` et fusionné ici, avec la même structure de ligne.
 
 Source   : https://epoch.ai/benchmarks/use-this-data
@@ -122,7 +122,7 @@ REJECTED = {
     # aucun modèle de l'offre actuelle. Les garder donnait une photo de 2025 présentée
     # comme actuelle.
     "Terminal Bench": "Terminal-Bench 2.0 : plus aucune soumission depuis mai 2026 (dernier modèle "
-                      "GPT-5.5). Remplacé par Terminal-Bench 4.0, relevé sur tbench.ai.",
+                      "GPT-5.5). Remplacé par Terminal-Bench 4.1 (ex-4.0), relevé sur tbench.ai.",
     "SWE-Bench verified": "Leaderboard officiel figé depuis février 2026, relais Epoch arrêté en "
                           "juin 2026 ; contamination avérée. Remplacé par CursorBench, FrontierSWE "
                           "et DeepSWE.",

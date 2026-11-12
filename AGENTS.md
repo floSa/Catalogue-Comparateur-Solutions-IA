@@ -82,5 +82,5 @@ externe hors la police Google Fonts.
 ## Licences
 
 Les données de benchmark viennent d'Epoch AI sous CC-BY 4.0 : l'attribution est
-obligatoire dans toute republication. Terminal-Bench 4.0 est lu sur tbench.ai et
+obligatoire dans toute republication. Terminal-Bench 4.1 est lu sur tbench.ai et
 cité comme tel. Voir `ATTRIBUTION.md`.

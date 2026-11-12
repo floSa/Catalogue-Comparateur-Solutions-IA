@@ -3,7 +3,7 @@
 # Édité à la main ; affiché sous le graphique de l'onglet Benchmarks (pipeline/build_site.py).
 # Clé de jointure : `name` = nom du benchmark dans catalog/benchmarks.yaml. `non_verifie` n'est pas publié.
 benchmarks:
-- name: Terminal-Bench 4.0
+- name: Terminal-Bench 4.1
   famille: Code
   court: Un agent accomplit seul des tâches techniques dans un terminal Linux.
   auteur: Équipe Terminal-Bench / Harbor (Ryan Marten, Alex Shaw, Andy Konwinski), hébergé par Stanford,
@@ -13,11 +13,12 @@ benchmarks:
     séparé contrôle ensuite le résultat. La source ne donne pas d''exemple de tâche nommé.'
   comment: 'Chaque essai est réussi ou raté (« taux de résolution »), avec un intervalle de confiance
     à 95 %. La 4.0 (28/08/2026) reprend la 3.0 (74 tâches), en retire 8, en corrige 19 et fixe 8 h par
-    tâche. Harnais libre : chaque ligne du classement nomme son agent (Claude Code, Codex, Grok Build,
+    tâche ; la 4.1 (09/11/2026) garde ces tâches et durcit leurs vérificateurs contre la triche (code de
+    l''agent exécuté à part) — les soumissions 4.0 ont été recorrigées, toutes dans leur IC à 95 %. Harnais libre : chaque ligne du classement nomme son agent (Claude Code, Codex, Grok Build,
     mini-SWE-agent…). 330 essais par ligne.'
   pourquoi: 'Le plus proche du travail réel d''un agent de code en ligne de commande, mais le score mesure
     le couple modèle + agent : un même modèle change de rang selon l''outil qui le pilote.'
-  source: https://www.tbench.ai/news/terminal-bench-4-0
+  source: https://www.tbench.ai/news/terminal-bench-4-1
   non_verifie: 'Nombre exact de tâches de la 4.0 non publié : 66 est déduit (74 − 8, et 330 essais = 66
     × 5), pas lu. Aucun exemple de tâche ni règle de soumission trouvés.'
   verified_on: '2026-10-28'

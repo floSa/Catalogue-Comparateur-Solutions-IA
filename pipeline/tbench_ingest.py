@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """
-Terminal-Bench 4.0, relevé sur le leaderboard officiel tbench.ai.
+Terminal-Bench 4.1, relevé sur le leaderboard officiel tbench.ai.
+
+La 4.1 (09/11/2026) reprend les tâches de la 4.0 avec des vérificateurs durcis contre la
+triche ; les soumissions 4.0 ont été recorrigées, et la page ne publie plus que la 4.1.
 
 Epoch AI ne relaie que Terminal-Bench 2.0, dont la dernière soumission date de mai
 2026. La version courante n'existe que sur tbench.ai : ce module la lit à la source,
@@ -27,12 +30,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "sources" / "raw"
-URL = "https://www.tbench.ai/leaderboard/terminal-bench/4.0"
-CACHE = RAW / "tbench_4.0.html"
-NAME = "Terminal-Bench 4.0"
+URL = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
+CACHE = RAW / "tbench_4.1.html"
+NAME = "Terminal-Bench 4.1"
 
 REGISTRY = {
-    "id": "terminal_bench_4_0",
+    "id": "terminal_bench_4_1",
     "name": NAME,
     "domain": "agentic_cli",
     "tier": "reference",

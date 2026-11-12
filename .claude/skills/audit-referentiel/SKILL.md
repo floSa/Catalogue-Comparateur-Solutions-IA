@@ -170,7 +170,7 @@ python3 pipeline/apply_pricing.py
 ```
 
 Epoch AI republie régulièrement ; `--force-download` ignore le cache local et relit
-aussi Terminal-Bench 4.0 sur tbench.ai (`pipeline/tbench_ingest.py`), qu'Epoch ne
+aussi Terminal-Bench 4.1 sur tbench.ai (`pipeline/tbench_ingest.py`), qu'Epoch ne
 relaie pas. `seed_catalog.py` ajoute les modèles nouvellement mesurés — sans jamais
 inventer : un modèle n'entre que s'il apparaît dans une source de benchmark. Il ne
 touche pas aux champs relevés à la main dans `labs.yaml`. `apply_pricing.py` doit

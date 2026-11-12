@@ -336,14 +336,14 @@ class TestPerimetreTemporel(unittest.TestCase):
 
 
 class TestTerminalBench4(unittest.TestCase):
-    """Terminal-Bench 4.0 n'est pas relayé par Epoch : il est lu sur tbench.ai."""
+    """Terminal-Bench 4.1 n'est pas relayé par Epoch : il est lu sur tbench.ai."""
 
     def test_parseur_du_flux_next(self):
         import json
         import tbench_ingest
         ligne = {"rank": 1, "metadata": {"date": "2026-09-03"},
                  "metrics": {"accuracy": 58.18, "n_trials": 330}}
-        flight = ('{"title":"Terminal-Bench 4.0","x":1},"rows":' + json.dumps([ligne]) + "}")
+        flight = ('{"title":"Terminal-Bench 4.1","x":1},"rows":' + json.dumps([ligne]) + "}")
         html = ("<script>self.__next_f.push([1," + json.dumps(flight) + "])</script>")
         rows = tbench_ingest.parse_rows(html)
         self.assertEqual(rows[0]["metrics"]["accuracy"], 58.18)
@@ -354,8 +354,8 @@ class TestTerminalBench4(unittest.TestCase):
             tbench_ingest.parse_rows("<html>autre chose</html>")
 
     def test_chaque_score_nomme_son_harnais(self):
-        tb = [s for s in load("scores.yaml")["scores"] if s["benchmark"] == "Terminal-Bench 4.0"]
-        self.assertTrue(tb, "Terminal-Bench 4.0 absent du catalogue")
+        tb = [s for s in load("scores.yaml")["scores"] if s["benchmark"] == "Terminal-Bench 4.1"]
+        self.assertTrue(tb, "Terminal-Bench 4.1 absent du catalogue")
         for s in tb:
             self.assertTrue(s.get("harness"), f"{s['model_version']} sans harnais")
             self.assertLessEqual(s["score"], 1.0)

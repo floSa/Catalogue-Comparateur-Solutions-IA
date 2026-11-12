@@ -61,7 +61,7 @@ porte la thèse : les deux n'avancent qu'attelés, et c'est le couple qui se mes
 
 - **Une mesure sans son protocole n'est pas comparable.** Le harnais, le budget de
   raisonnement et le nombre de tentatives déplacent les scores autant que le modèle.
-  Empiriquement vérifié : le catalogue recense **17 harnais distincts** ; sur Terminal-Bench 4.0,
+  Empiriquement vérifié : le catalogue recense **17 harnais distincts** ; sur Terminal-Bench 4.1,
   le même modèle n'est pas mesuré dans le même harnais selon son éditeur.
   *Ce qui la remettrait en cause* : une normalisation du marché sur un harnais de
   référence unique.

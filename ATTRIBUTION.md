@@ -7,7 +7,7 @@ totale ou partielle, doit conserver les attributions ci-dessous.
 
 Les scores de benchmark de `catalog/scores.yaml` et le registre
 `catalog/benchmarks.yaml` proviennent de cette source, à l'exception de
-Terminal-Bench 4.0 (section suivante).
+Terminal-Bench 4.1 (section suivante).
 
 > Epoch AI, *Capabilities & Benchmarking*. Publié en ligne sur epoch.ai.
 > Consulté sur https://epoch.ai/benchmarks
@@ -27,13 +27,13 @@ d'origine ; le champ `source_url` de chaque score renvoie à la source amont.
 }
 ```
 
-## Terminal-Bench 4.0 — tbench.ai
+## Terminal-Bench 4.1 — tbench.ai
 
-Epoch AI ne relaie que Terminal-Bench 2.0. Les scores de Terminal-Bench 4.0 sont lus
+Epoch AI ne relaie que Terminal-Bench 2.0. Les scores de Terminal-Bench 4.1 sont lus
 sur le leaderboard officiel par `pipeline/tbench_ingest.py`.
 
-> Terminal-Bench, *Terminal-Bench 4.0 leaderboard*. Consulté sur
-> https://www.tbench.ai/leaderboard/terminal-bench/4.0
+> Terminal-Bench, *Terminal-Bench 4.1 leaderboard*. Consulté sur
+> https://www.tbench.ai/leaderboard/terminal-bench/4.1
 
 Le leaderboard ne publie pas de licence explicite pour ses données : elles sont
 citées avec leur source, score par score (`source_url`), et ne sont pas

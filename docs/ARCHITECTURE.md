@@ -187,7 +187,7 @@ détectée, ce qui le rend utilisable tel quel en CI.
 
 Le contrôle de comparabilité applique un test statistique : quand l'écart entre les deux
 premiers d'un classement est inférieur à l'intervalle de confiance combiné à 95 %, il
-interdit de titrer sur un vainqueur. C'est le cas actuel sur Terminal-Bench 4.0, DeepSWE et GPQA diamond.
+interdit de titrer sur un vainqueur. C'est le cas actuel sur Terminal-Bench 4.1, DeepSWE et GPQA diamond.
 
 ---
 

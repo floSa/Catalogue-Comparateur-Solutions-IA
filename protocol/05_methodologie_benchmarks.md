@@ -12,7 +12,7 @@ indépendant de tout agent et doit pouvoir être appliqué par un tiers.
 
 Ce n'est pas une précaution théorique, c'est mesurable dans nos propres données.
 Un même modèle change de score de plusieurs points selon l'agent qui l'exécute ;
-le catalogue contient **17 harnais distincts**, dont 4 sur Terminal-Bench 4.0. Le graphique « Effet du harnais » de `site/index.html` existe
+le catalogue contient **17 harnais distincts**, dont 4 sur Terminal-Bench 4.1. Le graphique « Effet du harnais » de `site/index.html` existe
 précisément pour rendre cet écart visible.
 
 Conséquence pratique : **« quel est le meilleur modèle ? » est une question mal
@@ -46,7 +46,7 @@ les classer l'un devant l'autre est une erreur de lecture, pas une nuance.
 
 `pipeline/validate.py` applique ce test automatiquement et signale les cas où les
 deux premiers d'un classement ne sont pas séparables. Au moment de l'écriture,
-c'est le cas sur Terminal-Bench 4.0, DeepSWE et GPQA diamond entre les deux modèles de tête.
+c'est le cas sur Terminal-Bench 4.1, DeepSWE et GPQA diamond entre les deux modèles de tête.
 
 **Règle de rédaction : ne jamais titrer sur un vainqueur que le validateur
 signale comme non séparé.**
@@ -83,7 +83,7 @@ plafond — signal qu'il faut lui chercher un remplaçant.
 | Famille | Ce que ça mesure | Ce que ça ne mesure pas |
 | :-- | :-- | :-- |
 | **Ingénierie logicielle** (CursorBench, DeepSWE, FrontierSWE, GSO) | réparer du code existant dans un vrai dépôt | concevoir une architecture |
-| **Agentique CLI** (Terminal-Bench 4.0) | enchaîner des commandes et vérifier son travail | qualité du code produit |
+| **Agentique CLI** (Terminal-Bench 4.1) | enchaîner des commandes et vérifier son travail | qualité du code produit |
 | **Génération** (LiveCodeBench, FrontierCode, MirrorCode) | algorithmique sur problèmes récents | travail en base de code réelle |
 | **Computer use** (OSWorld) | piloter une interface graphique | fiabilité en production |
 | **Post-entraînement** (PostTrainBench) | conduire seul une boucle d'entraînement de modèle | qualité du code produit |
@@ -143,7 +143,7 @@ coût mesuré rend la comparaison possible — c'est pourquoi la vue
 
 Benchmarks fournissant un coût mesuré : **DeepSWE** (le plus complet — jusqu'à 5
 niveaux d'effort par modèle, sous un harnais unique, donc comparaison contrôlée),
-**CursorBench**, **FrontierSWE**, **Terminal-Bench 4.0** (coût du run rapporté à un
+**CursorBench**, **FrontierSWE**, **Terminal-Bench 4.1** (coût du run rapporté à un
 essai), **ARC-AGI-2**, **OSWorld 2.0**.
 
 ### L'effort de raisonnement est une variable de décision
