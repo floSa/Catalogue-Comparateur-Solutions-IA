@@ -919,14 +919,15 @@ models:
   context_source: https://docs.mistral.ai/models/mistral-large-4-0
   role: Flagship multimodal, poids ouverts
   pricing:
-    input_per_1m: 1.36
-    input_cached_per_1m: 0.14
-    output_per_1m: 4.18
-  promo_note: Préversion publique depuis le 06/10/2026 (version v26.10). Le tarif promotionnel relevé
-    le 08/10 (0,68 / 2,09) n'est plus affiché.
+    input_per_1m: 0.7
+    input_cached_per_1m: 0.07
+    output_per_1m: 2.1
+  promo_note: Disponibilité générale le 05/11/2026 (licence Mistral Ecosystem Open Weight License). Tarif
+    ramené de 1,36 / 0,14 / 4,18 (préversion, relevé le 23/10) à 0,70 / 0,07 / 2,10 ; aucune promotion
+    affichée.
   applies_to:
   - mistral-large-4-0
-  verified_on: '2026-10-23'
+  verified_on: '2026-11-12'
 - id: mistral-small-2603
   lab: mistral
   display_name: Mistral Small 4
@@ -937,6 +938,7 @@ models:
   pricing:
     input_per_1m: 0.15
     output_per_1m: 0.6
+  verified_on: '2026-11-12'
 - id: codestral-2508
   lab: mistral
   display_name: Codestral
@@ -945,6 +947,7 @@ models:
   pricing:
     input_per_1m: 0.3
     output_per_1m: 0.9
+  verified_on: '2026-11-12'
 - id: ministral-3-14b-2512
   lab: mistral
   display_name: Ministral 3 14B
@@ -953,6 +956,7 @@ models:
   pricing:
     input_per_1m: 0.2
     output_per_1m: 0.2
+  verified_on: '2026-11-12'
 - id: ministral-3-8b-2512
   lab: mistral
   display_name: Ministral 3 8B
@@ -961,6 +965,7 @@ models:
   pricing:
     input_per_1m: 0.15
     output_per_1m: 0.15
+  verified_on: '2026-11-12'
 - id: ministral-3-3b-2512
   lab: mistral
   display_name: Ministral 3 3B
@@ -969,6 +974,7 @@ models:
   pricing:
     input_per_1m: 0.1
     output_per_1m: 0.1
+  verified_on: '2026-11-12'
 no_public_price:
 - reason: 'Identifiant de passerelle : le préfixe désigne le revendeur qui sert le modèle, pas le laboratoire.
     Le tarif applicable est celui de la passerelle, relevé en couche 2 — pas celui de l''éditeur.'
@@ -1031,3 +1037,8 @@ no_public_price:
   models:
   - gemini-3.7-flash
   - gemini-3.5-flash
+- reason: 'Identifiant mesuré absent de la grille et des fiches de l''éditeur (404 le 12/11/2026). Vraisemblablement
+    la version en poids ouverts d''un modèle facturé sous un autre identifiant, mais l''éditeur ne l''affirme
+    pas : à re-contrôler à la passe suivante.'
+  models:
+  - mistral-large-4-0-oss
