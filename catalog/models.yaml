@@ -1825,8 +1825,6 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: gemini-4-hydrogen
-  context_window: 1048576
-  context_source: https://aistudio.google.com/docs/models/gemini-4-hydrogen
   role: Modèle rapide et économique
   pricing:
     input_per_1m: 1.5
@@ -1839,6 +1837,8 @@ models:
       status: official_pricing_page
       note: ai.google.dev/gemini-api/docs/pricing redirige (301) vers aistudio.google.com/docs/pricing.
     tier_note: Tarif unique sur tout le contexte (pas de palier). Disponible le 12/11/2026.
+  context_window: 1048576
+  context_source: https://aistudio.google.com/docs/models/gemini-4-hydrogen
 - id: gemma-4-26b-a4b
   lab: google
   display_name: Gemma 4 26B A4B
@@ -1923,22 +1923,28 @@ models:
         dépend entièrement de l''hébergeur qui le sert, et se relève donc chez lui.'
 - id: muse-ember-1.0
   lab: meta
-  display_name: Muse Ember (unknown)
+  display_name: Muse Ember 1.0
   released_on: '2026-11-09'
   accessibility: null
   benchmark_records: 1
   epoch_model_versions:
   - muse-ember-1.0_unknown
   status: active
-  api_model_id: null
-  role: null
+  api_model_id: muse-ember-1.0
+  role: Modèle économique
   pricing:
+    input_per_1m: 0.1
+    input_cached_per_1m: 0.004
+    output_per_1m: 0.5
     currency: USD
     source:
-      url: null
-      verified_on: null
-      status: unverified
-      note: À renseigner depuis la page /pricing officielle du lab.
+      url: https://dev.meta.ai/models/muse-ember
+      verified_on: '2026-11-12'
+      status: official_pricing_page
+      note: Grille propre au modèle ; la page muse-spark ne porte que Muse Spark 1.3.
+    tier_note: 'Au-delà de 200k tokens de contexte : 0,30 / 0,012 / 1,50.'
+  context_window: 1000000
+  context_source: https://dev.meta.ai/models/muse-ember
 - id: muse-glimmer
   lab: meta
   display_name: Muse Glimmer (high)
@@ -2053,7 +2059,7 @@ models:
     currency: USD
     source:
       url: https://dev.meta.ai/models/muse-spark/
-      verified_on: '2026-10-23'
+      verified_on: '2026-11-12'
       status: official_pricing_page
       note: developer.meta.com/ai/models/muse-spark redirige (302) vers dev.meta.ai.
     tier_note: 'Variante `muse-spark-1.3-contributor` à 0,10 / 0,002 / 0,20 : les échanges y servent à
@@ -2084,7 +2090,7 @@ models:
     currency: USD
     source:
       url: https://dev.meta.ai/models/muse-spark/
-      verified_on: '2026-10-23'
+      verified_on: '2026-11-12'
       status: official_pricing_page
       note: developer.meta.com/ai/models/muse-spark redirige (302) vers dev.meta.ai.
     tier_note: Pas de variante Contributor sur l'API. La version « Wonder Full » n'est servie que dans
