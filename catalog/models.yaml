@@ -1621,10 +1621,10 @@ models:
     output_per_1m: 12.0
     currency: USD
     source:
-      url: https://ai.google.dev/gemini-api/docs/pricing
-      verified_on: '2026-10-23'
+      url: https://aistudio.google.com/docs/pricing
+      verified_on: '2026-11-12'
       status: official_pricing_page
-      note: Plusieurs modèles en tarif promotionnel jusqu'au 31/12/2026.
+      note: ai.google.dev/gemini-api/docs/pricing redirige (301) vers aistudio.google.com/docs/pricing.
     tier_note: 'Tarif ≤200k tokens. Au-delà : 4,00 / 0,40 / 18,00.'
   context_window: 1000000
   context_source: https://deepmind.google/models/gemini/pro/
@@ -1673,10 +1673,10 @@ models:
     output_per_1m: 2.5
     currency: USD
     source:
-      url: https://ai.google.dev/gemini-api/docs/pricing
-      verified_on: '2026-10-23'
+      url: https://aistudio.google.com/docs/pricing
+      verified_on: '2026-11-12'
       status: official_pricing_page
-      note: Plusieurs modèles en tarif promotionnel jusqu'au 31/12/2026.
+      note: ai.google.dev/gemini-api/docs/pricing redirige (301) vers aistudio.google.com/docs/pricing.
   context_window: 1000000
   context_source: https://deepmind.google/models/gemini/flash-lite/
 - id: gemini-3.6-flash
@@ -1700,10 +1700,10 @@ models:
     output_per_1m: 3.75
     currency: USD
     source:
-      url: https://ai.google.dev/gemini-api/docs/pricing
-      verified_on: '2026-10-23'
+      url: https://aistudio.google.com/docs/pricing
+      verified_on: '2026-11-12'
       status: official_pricing_page
-      note: Plusieurs modèles en tarif promotionnel jusqu'au 31/12/2026.
+      note: ai.google.dev/gemini-api/docs/pricing redirige (301) vers aistudio.google.com/docs/pricing.
     promo_until: '2026-12-31'
     promo_note: 'Tarif promotionnel. Au-delà : 1,50 / 0,15 / 7,50.'
 - id: gemini-3.7-flash
@@ -1749,10 +1749,10 @@ models:
     output_per_1m: 3.75
     currency: USD
     source:
-      url: https://ai.google.dev/gemini-api/docs/pricing
-      verified_on: '2026-10-23'
+      url: https://aistudio.google.com/docs/pricing
+      verified_on: '2026-11-12'
       status: official_pricing_page
-      note: Plusieurs modèles en tarif promotionnel jusqu'au 31/12/2026.
+      note: ai.google.dev/gemini-api/docs/pricing redirige (301) vers aistudio.google.com/docs/pricing.
     promo_until: '2026-12-31'
     promo_note: 'Tarif promotionnel. Au-delà : 1,50 / 0,15 / 7,50.'
   context_window: 1000000
@@ -1778,10 +1778,10 @@ models:
     output_per_1m: 10.0
     currency: USD
     source:
-      url: https://ai.google.dev/gemini-api/docs/pricing
-      verified_on: '2026-10-23'
+      url: https://aistudio.google.com/docs/pricing
+      verified_on: '2026-11-12'
       status: official_pricing_page
-      note: Plusieurs modèles en tarif promotionnel jusqu'au 31/12/2026.
+      note: ai.google.dev/gemini-api/docs/pricing redirige (301) vers aistudio.google.com/docs/pricing.
     promo_until: '2026-11-30'
     promo_note: 'Tarif promotionnel jusqu''au 30/11/2026. À partir du 01/12/2026 : 4,00 / 0,20 / 20,00.
       Disponible pour tous depuis le 13/10/2026 ; pas d''offre gratuite.'
@@ -1789,7 +1789,7 @@ models:
   context_source: https://ai.google.dev/gemini-api/docs/models/gemini-4-argon
 - id: gemini-4-carbon
   lab: google
-  display_name: Gemini 4 Carbon (high)
+  display_name: Gemini 4 Carbon
   released_on: '2026-10-28'
   accessibility: Unreleased
   benchmark_records: 10
@@ -1799,15 +1799,46 @@ models:
   - gemini-4-carbon_medium
   - gemini-4-carbon_unknown
   status: active
-  api_model_id: null
-  role: null
+  api_model_id: gemini-4-carbon
+  role: Flagship
   pricing:
+    input_per_1m: 2.0
+    input_cached_per_1m: 0.1
+    output_per_1m: 10.0
     currency: USD
     source:
-      url: null
-      verified_on: null
-      status: unverified
-      note: À renseigner depuis la page /pricing officielle du lab.
+      url: https://aistudio.google.com/docs/pricing
+      verified_on: '2026-11-12'
+      status: official_pricing_page
+      note: ai.google.dev/gemini-api/docs/pricing redirige (301) vers aistudio.google.com/docs/pricing.
+    promo_until: '2026-11-30'
+    promo_note: 'Tarif introductif jusqu''au 30/11/2026. À partir du 01/12/2026 : 4,00 / 0,20 / 20,00.
+      API ouverte aux comptes payants le 10/11/2026 ; pas d''offre gratuite ; pas de palier de contexte.'
+  context_window: 1048576
+  context_source: https://aistudio.google.com/docs/models/gemini-4-carbon
+- id: gemini-4-hydrogen
+  lab: google
+  display_name: Gemini 4 Hydrogen
+  released_on: null
+  accessibility: null
+  benchmark_records: 0
+  epoch_model_versions: []
+  status: active
+  api_model_id: gemini-4-hydrogen
+  context_window: 1048576
+  context_source: https://aistudio.google.com/docs/models/gemini-4-hydrogen
+  role: Modèle rapide et économique
+  pricing:
+    input_per_1m: 1.5
+    input_cached_per_1m: 0.075
+    output_per_1m: 7.5
+    currency: USD
+    source:
+      url: https://aistudio.google.com/docs/pricing
+      verified_on: '2026-11-12'
+      status: official_pricing_page
+      note: ai.google.dev/gemini-api/docs/pricing redirige (301) vers aistudio.google.com/docs/pricing.
+    tier_note: Tarif unique sur tout le contexte (pas de palier). Disponible le 12/11/2026.
 - id: gemma-4-26b-a4b
   lab: google
   display_name: Gemma 4 26B A4B

@@ -35,7 +35,8 @@ GOTCHAS = {
     "mistral": "mistral.ai/pricing ne porte que les abonnements Vibe. La grille API par modèle "
                "vit sur docs.mistral.ai/inference/pricing, et la correspondance nom commercial → "
                "identifiant versionné sur docs.mistral.ai/models/overview.",
-    "google": "Tarifs à paliers (≤200k / >200k) et promotions datées : relever les deux.",
+    "google": "Tarifs à paliers (≤200k / >200k) et promotions datées : relever les deux. "
+              "ai.google.dev/gemini-api/docs/… redirige (301) vers aistudio.google.com/docs/… depuis novembre 2026.",
     "deepseek": "Tarification heures pleines / heures creuses : relever les deux grilles. "
                 "…/quick_start/pricing sans « /index.html » affiche la page « Your First API Call ».",
     "alibaba": "La page /models ne porte pas de tarif : la grille est sur "
