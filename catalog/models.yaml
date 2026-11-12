@@ -2492,7 +2492,7 @@ models:
     currency: USD
     source:
       url: https://platform.kimi.ai/docs/pricing
-      verified_on: '2026-10-23'
+      verified_on: '2026-11-12'
       status: official_pricing_page
       note: platform.moonshot.ai redirige vers platform.kimi.ai.
   context_window: 262144
@@ -2515,7 +2515,7 @@ models:
     currency: USD
     source:
       url: https://platform.kimi.ai/docs/pricing
-      verified_on: '2026-10-23'
+      verified_on: '2026-11-12'
       status: official_pricing_page
       note: platform.moonshot.ai redirige vers platform.kimi.ai.
   context_window: 262144
@@ -2537,7 +2537,7 @@ models:
     currency: USD
     source:
       url: https://platform.kimi.ai/docs/pricing
-      verified_on: '2026-10-23'
+      verified_on: '2026-11-12'
       status: official_pricing_page
       note: platform.moonshot.ai redirige vers platform.kimi.ai.
   context_window: 262144
@@ -2563,7 +2563,7 @@ models:
     currency: USD
     source:
       url: https://platform.kimi.ai/docs/pricing
-      verified_on: '2026-10-23'
+      verified_on: '2026-11-12'
       status: official_pricing_page
       note: platform.moonshot.ai redirige vers platform.kimi.ai.
     tier_note: Écriture en cache facturée 3,00 $ (TTL 5 min, par défaut) ou 6,00 $ (TTL 1 h).
@@ -2571,7 +2571,7 @@ models:
   context_source: https://platform.kimi.ai/docs/pricing
 - id: kimi-k3.1-pro
   lab: moonshot
-  display_name: Kimi K3.1 Pro (high)
+  display_name: Kimi K3.1 Pro
   released_on: '2026-10-23'
   accessibility: Open weights (restricted use)
   benchmark_records: 3
@@ -2582,15 +2582,44 @@ models:
   - kimi-k3.1-pro_unknown
   - kimi-k3.1-pro_xhigh
   status: active
-  api_model_id: null
-  role: null
+  api_model_id: kimi-k3.1-pro
+  role: Flagship
   pricing:
+    input_per_1m: 2.0
+    input_cached_per_1m: 0.2
+    output_per_1m: 10.0
     currency: USD
     source:
-      url: null
-      verified_on: null
-      status: unverified
-      note: À renseigner depuis la page /pricing officielle du lab.
+      url: https://platform.kimi.ai/docs/pricing
+      verified_on: '2026-11-12'
+      status: official_pricing_page
+      note: platform.moonshot.ai redirige vers platform.kimi.ai.
+    tier_note: Écriture en cache 2,00 $ (TTL 5 min) ou 4,00 $ (TTL 1 h) ; batch à 60 % du prix standard.
+  context_window: 1048576
+  context_source: https://platform.kimi.ai/docs/pricing/chat
+- id: kimi-k3.1-pro-highspeed
+  lab: moonshot
+  display_name: Kimi K3.1 Pro Highspeed
+  released_on: null
+  accessibility: null
+  benchmark_records: 0
+  epoch_model_versions: []
+  status: active
+  api_model_id: kimi-k3.1-pro-highspeed
+  context_window: 1048576
+  context_source: https://platform.kimi.ai/docs/pricing/chat
+  role: Variante rapide
+  pricing:
+    input_per_1m: 4.0
+    input_cached_per_1m: 0.2
+    output_per_1m: 20.0
+    currency: USD
+    source:
+      url: https://platform.kimi.ai/docs/pricing
+      verified_on: '2026-11-12'
+      status: official_pricing_page
+      note: platform.moonshot.ai redirige vers platform.kimi.ai.
+    tier_note: Écriture en cache 4,00 $ (TTL 5 min) ou 8,00 $ (TTL 1 h).
 - id: kimi-k3.1-pro-together
   lab: moonshot
   display_name: Kimi K3.1 Pro (Together, high)
@@ -2609,8 +2638,9 @@ models:
     source:
       url: null
       verified_on: null
-      status: unverified
-      note: À renseigner depuis la page /pricing officielle du lab.
+      status: no_public_price
+      note: 'Identifiant de passerelle : le préfixe désigne le revendeur qui sert le modèle, pas le laboratoire.
+        Le tarif applicable est celui de la passerelle, relevé en couche 2 — pas celui de l''éditeur.'
 - id: gpt-5-pro
   lab: openai
   display_name: GPT-5 Pro

@@ -282,7 +282,33 @@ models:
     output_per_1m: 15.0
   context_source: https://platform.kimi.ai/docs/pricing
   tier_note: Écriture en cache facturée 3,00 $ (TTL 5 min, par défaut) ou 6,00 $ (TTL 1 h).
-  verified_on: '2026-10-23'
+  verified_on: '2026-11-12'
+- id: kimi-k3.1-pro-highspeed
+  lab: moonshot
+  display_name: Kimi K3.1 Pro Highspeed
+  api_model_id: kimi-k3.1-pro-highspeed
+  context_window: 1048576
+  role: Variante rapide
+  pricing:
+    input_per_1m: 4.0
+    input_cached_per_1m: 0.2
+    output_per_1m: 20.0
+  context_source: https://platform.kimi.ai/docs/pricing/chat
+  tier_note: Écriture en cache 4,00 $ (TTL 5 min) ou 8,00 $ (TTL 1 h).
+  verified_on: '2026-11-12'
+- id: kimi-k3.1-pro
+  lab: moonshot
+  display_name: Kimi K3.1 Pro
+  api_model_id: kimi-k3.1-pro
+  context_window: 1048576
+  role: Flagship
+  pricing:
+    input_per_1m: 2.0
+    input_cached_per_1m: 0.2
+    output_per_1m: 10.0
+  context_source: https://platform.kimi.ai/docs/pricing/chat
+  tier_note: Écriture en cache 2,00 $ (TTL 5 min) ou 4,00 $ (TTL 1 h) ; batch à 60 % du prix standard.
+  verified_on: '2026-11-12'
 - id: kimi-k2.7-code
   lab: moonshot
   display_name: Kimi K2.7 Code
@@ -294,7 +320,7 @@ models:
     input_cached_per_1m: 0.19
     output_per_1m: 4.0
   context_source: https://platform.kimi.ai/docs/pricing
-  verified_on: '2026-10-23'
+  verified_on: '2026-11-12'
 - id: kimi-k2.7-code-highspeed
   lab: moonshot
   display_name: Kimi K2.7 Code Highspeed
@@ -306,7 +332,7 @@ models:
     input_cached_per_1m: 0.38
     output_per_1m: 8.0
   context_source: https://platform.kimi.ai/docs/guide/kimi-k2-7-code-quickstart
-  verified_on: '2026-10-23'
+  verified_on: '2026-11-12'
 - id: kimi-k2.6
   lab: moonshot
   display_name: Kimi K2.6
@@ -317,7 +343,7 @@ models:
     input_cached_per_1m: 0.16
     output_per_1m: 4.0
   context_source: https://platform.kimi.ai/docs/pricing
-  verified_on: '2026-10-23'
+  verified_on: '2026-11-12'
 - id: qwen3.8-max
   lab: alibaba
   display_name: Qwen3.8-Max
@@ -981,6 +1007,7 @@ no_public_price:
   models:
   - fireworks/kimi-k2p5
   - deepseek/deepseek-v3.2
+  - kimi-k3.1-pro-together
 - reason: 'Modèle diffusé en poids ouverts : le laboratoire ne facture pas d''API pour lui. Le coût dépend
     entièrement de l''hébergeur qui le sert, et se relève donc chez lui.'
   models:
