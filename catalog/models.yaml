@@ -15,8 +15,6 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: qwen3-max
-  context_window: null
-  context_source: null
   role: null
   pricing:
     input_per_1m: 1.2
@@ -588,7 +586,7 @@ models:
     currency: USD
     source:
       url: https://claude.com/pricing
-      verified_on: '2026-09-15'
+      verified_on: '2026-11-12'
       status: official_pricing_page
       note: anthropic.com/pricing redirige (301) vers claude.com/pricing.
   context_window: 1000000
@@ -617,14 +615,14 @@ models:
     currency: USD
     source:
       url: https://claude.com/pricing
-      verified_on: '2026-10-23'
+      verified_on: '2026-11-12'
       status: official_pricing_page
       note: anthropic.com/pricing redirige (301) vers claude.com/pricing.
   context_window: 1000000
   context_source: https://platform.claude.com/docs/en/about-claude/models/overview
 - id: claude-fable-5-2
   lab: anthropic
-  display_name: Claude Fable 5.2 (high)
+  display_name: Claude Fable 5.2
   released_on: '2026-11-09'
   accessibility: API access
   benchmark_records: 19
@@ -636,15 +634,24 @@ models:
   - claude-fable-5-2_unknown
   - claude-fable-5-2_xhigh
   status: active
-  api_model_id: null
-  role: null
+  api_model_id: claude-fable-5-2
+  role: Flagship raisonnement étendu
   pricing:
+    input_per_1m: 8.0
+    input_cached_per_1m: 0.2
+    cache_write_per_1m: 10.0
+    output_per_1m: 40.0
     currency: USD
     source:
-      url: null
-      verified_on: null
-      status: unverified
-      note: À renseigner depuis la page /pricing officielle du lab.
+      url: https://platform.claude.com/docs/en/models/fable-5-2/overview
+      verified_on: '2026-11-12'
+      status: official_docs
+      note: 'La section API de claude.com/pricing était tronquée au relevé : prix lus sur la fiche du
+        modèle.'
+    tier_note: Écriture en cache 10,00 $ (TTL 5 min) ou 16,00 $ (TTL 1 h). Mode rapide 16,00 / 80,00.
+      Sortie max 128K. Sorti le 09/11/2026.
+  context_window: 1000000
+  context_source: https://platform.claude.com/docs/en/models/fable-5-2/overview
 - id: claude-haiku-4-5
   lab: anthropic
   display_name: Claude Haiku 4.5
@@ -654,8 +661,6 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: claude-haiku-4-5-20251001
-  context_window: 200000
-  context_source: https://platform.claude.com/docs/en/about-claude/models/overview
   role: Flash / économique
   pricing:
     input_per_1m: 1.0
@@ -665,9 +670,11 @@ models:
     currency: USD
     source:
       url: https://claude.com/pricing
-      verified_on: '2026-09-15'
+      verified_on: '2026-11-12'
       status: official_pricing_page
       note: anthropic.com/pricing redirige (301) vers claude.com/pricing.
+  context_window: 200000
+  context_source: https://platform.claude.com/docs/en/about-claude/models/overview
 - id: claude-haiku-5-5
   lab: anthropic
   display_name: Claude Haiku 5.5
@@ -692,7 +699,7 @@ models:
     currency: USD
     source:
       url: https://claude.com/pricing
-      verified_on: '2026-10-23'
+      verified_on: '2026-11-12'
       status: official_pricing_page
       note: anthropic.com/pricing redirige (301) vers claude.com/pricing.
     tier_note: 'Tarif pour les requêtes ≤100k jetons. Au-delà : 0,50 / 0,05 / 2,50 (écriture en cache
@@ -803,7 +810,7 @@ models:
     currency: USD
     source:
       url: https://claude.com/pricing
-      verified_on: '2026-09-15'
+      verified_on: '2026-11-12'
       status: official_pricing_page
       note: anthropic.com/pricing redirige (301) vers claude.com/pricing.
 - id: claude-opus-4-6_120K
@@ -825,7 +832,7 @@ models:
     currency: USD
     source:
       url: https://claude.com/pricing
-      verified_on: '2026-09-15'
+      verified_on: '2026-11-12'
       status: official_pricing_page
       note: anthropic.com/pricing redirige (301) vers claude.com/pricing.
       variant_of: claude-opus-4-6
@@ -850,7 +857,7 @@ models:
     currency: USD
     source:
       url: https://claude.com/pricing
-      verified_on: '2026-09-15'
+      verified_on: '2026-11-12'
       status: official_pricing_page
       note: anthropic.com/pricing redirige (301) vers claude.com/pricing.
       variant_of: claude-opus-4-6
@@ -875,7 +882,7 @@ models:
     currency: USD
     source:
       url: https://claude.com/pricing
-      verified_on: '2026-09-15'
+      verified_on: '2026-11-12'
       status: official_pricing_page
       note: anthropic.com/pricing redirige (301) vers claude.com/pricing.
       variant_of: claude-opus-4-6
@@ -906,7 +913,7 @@ models:
     currency: USD
     source:
       url: https://claude.com/pricing
-      verified_on: '2026-09-15'
+      verified_on: '2026-11-12'
       status: official_pricing_page
       note: anthropic.com/pricing redirige (301) vers claude.com/pricing.
 - id: claude-opus-4-8
@@ -933,7 +940,7 @@ models:
     currency: USD
     source:
       url: https://claude.com/pricing
-      verified_on: '2026-09-15'
+      verified_on: '2026-11-12'
       status: official_pricing_page
       note: anthropic.com/pricing redirige (301) vers claude.com/pricing.
 - id: claude-opus-4-8_none
@@ -955,7 +962,7 @@ models:
     currency: USD
     source:
       url: https://claude.com/pricing
-      verified_on: '2026-09-15'
+      verified_on: '2026-11-12'
       status: official_pricing_page
       note: anthropic.com/pricing redirige (301) vers claude.com/pricing.
       variant_of: claude-opus-4-8
@@ -986,7 +993,7 @@ models:
     currency: USD
     source:
       url: https://claude.com/pricing
-      verified_on: '2026-09-15'
+      verified_on: '2026-11-12'
       status: official_pricing_page
       note: anthropic.com/pricing redirige (301) vers claude.com/pricing.
   context_window: 1000000
@@ -1015,7 +1022,7 @@ models:
     currency: USD
     source:
       url: https://claude.com/pricing
-      verified_on: '2026-10-23'
+      verified_on: '2026-11-12'
       status: official_pricing_page
       note: anthropic.com/pricing redirige (301) vers claude.com/pricing.
   context_window: 1000000
@@ -1029,8 +1036,6 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: claude-sonnet-4-5-20250929
-  context_window: null
-  context_source: null
   role: null
   pricing:
     input_per_1m: 3.0
@@ -1040,7 +1045,7 @@ models:
     currency: USD
     source:
       url: https://claude.com/pricing
-      verified_on: '2026-09-15'
+      verified_on: '2026-11-12'
       status: official_pricing_page
       note: anthropic.com/pricing redirige (301) vers claude.com/pricing.
 - id: claude-sonnet-4-6
@@ -1067,7 +1072,7 @@ models:
     currency: USD
     source:
       url: https://claude.com/pricing
-      verified_on: '2026-09-15'
+      verified_on: '2026-11-12'
       status: official_pricing_page
       note: anthropic.com/pricing redirige (301) vers claude.com/pricing.
 - id: claude-sonnet-4-6_32K
@@ -1089,7 +1094,7 @@ models:
     currency: USD
     source:
       url: https://claude.com/pricing
-      verified_on: '2026-09-15'
+      verified_on: '2026-11-12'
       status: official_pricing_page
       note: anthropic.com/pricing redirige (301) vers claude.com/pricing.
       variant_of: claude-sonnet-4-6
@@ -1120,7 +1125,7 @@ models:
     currency: USD
     source:
       url: https://claude.com/pricing
-      verified_on: '2026-09-15'
+      verified_on: '2026-11-12'
       status: official_pricing_page
       note: anthropic.com/pricing redirige (301) vers claude.com/pricing.
   context_window: 1000000
@@ -1149,7 +1154,7 @@ models:
     currency: USD
     source:
       url: https://claude.com/pricing
-      verified_on: '2026-10-23'
+      verified_on: '2026-11-12'
       status: official_pricing_page
       note: anthropic.com/pricing redirige (301) vers claude.com/pricing.
   context_window: 1000000
@@ -1183,8 +1188,6 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: deepseek-flash
-  context_window: 1000000
-  context_source: https://api-docs.deepseek.com/quick_start/pricing
   role: Flash ultra-économique
   pricing:
     input_per_1m: 0.3
@@ -1202,6 +1205,8 @@ models:
       output_per_1m: 0.6
     peak_hours_utc: 01:00-04:00 et 06:00-10:00, lundi-vendredi
     tier_note: L'alias `deepseek-flash` sert DeepSeek-V4.1-Flash-1017 depuis le 17/10/2026.
+  context_window: 1000000
+  context_source: https://api-docs.deepseek.com/quick_start/pricing
 - id: deepseek-reasoner
   lab: deepseek
   display_name: DeepSeek-V3.2 (Thinking)
@@ -2158,8 +2163,6 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: codestral-2508
-  context_window: null
-  context_source: null
   role: Dédié développement logiciel
   pricing:
     input_per_1m: 0.3
@@ -2199,8 +2202,6 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: ministral-3-14b-2512
-  context_window: null
-  context_source: null
   role: Embarqué et périphérie
   pricing:
     input_per_1m: 0.2
@@ -2221,8 +2222,6 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: ministral-3-3b-2512
-  context_window: null
-  context_source: null
   role: Embarqué et périphérie
   pricing:
     input_per_1m: 0.1
@@ -2243,8 +2242,6 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: ministral-3-8b-2512
-  context_window: null
-  context_source: null
   role: Embarqué et périphérie
   pricing:
     input_per_1m: 0.15
@@ -2288,8 +2285,6 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: mistral-large-4
-  context_window: 1000000
-  context_source: https://docs.mistral.ai/models/mistral-large-4-0
   role: Flagship multimodal, poids ouverts
   pricing:
     input_per_1m: 1.36
@@ -2304,6 +2299,8 @@ models:
         versionnés viennent de docs.mistral.ai/models/overview.
     promo_note: Préversion publique depuis le 06/10/2026 (version v26.10). Le tarif promotionnel relevé
       le 08/10 (0,68 / 2,09) n'est plus affiché.
+  context_window: 1000000
+  context_source: https://docs.mistral.ai/models/mistral-large-4-0
 - id: mistral-large-4-0
   lab: mistral
   display_name: Mistral Large 4 Preview (high)
@@ -2384,8 +2381,6 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: mistral-small-2603
-  context_window: 256000
-  context_source: https://docs.mistral.ai/models/mistral-small-4-0-26-03
   role: Généraliste économique, Apache 2.0
   pricing:
     input_per_1m: 0.15
@@ -2397,6 +2392,8 @@ models:
       status: official_pricing_page
       note: mistral.ai/pricing ne porte pas la grille par modèle ; elle vit dans la doc. Les identifiants
         versionnés viennent de docs.mistral.ai/models/overview.
+  context_window: 256000
+  context_source: https://docs.mistral.ai/models/mistral-small-4-0-26-03
 - id: fireworks/kimi-k2p5
   lab: moonshot
   display_name: Kimi K2.5 (Fireworks)
@@ -2491,8 +2488,6 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: kimi-k2.7-code-highspeed
-  context_window: 262144
-  context_source: https://platform.kimi.ai/docs/guide/kimi-k2-7-code-quickstart
   role: Kimi K2.7 Code servi à haut débit (~180 jetons/s)
   pricing:
     input_per_1m: 1.9
@@ -2504,6 +2499,8 @@ models:
       verified_on: '2026-10-23'
       status: official_pricing_page
       note: platform.moonshot.ai redirige vers platform.kimi.ai.
+  context_window: 262144
+  context_source: https://platform.kimi.ai/docs/guide/kimi-k2-7-code-quickstart
 - id: kimi-k3
   lab: moonshot
   display_name: Kimi K3
@@ -2582,8 +2579,6 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: gpt-5-pro
-  context_window: null
-  context_source: null
   role: null
   pricing:
     input_per_1m: 15.0
@@ -2603,8 +2598,6 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: gpt-5.1
-  context_window: null
-  context_source: null
   role: null
   pricing:
     input_per_1m: 1.25
@@ -2672,8 +2665,6 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: gpt-5.2
-  context_window: null
-  context_source: null
   role: null
   pricing:
     input_per_1m: 1.75
@@ -2742,8 +2733,6 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: gpt-5.2-pro
-  context_window: null
-  context_source: null
   role: null
   pricing:
     input_per_1m: 21.0
@@ -2787,8 +2776,6 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: gpt-5.4
-  context_window: null
-  context_source: null
   role: null
   pricing:
     input_per_1m: 2.5
@@ -2857,8 +2844,6 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: gpt-5.4-mini
-  context_window: null
-  context_source: null
   role: null
   pricing:
     input_per_1m: 0.75
@@ -2927,8 +2912,6 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: gpt-5.4-nano
-  context_window: null
-  context_source: null
   role: null
   pricing:
     input_per_1m: 0.2
@@ -2997,8 +2980,6 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: gpt-5.4-pro
-  context_window: null
-  context_source: null
   role: null
   pricing:
     input_per_1m: 30.0
@@ -3783,8 +3764,6 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: glm-4.7-flash
-  context_window: 200000
-  context_source: https://docs.z.ai/guides/llm/glm-4.7
   role: Gratuit avec limites de débit
   pricing:
     input_per_1m: 0.0
@@ -3795,6 +3774,8 @@ models:
       url: https://docs.z.ai/guides/overview/pricing
       verified_on: '2026-10-23'
       status: official_pricing_page
+  context_window: 200000
+  context_source: https://docs.z.ai/guides/llm/glm-4.7
 - id: glm-5
   lab: zhipu
   display_name: GLM-5
@@ -3949,8 +3930,6 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: glm-5.3-flashx
-  context_window: 1000000
-  context_source: https://docs.z.ai/guides/llm/glm-5.3-flash
   role: null
   pricing:
     input_per_1m: 0.37
@@ -3961,3 +3940,5 @@ models:
       url: https://docs.z.ai/guides/overview/pricing
       verified_on: '2026-10-23'
       status: official_pricing_page
+  context_window: 1000000
+  context_source: https://docs.z.ai/guides/llm/glm-5.3-flash
