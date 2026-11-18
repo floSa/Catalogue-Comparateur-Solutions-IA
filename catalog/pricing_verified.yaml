@@ -1158,3 +1158,9 @@ no_public_price:
     pas : à re-contrôler à la passe suivante.'
   models:
   - mistral-large-4-0-oss
+- reason: 'Configuration de mesure « with fallback » d''un modèle Claude déjà tarifé (Epoch la range dans
+    le même groupe que le modèle) : ce n''est pas un identifiant facturé distinct.'
+  models:
+  - claude-fable-5-2-fallback
+  - claude-fable-5-fallback
+  - claude-opus-5-5-fallback

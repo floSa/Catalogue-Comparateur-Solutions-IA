@@ -667,8 +667,9 @@ models:
     source:
       url: null
       verified_on: null
-      status: unverified
-      note: À renseigner depuis la page /pricing officielle du lab.
+      status: no_public_price
+      note: 'Configuration de mesure « with fallback » d''un modèle Claude déjà tarifé (Epoch la range
+        dans le même groupe que le modèle) : ce n''est pas un identifiant facturé distinct.'
 - id: claude-fable-5-fallback
   lab: anthropic
   display_name: Claude Fable 5 (with fallback, max)
@@ -685,8 +686,9 @@ models:
     source:
       url: null
       verified_on: null
-      status: unverified
-      note: À renseigner depuis la page /pricing officielle du lab.
+      status: no_public_price
+      note: 'Configuration de mesure « with fallback » d''un modèle Claude déjà tarifé (Epoch la range
+        dans le même groupe que le modèle) : ce n''est pas un identifiant facturé distinct.'
 - id: claude-haiku-4-5
   lab: anthropic
   display_name: Claude Haiku 4.5
@@ -1078,8 +1080,9 @@ models:
     source:
       url: null
       verified_on: null
-      status: unverified
-      note: À renseigner depuis la page /pricing officielle du lab.
+      status: no_public_price
+      note: 'Configuration de mesure « with fallback » d''un modèle Claude déjà tarifé (Epoch la range
+        dans le même groupe que le modèle) : ce n''est pas un identifiant facturé distinct.'
 - id: claude-sonnet-4-5
   lab: anthropic
   display_name: Claude Sonnet 4.5
