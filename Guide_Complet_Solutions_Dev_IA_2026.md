@@ -1,6 +1,6 @@
 # Tandem — guide de référence
 
-**Édition Novembre 2026** · document généré le 2026-11-12 depuis `catalog/` · prochaine révision prévue le 2027-03-15
+**Édition Novembre 2026** · document généré le 2026-11-18 depuis `catalog/` · prochaine révision prévue le 2027-03-15
 
 > [!NOTE]
 > Ce document est **généré**. Toute correction se fait dans `catalog/`, puis `python3 pipeline/build_guide.py`.
@@ -10,9 +10,9 @@
 
 | Couche | Couverture |
 | :-- | :-- |
-| Mesures de benchmark | 1 079 sur 14 benchmarks |
-| Modèles au catalogue | 172 |
-| Tarifs API relevés sur page officielle | 127 / 172 |
+| Mesures de benchmark | 1 072 sur 14 benchmarks |
+| Modèles au catalogue | 176 |
+| Tarifs API relevés sur page officielle | 128 / 176 |
 | Forfaits d'abonnement relevés | 30 |
 | Harnais re-vérifiés | 98 / 98 |
 | Taux de change USD→EUR | 0.8666 — vérifié |
@@ -324,8 +324,6 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 | Meta AI | **Muse Spark 1.2** | — | 1000k | $1.25 | $0.15 | $4.25 | 1,08 € | 3,68 € | 2026-10-23 |
 | Meta AI | **Muse Spark 1.3** | Flagship | 1000k | $1.25 | $0.15 | $4.25 | 1,08 € | 3,68 € | 2026-11-12 |
 | OpenAI | **GPT-5.1** | — | — | $1.25 | $0.125 | $10 | 1,08 € | 8,67 € | 2026-11-12 |
-| OpenAI | **GPT-5.1 (high)** | — | — | $1.25 | $0.125 | $10 | 1,08 € | 8,67 € | 2026-11-12 |
-| OpenAI | **GPT-5.1 (no thinking)** | — | — | $1.25 | $0.125 | $10 | 1,08 € | 8,67 € | 2026-11-12 |
 | xAI | **Grok 4.20 (raisonnement)** | — | 1000k | $1.25 | — | $2.5 | 1,08 € | 2,17 € | 2026-11-12 |
 | xAI | **Grok 4.3** | — | 1000k | $1.25 | — | $2.5 | 1,08 € | 2,17 € | 2026-11-12 |
 | Alibaba | **Qwen3.6-Max (preview)** | — | — | $1.3 | — | $7.8 | 1,13 € | 6,76 € | 2026-09-15 |
@@ -356,6 +354,7 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 | OpenAI | **GPT-6 Sol** | — | 1050k | $2 | $0.2 | $10 | 1,73 € | 8,67 € | 2026-11-12 |
 | OpenAI | **GPT-6 Sol (none)** | — | 1050k | $2 | $0.2 | $10 | 1,73 € | 8,67 € | 2026-11-12 |
 | OpenAI | **GPT-6.1 Sol** | Flagship génération courante | 1050k | $2 | $0.1 | $10 | 1,73 € | 8,67 € | 2026-11-12 |
+| OpenAI | **GPT-6.2 Sol** | Intermédiaire raisonnement | 1050k | $2 | $0.1 | $10 | 1,73 € | 8,67 € | 2026-11-18 |
 | xAI | **Grok 4.5** | — | 500k | $2 | — | $6 | 1,73 € | 5,20 € | 2026-11-12 |
 | xAI | **Grok 4.6** | Flagship | 500k | $2 | — | $6 | 1,73 € | 5,20 € | 2026-11-12 |
 | xAI | **Grok 4.7** | Flagship | 500k | $2 | — | $6 | 1,73 € | 5,20 € | 2026-11-12 |
@@ -366,6 +365,7 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 | Anthropic | **Claude Sonnet 4.5** | — | — | $3 | $0.3 | $15 | 2,60 € | 13,00 € | 2026-11-12 |
 | Anthropic | **Claude Sonnet 4.6** | — | — | $3 | $0.3 | $15 | 2,60 € | 13,00 € | 2026-11-12 |
 | Anthropic | **Claude Sonnet 4.6 (32k thinking)** | — | — | $3 | $0.3 | $15 | 2,60 € | 13,00 € | 2026-11-12 |
+| Google DeepMind | **Gemini 4 Neon** | Flagship | 1048k | $3 | $0.15 | $15 | 2,60 € | 13,00 € | 2026-11-18 |
 | Moonshot | **Kimi K3** | Flagship multimodal | 1048k | $3 | $0.3 | $15 | 2,60 € | 13,00 € | 2026-11-12 |
 | Anthropic | **Claude Opus 5.5** | Agentique et travail d'entreprise au quotidien | 1000k | $4 | $0.2 | $20 | 3,47 € | 17,33 € | 2026-11-12 |
 | Meta AI | **Muse Wonder 1.0** | Flagship (sorti le 12/10/2026) | 1048k | $4 | $0.2 | $20 | 3,47 € | 17,33 € | 2026-11-12 |
@@ -384,6 +384,7 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 | OpenAI | **GPT-5.5** | — | — | $5 | $0.5 | $30 | 4,33 € | 26,00 € | 2026-11-12 |
 | OpenAI | **GPT-5.5 (no thinking)** | — | — | $5 | $0.5 | $30 | 4,33 € | 26,00 € | 2026-11-12 |
 | Anthropic | **Claude Fable 5.2** | Flagship raisonnement étendu | 1000k | $8 | $0.2 | $40 | 6,93 € | 34,66 € | 2026-11-12 |
+| OpenAI | **GPT-6.2 Astra** | Flagship | 1050k | $8 | $0.4 | $40 | 6,93 € | 34,66 € | 2026-11-18 |
 | Anthropic | **Claude Fable 5** | — | 1000k | $10 | $1 | $50 | 8,67 € | 43,33 € | 2026-11-12 |
 | Anthropic | **Claude Fable 5.1** | Flagship raisonnement étendu | 1000k | $10 | $0.25 | $50 | 8,67 € | 43,33 € | 2026-11-12 |
 | OpenAI | **GPT-6 Astra** | Flagship nouvelle génération | 1050k | $10 | $1 | $50 | 8,67 € | 43,33 € | 2026-11-12 |
@@ -430,6 +431,7 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 - **Gemini 4 Argon** — Tarif promotionnel jusqu'au 30/11/2026. À partir du 01/12/2026 : 4,00 / 0,20 / 20,00. Disponible pour tous depuis le 13/10/2026 ; pas d'offre gratuite. (jusqu'au 2026-11-30).
 - **Gemini 4 Carbon** — Tarif introductif jusqu'au 30/11/2026. À partir du 01/12/2026 : 4,00 / 0,20 / 20,00. API ouverte aux comptes payants le 10/11/2026 ; pas d'offre gratuite ; pas de palier de contexte. (jusqu'au 2026-11-30).
 - **Gemini 4 Hydrogen** — Tarif unique sur tout le contexte (pas de palier). Disponible le 12/11/2026.
+- **Gemini 4 Neon** — Tarif unique sur tout le contexte. Cache implicite seulement. Batch : 1,50 / 0,075 / 7,50. Sortie jusqu'à 65 536 tokens (jusqu'à 1 048 576 en « long decode »). Pas d'offre gratuite. Sorti le 18/11/2026.
 - **Muse Ember 1.0** — Au-delà de 200k tokens de contexte : 0,30 / 0,012 / 1,50.
 - **Muse Spark 1.2** — Variante `muse-spark-1.2-contributor` à 0,10 / 0,002 / 0,20.
 - **Muse Spark 1.3** — Variante `muse-spark-1.3-contributor` à 0,10 / 0,002 / 0,20 : les échanges y servent à améliorer le produit.
@@ -445,6 +447,8 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 - **Kimi K3.1 Pro Highspeed** — Écriture en cache 4,00 $ (TTL 5 min) ou 8,00 $ (TTL 1 h).
 - **GPT-6.1 Terra** — Entrée max 922 000, sortie max 128 000. Au-delà de 272K en entrée : entrée et cache ×2, sortie ×1,5.
 - **GPT-6.1 Terra (none)** — Entrée max 922 000, sortie max 128 000. Au-delà de 272K en entrée : entrée et cache ×2, sortie ×1,5.
+- **GPT-6.2 Astra** — Entrée max 922 000, sortie max 128 000. Au-delà de 272K en entrée : entrée et cache ×2, sortie ×1,5. Batch à 50 %, mode rapide ×2. Sorti le 17/11/2026.
+- **GPT-6.2 Sol** — Entrée max 922 000, sortie max 128 000. Au-delà de 272K en entrée : entrée et cache ×2, sortie ×1,5. Batch à 50 %, mode rapide ×2. Sorti le 17/11/2026.
 - **Grok 4.20 (raisonnement)** — Tarif <200k tokens. Au-delà : 2,50 / 5,00.
 - **Grok 4.3** — Tarif <200k tokens. Au-delà : 2,50 / 5,00.
 - **Grok 4.5** — Tarif <200k tokens. Au-delà : 4,00 / 12,00.
@@ -463,7 +467,7 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 | Benchmark | Ce qu'il mesure | Meilleur score | Modèle | Harnais |
 | :-- | :-- | --: | :-- | :-- |
 | **CursorBench** | Demandes réelles de développeurs tirées des sessions Cursor, notées par de | 60.4% | `gemini-4-carbon_high` | Cursor |
-| **GPQA diamond** | Questions scientifiques de niveau doctorat, hors de portée d'une recherche | 96.5% | `gemini-4-carbon_high` | — |
+| **GPQA diamond** | Questions scientifiques de niveau doctorat, hors de portée d'une recherche | 96.8% | `gpt-6.2-astra_max` | — |
 | **HLE** | Humanity's Last Exam : questions expertes volontairement très difficiles. | 54.8% | `gpt-6-astra_unknown` | — |
 | **Terminal-Bench 4.1** | Tâches multi-étapes en ligne de commande : navigation, exécution, vérifica | 65.8% | `claude-opus-5-5_max` | Claude Code |
 | **APEX-Agents** | Tâches de banque d'affaires, de conseil et de droit dans un environnement  | 84.2% | `gemini-4-carbon_unknown` | — |
@@ -471,19 +475,20 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 | **DeepSWE** | Ingénierie logicielle sur tâches longues. | 74.1% | `gpt-6-astra_xhigh` | mini-swe-agent |
 | **FrontierCode** | Modifications de code sur de vrais dépôts, notées sur leur acceptabilité p | 54.6% | `claude-opus-5-5_medium` | claude-code |
 | **FrontierSWE** | Projets d'ingénierie de plusieurs heures (implémentation, performance, rec | 69.9% | `claude-fable-5-2_max` | proximus |
-| **GDP.pdf** | Questions précises sur des PDF professionnels (baux, plans, fiches techniq | 35.0% | `gpt-6.1-sol_max` | — |
+| **GDP.pdf** | Questions précises sur des PDF professionnels (baux, plans, fiches techniq | 56.4% | `gemini-4-carbon_high` | — |
 | **MirrorCode** | Réécrire de zéro un programme entier à partir de son seul comportement. | 97.8% | `claude-sonnet-5-5_max` | — |
-| **Remote Labor Index** | Capacité à accomplir des missions freelance réellement rémunérées. | 41.3% | `claude-fable-5-2_unknown` | — |
+| **Remote Labor Index** | Capacité à accomplir des missions freelance réellement rémunérées. | 41.2% | `claude-fable-5-2_unknown` | — |
 | **SciCode** | Implémentation de code scientifique à partir d'énoncés de recherche. | 67.7% | `claude-fable-5-2_max` | — |
-| **WeirdML v3** | Un agent explore des données inconnues et construit seul des chaînes d'app | 42.2% | `gpt-6-astra_xhigh` | Codex CLI |
+| **WeirdML v3** | Un agent explore des données inconnues et construit seul des chaînes d'app | 43.1% | `claude-fable-5-2_xhigh` | Claude Code |
 
 > [!IMPORTANT]
 > **Égalités statistiques.** Sur les benchmarks suivants, les deux premiers ne sont pas séparés au seuil de 95 % : les classer l'un devant l'autre est une erreur de lecture.
 >
-> - **GPQA diamond** — `gemini-4-carbon_high` et `gemini-4-argon_high` (écart 0.001, intervalle 0.033)
+> - **GPQA diamond** — `gpt-6.2-astra_max` et `gemini-4-hydrogen_xhigh` (écart 0.001, intervalle 0.033)
 > - **MirrorCode** — `claude-sonnet-5-5_max` et `claude-opus-5-5_max` (écart 0.022, intervalle 0.058)
+> - **WeirdML v3** — `claude-fable-5-2_xhigh` et `gpt-6-astra_xhigh` (écart 0.009, intervalle 0.024)
 > - **DeepSWE** — `gpt-6-astra_xhigh` et `gemini-3.8-flash_high` (écart 0.003, intervalle 0.032)
-> - **Terminal-Bench 4.1** — `claude-opus-5-5_max` et `claude-sonnet-5-5_max` (écart 0.018, intervalle 0.043)
+> - **Terminal-Bench 4.1** — `claude-opus-5-5_max` et `claude-fable-5-2_max` (écart 0.000, intervalle 0.042)
 
 ### 7.2 Coût mesuré et effort de raisonnement
 
@@ -496,6 +501,7 @@ Benchmark de référence sur cet axe : **CursorBench**, mesuré sous un harnais 
 | `gemini-4-carbon` | low — 58.6% à $11.89 | high — 60.4% à $9.22 | +1.8 pts | ×0.8 |
 | `claude-fable-5-2` | low — 53.2% à $3.94 | max — 60.0% à $32.79 | +6.8 pts | ×8.3 |
 | `claude-opus-5-5` | low — 43.7% à $1.17 | max — 57.8% à $13.43 | +14.1 pts | ×11.5 |
+| `gemini-4-hydrogen` | low — 27.9% à $0.28 | xhigh — 57.8% à $5.86 | +29.9 pts | ×20.9 |
 | `claude-sonnet-5-5` | low — 35.8% à $0.37 | max — 55.5% à $7.05 | +19.7 pts | ×19.1 |
 | `gemini-4-argon` | minimal — 48.8% à $3.54 | high — 52.9% à $4.57 | +4.1 pts | ×1.3 |
 | `claude-fable-5-1` | low — 45.1% à $5.44 | max — 51.8% à $17.28 | +6.7 pts | ×3.2 |
