@@ -901,6 +901,34 @@ models:
   context_source: https://developers.openai.com/api/docs/models/gpt-6.1-terra
   tier_note: 'Entrée max 922 000, sortie max 128 000. Au-delà de 272K en entrée : entrée et cache ×2,
     sortie ×1,5.'
+- id: gpt-6.2-astra
+  lab: openai
+  display_name: GPT-6.2 Astra
+  api_model_id: gpt-6.2-astra
+  context_window: 1050000
+  role: Flagship
+  pricing:
+    input_per_1m: 8.0
+    input_cached_per_1m: 0.4
+    output_per_1m: 40.0
+  tier_note: 'Entrée max 922 000, sortie max 128 000. Au-delà de 272K en entrée : entrée et cache ×2,
+    sortie ×1,5. Batch à 50 %, mode rapide ×2. Sorti le 17/11/2026.'
+  context_source: https://developers.openai.com/api/docs/models/gpt-6.2-astra
+  verified_on: '2026-11-18'
+- id: gpt-6.2-sol
+  lab: openai
+  display_name: GPT-6.2 Sol
+  api_model_id: gpt-6.2-sol
+  context_window: 1050000
+  role: Intermédiaire raisonnement
+  pricing:
+    input_per_1m: 2.0
+    input_cached_per_1m: 0.1
+    output_per_1m: 10.0
+  tier_note: 'Entrée max 922 000, sortie max 128 000. Au-delà de 272K en entrée : entrée et cache ×2,
+    sortie ×1,5. Batch à 50 %, mode rapide ×2. Sorti le 17/11/2026.'
+  context_source: https://developers.openai.com/api/docs/models/gpt-6.2-sol
+  verified_on: '2026-11-18'
 - id: claude-sonnet-5-5
   lab: anthropic
   display_name: Claude Sonnet 5.5

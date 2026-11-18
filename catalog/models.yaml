@@ -1906,8 +1906,6 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: gemini-4-neon
-  context_window: 1048576
-  context_source: https://aistudio.google.com/docs/models/gemini-4-neon
   role: Flagship
   pricing:
     input_per_1m: 3.0
@@ -1922,6 +1920,8 @@ models:
     tier_note: 'Tarif unique sur tout le contexte. Cache implicite seulement. Batch : 1,50 / 0,075 / 7,50.
       Sortie jusqu''à 65 536 tokens (jusqu''à 1 048 576 en « long decode »). Pas d''offre gratuite. Sorti
       le 18/11/2026.'
+  context_window: 1048576
+  context_source: https://aistudio.google.com/docs/models/gemini-4-neon
 - id: gemma-4-26b-a4b
   lab: google
   display_name: Gemma 4 26B A4B
@@ -3707,25 +3707,32 @@ models:
   context_window: 1050000
 - id: gpt-6.2-astra
   lab: openai
-  display_name: GPT-6.2 Astra (max)
+  display_name: GPT-6.2 Astra
   released_on: '2026-11-17'
   accessibility: API access
   benchmark_records: 3
   epoch_model_versions:
   - gpt-6.2-astra_max
   status: active
-  api_model_id: null
-  role: null
+  api_model_id: gpt-6.2-astra
+  role: Flagship
   pricing:
+    input_per_1m: 8.0
+    input_cached_per_1m: 0.4
+    output_per_1m: 40.0
     currency: USD
     source:
-      url: null
-      verified_on: null
-      status: unverified
-      note: À renseigner depuis la page /pricing officielle du lab.
+      url: https://developers.openai.com/api/docs/pricing
+      verified_on: '2026-11-18'
+      status: official_pricing_page
+      note: platform.openai.com/docs/pricing redirige vers developers.openai.com.
+    tier_note: 'Entrée max 922 000, sortie max 128 000. Au-delà de 272K en entrée : entrée et cache ×2,
+      sortie ×1,5. Batch à 50 %, mode rapide ×2. Sorti le 17/11/2026.'
+  context_window: 1050000
+  context_source: https://developers.openai.com/api/docs/models/gpt-6.2-astra
 - id: gpt-6.2-sol
   lab: openai
-  display_name: GPT-6.2 Sol (high)
+  display_name: GPT-6.2 Sol
   released_on: '2026-11-17'
   accessibility: API access
   benchmark_records: 1
@@ -3737,15 +3744,22 @@ models:
   - gpt-6.2-sol_unknown
   - gpt-6.2-sol_xhigh
   status: active
-  api_model_id: null
-  role: null
+  api_model_id: gpt-6.2-sol
+  role: Intermédiaire raisonnement
   pricing:
+    input_per_1m: 2.0
+    input_cached_per_1m: 0.1
+    output_per_1m: 10.0
     currency: USD
     source:
-      url: null
-      verified_on: null
-      status: unverified
-      note: À renseigner depuis la page /pricing officielle du lab.
+      url: https://developers.openai.com/api/docs/pricing
+      verified_on: '2026-11-18'
+      status: official_pricing_page
+      note: platform.openai.com/docs/pricing redirige vers developers.openai.com.
+    tier_note: 'Entrée max 922 000, sortie max 128 000. Au-delà de 272K en entrée : entrée et cache ×2,
+      sortie ×1,5. Batch à 50 %, mode rapide ×2. Sorti le 17/11/2026.'
+  context_window: 1050000
+  context_source: https://developers.openai.com/api/docs/models/gpt-6.2-sol
 - id: grok-4-20
   lab: xai
   display_name: grok-4-20
