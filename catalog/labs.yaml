@@ -1,6 +1,6 @@
 _generated:
   by: pipeline/seed_catalog.py
-  'on': '2026-11-12'
+  'on': '2026-11-18'
   basis: Identités de modèles observées dans les données de benchmark Epoch AI (CC-BY).
   warning: 'AMORCE. Les champs tarifaires sont vides et marqués `unverified` : ils doivent être renseignés
     depuis la page /pricing officielle de chaque lab. Voir protocol/04_collecte_donnees.md.'
@@ -11,7 +11,7 @@ labs:
   pricing_url: https://claude.com/pricing
   api_docs_url: https://docs.claude.com/en/docs/about-claude/models
   console_url: https://console.anthropic.com
-  model_count_tracked: 22
+  model_count_tracked: 25
   source:
     url: https://claude.com/pricing
     verified_on: '2026-09-15'
@@ -39,7 +39,7 @@ labs:
   pricing_url: https://aistudio.google.com/docs/pricing
   api_docs_url: https://ai.google.dev/gemini-api/docs/models
   console_url: https://aistudio.google.com
-  model_count_tracked: 14
+  model_count_tracked: 15
   source:
     url: https://ai.google.dev/gemini-api/docs/pricing
     verified_on: '2026-09-15'
@@ -70,7 +70,7 @@ labs:
   pricing_url: https://www.alibabacloud.com/help/en/model-studio/model-pricing
   api_docs_url: https://www.alibabacloud.com/help/en/model-studio
   console_url: https://modelstudio.console.alibabacloud.com
-  model_count_tracked: 26
+  model_count_tracked: 25
   source:
     url: https://www.alibabacloud.com/help/en/model-studio/model-pricing
     verified_on: '2026-09-15'

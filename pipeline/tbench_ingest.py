@@ -57,6 +57,9 @@ REGISTRY = {
 # au-delà de ce que la normalisation absorbe.
 ALIASES: dict[str, str] = {
     "Qwen3.8-Max-0902": "qwen3.8-max-0902",  # libellé tbench.ai, id Epoch daté
+    "Inkling Small 2": "inkling-2-small",    # Epoch : « Inkling 2 Small », même date (05/11/2026)
+    "MiniMax M3": "MiniMax-M3",              # nom affiché vide côté Epoch
+    "Hy4 Preview": "hy4-preview",            # Epoch : « Tencent Hy4 preview »
 }
 
 EFFORTS = {"low", "medium", "high", "xhigh", "max", "minimal"}
