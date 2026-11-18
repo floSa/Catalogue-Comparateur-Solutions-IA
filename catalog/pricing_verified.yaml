@@ -1,5 +1,5 @@
 _meta:
-  campaign: Vérification tarifaire — passe du 12/11/2026
+  campaign: Vérification tarifaire — passe du 18/11/2026
   verified_on: '2026-09-15'
   operator: pipeline + relevé manuel
 models:
@@ -866,9 +866,6 @@ models:
     input_per_1m: 1.25
     output_per_1m: 10.0
     input_cached_per_1m: 0.125
-  applies_to:
-  - gpt-5.1-2025-11-13
-  - gpt-5.1-2025-11-13_none
   verified_on: '2026-11-12'
 - id: gpt-5-pro
   lab: openai
@@ -959,6 +956,21 @@ models:
   tier_note: Tarif unique sur tout le contexte (pas de palier). Disponible le 12/11/2026.
   context_source: https://aistudio.google.com/docs/models/gemini-4-hydrogen
   verified_on: '2026-11-12'
+- id: gemini-4-neon
+  lab: google
+  display_name: Gemini 4 Neon
+  api_model_id: gemini-4-neon
+  context_window: 1048576
+  role: Flagship
+  pricing:
+    input_per_1m: 3.0
+    input_cached_per_1m: 0.15
+    output_per_1m: 15.0
+  tier_note: 'Tarif unique sur tout le contexte. Cache implicite seulement. Batch : 1,50 / 0,075 / 7,50.
+    Sortie jusqu''à 65 536 tokens (jusqu''à 1 048 576 en « long decode »). Pas d''offre gratuite. Sorti
+    le 18/11/2026.'
+  context_source: https://aistudio.google.com/docs/models/gemini-4-neon
+  verified_on: '2026-11-18'
 - id: gemini-4-carbon
   lab: google
   display_name: Gemini 4 Carbon
