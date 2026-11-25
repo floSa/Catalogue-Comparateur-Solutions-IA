@@ -2715,3 +2715,14 @@ scores:
   source_url: https://huggingface.co/llamaindex/OCRia-1
   date: null
   verified_on: '2026-11-25'
+- benchmark: olmocr-bench
+  model: Surya OCR 2.5
+  entry: surya-ocr-2.5
+  type: null
+  score: 83.7
+  ci95: null
+  provenance: editeur
+  measured_by: Datalab
+  source_url: https://huggingface.co/datalab-to/surya-ocr-2.5
+  date: null
+  verified_on: '2026-11-25'

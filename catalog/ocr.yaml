@@ -505,6 +505,36 @@ entries:
   non_verifie:
   - Composants de l'architecture (encodeur, LM) non relus.
   verified_on: '2026-10-28'
+- id: surya-ocr-2.5
+  nom: Surya OCR 2.5
+  famille: modele
+  editeur: Datalab
+  sortie: '2026-10-25'
+  parametres: 689M
+  base: Architecture « Qwen3.5-style » (~690M) ; détecteur de lignes séparé (EfficientViT segformer)
+  licence: AI Pubs Open RAIL-M modifiée (Datalab)
+  licence_classe: conditions
+  licence_note: 'PLAFOND : gratuit pour la recherche, l''usage personnel et les jeunes entreprises sous
+    5 M USD de financement ou de chiffre d''affaires ; licence payante pour un usage commercial plus large
+    des poids. Le code est sous Apache-2.0.'
+  francais: true
+  francais_note: 'Français : 90.9 % sur le banc multilingue interne de 91 langues (Surya 2 : 88.0 %).'
+  inference:
+  - vLLM
+  - llama.cpp (CPU, Apple Silicon)
+  - MLX (expérimental)
+  sortie_format: JSON avec boîtes et polygones par bloc, contenu en HTML, formules en LaTeX dans <math>,
+    tableaux HTML (colspan / rowspan) ; mise en page et ordre de lecture ; pas de géométrie de lignes
+    et colonnes de tableau
+  url: https://huggingface.co/datalab-to/surya-ocr-2.5
+  url_code: https://github.com/datalab-to/surya
+  non_verifie:
+  - 'Date de sortie : la fiche n''en donne pas ; date retenue = création du dépôt Hugging Face.'
+  - 'Texte exact de la licence (LICENSE) : non relu, seulement le résumé de la fiche ; la métadonnée HF
+    dit « openrail ».'
+  - Le score olmOCR-bench est obtenu « with some adjustments » pour la sortie HTML (auteurs).
+  - 'Score OmniParseBench de l''éditeur (85.9) : benchmark hors catalogue.'
+  verified_on: '2026-11-25'
 - id: surya-ocr-2
   nom: Surya OCR 2
   famille: modele
@@ -978,6 +1008,38 @@ entries:
   - 'Paramètres : 8,1 M au total selon la fiche (sept modèles ONNX), dont 3,9 M pour la partie OCR ; le
     reste est LayoutNet (mise en page, tableaux).'
   - Scores mesurés par LlamaIndex (rapport technique), sur sa propre machine de 16 vCPU.
+  verified_on: '2026-11-25'
+- id: indra-ocr
+  nom: Indra OCR 1.2.0
+  famille: moteur
+  editeur: Datalab
+  sortie: '2026-10-10'
+  parametres: null
+  base: null
+  licence: datalab-openrail-m (modèle) ; code Apache-2.0
+  licence_classe: conditions
+  licence_note: 'PLAFOND : gratuit pour la recherche, l''usage personnel et les jeunes entreprises sous
+    le seuil de 5 M USD ; conditions complètes dans le fichier LICENSE du dépôt (non relu). Le code (dépôt
+    indra) est sous Apache-2.0.'
+  francais: false
+  francais_note: Lecteurs par écriture (modèle ONNX dédié à l'écriture latine, CJK, droite-à-gauche, mondiale)
+    mais aucune langue nommée sur la fiche.
+  inference:
+  - onnxruntime (CPU)
+  sortie_format: OCR de PDF et d'images sur CPU avec lecteurs par écriture, mise en page, tableaux et
+    LaTeX en ligne (lecture des formules activée par défaut, load(math=False) la désactive) ; format de
+    sortie exact non décrit
+  url: https://huggingface.co/datalab-to/indra-ocr
+  url_code: https://github.com/datalab-to/indra
+  non_verifie:
+  - 'Date de sortie : la fiche n''en donne pas ; date retenue = création du dépôt Hugging Face.'
+  - 'Paramètres : 1,25 M = total safetensors de l''API, qui ne couvre que le fichier model.safetensors.
+    Le dépôt est en réalité un ensemble de nombreux fichiers ONNX (détecteur, ordre de lecture, reconnaisseurs
+    latin, CJK, droite-à-gauche, mondial, manuscrit, tableaux, formules) plus des fichiers de modèle de
+    langage ; la taille totale du pipeline n''est pas donnée.'
+  - 'Nature : pipeline CPU à plusieurs petits modèles (utilisé via le paquet indra-ocr 1.2.0), pas un
+    modèle unique ; fiche très courte, sans tableau de langues ni mesure de débit.'
+  - 'Score OmniParseBench de l''éditeur (78.9 avec lecture des formules, 71.6 sans) : benchmark hors catalogue.'
   verified_on: '2026-11-25'
 - id: tesseract
   nom: Tesseract
