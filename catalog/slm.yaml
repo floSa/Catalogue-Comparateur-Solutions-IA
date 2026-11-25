@@ -2792,6 +2792,10 @@ ecartes:
 - nom: Groot-19B-A3B, MemT-1.0, Sage-A1.5, Xing4.0-29B
   motif: fine-tunes de Qwen3.6 par des tiers ou éditeurs mineurs
   checked_on: '2026-10-29'
+- nom: WePocketModel 1.0 (2B, 4B) — Tencent
+  motif: dérivés de Qwen3.5 (base_model Qwen3.5-2B déclaré pour le 2B, architecture qwen3_5 pour le 4B)
+    et modèles embarqués spécialisés
+  checked_on: '2026-11-25'
 benchmarks:
 - id: gpqa-diamond
   nom: GPQA Diamond
