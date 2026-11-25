@@ -1,5 +1,5 @@
 _meta:
-  verified_on: '2026-10-29'
+  verified_on: '2026-11-25'
   seuil: 35 Md de paramètres au total, taille annoncée par l'éditeur ; le compte exact des poids est affiché
     et peut dépasser de moins de 1 Md (encodeur vision, embeddings).
   regle_generation: Grands laboratoires seulement, modèles généralistes sortis depuis août 2025, dernière
@@ -334,6 +334,53 @@ entries:
   non_verifie: null
   motif: (^|-)phi\-4\-reasoning\-vision\-15b(-|$)
   verified_on: '2026-10-29'
+- id: aion-1-0-instruct-2-3b
+  nom: Aion 1.0 Instruct 2.3B
+  famille: Aion
+  editeur: Microsoft
+  pays: US
+  sortie: null
+  params_total_b: 2.29
+  params_actifs_b: null
+  architecture: dense
+  archi_note: 28 couches, attention hybride (21 couches à fenêtre glissante de 2048 + 7 en attention complète),
+    GQA 24/8 têtes, embeddings d'entrée et de sortie liés ; code de modélisation personnalisé (trust_remote_code)
+  contexte_k: 32
+  modalites:
+  - texte
+  raisonnement: null
+  licence: MIT
+  licence_url: https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B/blob/main/LICENSE
+  licence_classe: libre
+  licence_note: null
+  langues: 8 langues (anglais, allemand, espagnol, portugais, italien, français, chinois, japonais) ;
+    données multilingues ~6 % du total
+  francais: true
+  materiel_cite: conçu pour l'embarqué sur Windows, hors ligne ; aucune configuration matérielle chiffrée
+  quantif_officielles: []
+  url: https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B
+  url_annonce: null
+  scores_editeur:
+  - benchmark: MMLU-Pro
+    score: 33.35
+    source: https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B
+  - benchmark: MATH-500
+    score: 48.0
+    source: https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B
+  - benchmark: IFEval
+    score: 83.9
+    source: https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B
+  - benchmark: IFBench
+    score: 32.0
+    source: https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B
+  non_verifie: 'Date de sortie non indiquée sur la carte (dépôt HF créé le 2026-11-18) ; pas de billet
+    d''annonce lu. Raisonnement : la carte ne mentionne ni mode thinking ni raisonnement. Version « préliminaire
+    » : la version optimisée deviendra le SLM de Windows d''ici fin janvier 2027 ; versions quantifiées
+    annoncées, non publiées. Contexte 32 768 jetons (carte). GPQA 28,18 non repris : la carte ne précise
+    pas qu''il s''agit du jeu Diamond.'
+  motif: (^|-)aion\-1\-0\-instruct\-2\-3b(-|$)
+  verified_on: '2026-11-25'
+  depot_cree: '2026-11-18'
 - id: ministral-3-3b
   nom: Ministral 3 3B (Instruct / Reasoning 2512)
   famille: Ministral
@@ -3946,3 +3993,31 @@ editeur_scores:
   score: 77.94
   source: https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16
   verified_on: '2026-11-05'
+- entry: aion-1-0-instruct-2-3b
+  benchmark: mmlu-pro
+  libelle: MMLU-Pro
+  mode: null
+  score: 33.35
+  source: https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B
+  verified_on: '2026-11-25'
+- entry: aion-1-0-instruct-2-3b
+  benchmark: math-500
+  libelle: MATH-500
+  mode: null
+  score: 48.0
+  source: https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B
+  verified_on: '2026-11-25'
+- entry: aion-1-0-instruct-2-3b
+  benchmark: ifeval
+  libelle: IFEval (moyenne strict niveau prompt et niveau instruction)
+  mode: null
+  score: 83.9
+  source: https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B
+  verified_on: '2026-11-25'
+- entry: aion-1-0-instruct-2-3b
+  benchmark: ifbench
+  libelle: IFBench (niveau prompt, loose)
+  mode: null
+  score: 32.0
+  source: https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B
+  verified_on: '2026-11-25'
