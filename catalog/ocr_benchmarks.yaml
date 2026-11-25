@@ -1,5 +1,5 @@
 _meta:
-  verified_on: '2026-10-28'
+  verified_on: '2026-11-25'
   note: 'Benchmarks OCR et scores. provenance : officiel = mesuré par l''auteur du benchmark ; editeur
     = publié par l''éditeur du modèle ; tiers = mesuré par un autre acteur (OpenBMB, LightOn…). Un score
     éditeur ou tiers n''est retenu que si le classement officiel n''en a pas.'
@@ -20,14 +20,14 @@ benchmarks:
   auteur: OpenDataLab (Shanghai AI Laboratory) — Ouyang et al.
   article: https://arxiv.org/abs/2412.07626
   classement: https://github.com/opendatalab/OmniDocBench#end-to-end-evaluation
-  mis_a_jour: '2026-09-11'
+  mis_a_jour: '2026-11-23'
   juge_et_partie:
   - mineru2.5-pro
   - mineru
   conflit_note: OpenDataLab publie aussi MinerU (MinerU2.5, MinerU2.5-Pro, MinerU-Pipeline) présent au
     classement.
   francais: false
-  verified_on: '2026-10-28'
+  verified_on: '2026-11-25'
 - id: real5-omnidocbench
   categorie: Scans et photos
   nom: Real5-OmniDocBench
@@ -42,13 +42,13 @@ benchmarks:
   auteur: PaddlePaddle (Baidu) — Zhou et al.
   article: https://arxiv.org/abs/2603.04205
   classement: https://huggingface.co/datasets/PaddlePaddle/Real5-OmniDocBench#leaderboard
-  mis_a_jour: '2026-10-23'
+  mis_a_jour: '2026-11-02'
   juge_et_partie:
   - paddleocr-vl-1.6
   - paddleocr
   conflit_note: PaddlePaddle publie PaddleOCR-VL, 1er du classement (PaddleOCR-VL-1.6, 93.19).
   francais: false
-  verified_on: '2026-10-28'
+  verified_on: '2026-11-25'
 - id: olmocr-bench
   categorie: Documents PDF difficiles
   nom: olmOCR-Bench
@@ -86,13 +86,13 @@ benchmarks:
   auteur: HUST (Yuliang Liu, Xiang Bai) — Li, Lin et al.
   article: https://arxiv.org/abs/2603.28130
   classement: https://huggingface.co/spaces/Delores-Lin/MDPBench-leaderboard
-  mis_a_jour: '2026-10-28'
+  mis_a_jour: '2026-11-06'
   juge_et_partie:
   - monkeyocrv2-b-parsing
   conflit_note: Le laboratoire publie MonkeyOCR ; MonkeyOCRv2-B/S sont 1er et 3e des modèles spécialisés
     ouverts.
   francais: true
-  verified_on: '2026-10-28'
+  verified_on: '2026-11-25'
 - id: mdpbench-fr
   categorie: Français
   nom: MDPBench — colonne français
@@ -106,13 +106,13 @@ benchmarks:
   auteur: HUST (Yuliang Liu, Xiang Bai) — Li, Lin et al.
   article: https://arxiv.org/abs/2603.28130
   classement: https://huggingface.co/spaces/Delores-Lin/MDPBench-leaderboard
-  mis_a_jour: '2026-10-28'
+  mis_a_jour: '2026-11-06'
   juge_et_partie:
   - monkeyocrv2-b-parsing
   conflit_note: Le laboratoire publie MonkeyOCR ; MonkeyOCRv2-B/S sont 1er et 3e des modèles spécialisés
     ouverts.
   francais: true
-  verified_on: '2026-10-28'
+  verified_on: '2026-11-25'
 - id: fr-bench-pdf2md
   categorie: Français
   nom: fr-bench-pdf2md
@@ -2121,28 +2121,6 @@ scores:
   source_url: https://github.com/ld-lab-pulsia/benchpdf2md#results
   date: null
   verified_on: '2026-10-28'
-- benchmark: omnidocbench
-  model: MiniCPM-OCR 1.0
-  entry: minicpm-ocr-1.0
-  type: null
-  score: 96.51
-  ci95: null
-  provenance: editeur
-  measured_by: OpenBMB
-  source_url: https://raw.githubusercontent.com/OpenBMB/MiniCPM-OCR/main/assets/minicpm-ocr/ocr-benchmarks.png
-  date: null
-  verified_on: '2026-10-28'
-- benchmark: real5-omnidocbench
-  model: MiniCPM-OCR 1.0
-  entry: minicpm-ocr-1.0
-  type: null
-  score: 93.68
-  ci95: null
-  provenance: editeur
-  measured_by: OpenBMB
-  source_url: https://raw.githubusercontent.com/OpenBMB/MiniCPM-OCR/main/assets/minicpm-ocr/ocr-benchmarks.png
-  date: null
-  verified_on: '2026-10-28'
 - benchmark: olmocr-bench
   model: MiniCPM-OCR 1.0
   entry: minicpm-ocr-1.0
@@ -2328,39 +2306,6 @@ scores:
   provenance: tiers
   measured_by: OpenBMB
   source_url: https://raw.githubusercontent.com/OpenBMB/MiniCPM-OCR/main/assets/minicpm-ocr/ocr-benchmarks.png
-  date: null
-  verified_on: '2026-10-28'
-- benchmark: omnidocbench
-  model: OvisOCR3
-  entry: ovisocr3
-  type: null
-  score: 96.74
-  ci95: null
-  provenance: editeur
-  measured_by: ATH-MaaS (organisation Ovis)
-  source_url: https://huggingface.co/ATH-MaaS/OvisOCR3
-  date: null
-  verified_on: '2026-10-28'
-- benchmark: real5-omnidocbench
-  model: OvisOCR3
-  entry: ovisocr3
-  type: null
-  score: 93.63
-  ci95: null
-  provenance: editeur
-  measured_by: ATH-MaaS (organisation Ovis)
-  source_url: https://huggingface.co/ATH-MaaS/OvisOCR3
-  date: null
-  verified_on: '2026-10-28'
-- benchmark: mdpbench
-  model: OvisOCR3
-  entry: ovisocr3
-  type: null
-  score: 88.8
-  ci95: null
-  provenance: editeur
-  measured_by: ATH-MaaS (organisation Ovis)
-  source_url: https://huggingface.co/ATH-MaaS/OvisOCR3
   date: null
   verified_on: '2026-10-28'
 - benchmark: olmocr-bench
@@ -2724,5 +2669,75 @@ scores:
   provenance: editeur
   measured_by: Datalab
   source_url: https://huggingface.co/datalab-to/surya-ocr-2.5
+  date: null
+  verified_on: '2026-11-25'
+- benchmark: omnidocbench
+  model: MiniCPM-OCR 1.0
+  entry: minicpm-ocr-1.0
+  type: null
+  score: 96.44
+  ci95: null
+  provenance: officiel
+  measured_by: OpenDataLab (mainteneurs OmniDocBench) — protocole par ligne non documenté (relance interne
+    ou résultats fournis)
+  source_url: https://github.com/opendatalab/OmniDocBench#end-to-end-evaluation
+  date: '2026-11-12'
+  verified_on: '2026-11-25'
+- benchmark: omnidocbench
+  model: OvisOCR3
+  entry: ovisocr3
+  type: null
+  score: 96.6861
+  ci95: null
+  provenance: officiel
+  measured_by: OpenDataLab (mainteneurs OmniDocBench) — protocole par ligne non documenté (relance interne
+    ou résultats fournis)
+  source_url: https://github.com/opendatalab/OmniDocBench#end-to-end-evaluation
+  date: '2026-11-23'
+  verified_on: '2026-11-25'
+- benchmark: real5-omnidocbench
+  model: MiniCPM-OCR-1.0
+  entry: minicpm-ocr-1.0
+  type: null
+  score: 93.75
+  ci95: null
+  provenance: officiel
+  measured_by: 'PaddlePaddle (auteurs du benchmark) — qui a lancé l’inférence : non précisé'
+  source_url: https://huggingface.co/datasets/PaddlePaddle/Real5-OmniDocBench#leaderboard
+  date: '2026-11-02'
+  verified_on: '2026-11-25'
+- benchmark: real5-omnidocbench
+  model: OvisOCR3
+  entry: ovisocr3
+  type: null
+  score: 93.71
+  ci95: null
+  provenance: officiel
+  measured_by: 'PaddlePaddle (auteurs du benchmark) — qui a lancé l’inférence : non précisé'
+  source_url: https://huggingface.co/datasets/PaddlePaddle/Real5-OmniDocBench#leaderboard
+  date: '2026-11-02'
+  verified_on: '2026-11-25'
+- benchmark: mdpbench
+  model: OvisOCR3
+  entry: ovisocr3
+  type: null
+  score: 88.8
+  ci95: null
+  provenance: officiel
+  measured_by: Mainteneurs MDPBench pour le score privé (« run and verified by the MDPBench maintainers
+    ») ; origine du score public…
+  source_url: https://huggingface.co/spaces/Delores-Lin/MDPBench-leaderboard/blob/main/leaderboard.json
+  date: null
+  verified_on: '2026-11-25'
+- benchmark: mdpbench-fr
+  model: OvisOCR3
+  entry: ovisocr3
+  type: null
+  score: 79.6
+  ci95: null
+  provenance: officiel
+  measured_by: Mainteneurs MDPBench pour le score privé (« run and verified by the MDPBench maintainers
+    ») ; origine du score public…
+  source_url: https://huggingface.co/spaces/Delores-Lin/MDPBench-leaderboard/blob/main/leaderboard.json
   date: null
   verified_on: '2026-11-25'
