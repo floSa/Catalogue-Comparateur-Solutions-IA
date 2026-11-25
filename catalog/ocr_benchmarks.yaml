@@ -2671,3 +2671,47 @@ scores:
   source_url: https://huggingface.co/blog/lightonai/lightonocr-3
   date: null
   verified_on: '2026-10-28'
+- benchmark: olmocr-bench
+  model: OCRia-nano-1
+  entry: ocria-nano-1
+  type: null
+  score: 60.9
+  ci95: null
+  provenance: editeur
+  measured_by: LlamaIndex
+  source_url: https://huggingface.co/llamaindex/OCRia-nano-1
+  date: null
+  verified_on: '2026-11-25'
+- benchmark: olmocr-bench
+  model: OCRia-1
+  entry: ocria-1
+  type: null
+  score: 83.5
+  ci95: null
+  provenance: editeur
+  measured_by: LlamaIndex
+  source_url: https://huggingface.co/llamaindex/OCRia-1
+  date: null
+  verified_on: '2026-11-25'
+- benchmark: fr-bench-pdf2md
+  model: OCRia-1
+  entry: ocria-1
+  type: null
+  score: 72.1
+  ci95: null
+  provenance: editeur
+  measured_by: LlamaIndex
+  source_url: https://huggingface.co/llamaindex/OCRia-1
+  date: null
+  verified_on: '2026-11-25'
+- benchmark: fr-bench-pdf2md
+  model: Surya OCR 2
+  entry: surya-ocr-2
+  type: null
+  score: 50.9
+  ci95: null
+  provenance: tiers
+  measured_by: LlamaIndex
+  source_url: https://huggingface.co/llamaindex/OCRia-1
+  date: null
+  verified_on: '2026-11-25'

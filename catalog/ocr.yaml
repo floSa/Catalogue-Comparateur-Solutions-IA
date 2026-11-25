@@ -1,5 +1,5 @@
 _meta:
-  verified_on: '2026-10-28'
+  verified_on: '2026-11-25'
   note: 'Fiches OCR : modèles de lecture de documents, moteurs OCR classiques, chaînes de conversion.
     Édité à la main ; affiché dans l''onglet OCR (pipeline/build_site.py).'
 licence_classes:
@@ -19,6 +19,44 @@ docling_est_il_un_ocr:
   - https://github.com/docling-project/docling/blob/main/docling/datamodel/pipeline_options.py
   - https://github.com/docling-project/docling/blob/main/docs/getting_started/installation.md
 entries:
+- id: ocria-1
+  nom: OCRia-1
+  famille: modele
+  editeur: LlamaIndex
+  sortie: '2026-11-13'
+  parametres: 4B
+  base: Qwen/Qwen3.5-4B (affiné)
+  licence: OCRia-1 Model and Code License (fondée sur AI Pubs Open RAIL-M)
+  licence_classe: conditions
+  licence_note: 'PLAFOND : gratuit pour la recherche, l''usage personnel et l''usage commercial des organisations
+    sous 2 M USD de chiffre d''affaires annuel ET 2 M USD de financement total. Licence commerciale nécessaire
+    au-delà, et pour tout produit ou service d''analyse de documents, d''OCR ou d''extraction concurrent
+    de LlamaParse ou LlamaCloud, quelle que soit la taille. Le code ocria_grounding/ du dépôt est soumis
+    aux mêmes termes (non open source).'
+  francais: true
+  francais_note: Métadonnée de langue « en » seulement ; le français n'est pas listé, mais l'éditeur évalue
+    le modèle sur fr-bench-pdf2md (72.1).
+  inference:
+  - vLLM (0.30 ou plus)
+  - transformers (5.3 ou plus)
+  - llama.cpp (GGUF)
+  - Ollama
+  sortie_format: Markdown dans un bloc de code ; tableaux et graphiques en HTML (colspan / rowspan) ;
+    formules en LaTeX ; diagrammes en Mermaid ; balises d'en-tête, de pied de page et de filigrane ; boîtes
+    de mise en page ajoutées après coup (expérimental)
+  url: https://huggingface.co/llamaindex/OCRia-1
+  url_code: null
+  non_verifie:
+  - 'Date de sortie : la fiche n''en donne pas ; date retenue = création du dépôt Hugging Face.'
+  - 'Paramètres : « 4B » selon la fiche ; le total safetensors est de 5,17 milliards (encodeur visuel
+    inclus, non précisé sur la fiche).'
+  - 'Dépôt GitHub du modèle : non indiqué (la fiche renvoie vers ParseBench, mais pas vers un code du
+    modèle).'
+  - 'Poids publiés non optimisés (BF16) : la version servie par LlamaParse est quantifiée avec décodage
+    spéculatif, environ dix fois plus rapide selon l''éditeur.'
+  - Scores ParseBench mesurés par LlamaIndex, qui maintient ce benchmark.
+  - Langue de la fiche limitée à l'anglais dans les métadonnées.
+  verified_on: '2026-11-25'
 - id: minicpm-ocr-1.0
   nom: MiniCPM-OCR 1.0
   famille: modele
@@ -878,6 +916,39 @@ entries:
   tarif_source: https://docs.mistral.ai/inference/pricing
   non_verifie: Liste des langues (page séparée non lue) ; version exacte mesurée par chaque classement.
   verified_on: '2026-10-28'
+- id: ocria-nano-1
+  nom: OCRia-nano-1
+  famille: moteur
+  editeur: LlamaIndex
+  sortie: '2026-11-03'
+  parametres: 8.1M
+  base: Distillé de OCRia-1 (VLM de 4B) ; ensemble de petits modèles ONNX, pas un modèle unique
+  licence: OCRia-nano-1 Model License (fondée sur AI Pubs Open RAIL-M)
+  licence_classe: conditions
+  licence_note: 'PLAFOND : gratuit pour la recherche, l''usage personnel et l''usage commercial des organisations
+    sous 2 M USD de chiffre d''affaires annuel ET 2 M USD de financement total. Licence commerciale nécessaire
+    au-delà, et pour tout produit ou service d''analyse de documents, d''OCR ou d''extraction concurrent
+    de LlamaParse ou LlamaCloud, quelle que soit la taille. LiteParse (Apache-2.0) et ONNX Runtime (MIT)
+    gardent leur propre licence.'
+  francais: false
+  francais_note: Langue détectée automatiquement, quatre reconnaisseurs par écriture (latin, CJK, droite-à-gauche,
+    environ 17 autres écritures) ; le français n'est pas nommé.
+  inference:
+  - LiteParse (CLI, Python, Node.js)
+  - ONNX Runtime (CPU)
+  - tract (WebAssembly)
+  sortie_format: Markdown, texte ou JSON de LiteParse ; tableaux en Markdown ou HTML ; en-têtes et pieds
+    de page retirés par défaut ; blocs de mise en page en JSON avec boîtes (option)
+  url: https://huggingface.co/llamaindex/OCRia-nano-1
+  url_code: https://github.com/run-llama/liteparse
+  non_verifie:
+  - 'Date de sortie : la fiche n''en donne pas ; date retenue = création du dépôt Hugging Face.'
+  - 'Nature : la fiche précise que ce sont les fichiers de modèles exécutés par LiteParse, pas un modèle
+    autonome avec son propre script d''inférence ; la fiche « modèle » est donc une approximation.'
+  - 'Paramètres : 8,1 M au total selon la fiche (sept modèles ONNX), dont 3,9 M pour la partie OCR ; le
+    reste est LayoutNet (mise en page, tableaux).'
+  - Scores mesurés par LlamaIndex (rapport technique), sur sa propre machine de 16 vCPU.
+  verified_on: '2026-11-25'
 - id: tesseract
   nom: Tesseract
   famille: moteur
