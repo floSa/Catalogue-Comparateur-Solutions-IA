@@ -1123,7 +1123,6 @@ no_public_price:
     autre.'
   models:
   - gpt-5.5-instant
-  - gemini-3-pro-preview
   - gemini-3-flash-preview
   - deepseek-chat
   - deepseek-reasoner
@@ -1141,12 +1140,6 @@ no_public_price:
     a sorti toute la gamme GPT-5.x de sa page le même jour, MiniMax ses M2 antérieurs à la 2.7.'
   models:
   - MiniMax-M2.5
-- reason: 'Absent de la grille de son fournisseur au relevé du 02/10/2026. ATTENTION : ces pages sont
-    volatiles. Opus 4.5 était absent le 15/09, présent le 24/09, absent de nouveau le 02/10 ; toute la
-    gamme GPT-5.x a fait le chemin inverse. Ne pas conclure d''une absence unique qu''un modèle est retiré
-    — vérifier à la passe suivante avant d''en tirer une conclusion.'
-  models:
-  - claude-opus-4-5-20251101
 - reason: 'Déprécié par Google le 08/10/2026 et retiré de la grille : les requêtes sont redirigées vers
     Gemini 3.8 Flash (pour 3.7 Flash) et 3.6 Flash (pour 3.5 Flash), facturées au tarif de ces modèles
     (ai.google.dev/gemini-api/docs/changelog).'

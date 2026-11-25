@@ -1,12 +1,50 @@
 _generated:
   by: pipeline/epoch_ingest.py --scores
-  'on': '2026-11-18'
+  'on': '2026-11-25'
   upstream: Epoch AI — Capabilities & Benchmarking (CC-BY 4.0)
   upstream_url: https://epoch.ai/benchmarks
-  filter: modèles publiés à partir du 2025-11-18
-  since: '2025-11-18'
+  filter: modèles publiés à partir du 2025-11-25
+  since: '2025-11-25'
   warning: Fichier généré. Ne pas éditer à la main.
 scores:
+- benchmark: GPQA diamond
+  model_version: qwen4-max_xhigh
+  model_base: qwen4-max
+  effort: xhigh
+  cost_usd: null
+  model_display: null
+  organization: Alibaba
+  harness: null
+  harness_org: null
+  score: 0.94
+  unit: fraction
+  raw_score: null
+  stderr: 0.0158
+  protocol: null
+  model_released_on: '2026-11-16'
+  run_date: '2026-11-20'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJymHNEjNLezBkB7xketUQW.eval
+- benchmark: GPQA diamond
+  model_version: gemini-4-neon_xhigh
+  model_base: gemini-4-neon
+  effort: xhigh
+  cost_usd: null
+  model_display: null
+  organization: Google DeepMind
+  harness: null
+  harness_org: null
+  score: 0.9628
+  unit: fraction
+  raw_score: null
+  stderr: 0.0129
+  protocol: null
+  model_released_on: '2026-11-18'
+  run_date: '2026-11-19'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FoRxFiWKdd7DmcfFkg999ph.eval
 - benchmark: GPQA diamond
   model_version: gemini-4-hydrogen_xhigh
   model_base: gemini-4-hydrogen
@@ -2955,84 +2993,6 @@ scores:
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
   evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FoD4Jpoi75KWChqTPDaN9aB.eval
-- benchmark: GPQA diamond
-  model_version: claude-opus-4-5-20251101_16K
-  model_base: claude-opus-4-5-20251101
-  effort: null
-  cost_usd: null
-  model_display: null
-  organization: Anthropic
-  harness: null
-  harness_org: null
-  score: 0.8548
-  unit: fraction
-  raw_score: null
-  stderr: 0.0215
-  protocol:
-    Budget de réflexion: 16K
-  model_released_on: '2025-11-24'
-  run_date: '2025-11-25'
-  provenance: independent_run
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FcXkPywkhy3NnW992ri73yG.eval
-- benchmark: GPQA diamond
-  model_version: claude-opus-4-5-20251101_32K
-  model_base: claude-opus-4-5-20251101
-  effort: null
-  cost_usd: null
-  model_display: null
-  organization: Anthropic
-  harness: null
-  harness_org: null
-  score: 0.8605
-  unit: fraction
-  raw_score: null
-  stderr: 0.0207
-  protocol:
-    Budget de réflexion: 32K
-  model_released_on: '2025-11-24'
-  run_date: '2025-11-24'
-  provenance: independent_run
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FKwwo3UFcPDk6iLAeSeeRaa.eval
-- benchmark: GPQA diamond
-  model_version: claude-opus-4-5-20251101
-  model_base: claude-opus-4-5-20251101
-  effort: null
-  cost_usd: null
-  model_display: null
-  organization: Anthropic
-  harness: null
-  harness_org: null
-  score: 0.8068
-  unit: fraction
-  raw_score: null
-  stderr: 0.0239
-  protocol: null
-  model_released_on: '2025-11-24'
-  run_date: '2025-11-24'
-  provenance: independent_run
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FmEkZaYpiurQ6TEMAALK3su.eval
-- benchmark: GPQA diamond
-  model_version: gemini-3-pro-preview
-  model_base: gemini-3-pro-preview
-  effort: null
-  cost_usd: null
-  model_display: null
-  organization: Google DeepMind
-  harness: null
-  harness_org: null
-  score: 0.9261
-  unit: fraction
-  raw_score: null
-  stderr: 0.0165
-  protocol: null
-  model_released_on: '2025-11-18'
-  run_date: '2025-11-19'
-  provenance: independent_run
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FCg54udQGcTCnfDGX2qePLZ.eval
 - benchmark: HLE
   model_version: gpt-6-astra_unknown
   model_base: gpt-6-astra
@@ -3167,25 +3127,6 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: HLE
-  model_version: gemini-3-pro-preview
-  model_base: gemini-3-pro-preview
-  effort: null
-  cost_usd: null
-  model_display: gemini-3-pro-preview
-  organization: Google DeepMind
-  harness: null
-  harness_org: null
-  score: 0.3752
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-11-18'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: HLE
   model_version: gpt-5.4-2026-03-05_xhigh
   model_base: gpt-5.4-2026-03-05
   effort: xhigh
@@ -3281,25 +3222,6 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: HLE
-  model_version: claude-opus-4-5-20251101_unknown
-  model_base: claude-opus-4-5-20251101
-  effort: null
-  cost_usd: null
-  model_display: claude-opus-4-5-20251101-thinking
-  organization: Anthropic
-  harness: null
-  harness_org: null
-  score: 0.252
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-11-24'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: HLE
   model_version: kimi-k2.5
   model_base: kimi-k2.5
   effort: null
@@ -3338,25 +3260,6 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: HLE
-  model_version: claude-opus-4-5-20251101_unknown
-  model_base: claude-opus-4-5-20251101
-  effort: null
-  cost_usd: null
-  model_display: claude-opus-4-5-20251101
-  organization: Anthropic
-  harness: null
-  harness_org: null
-  score: 0.1416
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-11-24'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: HLE
   model_version: gemini-3.1-flash-lite
   model_base: gemini-3.1-flash-lite
   effort: null
@@ -3376,988 +3279,148 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: CursorBench
-  model_version: claude-fable-5-1_max
-  model_base: claude-fable-5-1
-  effort: max
-  cost_usd: 17.28
-  model_display: Fable 5.1 Max
-  organization: Anthropic
-  harness: Cursor
-  harness_org: null
-  score: 0.518
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '117236'
-    Steps per task: '128'
-  model_released_on: '2026-09-01'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: claude-fable-5-1_xhigh
-  model_base: claude-fable-5-1
+  model_version: gemini-4-neon_xhigh
+  model_base: gemini-4-neon
   effort: xhigh
-  cost_usd: 13.01
-  model_display: Fable 5.1 Extra High
-  organization: Anthropic
+  cost_usd: 10.67
+  model_display: Gemini 4 Neon Extra High
+  organization: Google DeepMind
   harness: Cursor
   harness_org: null
-  score: 0.516
+  score: 0.654
   unit: fraction
   raw_score: null
   stderr: null
   protocol:
-    Tokens per task: '87294'
-    Steps per task: '101'
-  model_released_on: '2026-09-01'
+    Tokens per task: '136273'
+    Steps per task: '73'
+  model_released_on: '2026-11-18'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://cursor.com/cursorbench
   evidence_url: null
 - benchmark: CursorBench
-  model_version: claude-fable-5-1_high
-  model_base: claude-fable-5-1
+  model_version: gemini-4-neon_high
+  model_base: gemini-4-neon
   effort: high
-  cost_usd: 9.08
-  model_display: Fable 5.1 High
-  organization: Anthropic
+  cost_usd: 6.54
+  model_display: Gemini 4 Neon High
+  organization: Google DeepMind
   harness: Cursor
   harness_org: null
-  score: 0.492
+  score: 0.637
   unit: fraction
   raw_score: null
   stderr: null
   protocol:
-    Tokens per task: '58438'
-    Steps per task: '77'
-  model_released_on: '2026-09-01'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: claude-fable-5-1_medium
-  model_base: claude-fable-5-1
-  effort: medium
-  cost_usd: 7.05
-  model_display: Fable 5.1 Medium
-  organization: Anthropic
-  harness: Cursor
-  harness_org: null
-  score: 0.468
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '45411'
-    Steps per task: '63'
-  model_released_on: '2026-09-01'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: claude-opus-5_max
-  model_base: claude-opus-5
-  effort: max
-  cost_usd: 11.95
-  model_display: Opus 5 Max
-  organization: Anthropic
-  harness: Cursor
-  harness_org: null
-  score: 0.466
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '85384'
-    Steps per task: '106'
-  model_released_on: '2026-07-24'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: grok-4.7_xhigh
-  model_base: grok-4.7
-  effort: xhigh
-  cost_usd: 6.01
-  model_display: Grok 4.7 Extra High
-  organization: xAI
-  harness: Cursor
-  harness_org: null
-  score: 0.463
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '70141'
-    Steps per task: '88'
-  model_released_on: '2026-09-21'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: claude-opus-5_xhigh
-  model_base: claude-opus-5
-  effort: xhigh
-  cost_usd: 11.43
-  model_display: Opus 5 Extra High
-  organization: Anthropic
-  harness: Cursor
-  harness_org: null
-  score: 0.461
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '80094'
-    Steps per task: '103'
-  model_released_on: '2026-07-24'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: claude-fable-5-1_low
-  model_base: claude-fable-5-1
-  effort: low
-  cost_usd: 5.44
-  model_display: Fable 5.1 Low
-  organization: Anthropic
-  harness: Cursor
-  harness_org: null
-  score: 0.451
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '34795'
-    Steps per task: '51'
-  model_released_on: '2026-09-01'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: claude-opus-5_high
-  model_base: claude-opus-5
-  effort: high
-  cost_usd: 9.0
-  model_display: Opus 5 High
-  organization: Anthropic
-  harness: Cursor
-  harness_org: null
-  score: 0.447
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '61405'
-    Steps per task: '86'
-  model_released_on: '2026-07-24'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: grok-4.7_high
-  model_base: grok-4.7
-  effort: high
-  cost_usd: 4.69
-  model_display: Grok 4.7 High
-  organization: xAI
-  harness: Cursor
-  harness_org: null
-  score: 0.439
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '56382'
-    Steps per task: '71'
-  model_released_on: '2026-09-21'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: claude-opus-5_medium
-  model_base: claude-opus-5
-  effort: medium
-  cost_usd: 6.94
-  model_display: Opus 5 Medium
-  organization: Anthropic
-  harness: Cursor
-  harness_org: null
-  score: 0.433
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '45272'
-    Steps per task: '72'
-  model_released_on: '2026-07-24'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: gpt-5.6-sol_max
-  model_base: gpt-5.6-sol
-  effort: max
-  cost_usd: 8.23
-  model_display: GPT-5.6 Sol Max
-  organization: OpenAI
-  harness: Cursor
-  harness_org: null
-  score: 0.417
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '42944'
-    Steps per task: '99'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: grok-4.7_medium
-  model_base: grok-4.7
-  effort: medium
-  cost_usd: 3.49
-  model_display: Grok 4.7 Medium
-  organization: xAI
-  harness: Cursor
-  harness_org: null
-  score: 0.416
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '36683'
-    Steps per task: '60'
-  model_released_on: '2026-09-21'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: muse-spark-1.3_max
-  model_base: muse-spark-1.3
-  effort: max
-  cost_usd: 2.64
-  model_display: Muse Spark 1.3 Max
-  organization: Meta AI
-  harness: Cursor
-  harness_org: null
-  score: 0.416
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '52005'
-    Steps per task: '98'
-  model_released_on: '2026-09-02'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: grok-4.6_xhigh
-  model_base: grok-4.6
-  effort: xhigh
-  cost_usd: 6.1
-  model_display: Grok 4.6 Extra High
-  organization: xAI
-  harness: Cursor
-  harness_org: null
-  score: 0.414
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '49814'
+    Tokens per task: '88596'
     Steps per task: '56'
-  model_released_on: '2026-08-12'
+  model_released_on: '2026-11-18'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://cursor.com/cursorbench
   evidence_url: null
 - benchmark: CursorBench
-  model_version: gpt-5.6-terra_max
-  model_base: gpt-5.6-terra
-  effort: max
-  cost_usd: 5.14
-  model_display: GPT-5.6 Terra Max
-  organization: OpenAI
-  harness: Cursor
-  harness_org: null
-  score: 0.413
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '60814'
-    Steps per task: '107'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: claude-opus-5_low
-  model_base: claude-opus-5
-  effort: low
-  cost_usd: 4.87
-  model_display: Opus 5 Low
-  organization: Anthropic
-  harness: Cursor
-  harness_org: null
-  score: 0.407
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '31995'
-    Steps per task: '57'
-  model_released_on: '2026-07-24'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: grok-4.6_high
-  model_base: grok-4.6
+  model_version: gemini-4-carbon_high
+  model_base: gemini-4-carbon
   effort: high
-  cost_usd: 5.2
-  model_display: Grok 4.6 High
-  organization: xAI
-  harness: Cursor
-  harness_org: null
-  score: 0.404
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '41387'
-    Steps per task: '48'
-  model_released_on: '2026-08-12'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: gemini-3.8-flash_high
-  model_base: gemini-3.8-flash
-  effort: high
-  cost_usd: 4.7
-  model_display: Gemini 3.8 Flash High
+  cost_usd: 8.52
+  model_display: Gemini 4 Carbon High
   organization: Google DeepMind
   harness: Cursor
   harness_org: null
-  score: 0.396
+  score: 0.615
   unit: fraction
   raw_score: null
   stderr: null
   protocol:
-    Tokens per task: '162565'
-    Steps per task: '324'
-  model_released_on: '2026-09-02'
+    Tokens per task: '114518'
+    Steps per task: '97'
+  model_released_on: '2026-11-10'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://cursor.com/cursorbench
   evidence_url: null
 - benchmark: CursorBench
-  model_version: gpt-5.6-sol_xhigh
-  model_base: gpt-5.6-sol
+  model_version: gemini-4-hydrogen_xhigh
+  model_base: gemini-4-hydrogen
   effort: xhigh
-  cost_usd: 4.4
-  model_display: GPT-5.6 Sol Extra High
-  organization: OpenAI
+  cost_usd: 8.09
+  model_display: Gemini 4 Hydrogen Extra High
+  organization: Google DeepMind
   harness: Cursor
   harness_org: null
-  score: 0.377
+  score: 0.614
   unit: fraction
   raw_score: null
   stderr: null
   protocol:
-    Tokens per task: '24729'
-    Steps per task: '55'
-  model_released_on: '2026-07-09'
+    Tokens per task: '205981'
+    Steps per task: '113'
+  model_released_on: '2026-11-12'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://cursor.com/cursorbench
   evidence_url: null
 - benchmark: CursorBench
-  model_version: muse-spark-1.3_xhigh
-  model_base: muse-spark-1.3
-  effort: xhigh
-  cost_usd: 2.1
-  model_display: Muse Spark 1.3 Extra High
-  organization: Meta AI
+  model_version: claude-fable-5-2_max
+  model_base: claude-fable-5-2
+  effort: max
+  cost_usd: 48.11
+  model_display: Fable 5.2 Max
+  organization: Anthropic
   harness: Cursor
   harness_org: null
-  score: 0.375
+  score: 0.613
   unit: fraction
   raw_score: null
   stderr: null
   protocol:
-    Tokens per task: '40891'
+    Tokens per task: '541003'
+    Steps per task: '295'
+  model_released_on: '2026-11-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: gemini-4-carbon_medium
+  model_base: gemini-4-carbon
+  effort: medium
+  cost_usd: 7.22
+  model_display: Gemini 4 Carbon Medium
+  organization: Google DeepMind
+  harness: Cursor
+  harness_org: null
+  score: 0.604
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '103189'
     Steps per task: '83'
-  model_released_on: '2026-09-02'
+  model_released_on: '2026-11-10'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://cursor.com/cursorbench
   evidence_url: null
 - benchmark: CursorBench
-  model_version: gemini-3.8-flash_medium
-  model_base: gemini-3.8-flash
-  effort: medium
-  cost_usd: 4.06
-  model_display: Gemini 3.8 Flash Medium
-  organization: Google DeepMind
-  harness: Cursor
-  harness_org: null
-  score: 0.373
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '128364'
-    Steps per task: '290'
-  model_released_on: '2026-09-02'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: grok-4.6_medium
-  model_base: grok-4.6
-  effort: medium
-  cost_usd: 3.48
-  model_display: Grok 4.6 Medium
-  organization: xAI
-  harness: Cursor
-  harness_org: null
-  score: 0.361
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '24893'
-    Steps per task: '40'
-  model_released_on: '2026-08-12'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: gpt-5.6-luna_max
-  model_base: gpt-5.6-luna
-  effort: max
-  cost_usd: 1.03
-  model_display: GPT-5.6 Luna Max
-  organization: OpenAI
-  harness: Cursor
-  harness_org: null
-  score: 0.359
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '87284'
-    Steps per task: '208'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: gpt-5.6-sol_high
-  model_base: gpt-5.6-sol
-  effort: high
-  cost_usd: 2.85
-  model_display: GPT-5.6 Sol High
-  organization: OpenAI
-  harness: Cursor
-  harness_org: null
-  score: 0.357
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '16174'
-    Steps per task: '41'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: claude-sonnet-5_max
-  model_base: claude-sonnet-5
-  effort: max
-  cost_usd: 7.17
-  model_display: Sonnet 5 Max
-  organization: Anthropic
-  harness: Cursor
-  harness_org: null
-  score: 0.341
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '149257'
-    Steps per task: '140'
-  model_released_on: '2026-06-30'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: gpt-5.6-terra_xhigh
-  model_base: gpt-5.6-terra
+  model_version: claude-fable-5-2_xhigh
+  model_base: claude-fable-5-2
   effort: xhigh
-  cost_usd: 1.81
-  model_display: GPT-5.6 Terra Extra High
-  organization: OpenAI
-  harness: Cursor
-  harness_org: null
-  score: 0.336
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '23436'
-    Steps per task: '43'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: grok-4.6_low
-  model_base: grok-4.6
-  effort: low
-  cost_usd: 2.25
-  model_display: Grok 4.6 Low
-  organization: xAI
-  harness: Cursor
-  harness_org: null
-  score: 0.334
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '16307'
-    Steps per task: '32'
-  model_released_on: '2026-08-12'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: muse-spark-1.3_high
-  model_base: muse-spark-1.3
-  effort: high
-  cost_usd: 1.66
-  model_display: Muse Spark 1.3 High
-  organization: Meta AI
-  harness: Cursor
-  harness_org: null
-  score: 0.334
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '30654'
-    Steps per task: '69'
-  model_released_on: '2026-09-02'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: grok-4.7_low
-  model_base: grok-4.7
-  effort: low
-  cost_usd: 1.58
-  model_display: Grok 4.7 Low
-  organization: xAI
-  harness: Cursor
-  harness_org: null
-  score: 0.331
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '15677'
-    Steps per task: '40'
-  model_released_on: '2026-09-21'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: gpt-5.6-luna_xhigh
-  model_base: gpt-5.6-luna
-  effort: xhigh
-  cost_usd: 0.44
-  model_display: GPT-5.6 Luna Extra High
-  organization: OpenAI
-  harness: Cursor
-  harness_org: null
-  score: 0.33
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '40598'
-    Steps per task: '98'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: muse-spark-1.3_medium
-  model_base: muse-spark-1.3
-  effort: medium
-  cost_usd: 1.49
-  model_display: Muse Spark 1.3 Medium
-  organization: Meta AI
-  harness: Cursor
-  harness_org: null
-  score: 0.326
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '27255'
-    Steps per task: '64'
-  model_released_on: '2026-09-02'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: claude-sonnet-5_xhigh
-  model_base: claude-sonnet-5
-  effort: xhigh
-  cost_usd: 4.55
-  model_display: Sonnet 5 Extra High
+  cost_usd: 17.84
+  model_display: Fable 5.2 Extra High
   organization: Anthropic
   harness: Cursor
   harness_org: null
-  score: 0.32
+  score: 0.588
   unit: fraction
   raw_score: null
   stderr: null
   protocol:
-    Tokens per task: '83373'
-    Steps per task: '102'
-  model_released_on: '2026-06-30'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: gpt-5.6-sol_medium
-  model_base: gpt-5.6-sol
-  effort: medium
-  cost_usd: 1.77
-  model_display: GPT-5.6 Sol Medium
-  organization: OpenAI
-  harness: Cursor
-  harness_org: null
-  score: 0.311
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '10111'
-    Steps per task: '32'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: claude-sonnet-5_high
-  model_base: claude-sonnet-5
-  effort: high
-  cost_usd: 3.48
-  model_display: Sonnet 5 High
-  organization: Anthropic
-  harness: Cursor
-  harness_org: null
-  score: 0.308
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '61146'
-    Steps per task: '85'
-  model_released_on: '2026-06-30'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: gpt-5.6-terra_high
-  model_base: gpt-5.6-terra
-  effort: high
-  cost_usd: 1.11
-  model_display: GPT-5.6 Terra High
-  organization: OpenAI
-  harness: Cursor
-  harness_org: null
-  score: 0.307
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '13162'
-    Steps per task: '33'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: gpt-5.6-luna_high
-  model_base: gpt-5.6-luna
-  effort: high
-  cost_usd: 0.25
-  model_display: GPT-5.6 Luna High
-  organization: OpenAI
-  harness: Cursor
-  harness_org: null
-  score: 0.294
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '23368'
-    Steps per task: '64'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: muse-spark-1.3_low
-  model_base: muse-spark-1.3
-  effort: low
-  cost_usd: 0.93
-  model_display: Muse Spark 1.3 Low
-  organization: Meta AI
-  harness: Cursor
-  harness_org: null
-  score: 0.293
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '17483'
-    Steps per task: '47'
-  model_released_on: '2026-09-02'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: claude-sonnet-5_medium
-  model_base: claude-sonnet-5
-  effort: medium
-  cost_usd: 2.31
-  model_display: Sonnet 5 Medium
-  organization: Anthropic
-  harness: Cursor
-  harness_org: null
-  score: 0.28
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '39114'
-    Steps per task: '65'
-  model_released_on: '2026-06-30'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: Composer 2.5
-  model_base: Composer 2.5
-  effort: null
-  cost_usd: 0.68
-  model_display: Composer 2.5
-  organization: Cursor
-  harness: Cursor
-  harness_org: null
-  score: 0.277
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '17347'
-    Steps per task: '41'
-  model_released_on: '2026-05-18'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: gpt-5.6-terra_medium
-  model_base: gpt-5.6-terra
-  effort: medium
-  cost_usd: 0.64
-  model_display: GPT-5.6 Terra Medium
-  organization: OpenAI
-  harness: Cursor
-  harness_org: null
-  score: 0.276
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '7307'
-    Steps per task: '25'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: gpt-5.6-terra_low
-  model_base: gpt-5.6-terra
-  effort: low
-  cost_usd: 0.52
-  model_display: GPT-5.6 Terra Low
-  organization: OpenAI
-  harness: Cursor
-  harness_org: null
-  score: 0.252
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '5914'
-    Steps per task: '23'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: gpt-5.6-sol_low
-  model_base: gpt-5.6-sol
-  effort: low
-  cost_usd: 0.87
-  model_display: GPT-5.6 Sol Low
-  organization: OpenAI
-  harness: Cursor
-  harness_org: null
-  score: 0.246
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '4885'
-    Steps per task: '21'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: muse-spark-1.3_minimal
-  model_base: muse-spark-1.3
-  effort: minimal
-  cost_usd: 0.56
-  model_display: Muse Spark 1.3 Minimal
-  organization: Meta AI
-  harness: Cursor
-  harness_org: null
-  score: 0.243
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '10620'
-    Steps per task: '34'
-  model_released_on: '2026-09-02'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: claude-sonnet-5_low
-  model_base: claude-sonnet-5
-  effort: low
-  cost_usd: 1.39
-  model_display: Sonnet 5 Low
-  organization: Anthropic
-  harness: Cursor
-  harness_org: null
-  score: 0.241
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '23772'
-    Steps per task: '46'
-  model_released_on: '2026-06-30'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: gpt-5.6-luna_medium
-  model_base: gpt-5.6-luna
-  effort: medium
-  cost_usd: 0.08
-  model_display: GPT-5.6 Luna Medium
-  organization: OpenAI
-  harness: Cursor
-  harness_org: null
-  score: 0.222
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '7642'
-    Steps per task: '32'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: gpt-5.6-luna_low
-  model_base: gpt-5.6-luna
-  effort: low
-  cost_usd: 0.03
-  model_display: GPT-5.6 Luna Low
-  organization: OpenAI
-  harness: Cursor
-  harness_org: null
-  score: 0.16
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '3288'
-    Steps per task: '18'
-  model_released_on: '2026-07-09'
+    Tokens per task: '194918'
+    Steps per task: '122'
+  model_released_on: '2026-11-09'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://cursor.com/cursorbench
@@ -4366,19 +3429,61 @@ scores:
   model_version: claude-opus-5-5_max
   model_base: claude-opus-5-5
   effort: max
-  cost_usd: 13.43
+  cost_usd: 11.88
   model_display: Opus 5.5 Max
   organization: Anthropic
   harness: Cursor
   harness_org: null
-  score: 0.578
+  score: 0.581
   unit: fraction
   raw_score: null
   stderr: null
   protocol:
-    Tokens per task: '218363'
-    Steps per task: '185'
+    Tokens per task: '213070'
+    Steps per task: '144'
   model_released_on: '2026-09-22'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: gemini-4-neon_medium
+  model_base: gemini-4-neon
+  effort: medium
+  cost_usd: 3.07
+  model_display: Gemini 4 Neon Medium
+  organization: Google DeepMind
+  harness: Cursor
+  harness_org: null
+  score: 0.577
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '47059'
+    Steps per task: '41'
+  model_released_on: '2026-11-18'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: gemini-4-hydrogen_high
+  model_base: gemini-4-hydrogen
+  effort: high
+  cost_usd: 4.57
+  model_display: Gemini 4 Hydrogen High
+  organization: Google DeepMind
+  harness: Cursor
+  harness_org: null
+  score: 0.573
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '113807'
+    Steps per task: '77'
+  model_released_on: '2026-11-12'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://cursor.com/cursorbench
@@ -4387,313 +3492,40 @@ scores:
   model_version: claude-opus-5-5_xhigh
   model_base: claude-opus-5-5
   effort: xhigh
-  cost_usd: 6.98
+  cost_usd: 6.54
   model_display: Opus 5.5 Extra High
   organization: Anthropic
   harness: Cursor
   harness_org: null
-  score: 0.56
+  score: 0.567
   unit: fraction
   raw_score: null
   stderr: null
   protocol:
-    Tokens per task: '101083'
-    Steps per task: '109'
+    Tokens per task: '104901'
+    Steps per task: '95'
   model_released_on: '2026-09-22'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://cursor.com/cursorbench
   evidence_url: null
 - benchmark: CursorBench
-  model_version: claude-sonnet-5-5_max
-  model_base: claude-sonnet-5-5
-  effort: max
-  cost_usd: 7.05
-  model_display: Sonnet 5.5 Max
-  organization: Anthropic
-  harness: Cursor
-  harness_org: null
-  score: 0.555
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '271920'
-    Steps per task: '170'
-  model_released_on: '2026-09-28'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: claude-sonnet-5-5_xhigh
-  model_base: claude-sonnet-5-5
-  effort: xhigh
-  cost_usd: 2.81
-  model_display: Sonnet 5.5 Extra High
-  organization: Anthropic
-  harness: Cursor
-  harness_org: null
-  score: 0.531
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '100158'
-    Steps per task: '78'
-  model_released_on: '2026-09-28'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: claude-sonnet-5-5_high
-  model_base: claude-sonnet-5-5
+  model_version: claude-fable-5-2_high
+  model_base: claude-fable-5-2
   effort: high
-  cost_usd: 1.2
-  model_display: Sonnet 5.5 High
+  cost_usd: 10.51
+  model_display: Fable 5.2 High
   organization: Anthropic
   harness: Cursor
   harness_org: null
-  score: 0.478
+  score: 0.565
   unit: fraction
   raw_score: null
   stderr: null
   protocol:
-    Tokens per task: '37391'
-    Steps per task: '41'
-  model_released_on: '2026-09-28'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: claude-sonnet-5-5_medium
-  model_base: claude-sonnet-5-5
-  effort: medium
-  cost_usd: 0.52
-  model_display: Sonnet 5.5 Medium
-  organization: Anthropic
-  harness: Cursor
-  harness_org: null
-  score: 0.392
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '16036'
-    Steps per task: '22'
-  model_released_on: '2026-09-28'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: claude-sonnet-5-5_low
-  model_base: claude-sonnet-5-5
-  effort: low
-  cost_usd: 0.37
-  model_display: Sonnet 5.5 Low
-  organization: Anthropic
-  harness: Cursor
-  harness_org: null
-  score: 0.358
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '11668'
-    Steps per task: '18'
-  model_released_on: '2026-09-28'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: claude-opus-5-5_high
-  model_base: claude-opus-5-5
-  effort: high
-  cost_usd: 3.97
-  model_display: Opus 5.5 High
-  organization: Anthropic
-  harness: Cursor
-  harness_org: null
-  score: 0.56
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '53078'
-    Steps per task: '68'
-  model_released_on: '2026-09-22'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: claude-opus-5-5_medium
-  model_base: claude-opus-5-5
-  effort: medium
-  cost_usd: 2.91
-  model_display: Opus 5.5 Medium
-  organization: Anthropic
-  harness: Cursor
-  harness_org: null
-  score: 0.525
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '37954'
-    Steps per task: '54'
-  model_released_on: '2026-09-22'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: claude-opus-5-5_low
-  model_base: claude-opus-5-5
-  effort: low
-  cost_usd: 1.17
-  model_display: Opus 5.5 Low
-  organization: Anthropic
-  harness: Cursor
-  harness_org: null
-  score: 0.437
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '15811'
-    Steps per task: '28'
-  model_released_on: '2026-09-22'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: glm-5.3_max
-  model_base: glm-5.3
-  effort: max
-  cost_usd: 5.05
-  model_display: GLM 5.3 Max
-  organization: Z.ai (Zhipu AI)
-  harness: Cursor
-  harness_org: null
-  score: 0.426
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '96387'
-    Steps per task: '166'
-  model_released_on: '2026-08-14'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: glm-5.3_high
-  model_base: glm-5.3
-  effort: high
-  cost_usd: 3.24
-  model_display: GLM 5.3 High
-  organization: Z.ai (Zhipu AI)
-  harness: Cursor
-  harness_org: null
-  score: 0.38
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '60031'
-    Steps per task: '114'
-  model_released_on: '2026-08-14'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: glm-5.3-flash_max
-  model_base: glm-5.3-flash
-  effort: max
-  cost_usd: 0.39
-  model_display: GLM 5.3 Flash Max
-  organization: Z.ai (Zhipu AI)
-  harness: Cursor
-  harness_org: null
-  score: 0.368
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '56410'
-    Steps per task: '118'
-  model_released_on: '2026-08-20'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: glm-5.3_low
-  model_base: glm-5.3
-  effort: low
-  cost_usd: 2.04
-  model_display: GLM 5.3 Low
-  organization: Z.ai (Zhipu AI)
-  harness: Cursor
-  harness_org: null
-  score: 0.333
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '31983'
-    Steps per task: '81'
-  model_released_on: '2026-08-14'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: glm-5.3-flash_high
-  model_base: glm-5.3-flash
-  effort: high
-  cost_usd: 0.25
-  model_display: GLM 5.3 Flash High
-  organization: Z.ai (Zhipu AI)
-  harness: Cursor
-  harness_org: null
-  score: 0.311
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '35104'
-    Steps per task: '84'
-  model_released_on: '2026-08-20'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: glm-5.3-flash_low
-  model_base: glm-5.3-flash
-  effort: low
-  cost_usd: 0.15
-  model_display: GLM 5.3 Flash Low
-  organization: Z.ai (Zhipu AI)
-  harness: Cursor
-  harness_org: null
-  score: 0.269
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '17831'
-    Steps per task: '58'
-  model_released_on: '2026-08-20'
+    Tokens per task: '108213'
+    Steps per task: '77'
+  model_released_on: '2026-11-09'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://cursor.com/cursorbench
@@ -4702,17 +3534,17 @@ scores:
   model_version: gemini-4-argon_high
   model_base: gemini-4-argon
   effort: high
-  cost_usd: 4.57
+  cost_usd: 9.14
   model_display: Gemini 4 Argon High
   organization: Google DeepMind
   harness: Cursor
   harness_org: null
-  score: 0.529
+  score: 0.565
   unit: fraction
   raw_score: null
   stderr: null
   protocol:
-    Tokens per task: '109500'
+    Tokens per task: '135038'
     Steps per task: '118'
   model_released_on: '2026-10-13'
   run_date: null
@@ -4723,61 +3555,187 @@ scores:
   model_version: gemini-4-argon_medium
   model_base: gemini-4-argon
   effort: medium
-  cost_usd: 4.39
+  cost_usd: 7.64
   model_display: Gemini 4 Argon Medium
   organization: Google DeepMind
   harness: Cursor
   harness_org: null
-  score: 0.528
+  score: 0.558
   unit: fraction
   raw_score: null
   stderr: null
   protocol:
-    Tokens per task: '103600'
-    Steps per task: '115'
+    Tokens per task: '128231'
+    Steps per task: '101'
   model_released_on: '2026-10-13'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://cursor.com/cursorbench
   evidence_url: null
 - benchmark: CursorBench
-  model_version: gemini-4-argon_low
-  model_base: gemini-4-argon
+  model_version: gemini-4-carbon_low
+  model_base: gemini-4-carbon
   effort: low
-  cost_usd: 4.09
-  model_display: Gemini 4 Argon Low
+  cost_usd: 8.64
+  model_display: Gemini 4 Carbon Low
   organization: Google DeepMind
   harness: Cursor
   harness_org: null
-  score: 0.506
+  score: 0.55
   unit: fraction
   raw_score: null
   stderr: null
   protocol:
-    Tokens per task: '94200'
-    Steps per task: '110'
-  model_released_on: '2026-10-13'
+    Tokens per task: '48526'
+    Steps per task: '127'
+  model_released_on: '2026-11-10'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://cursor.com/cursorbench
   evidence_url: null
 - benchmark: CursorBench
-  model_version: gemini-4-argon_minimal
-  model_base: gemini-4-argon
-  effort: minimal
-  cost_usd: 3.54
-  model_display: Gemini 4 Argon Minimal
-  organization: Google DeepMind
+  model_version: claude-opus-5-5_high
+  model_base: claude-opus-5-5
+  effort: high
+  cost_usd: 3.87
+  model_display: Opus 5.5 High
+  organization: Anthropic
   harness: Cursor
   harness_org: null
-  score: 0.488
+  score: 0.545
   unit: fraction
   raw_score: null
   stderr: null
   protocol:
-    Tokens per task: '39400'
-    Steps per task: '102'
-  model_released_on: '2026-10-13'
+    Tokens per task: '56162'
+    Steps per task: '64'
+  model_released_on: '2026-09-22'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: claude-sonnet-5-5_max
+  model_base: claude-sonnet-5-5
+  effort: max
+  cost_usd: 8.63
+  model_display: Sonnet 5.5 Max
+  organization: Anthropic
+  harness: Cursor
+  harness_org: null
+  score: 0.544
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '342273'
+    Steps per task: '199'
+  model_released_on: '2026-09-28'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: claude-fable-5-2_medium
+  model_base: claude-fable-5-2
+  effort: medium
+  cost_usd: 5.01
+  model_display: Fable 5.2 Medium
+  organization: Anthropic
+  harness: Cursor
+  harness_org: null
+  score: 0.542
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '47678'
+    Steps per task: '40'
+  model_released_on: '2026-11-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: claude-fable-5-2_low
+  model_base: claude-fable-5-2
+  effort: low
+  cost_usd: 4.26
+  model_display: Fable 5.2 Low
+  organization: Anthropic
+  harness: Cursor
+  harness_org: null
+  score: 0.534
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '40384'
+    Steps per task: '34'
+  model_released_on: '2026-11-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: claude-opus-5-5_medium
+  model_base: claude-opus-5-5
+  effort: medium
+  cost_usd: 2.85
+  model_display: Opus 5.5 Medium
+  organization: Anthropic
+  harness: Cursor
+  harness_org: null
+  score: 0.5
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '39736'
+    Steps per task: '52'
+  model_released_on: '2026-09-22'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: claude-sonnet-5-5_xhigh
+  model_base: claude-sonnet-5-5
+  effort: xhigh
+  cost_usd: 3.13
+  model_display: Sonnet 5.5 Extra High
+  organization: Anthropic
+  harness: Cursor
+  harness_org: null
+  score: 0.499
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '112299'
+    Steps per task: '87'
+  model_released_on: '2026-09-28'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: grok-4.7_xhigh
+  model_base: grok-4.7
+  effort: xhigh
+  cost_usd: 10.19
+  model_display: Grok 4.7 Extra High
+  organization: xAI
+  harness: Cursor
+  harness_org: null
+  score: 0.486
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '90268'
+    Steps per task: '110'
+  model_released_on: '2026-09-21'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://cursor.com/cursorbench
@@ -4786,7 +3744,7 @@ scores:
   model_version: claude-haiku-5-5_max
   model_base: claude-haiku-5-5
   effort: max
-  cost_usd: 1.12
+  cost_usd: 1.14
   model_display: Haiku 5.5 Max
   organization: Anthropic
   harness: Cursor
@@ -4796,9 +3754,93 @@ scores:
   raw_score: null
   stderr: null
   protocol:
-    Tokens per task: '325934'
-    Steps per task: '163'
+    Tokens per task: '344890'
+    Steps per task: '166'
   model_released_on: '2026-10-07'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: gemini-4-argon_low
+  model_base: gemini-4-argon
+  effort: low
+  cost_usd: 7.96
+  model_display: Gemini 4 Argon Low
+  organization: Google DeepMind
+  harness: Cursor
+  harness_org: null
+  score: 0.479
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '40541'
+    Steps per task: '121'
+  model_released_on: '2026-10-13'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: gemini-4-hydrogen_medium
+  model_base: gemini-4-hydrogen
+  effort: medium
+  cost_usd: 1.28
+  model_display: Gemini 4 Hydrogen Medium
+  organization: Google DeepMind
+  harness: Cursor
+  harness_org: null
+  score: 0.464
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '43606'
+    Steps per task: '45'
+  model_released_on: '2026-11-12'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: grok-4.7_high
+  model_base: grok-4.7
+  effort: high
+  cost_usd: 6.88
+  model_display: Grok 4.7 High
+  organization: xAI
+  harness: Cursor
+  harness_org: null
+  score: 0.46
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '65850'
+    Steps per task: '84'
+  model_released_on: '2026-09-21'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: gemini-4-neon_low
+  model_base: gemini-4-neon
+  effort: low
+  cost_usd: 1.26
+  model_display: Gemini 4 Neon Low
+  organization: Google DeepMind
+  harness: Cursor
+  harness_org: null
+  score: 0.455
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '19580'
+    Steps per task: '26'
+  model_released_on: '2026-11-18'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://cursor.com/cursorbench
@@ -4812,14 +3854,182 @@ scores:
   organization: Anthropic
   harness: Cursor
   harness_org: null
+  score: 0.452
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '149314'
+    Steps per task: '94'
+  model_released_on: '2026-10-07'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: grok-4.6_xhigh
+  model_base: grok-4.6
+  effort: xhigh
+  cost_usd: 5.26
+  model_display: Grok 4.6 Extra High
+  organization: xAI
+  harness: Cursor
+  harness_org: null
   score: 0.443
   unit: fraction
   raw_score: null
   stderr: null
   protocol:
-    Tokens per task: '143813'
-    Steps per task: '93'
-  model_released_on: '2026-10-07'
+    Tokens per task: '58554'
+    Steps per task: '62'
+  model_released_on: '2026-08-12'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: claude-sonnet-5-5_high
+  model_base: claude-sonnet-5-5
+  effort: high
+  cost_usd: 1.41
+  model_display: Sonnet 5.5 High
+  organization: Anthropic
+  harness: Cursor
+  harness_org: null
+  score: 0.438
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '43088'
+    Steps per task: '48'
+  model_released_on: '2026-09-28'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: claude-opus-5-5_low
+  model_base: claude-opus-5-5
+  effort: low
+  cost_usd: 1.43
+  model_display: Opus 5.5 Low
+  organization: Anthropic
+  harness: Cursor
+  harness_org: null
+  score: 0.427
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '19497'
+    Steps per task: '32'
+  model_released_on: '2026-09-22'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: grok-4.7_medium
+  model_base: grok-4.7
+  effort: medium
+  cost_usd: 5.52
+  model_display: Grok 4.7 Medium
+  organization: xAI
+  harness: Cursor
+  harness_org: null
+  score: 0.425
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '41173'
+    Steps per task: '70'
+  model_released_on: '2026-09-21'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: muse-spark-1.3_max
+  model_base: muse-spark-1.3
+  effort: max
+  cost_usd: 2.89
+  model_display: Muse Spark 1.3 Max
+  organization: Meta AI
+  harness: Cursor
+  harness_org: null
+  score: 0.419
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '56572'
+    Steps per task: '113'
+  model_released_on: '2026-09-02'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: grok-4.6_high
+  model_base: grok-4.6
+  effort: high
+  cost_usd: 4.28
+  model_display: Grok 4.6 High
+  organization: xAI
+  harness: Cursor
+  harness_org: null
+  score: 0.413
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '46330'
+    Steps per task: '52'
+  model_released_on: '2026-08-12'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: gpt-5.6-sol_max
+  model_base: gpt-5.6-sol
+  effort: max
+  cost_usd: 7.6
+  model_display: GPT-5.6 Sol Max
+  organization: OpenAI
+  harness: Cursor
+  harness_org: null
+  score: 0.409
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '40466'
+    Steps per task: '100'
+  model_released_on: '2026-07-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: grok-4.6_medium
+  model_base: grok-4.6
+  effort: medium
+  cost_usd: 2.59
+  model_display: Grok 4.6 Medium
+  organization: xAI
+  harness: Cursor
+  harness_org: null
+  score: 0.389
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '26374'
+    Steps per task: '40'
+  model_released_on: '2026-08-12'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://cursor.com/cursorbench
@@ -4828,19 +4038,82 @@ scores:
   model_version: claude-haiku-5-5_high
   model_base: claude-haiku-5-5
   effort: high
-  cost_usd: 0.32
+  cost_usd: 0.31
   model_display: Haiku 5.5 High
   organization: Anthropic
   harness: Cursor
   harness_org: null
-  score: 0.423
+  score: 0.375
   unit: fraction
   raw_score: null
   stderr: null
   protocol:
-    Tokens per task: '77057'
-    Steps per task: '59'
+    Tokens per task: '77196'
+    Steps per task: '61'
   model_released_on: '2026-10-07'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: gpt-5.6-sol_xhigh
+  model_base: gpt-5.6-sol
+  effort: xhigh
+  cost_usd: 4.32
+  model_display: GPT-5.6 Sol Extra High
+  organization: OpenAI
+  harness: Cursor
+  harness_org: null
+  score: 0.374
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '23921'
+    Steps per task: '58'
+  model_released_on: '2026-07-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: muse-spark-1.3_xhigh
+  model_base: muse-spark-1.3
+  effort: xhigh
+  cost_usd: 2.33
+  model_display: Muse Spark 1.3 Extra High
+  organization: Meta AI
+  harness: Cursor
+  harness_org: null
+  score: 0.346
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '47142'
+    Steps per task: '96'
+  model_released_on: '2026-09-02'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: claude-sonnet-5-5_medium
+  model_base: claude-sonnet-5-5
+  effort: medium
+  cost_usd: 0.63
+  model_display: Sonnet 5.5 Medium
+  organization: Anthropic
+  harness: Cursor
+  harness_org: null
+  score: 0.343
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '19144'
+    Steps per task: '26'
+  model_released_on: '2026-09-28'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://cursor.com/cursorbench
@@ -4854,14 +4127,161 @@ scores:
   organization: Anthropic
   harness: Cursor
   harness_org: null
-  score: 0.369
+  score: 0.342
   unit: fraction
   raw_score: null
   stderr: null
   protocol:
-    Tokens per task: '42659'
-    Steps per task: '39'
+    Tokens per task: '43441'
+    Steps per task: '41'
   model_released_on: '2026-10-07'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: gpt-5.6-sol_high
+  model_base: gpt-5.6-sol
+  effort: high
+  cost_usd: 3.0
+  model_display: GPT-5.6 Sol High
+  organization: OpenAI
+  harness: Cursor
+  harness_org: null
+  score: 0.332
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '16319'
+    Steps per task: '44'
+  model_released_on: '2026-07-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: grok-4.6_low
+  model_base: grok-4.6
+  effort: low
+  cost_usd: 1.76
+  model_display: Grok 4.6 Low
+  organization: xAI
+  harness: Cursor
+  harness_org: null
+  score: 0.331
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '16863'
+    Steps per task: '33'
+  model_released_on: '2026-08-12'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: muse-spark-1.3_high
+  model_base: muse-spark-1.3
+  effort: high
+  cost_usd: 1.97
+  model_display: Muse Spark 1.3 High
+  organization: Meta AI
+  harness: Cursor
+  harness_org: null
+  score: 0.321
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '36562'
+    Steps per task: '85'
+  model_released_on: '2026-09-02'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: claude-sonnet-5-5_low
+  model_base: claude-sonnet-5-5
+  effort: low
+  cost_usd: 0.44
+  model_display: Sonnet 5.5 Low
+  organization: Anthropic
+  harness: Cursor
+  harness_org: null
+  score: 0.318
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '13798'
+    Steps per task: '21'
+  model_released_on: '2026-09-28'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: grok-4.7_low
+  model_base: grok-4.7
+  effort: low
+  cost_usd: 2.73
+  model_display: Grok 4.7 Low
+  organization: xAI
+  harness: Cursor
+  harness_org: null
+  score: 0.315
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '14493'
+    Steps per task: '42'
+  model_released_on: '2026-09-21'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: muse-spark-1.3_medium
+  model_base: muse-spark-1.3
+  effort: medium
+  cost_usd: 1.75
+  model_display: Muse Spark 1.3 Medium
+  organization: Meta AI
+  harness: Cursor
+  harness_org: null
+  score: 0.313
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '32034'
+    Steps per task: '77'
+  model_released_on: '2026-09-02'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: gpt-5.6-sol_medium
+  model_base: gpt-5.6-sol
+  effort: medium
+  cost_usd: 1.97
+  model_display: GPT-5.6 Sol Medium
+  organization: OpenAI
+  harness: Cursor
+  harness_org: null
+  score: 0.287
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '10554'
+    Steps per task: '34'
+  model_released_on: '2026-07-09'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://cursor.com/cursorbench
@@ -4875,455 +4295,35 @@ scores:
   organization: Anthropic
   harness: Cursor
   harness_org: null
-  score: 0.309
+  score: 0.278
   unit: fraction
   raw_score: null
   stderr: null
   protocol:
-    Tokens per task: '23382'
-    Steps per task: '25'
+    Tokens per task: '23673'
+    Steps per task: '27'
   model_released_on: '2026-10-07'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://cursor.com/cursorbench
   evidence_url: null
 - benchmark: CursorBench
-  model_version: muse-wonder-1.0_max
-  model_base: muse-wonder-1.0
-  effort: max
-  cost_usd: 5.25
-  model_display: Muse Wonder Max
-  organization: Meta AI
-  harness: Cursor
-  harness_org: null
-  score: 0.504
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '49692'
-    Steps per task: '114'
-  model_released_on: '2026-10-12'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: muse-wonder-1.0_xhigh
-  model_base: muse-wonder-1.0
-  effort: xhigh
-  cost_usd: 4.24
-  model_display: Muse Wonder Extra High
-  organization: Meta AI
-  harness: Cursor
-  harness_org: null
-  score: 0.482
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '39564'
-    Steps per task: '96'
-  model_released_on: '2026-10-12'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: muse-wonder-1.0_high
-  model_base: muse-wonder-1.0
-  effort: high
-  cost_usd: 3.51
-  model_display: Muse Wonder High
-  organization: Meta AI
-  harness: Cursor
-  harness_org: null
-  score: 0.461
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '33612'
-    Steps per task: '84'
-  model_released_on: '2026-10-12'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: muse-wonder-1.0_medium
-  model_base: muse-wonder-1.0
-  effort: medium
-  cost_usd: 2.82
-  model_display: Muse Wonder Medium
-  organization: Meta AI
-  harness: Cursor
-  harness_org: null
-  score: 0.452
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '27124'
-    Steps per task: '75'
-  model_released_on: '2026-10-12'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: muse-wonder-1.0_low
-  model_base: muse-wonder-1.0
+  model_version: muse-spark-1.3_low
+  model_base: muse-spark-1.3
   effort: low
-  cost_usd: 1.91
-  model_display: Muse Wonder Low
+  cost_usd: 1.13
+  model_display: Muse Spark 1.3 Low
   organization: Meta AI
   harness: Cursor
   harness_org: null
-  score: 0.417
+  score: 0.275
   unit: fraction
   raw_score: null
   stderr: null
   protocol:
-    Tokens per task: '18880'
-    Steps per task: '56'
-  model_released_on: '2026-10-12'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: muse-wonder-1.0_minimal
-  model_base: muse-wonder-1.0
-  effort: minimal
-  cost_usd: 0.84
-  model_display: Muse Wonder Minimal
-  organization: Meta AI
-  harness: Cursor
-  harness_org: null
-  score: 0.342
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '9761'
-    Steps per task: '33'
-  model_released_on: '2026-10-12'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: deepseek-v4.1-flash-1017_max
-  model_base: deepseek-v4.1-flash-1017
-  effort: max
-  cost_usd: 0.98
-  model_display: DeepSeek V4.1 Flash 1017 Max
-  organization: DeepSeek
-  harness: Cursor
-  harness_org: null
-  score: 0.477
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '537047'
-    Steps per task: '187'
-  model_released_on: '2026-10-17'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: deepseek-v4.1-flash-1017_medium
-  model_base: deepseek-v4.1-flash-1017
-  effort: medium
-  cost_usd: 0.8
-  model_display: DeepSeek V4.1 Flash 1017 Medium
-  organization: DeepSeek
-  harness: Cursor
-  harness_org: null
-  score: 0.463
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '398255'
-    Steps per task: '189'
-  model_released_on: '2026-10-17'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: deepseek-v4.1-flash-1017_high
-  model_base: deepseek-v4.1-flash-1017
-  effort: high
-  cost_usd: 0.77
-  model_display: DeepSeek V4.1 Flash 1017 High
-  organization: DeepSeek
-  harness: Cursor
-  harness_org: null
-  score: 0.456
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '385196'
-    Steps per task: '186'
-  model_released_on: '2026-10-17'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: deepseek-v4.1-flash-1017_low
-  model_base: deepseek-v4.1-flash-1017
-  effort: low
-  cost_usd: 0.6
-  model_display: DeepSeek V4.1 Flash 1017 Low
-  organization: DeepSeek
-  harness: Cursor
-  harness_org: null
-  score: 0.449
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '290651'
-    Steps per task: '161'
-  model_released_on: '2026-10-17'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: gemini-4-carbon_high
-  model_base: gemini-4-carbon
-  effort: high
-  cost_usd: 9.22
-  model_display: Gemini 4 Carbon High
-  organization: Google DeepMind
-  harness: Cursor
-  harness_org: null
-  score: 0.604
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '39960'
-    Steps per task: '71'
-  model_released_on: '2026-11-10'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: gemini-4-carbon_medium
-  model_base: gemini-4-carbon
-  effort: medium
-  cost_usd: 8.49
-  model_display: Gemini 4 Carbon Medium
-  organization: Google DeepMind
-  harness: Cursor
-  harness_org: null
-  score: 0.601
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '37067'
-    Steps per task: '67'
-  model_released_on: '2026-11-10'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: claude-fable-5-2_max
-  model_base: claude-fable-5-2
-  effort: max
-  cost_usd: 32.79
-  model_display: Fable 5.2 Max
-  organization: Anthropic
-  harness: Cursor
-  harness_org: null
-  score: 0.6
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '352794'
-    Steps per task: '218'
-  model_released_on: '2026-11-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: gemini-4-carbon_low
-  model_base: gemini-4-carbon
-  effort: low
-  cost_usd: 11.89
-  model_display: Gemini 4 Carbon Low
-  organization: Google DeepMind
-  harness: Cursor
-  harness_org: null
-  score: 0.586
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '42663'
-    Steps per task: '124'
-  model_released_on: '2026-11-10'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: claude-fable-5-2_high
-  model_base: claude-fable-5-2
-  effort: high
-  cost_usd: 9.7
-  model_display: Fable 5.2 High
-  organization: Anthropic
-  harness: Cursor
-  harness_org: null
-  score: 0.569
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '99259'
-    Steps per task: '69'
-  model_released_on: '2026-11-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: claude-fable-5-2_xhigh
-  model_base: claude-fable-5-2
-  effort: xhigh
-  cost_usd: 15.48
-  model_display: Fable 5.2 Extra High
-  organization: Anthropic
-  harness: Cursor
-  harness_org: null
-  score: 0.563
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '161251'
-    Steps per task: '108'
-  model_released_on: '2026-11-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: claude-fable-5-2_medium
-  model_base: claude-fable-5-2
-  effort: medium
-  cost_usd: 4.66
-  model_display: Fable 5.2 Medium
-  organization: Anthropic
-  harness: Cursor
-  harness_org: null
-  score: 0.548
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '44103'
-    Steps per task: '35'
-  model_released_on: '2026-11-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: claude-fable-5-2_low
-  model_base: claude-fable-5-2
-  effort: low
-  cost_usd: 3.94
-  model_display: Fable 5.2 Low
-  organization: Anthropic
-  harness: Cursor
-  harness_org: null
-  score: 0.532
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '36616'
-    Steps per task: '30'
-  model_released_on: '2026-11-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: gemini-4-hydrogen_xhigh
-  model_base: gemini-4-hydrogen
-  effort: xhigh
-  cost_usd: 5.86
-  model_display: Gemini 4 Hydrogen Extra High
-  organization: Google DeepMind
-  harness: Cursor
-  harness_org: null
-  score: 0.578
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '164610'
-    Steps per task: '88'
-  model_released_on: '2026-11-12'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: gemini-4-hydrogen_high
-  model_base: gemini-4-hydrogen
-  effort: high
-  cost_usd: 5.59
-  model_display: Gemini 4 Hydrogen High
-  organization: Google DeepMind
-  harness: Cursor
-  harness_org: null
-  score: 0.543
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '88682'
-    Steps per task: '59'
-  model_released_on: '2026-11-12'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://cursor.com/cursorbench
-  evidence_url: null
-- benchmark: CursorBench
-  model_version: gemini-4-hydrogen_medium
-  model_base: gemini-4-hydrogen
-  effort: medium
-  cost_usd: 1.76
-  model_display: Gemini 4 Hydrogen Medium
-  organization: Google DeepMind
-  harness: Cursor
-  harness_org: null
-  score: 0.467
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Tokens per task: '36781'
-    Steps per task: '38'
-  model_released_on: '2026-11-12'
+    Tokens per task: '20673'
+    Steps per task: '58'
+  model_released_on: '2026-09-02'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://cursor.com/cursorbench
@@ -5337,14 +4337,56 @@ scores:
   organization: Google DeepMind
   harness: Cursor
   harness_org: null
-  score: 0.279
+  score: 0.239
   unit: fraction
   raw_score: null
   stderr: null
   protocol:
-    Tokens per task: '8975'
-    Steps per task: '19'
+    Tokens per task: '10497'
+    Steps per task: '22'
   model_released_on: '2026-11-12'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: gpt-5.6-sol_low
+  model_base: gpt-5.6-sol
+  effort: low
+  cost_usd: 0.98
+  model_display: GPT-5.6 Sol Low
+  organization: OpenAI
+  harness: Cursor
+  harness_org: null
+  score: 0.23
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '5206'
+    Steps per task: '22'
+  model_released_on: '2026-07-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: muse-spark-1.3_minimal
+  model_base: muse-spark-1.3
+  effort: minimal
+  cost_usd: 0.69
+  model_display: Muse Spark 1.3 Minimal
+  organization: Meta AI
+  harness: Cursor
+  harness_org: null
+  score: 0.213
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '12789'
+    Steps per task: '42'
+  model_released_on: '2026-09-02'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://cursor.com/cursorbench
@@ -5364,6 +4406,44 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-11-10'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: APEX-Agents
+  model_version: gemini-4-neon_xhigh
+  model_base: gemini-4-neon
+  effort: xhigh
+  cost_usd: null
+  model_display: Gemini 4 Neon [gemini-4-neon]
+  organization: Google DeepMind
+  harness: null
+  harness_org: null
+  score: 0.829
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-18'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: APEX-Agents
+  model_version: gemini-4-neon_high
+  model_base: gemini-4-neon
+  effort: high
+  cost_usd: null
+  model_display: Gemini 4 Neon (High)
+  organization: Google DeepMind
+  harness: null
+  harness_org: null
+  score: 0.827
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-18'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -5464,6 +4544,25 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: APEX-Agents
+  model_version: gpt-6.2-astra_max
+  model_base: gpt-6.2-astra
+  effort: max
+  cost_usd: null
+  model_display: GPT-6.2 Astra
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.722
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-17'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: APEX-Agents
   model_version: grok-4.7_unknown
   model_base: grok-4.7
   effort: null
@@ -5554,6 +4653,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-08-13'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: APEX-Agents
+  model_version: gpt-6.2-sol_max
+  model_base: gpt-6.2-sol
+  effort: max
+  cost_usd: null
+  model_display: GPT-6.2 Sol
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.666
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-17'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -7605,6 +6723,44 @@ scores:
   source_url: https://cognition.com/frontiercode
   evidence_url: null
 - benchmark: MirrorCode
+  model_version: gemini-4-neon_xhigh
+  model_base: gemini-4-neon
+  effort: xhigh
+  cost_usd: null
+  model_display: null
+  organization: Google DeepMind
+  harness: null
+  harness_org: null
+  score: 0.6111
+  unit: fraction
+  raw_score: null
+  stderr: 0.118
+  protocol: null
+  model_released_on: '2026-11-18'
+  run_date: '2026-11-19'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: MirrorCode
+  model_version: kimi-k3.1-pro-together_max
+  model_base: kimi-k3.1-pro-together
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: Moonshot
+  harness: null
+  harness_org: null
+  score: 0.4333
+  unit: fraction
+  raw_score: null
+  stderr: 0.1039
+  protocol: null
+  model_released_on: '2026-10-23'
+  run_date: '2026-11-17'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FS2mVtBattZSe5WZPkXNicA.eval
+- benchmark: MirrorCode
   model_version: mistral-large-4-0_high
   model_base: mistral-large-4-0
   effort: high
@@ -8644,7 +7800,7 @@ scores:
   raw_score: null
   stderr: null
   protocol: null
-  model_released_on: null
+  model_released_on: '2026-11-09'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://surgehq.ai/benchmarks/gdp-pdf
@@ -8839,6 +7995,101 @@ scores:
   provenance: independent_leaderboard
   source_url: https://surgehq.ai/benchmarks/gdp-pdf
   evidence_url: null
+- benchmark: GDP.pdf
+  model_version: gemini-4-hydrogen_xhigh
+  model_base: gemini-4-hydrogen
+  effort: xhigh
+  cost_usd: null
+  model_display: Gemini 4 Hydrogen (xHigh reasoning)
+  organization: Google DeepMind
+  harness: null
+  harness_org: null
+  score: 0.542
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-12'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://surgehq.ai/benchmarks/gdp-pdf
+  evidence_url: null
+- benchmark: GDP.pdf
+  model_version: gemini-4-neon_high
+  model_base: gemini-4-neon
+  effort: high
+  cost_usd: null
+  model_display: Gemini 4 Neon (High reasoning)
+  organization: Google DeepMind
+  harness: null
+  harness_org: null
+  score: 0.534
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-18'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://surgehq.ai/benchmarks/gdp-pdf
+  evidence_url: null
+- benchmark: GDP.pdf
+  model_version: claude-fable-5-2_max
+  model_base: claude-fable-5-2
+  effort: max
+  cost_usd: null
+  model_display: Claude Fable 5.2 (Adaptive/Max)
+  organization: Anthropic
+  harness: null
+  harness_org: null
+  score: 0.518
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://surgehq.ai/benchmarks/gdp-pdf
+  evidence_url: null
+- benchmark: GDP.pdf
+  model_version: gpt-6.2-astra_max
+  model_base: gpt-6.2-astra
+  effort: max
+  cost_usd: null
+  model_display: GPT 6.2 Astra (Max reasoning)
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.492
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-17'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://surgehq.ai/benchmarks/gdp-pdf
+  evidence_url: null
+- benchmark: GDP.pdf
+  model_version: gpt-6.2-sol_max
+  model_base: gpt-6.2-sol
+  effort: max
+  cost_usd: null
+  model_display: GPT 6.2 Sol (Max reasoning)
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.488
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-17'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://surgehq.ai/benchmarks/gdp-pdf
+  evidence_url: null
 - benchmark: Remote Labor Index
   model_version: claude-fable-5-2_unknown
   model_base: claude-fable-5-2
@@ -8892,6 +8143,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-09-03'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: Remote Labor Index
+  model_version: gemini-4-carbon_unknown
+  model_base: gemini-4-carbon
+  effort: null
+  cost_usd: null
+  model_display: Gemini 4 Carbon
+  organization: Google DeepMind
+  harness: null
+  harness_org: null
+  score: 0.2
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-10'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -9087,25 +8357,6 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: Remote Labor Index
-  model_version: claude-opus-4-5-20251101_unknown
-  model_base: claude-opus-4-5-20251101
-  effort: null
-  cost_usd: null
-  model_display: claude-opus-4-5-20251101-thinking
-  organization: Anthropic
-  harness: null
-  harness_org: null
-  score: 0.0375
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-11-24'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: Remote Labor Index
   model_version: gpt-5.2-2025-12-11_medium
   model_base: gpt-5.2-2025-12-11
   effort: medium
@@ -9139,25 +8390,6 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2025-12-11'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: Remote Labor Index
-  model_version: gemini-3-pro-preview
-  model_base: gemini-3-pro-preview
-  effort: null
-  cost_usd: null
-  model_display: gemini-3-pro-preview
-  organization: Google DeepMind
-  harness: null
-  harness_org: null
-  score: 0.0125
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-11-18'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -9312,28 +8544,6 @@ scores:
     Runs: '75'
     Max performance: '0.14574070909090908'
   model_released_on: '2026-09-02'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://htihle.github.io/weirdml.html
-  evidence_url: null
-- benchmark: WeirdML v3
-  model_version: claude-opus-4-5-20251101_high
-  model_base: claude-opus-4-5-20251101
-  effort: high
-  cost_usd: 8.7034
-  model_display: Claude Opus 4.5 (high)
-  organization: Anthropic
-  harness: Claude Code
-  harness_org: null
-  score: 0.0651
-  unit: fraction
-  raw_score: null
-  stderr: 0.0081
-  protocol:
-    Harness version: claude_code:2.1.270
-    Runs: '42'
-    Max performance: '0.07125567424242425'
-  model_released_on: '2025-11-24'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://htihle.github.io/weirdml.html
@@ -9757,6 +8967,44 @@ scores:
   source_url: https://htihle.github.io/weirdml.html
   evidence_url: null
 - benchmark: ARC-AGI-2
+  model_version: gpt-6.2-astra_xhigh
+  model_base: gpt-6.2-astra
+  effort: xhigh
+  cost_usd: null
+  model_display: GPT-6.2 Astra (XHigh)
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.9583
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-17'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
+  model_version: gpt-6.2-astra_max
+  model_base: gpt-6.2-astra
+  effort: max
+  cost_usd: null
+  model_display: GPT-6.2 Astra (Max)
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.9583
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-17'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
   model_version: gpt-6-astra_max
   model_base: gpt-6-astra
   effort: max
@@ -9771,6 +9019,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-09-03'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
+  model_version: gpt-6.2-astra_high
+  model_base: gpt-6.2-astra
+  effort: high
+  cost_usd: null
+  model_display: GPT-6.2 Astra (High)
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.9458
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-17'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -9833,6 +9100,44 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
+  model_version: gemini-4-neon_medium
+  model_base: gemini-4-neon
+  effort: medium
+  cost_usd: null
+  model_display: Gemini 4 Neon (Medium)
+  organization: Google DeepMind
+  harness: null
+  harness_org: null
+  score: 0.9375
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-18'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
+  model_version: gemini-4-neon_low
+  model_base: gemini-4-neon
+  effort: low
+  cost_usd: null
+  model_display: Gemini 4 Neon (Low)
+  organization: Google DeepMind
+  harness: null
+  harness_org: null
+  score: 0.9375
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-18'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
   model_version: gpt-6-astra_xhigh
   model_base: gpt-6-astra
   effort: xhigh
@@ -9866,6 +9171,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-09-22'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
+  model_version: gpt-6.2-astra_medium
+  model_base: gpt-6.2-astra
+  effort: medium
+  cost_usd: null
+  model_display: GPT-6.2 Astra (Medium)
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.9333
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-17'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -9923,6 +9247,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-11-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
+  model_version: gemini-4-hydrogen_xhigh
+  model_base: gemini-4-hydrogen
+  effort: xhigh
+  cost_usd: null
+  model_display: Gemini 4 Hydrogen (XHigh)
+  organization: Google DeepMind
+  harness: null
+  harness_org: null
+  score: 0.925
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-12'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -10042,6 +9385,25 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
+  model_version: gpt-6.2-astra_low
+  model_base: gpt-6.2-astra
+  effort: low
+  cost_usd: null
+  model_display: GPT-6.2 Astra (Low)
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.9167
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-17'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
   model_version: gemini-4-argon_high
   model_base: gemini-4-argon
   effort: high
@@ -10056,6 +9418,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-10-13'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
+  model_version: gemini-4-neon_high
+  model_base: gemini-4-neon
+  effort: high
+  cost_usd: null
+  model_display: Gemini 4 Neon (High)
+  organization: Google DeepMind
+  harness: null
+  harness_org: null
+  score: 0.9083
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-18'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -10175,6 +9556,25 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
+  model_version: gemini-4-hydrogen_high
+  model_base: gemini-4-hydrogen
+  effort: high
+  cost_usd: null
+  model_display: Gemini 4 Hydrogen (High)
+  organization: Google DeepMind
+  harness: null
+  harness_org: null
+  score: 0.9
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-12'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
   model_version: gpt-6-sol_max
   model_base: gpt-6-sol
   effort: max
@@ -10246,6 +9646,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-09-02'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
+  model_version: gemini-4-hydrogen_medium
+  model_base: gemini-4-hydrogen
+  effort: medium
+  cost_usd: null
+  model_display: Gemini 4 Hydrogen (Medium)
+  organization: Google DeepMind
+  harness: null
+  harness_org: null
+  score: 0.8917
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-12'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -10441,6 +9860,63 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
+  model_version: gpt-6.2-sol_xhigh
+  model_base: gpt-6.2-sol
+  effort: xhigh
+  cost_usd: null
+  model_display: GPT-6.2 Sol (XHigh)
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.8583
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-17'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
+  model_version: gpt-6.2-sol_max
+  model_base: gpt-6.2-sol
+  effort: max
+  cost_usd: null
+  model_display: GPT-6.2 Sol (Max)
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.8583
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-17'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
+  model_version: gpt-6.2-sol_high
+  model_base: gpt-6.2-sol
+  effort: high
+  cost_usd: null
+  model_display: GPT-6.2 Sol (High)
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.8583
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-17'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
   model_version: gpt-5.6-sol_high
   model_base: gpt-5.6-sol
   effort: high
@@ -10612,25 +10088,6 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
-  model_version: gpt-5.6-terra_max
-  model_base: gpt-5.6-terra
-  effort: max
-  cost_usd: 1.09
-  model_display: GPT-5.6 Terra (Max)
-  organization: OpenAI
-  harness: null
-  harness_org: null
-  score: 0.839
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: ARC-AGI-2
   model_version: claude-sonnet-5-5_xhigh
   model_base: claude-sonnet-5-5
   effort: xhigh
@@ -10721,6 +10178,44 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-09-02'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
+  model_version: gpt-6.2-sol_medium
+  model_base: gpt-6.2-sol
+  effort: medium
+  cost_usd: null
+  model_display: GPT-6.2 Sol (Medium)
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.8292
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-17'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
+  model_version: gpt-5.6-terra_max
+  model_base: gpt-5.6-terra
+  effort: max
+  cost_usd: 1.09
+  model_display: GPT-5.6 Terra (Max)
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.825
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-07-09'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -11451,6 +10946,25 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
+  model_version: gemini-4-hydrogen_low
+  model_base: gemini-4-hydrogen
+  effort: low
+  cost_usd: null
+  model_display: Gemini 4 Hydrogen (Low)
+  organization: Google DeepMind
+  harness: null
+  harness_org: null
+  score: 0.6583
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-12'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
   model_version: grok-4-20
   model_base: grok-4-20
   effort: null
@@ -11865,6 +11379,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-02-17'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
+  model_version: gpt-6.2-sol_low
+  model_base: gpt-6.2-sol
+  effort: low
+  cost_usd: null
+  model_display: GPT-6.2 Sol (Low)
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.5792
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-17'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -12402,26 +11935,6 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
-  model_version: claude-opus-4-5-20251101_64K
-  model_base: claude-opus-4-5-20251101
-  effort: null
-  cost_usd: 2.4
-  model_display: Opus 4.5 (Thinking, 64K)
-  organization: Anthropic
-  harness: null
-  harness_org: null
-  score: 0.3764
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Budget de réflexion: 64K
-  model_released_on: '2025-11-24'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: ARC-AGI-2
   model_version: gpt-5.6-terra_medium
   model_base: gpt-5.6-terra
   effort: medium
@@ -12588,25 +12101,6 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-09-22'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: ARC-AGI-2
-  model_version: gemini-3-pro-preview
-  model_base: gemini-3-pro-preview
-  effort: null
-  cost_usd: null
-  model_display: Gemini 3 Pro
-  organization: Google DeepMind
-  harness: null
-  harness_org: null
-  score: 0.3111
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-11-18'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -12802,26 +12296,6 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
-  model_version: claude-opus-4-5-20251101_16K
-  model_base: claude-opus-4-5-20251101
-  effort: null
-  cost_usd: 0.79
-  model_display: Opus 4.5 (Thinking, 16K)
-  organization: Anthropic
-  harness: null
-  harness_org: null
-  score: 0.2278
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Budget de réflexion: 16K
-  model_released_on: '2025-11-24'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: ARC-AGI-2
   model_version: qwen3.8-27b_low
   model_base: qwen3.8-27b
   effort: low
@@ -12969,26 +12443,6 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-09-21'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: ARC-AGI-2
-  model_version: claude-opus-4-5-20251101_8K
-  model_base: claude-opus-4-5-20251101
-  effort: null
-  cost_usd: 0.48
-  model_display: Opus 4.5 (Thinking, 8K)
-  organization: Anthropic
-  harness: null
-  harness_org: null
-  score: 0.1389
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol:
-    Budget de réflexion: 8K
-  model_released_on: '2025-11-24'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -13198,25 +12652,6 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-05-19'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: ARC-AGI-2
-  model_version: claude-opus-4-5-20251101
-  model_base: claude-opus-4-5-20251101
-  effort: null
-  cost_usd: 0.22
-  model_display: Opus 4.5 (Thinking, None)
-  organization: Anthropic
-  harness: null
-  harness_org: null
-  score: 0.0778
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-11-24'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -15079,25 +14514,6 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-05-14'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://artificialanalysis.ai/evaluations/scicode
-  evidence_url: null
-- benchmark: SciCode
-  model_version: cogito-671b-v2.1
-  model_base: cogito-671b-v2.1
-  effort: null
-  cost_usd: null
-  model_display: Cogito v2.1 (Reasoning)
-  organization: Deep Cogito
-  harness: null
-  harness_org: null
-  score: 0.4097
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-11-19'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://artificialanalysis.ai/evaluations/scicode
@@ -17781,6 +17197,25 @@ scores:
   provenance: independent_leaderboard
   source_url: https://artificialanalysis.ai/evaluations/scicode
   evidence_url: null
+- benchmark: SciCode
+  model_version: glm-5.3-flash_max
+  model_base: glm-5.3-flash
+  effort: max
+  cost_usd: null
+  model_display: GLM-5.3-Flash (Max)
+  organization: Z.ai (Zhipu AI)
+  harness: null
+  harness_org: null
+  score: 0.5162
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-08-20'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://artificialanalysis.ai/evaluations/scicode
+  evidence_url: null
 - benchmark: DeepSWE
   model_version: gpt-5.6-sol_max
   model_base: gpt-5.6-sol
@@ -19415,6 +18850,29 @@ scores:
   source_url: https://www.frontierswe.com/
   evidence_url: null
 - benchmark: FrontierSWE
+  model_version: gemini-4-neon_unknown
+  model_base: gemini-4-neon
+  effort: null
+  cost_usd: 96.13
+  model_display: Gemini 4 Neon
+  organization: Google DeepMind
+  harness: proximus
+  harness_org: null
+  score: 0.6243
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Aggregation: Mean@5
+    Best@5: '0.703'
+    Worst@5: '0.5356000000000001'
+    Average duration (hours): '13.25'
+  model_released_on: '2026-11-18'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://www.frontierswe.com/
+  evidence_url: null
+- benchmark: FrontierSWE
   model_version: claude-opus-5-5_max
   model_base: claude-opus-5-5
   effort: max
@@ -19617,6 +19075,29 @@ scores:
     Worst@5: '0.34490000000000004'
     Average duration (hours): '12.42'
   model_released_on: '2026-10-07'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://www.frontierswe.com/
+  evidence_url: null
+- benchmark: FrontierSWE
+  model_version: muse-wonder-1.0_max
+  model_base: muse-wonder-1.0
+  effort: max
+  cost_usd: 99.65
+  model_display: Muse Wonder
+  organization: Meta AI
+  harness: proximus
+  harness_org: null
+  score: 0.4024
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Aggregation: Mean@5
+    Best@5: '0.4991'
+    Worst@5: '0.2943'
+    Average duration (hours): '11.4'
+  model_released_on: '2026-10-12'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://www.frontierswe.com/
@@ -20066,6 +19547,27 @@ scores:
     Pass@5: '0.7273'
   model_released_on: '2026-11-17'
   run_date: '2026-11-18'
+  provenance: independent_leaderboard
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
+  evidence_url: null
+- benchmark: Terminal-Bench 4.1
+  model_version: gemini-4-neon_xhigh
+  model_base: gemini-4-neon
+  effort: xhigh
+  cost_usd: 5.825
+  model_display: Gemini 4 Neon
+  organization: Google DeepMind
+  harness: Antigravity CLI
+  harness_org: Google
+  score: 0.6121
+  unit: fraction
+  raw_score: 61.21
+  stderr: 0.0145
+  protocol:
+    Trials: '330'
+    Pass@5: '0.7576'
+  model_released_on: '2026-11-18'
+  run_date: '2026-11-20'
   provenance: independent_leaderboard
   source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
@@ -21137,6 +20639,27 @@ scores:
     Pass@5: '0.1061'
   model_released_on: '2026-10-16'
   run_date: '2026-11-13'
+  provenance: independent_leaderboard
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
+  evidence_url: null
+- benchmark: Terminal-Bench 4.1
+  model_version: gemini-3.1-pro-preview_high
+  model_base: gemini-3.1-pro-preview
+  effort: high
+  cost_usd: 11.0641
+  model_display: Gemini 3.1 Pro
+  organization: Google
+  harness: Antigravity CLI
+  harness_org: Google
+  score: 0.0273
+  unit: fraction
+  raw_score: 2.73
+  stderr: 0.0086
+  protocol:
+    Trials: '330'
+    Pass@5: '0.1061'
+  model_released_on: '2026-02-19'
+  run_date: '2026-11-16'
   provenance: independent_leaderboard
   source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null

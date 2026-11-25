@@ -1,10 +1,10 @@
 _generated:
   by: pipeline/seed_catalog.py
-  'on': '2026-11-18'
+  'on': '2026-11-25'
   basis: Identités de modèles observées dans les données de benchmark Epoch AI (CC-BY).
   warning: 'AMORCE. Les champs tarifaires sont vides et marqués `unverified` : ils doivent être renseignés
     depuis la page /pricing officielle de chaque lab. Voir protocol/04_collecte_donnees.md.'
-  pricing_applied_on: '2026-11-18'
+  pricing_applied_on: '2026-11-25'
 models:
 - id: qwen3-max
   lab: alibaba
@@ -15,6 +15,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: qwen3-max
+  context_window: null
+  context_source: null
   role: null
   pricing:
     input_per_1m: 1.2
@@ -498,6 +500,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: qwen3.8-flash
+  context_window: 1000000
+  context_source: https://www.alibabacloud.com/help/en/model-studio/qwen3-8-flash
   role: Flash économique
   pricing:
     input_per_1m: 0.15
@@ -509,8 +513,6 @@ models:
       status: official_pricing_page
       note: Grille région Singapour (International). La région Chine continentale est sensiblement moins
         chère — elle n'est pas relevée ici.
-  context_window: 1000000
-  context_source: https://www.alibabacloud.com/help/en/model-studio/qwen3-8-flash
 - id: qwen3.8-max
   lab: alibaba
   display_name: Qwen3.8-Max
@@ -560,6 +562,27 @@ models:
       priced_as: qwen3.8-max
   context_window: 1000000
   context_source: https://www.alibabacloud.com/help/en/model-studio/qwen3-8-max
+- id: qwen4-max
+  lab: alibaba
+  display_name: Qwen4-Max (high)
+  released_on: '2026-11-16'
+  accessibility: API access
+  benchmark_records: 1
+  epoch_model_versions:
+  - qwen4-max_high
+  - qwen4-max_low
+  - qwen4-max_unknown
+  - qwen4-max_xhigh
+  status: active
+  api_model_id: null
+  role: null
+  pricing:
+    currency: USD
+    source:
+      url: null
+      verified_on: null
+      status: unverified
+      note: À renseigner depuis la page /pricing officielle du lab.
 - id: claude-fable-5
   lab: anthropic
   display_name: Claude Fable 5
@@ -595,7 +618,7 @@ models:
   display_name: Claude Fable 5.1
   released_on: '2026-09-01'
   accessibility: API access
-  benchmark_records: 30
+  benchmark_records: 25
   epoch_model_versions:
   - claude-fable-5-1_high
   - claude-fable-5-1_low
@@ -624,7 +647,7 @@ models:
   display_name: Claude Fable 5.2
   released_on: '2026-11-09'
   accessibility: API access
-  benchmark_records: 21
+  benchmark_records: 22
   epoch_model_versions:
   - claude-fable-5-2_high
   - claude-fable-5-2_low
@@ -698,6 +721,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: claude-haiku-4-5-20251001
+  context_window: 200000
+  context_source: https://platform.claude.com/docs/en/about-claude/models/overview
   role: Flash / économique
   pricing:
     input_per_1m: 1.0
@@ -710,8 +735,6 @@ models:
       verified_on: '2026-11-12'
       status: official_pricing_page
       note: anthropic.com/pricing redirige (301) vers claude.com/pricing.
-  context_window: 200000
-  context_source: https://platform.claude.com/docs/en/about-claude/models/overview
 - id: claude-haiku-5-5
   lab: anthropic
   display_name: Claude Haiku 5.5
@@ -743,86 +766,6 @@ models:
       0,625).'
   context_window: 1000000
   context_source: https://platform.claude.com/docs/en/models/haiku-5-5/overview
-- id: claude-opus-4-5-20251101
-  lab: anthropic
-  display_name: Claude Opus 4.5 (no thinking)
-  released_on: '2025-11-24'
-  accessibility: API access
-  benchmark_records: 6
-  epoch_model_versions:
-  - claude-opus-4-5-20251101
-  - claude-opus-4-5-20251101_high
-  - claude-opus-4-5-20251101_low
-  - claude-opus-4-5-20251101_unknown
-  status: active
-  api_model_id: null
-  role: null
-  pricing:
-    currency: USD
-    source: &id007
-      url: null
-      verified_on: null
-      status: no_public_price
-      note: 'Absent de la grille de son fournisseur au relevé du 02/10/2026. ATTENTION : ces pages sont
-        volatiles. Opus 4.5 était absent le 15/09, présent le 24/09, absent de nouveau le 02/10 ; toute
-        la gamme GPT-5.x a fait le chemin inverse. Ne pas conclure d''une absence unique qu''un modèle
-        est retiré — vérifier à la passe suivante avant d''en tirer une conclusion.'
-- id: claude-opus-4-5-20251101_16K
-  lab: anthropic
-  display_name: Claude Opus 4.5 (16k thinking)
-  released_on: '2025-11-24'
-  accessibility: API access
-  benchmark_records: 2
-  epoch_model_versions:
-  - claude-opus-4-5-20251101_16K
-  status: active
-  api_model_id: null
-  role: null
-  pricing:
-    currency: USD
-    source: *id007
-- id: claude-opus-4-5-20251101_32K
-  lab: anthropic
-  display_name: Claude Opus 4.5 (32k thinking)
-  released_on: '2025-11-24'
-  accessibility: API access
-  benchmark_records: 1
-  epoch_model_versions:
-  - claude-opus-4-5-20251101_32K
-  status: active
-  api_model_id: null
-  role: null
-  pricing:
-    currency: USD
-    source: *id007
-- id: claude-opus-4-5-20251101_64K
-  lab: anthropic
-  display_name: Claude Opus 4.5 (64k thinking)
-  released_on: '2025-11-24'
-  accessibility: API access
-  benchmark_records: 1
-  epoch_model_versions:
-  - claude-opus-4-5-20251101_64K
-  status: active
-  api_model_id: null
-  role: null
-  pricing:
-    currency: USD
-    source: *id007
-- id: claude-opus-4-5-20251101_8K
-  lab: anthropic
-  display_name: Claude Opus 4.5 (8k thinking)
-  released_on: '2025-11-24'
-  accessibility: API access
-  benchmark_records: 1
-  epoch_model_versions:
-  - claude-opus-4-5-20251101_8K
-  status: active
-  api_model_id: null
-  role: null
-  pricing:
-    currency: USD
-    source: *id007
 - id: claude-opus-4-6
   lab: anthropic
   display_name: Claude Opus 4.6
@@ -1010,7 +953,7 @@ models:
   display_name: Claude Opus 5
   released_on: '2026-07-24'
   accessibility: API access
-  benchmark_records: 31
+  benchmark_records: 26
   epoch_model_versions:
   - claude-opus-5
   - claude-opus-5_high
@@ -1092,6 +1035,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: claude-sonnet-4-5-20250929
+  context_window: null
+  context_source: null
   role: null
   pricing:
     input_per_1m: 3.0
@@ -1161,7 +1106,7 @@ models:
   display_name: Claude Sonnet 5
   released_on: '2026-06-30'
   accessibility: API access
-  benchmark_records: 22
+  benchmark_records: 17
   epoch_model_versions:
   - claude-sonnet-5
   - claude-sonnet-5_high
@@ -1244,6 +1189,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: deepseek-flash
+  context_window: 1000000
+  context_source: https://api-docs.deepseek.com/quick_start/pricing
   role: Flash ultra-économique
   pricing:
     input_per_1m: 0.3
@@ -1255,14 +1202,12 @@ models:
       verified_on: '2026-11-12'
       status: official_pricing_page
       note: 'Tarification dynamique : heures creuses à 50%. Montants = tarif de pointe.'
-    offpeak: &id010
+    offpeak: &id009
       input_per_1m: 0.15
       input_cached_per_1m: 0.003
       output_per_1m: 0.6
     peak_hours_utc: 01:00-04:00 et 06:00-10:00, lundi-vendredi
     tier_note: L'alias `deepseek-flash` sert DeepSeek-V4.1-Flash-1017 depuis le 17/10/2026.
-  context_window: 1000000
-  context_source: https://api-docs.deepseek.com/quick_start/pricing
 - id: deepseek-reasoner
   lab: deepseek
   display_name: DeepSeek-V3.2 (Thinking)
@@ -1321,7 +1266,7 @@ models:
   role: null
   pricing:
     currency: USD
-    source: &id008
+    source: &id007
       url: null
       verified_on: null
       status: no_public_price
@@ -1341,7 +1286,7 @@ models:
   role: null
   pricing:
     currency: USD
-    source: *id008
+    source: *id007
 - id: deepseek-v4-pro
   lab: deepseek
   display_name: DeepSeek V4-Pro
@@ -1365,7 +1310,7 @@ models:
       verified_on: '2026-11-12'
       status: official_pricing_page
       note: 'Tarification dynamique : heures creuses à 50%. Montants = tarif de pointe.'
-    offpeak: &id009
+    offpeak: &id008
       input_per_1m: 0.66
       input_cached_per_1m: 0.022
       output_per_1m: 1.98
@@ -1397,7 +1342,7 @@ models:
       status: official_pricing_page
       note: 'Tarification dynamique : heures creuses à 50%. Montants = tarif de pointe.'
       priced_as: deepseek-v4-pro
-    offpeak: *id009
+    offpeak: *id008
     peak_hours_utc: 01:00-04:00 et 06:00-10:00, lundi-vendredi
   context_window: 1000000
   context_source: https://api-docs.deepseek.com/quick_start/pricing
@@ -1417,7 +1362,7 @@ models:
     input_cached_per_1m: 0.044
     output_per_1m: 3.96
     currency: USD
-    offpeak: *id009
+    offpeak: *id008
     peak_hours_utc: 01:00-04:00 et 06:00-10:00, lundi-vendredi
     source:
       url: https://api-docs.deepseek.com/quick_start/pricing/index.html
@@ -1445,7 +1390,7 @@ models:
     input_cached_per_1m: 0.044
     output_per_1m: 3.96
     currency: USD
-    offpeak: *id009
+    offpeak: *id008
     peak_hours_utc: 01:00-04:00 et 06:00-10:00, lundi-vendredi
     source:
       url: https://api-docs.deepseek.com/quick_start/pricing/index.html
@@ -1481,7 +1426,7 @@ models:
       status: official_pricing_page
       note: 'Tarification dynamique : heures creuses à 50%. Montants = tarif de pointe.'
       priced_as: deepseek-flash
-    offpeak: *id010
+    offpeak: *id009
     peak_hours_utc: 01:00-04:00 et 06:00-10:00, lundi-vendredi
     tier_note: L'alias `deepseek-flash` sert DeepSeek-V4.1-Flash-1017 depuis le 17/10/2026.
   context_window: 1000000
@@ -1491,7 +1436,7 @@ models:
   display_name: DeepSeek V4.1 Flash 1017 (high)
   released_on: '2026-10-17'
   accessibility: Open weights (unrestricted)
-  benchmark_records: 12
+  benchmark_records: 8
   epoch_model_versions:
   - deepseek-v4.1-flash-1017_high
   - deepseek-v4.1-flash-1017_low
@@ -1512,7 +1457,7 @@ models:
       status: official_pricing_page
       note: 'Tarification dynamique : heures creuses à 50%. Montants = tarif de pointe.'
       priced_as: deepseek-flash
-    offpeak: *id010
+    offpeak: *id009
     peak_hours_utc: 01:00-04:00 et 06:00-10:00, lundi-vendredi
     tier_note: L'alias `deepseek-flash` sert DeepSeek-V4.1-Flash-1017 depuis le 17/10/2026.
   context_window: 1000000
@@ -1533,7 +1478,7 @@ models:
     input_cached_per_1m: 0.006
     output_per_1m: 1.2
     currency: USD
-    offpeak: *id010
+    offpeak: *id009
     peak_hours_utc: 01:00-04:00 et 06:00-10:00, lundi-vendredi
     tier_note: L'alias `deepseek-flash` sert DeepSeek-V4.1-Flash-1017 depuis le 17/10/2026.
     source:
@@ -1562,7 +1507,7 @@ models:
     input_cached_per_1m: 0.006
     output_per_1m: 1.2
     currency: USD
-    offpeak: *id010
+    offpeak: *id009
     peak_hours_utc: 01:00-04:00 et 06:00-10:00, lundi-vendredi
     tier_note: L'alias `deepseek-flash` sert DeepSeek-V4.1-Flash-1017 depuis le 17/10/2026.
     source:
@@ -1636,33 +1581,12 @@ models:
       note: 'Génération retirée de la grille officielle du laboratoire au 15/09/2026. Le score reste publiable
         — il a été mesuré — mais le tarif ne l''est plus : le modèle n''est plus vendu à ce prix, ni à
         aucun autre.'
-- id: gemini-3-pro-preview
-  lab: google
-  display_name: Gemini 3 Pro Preview
-  released_on: '2025-11-18'
-  accessibility: API access
-  benchmark_records: 4
-  epoch_model_versions:
-  - gemini-3-pro-preview
-  - gemini-3-pro-preview_low
-  status: active
-  api_model_id: null
-  role: null
-  pricing:
-    currency: USD
-    source:
-      url: null
-      verified_on: null
-      status: no_public_price
-      note: 'Génération retirée de la grille officielle du laboratoire au 15/09/2026. Le score reste publiable
-        — il a été mesuré — mais le tarif ne l''est plus : le modèle n''est plus vendu à ce prix, ni à
-        aucun autre.'
 - id: gemini-3.1-pro-preview
   lab: google
   display_name: Gemini 3.1 Pro
   released_on: '2026-02-19'
   accessibility: API access
-  benchmark_records: 9
+  benchmark_records: 10
   epoch_model_versions:
   - gemini-3.1-pro-preview
   - gemini-3.1-pro-preview_high
@@ -1790,7 +1714,7 @@ models:
   display_name: Gemini 3.8 Flash
   released_on: '2026-09-02'
   accessibility: API access
-  benchmark_records: 20
+  benchmark_records: 18
   epoch_model_versions:
   - gemini-3.8-flash_high
   - gemini-3.8-flash_low
@@ -1818,7 +1742,7 @@ models:
   display_name: Gemini 4 Argon
   released_on: '2026-10-13'
   accessibility: API access
-  benchmark_records: 18
+  benchmark_records: 17
   epoch_model_versions:
   - gemini-4-argon_high
   - gemini-4-argon_low
@@ -1848,7 +1772,7 @@ models:
   display_name: Gemini 4 Carbon
   released_on: '2026-11-10'
   accessibility: API access
-  benchmark_records: 12
+  benchmark_records: 13
   epoch_model_versions:
   - gemini-4-carbon_high
   - gemini-4-carbon_low
@@ -1877,7 +1801,7 @@ models:
   display_name: Gemini 4 Hydrogen
   released_on: '2026-11-12'
   accessibility: API access
-  benchmark_records: 8
+  benchmark_records: 13
   epoch_model_versions:
   - gemini-4-hydrogen_high
   - gemini-4-hydrogen_low
@@ -1903,10 +1827,15 @@ models:
 - id: gemini-4-neon
   lab: google
   display_name: Gemini 4 Neon
-  released_on: null
-  accessibility: null
-  benchmark_records: 0
-  epoch_model_versions: []
+  released_on: '2026-11-18'
+  accessibility: API access
+  benchmark_records: 14
+  epoch_model_versions:
+  - gemini-4-neon_high
+  - gemini-4-neon_low
+  - gemini-4-neon_medium
+  - gemini-4-neon_unknown
+  - gemini-4-neon_xhigh
   status: active
   api_model_id: gemini-4-neon
   role: Flagship
@@ -2163,7 +2092,7 @@ models:
   display_name: Muse Wonder 1.0
   released_on: '2026-10-12'
   accessibility: API access
-  benchmark_records: 12
+  benchmark_records: 7
   epoch_model_versions:
   - muse-wonder-1.0_high
   - muse-wonder-1.0_low
@@ -2265,6 +2194,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: MiniMax-M3.1-Flash
+  context_window: 1000000
+  context_source: https://platform.minimax.io/docs/guides/text-generation
   role: Modèle rapide
   pricing:
     input_per_1m: 0.15
@@ -2276,8 +2207,6 @@ models:
       verified_on: '2026-11-12'
       status: official_pricing_page
       note: 'platform.minimax.io/docs/price est en 404 : la grille est sous /docs/guides/.'
-  context_window: 1000000
-  context_source: https://platform.minimax.io/docs/guides/text-generation
 - id: MiniMax-M3_none
   lab: minimax
   display_name: MiniMax-M3_none
@@ -2314,6 +2243,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: codestral-2508
+  context_window: null
+  context_source: null
   role: Dédié développement logiciel
   pricing:
     input_per_1m: 0.3
@@ -2353,6 +2284,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: ministral-3-14b-2512
+  context_window: null
+  context_source: null
   role: Embarqué et périphérie
   pricing:
     input_per_1m: 0.2
@@ -2373,6 +2306,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: ministral-3-3b-2512
+  context_window: null
+  context_source: null
   role: Embarqué et périphérie
   pricing:
     input_per_1m: 0.1
@@ -2393,6 +2328,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: ministral-3-8b-2512
+  context_window: null
+  context_source: null
   role: Embarqué et périphérie
   pricing:
     input_per_1m: 0.15
@@ -2436,6 +2373,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: mistral-large-4
+  context_window: 1000000
+  context_source: https://docs.mistral.ai/models/mistral-large-4-0
   role: Flagship multimodal, poids ouverts
   pricing:
     input_per_1m: 0.7
@@ -2451,8 +2390,6 @@ models:
     promo_note: Disponibilité générale le 05/11/2026 (licence Mistral Ecosystem Open Weight License).
       Tarif ramené de 1,36 / 0,14 / 4,18 (préversion, relevé le 23/10) à 0,70 / 0,07 / 2,10 ; aucune promotion
       affichée.
-  context_window: 1000000
-  context_source: https://docs.mistral.ai/models/mistral-large-4-0
 - id: mistral-large-4-0
   lab: mistral
   display_name: Mistral Large 4 Preview (high)
@@ -2536,6 +2473,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: mistral-small-2603
+  context_window: 256000
+  context_source: https://docs.mistral.ai/models/mistral-small-4-0-26-03
   role: Généraliste économique, Apache 2.0
   pricing:
     input_per_1m: 0.15
@@ -2547,8 +2486,6 @@ models:
       status: official_pricing_page
       note: mistral.ai/pricing ne porte pas la grille par modèle ; elle vit dans la doc. Les identifiants
         versionnés viennent de docs.mistral.ai/models/overview.
-  context_window: 256000
-  context_source: https://docs.mistral.ai/models/mistral-small-4-0-26-03
 - id: fireworks/kimi-k2p5
   lab: moonshot
   display_name: Kimi K2.5 (Fireworks)
@@ -2643,6 +2580,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: kimi-k2.7-code-highspeed
+  context_window: 262144
+  context_source: https://platform.kimi.ai/docs/guide/kimi-k2-7-code-quickstart
   role: Kimi K2.7 Code servi à haut débit (~180 jetons/s)
   pricing:
     input_per_1m: 1.9
@@ -2654,8 +2593,6 @@ models:
       verified_on: '2026-11-12'
       status: official_pricing_page
       note: platform.moonshot.ai redirige vers platform.kimi.ai.
-  context_window: 262144
-  context_source: https://platform.kimi.ai/docs/guide/kimi-k2-7-code-quickstart
 - id: kimi-k3
   lab: moonshot
   display_name: Kimi K3
@@ -2720,6 +2657,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: kimi-k3.1-pro-highspeed
+  context_window: 1048576
+  context_source: https://platform.kimi.ai/docs/pricing/chat
   role: Variante rapide
   pricing:
     input_per_1m: 4.0
@@ -2732,14 +2671,12 @@ models:
       status: official_pricing_page
       note: platform.moonshot.ai redirige vers platform.kimi.ai.
     tier_note: Écriture en cache 4,00 $ (TTL 5 min) ou 8,00 $ (TTL 1 h).
-  context_window: 1048576
-  context_source: https://platform.kimi.ai/docs/pricing/chat
 - id: kimi-k3.1-pro-together
   lab: moonshot
   display_name: Kimi K3.1 Pro (Together, high)
   released_on: '2026-10-23'
   accessibility: Open weights (restricted use)
-  benchmark_records: 1
+  benchmark_records: 2
   epoch_model_versions:
   - kimi-k3.1-pro-together_high
   - kimi-k3.1-pro-together_low
@@ -2764,6 +2701,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: gpt-5-pro
+  context_window: null
+  context_source: null
   role: null
   pricing:
     input_per_1m: 15.0
@@ -2783,6 +2722,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: gpt-5.1
+  context_window: null
+  context_source: null
   role: null
   pricing:
     input_per_1m: 1.25
@@ -2803,6 +2744,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: gpt-5.2
+  context_window: null
+  context_source: null
   role: null
   pricing:
     input_per_1m: 1.75
@@ -2871,6 +2814,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: gpt-5.2-pro
+  context_window: null
+  context_source: null
   role: null
   pricing:
     input_per_1m: 21.0
@@ -2914,6 +2859,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: gpt-5.4
+  context_window: null
+  context_source: null
   role: null
   pricing:
     input_per_1m: 2.5
@@ -2982,6 +2929,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: gpt-5.4-mini
+  context_window: null
+  context_source: null
   role: null
   pricing:
     input_per_1m: 0.75
@@ -3050,6 +2999,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: gpt-5.4-nano
+  context_window: null
+  context_source: null
   role: null
   pricing:
     input_per_1m: 0.2
@@ -3118,6 +3069,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: gpt-5.4-pro
+  context_window: null
+  context_source: null
   role: null
   pricing:
     input_per_1m: 30.0
@@ -3285,7 +3238,7 @@ models:
   display_name: GPT-5.6 Luna
   released_on: '2026-07-09'
   accessibility: API access
-  benchmark_records: 28
+  benchmark_records: 23
   epoch_model_versions:
   - gpt-5.6-luna_high
   - gpt-5.6-luna_low
@@ -3416,7 +3369,7 @@ models:
   display_name: GPT-5.6 Terra
   released_on: '2026-07-09'
   accessibility: API access
-  benchmark_records: 27
+  benchmark_records: 22
   epoch_model_versions:
   - gpt-5.6-terra_high
   - gpt-5.6-terra_low
@@ -3713,9 +3666,14 @@ models:
   display_name: GPT-6.2 Astra
   released_on: '2026-11-17'
   accessibility: API access
-  benchmark_records: 3
+  benchmark_records: 10
   epoch_model_versions:
+  - gpt-6.2-astra_high
+  - gpt-6.2-astra_low
   - gpt-6.2-astra_max
+  - gpt-6.2-astra_medium
+  - gpt-6.2-astra_unknown
+  - gpt-6.2-astra_xhigh
   status: active
   api_model_id: gpt-6.2-astra
   role: Flagship
@@ -3738,7 +3696,7 @@ models:
   display_name: GPT-6.2 Sol
   released_on: '2026-11-17'
   accessibility: API access
-  benchmark_records: 1
+  benchmark_records: 8
   epoch_model_versions:
   - gpt-6.2-sol_high
   - gpt-6.2-sol_low
@@ -3964,6 +3922,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: glm-4.7-flash
+  context_window: 200000
+  context_source: https://docs.z.ai/guides/llm/glm-4.7
   role: Gratuit avec limites de débit
   pricing:
     input_per_1m: 0.0
@@ -3974,8 +3934,6 @@ models:
       url: https://docs.z.ai/guides/overview/pricing
       verified_on: '2026-11-12'
       status: official_pricing_page
-  context_window: 200000
-  context_source: https://docs.z.ai/guides/llm/glm-4.7
 - id: glm-5
   lab: zhipu
   display_name: GLM-5
@@ -4076,7 +4034,7 @@ models:
   display_name: GLM-5.3
   released_on: '2026-08-14'
   accessibility: Open weights (restricted use)
-  benchmark_records: 12
+  benchmark_records: 9
   epoch_model_versions:
   - glm-5.3_high
   - glm-5.3_low
@@ -4101,7 +4059,7 @@ models:
   display_name: GLM-5.3-Flash
   released_on: '2026-08-20'
   accessibility: Open weights (unrestricted)
-  benchmark_records: 14
+  benchmark_records: 12
   epoch_model_versions:
   - glm-5.3-flash_high
   - glm-5.3-flash_low
@@ -4130,6 +4088,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: glm-5.3-flashx
+  context_window: 1000000
+  context_source: https://docs.z.ai/guides/llm/glm-5.3-flash
   role: null
   pricing:
     input_per_1m: 0.37
@@ -4140,5 +4100,3 @@ models:
       url: https://docs.z.ai/guides/overview/pricing
       verified_on: '2026-11-12'
       status: official_pricing_page
-  context_window: 1000000
-  context_source: https://docs.z.ai/guides/llm/glm-5.3-flash
