@@ -185,6 +185,15 @@ scores:
   rank: 217
   votes: 11916
 - benchmark: lmarena-text
+  entry: inkling-2-mini
+  name: Inkling 2 Mini
+  score: 1344
+  ci:
+  - 1329
+  - 1358
+  rank: 220
+  votes: 1793
+- benchmark: lmarena-text
   entry: nemotron-3-5-lightning-30b-a3b
   name: NVIDIA-Nemotron-3.5-Lightning-30B-A3B (NVFP4)
   score: 1330
