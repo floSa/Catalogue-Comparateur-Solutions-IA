@@ -1,40 +1,40 @@
 _generated:
   by: pipeline/slm_ingest.py
-  'on': '2026-11-05'
+  'on': '2026-11-25'
   epoch: https://epoch.ai/data/benchmark_data.zip
   lmarena: https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-  lmarena_published: '2026-10-28'
+  lmarena_published: '2026-11-22'
   vectara: https://github.com/vectara/hallucination-leaderboard
   warning: Fichier généré. Relancer pipeline/slm_ingest.py, ne pas éditer.
 scores:
 - benchmark: epoch-eci
   entry: gemma-4-31b
   name: Gemma 4 31B IT
-  score: 143.0
+  score: 144.1
   ci:
-  - 140.3
-  - 145.8
+  - 141.7
+  - 146.6
 - benchmark: epoch-eci
   entry: gemma-4-26b-a4b
   name: Gemma 4 26B A4B
-  score: 141.9
+  score: 141.6
   ci:
-  - 138.9
-  - 143.4
+  - 139.1
+  - 143.9
 - benchmark: epoch-eci
   entry: qwen3-5-9b
   name: Qwen3.5-9B
-  score: 139.3
+  score: 139.5
   ci:
-  - 136.1
-  - 140.8
+  - 137.3
+  - 141.7
 - benchmark: epoch-eci
   entry: gpt-oss-20b
   name: gpt-oss-20b
-  score: 137.7
+  score: 134.9
   ci:
-  - 132.2
-  - 139.6
+  - 132.3
+  - 137.3
 - benchmark: gpqa-diamond
   entry: glm-4-7-flash
   name: glm-4.7-flash
@@ -144,19 +144,19 @@ scores:
   name: Gemma 4 31B
   score: 1443
   ci:
-  - 1436
+  - 1435
   - 1450
-  rank: 68
-  votes: 6138
+  rank: 74
+  votes: 6118
 - benchmark: lmarena-text
   entry: qwen3-8-27b
   name: Qwen3.8-27B
   score: 1438
   ci:
-  - 1434
-  - 1443
-  rank: 81
-  votes: 27779
+  - 1433
+  - 1442
+  rank: 85
+  votes: 37444
 - benchmark: lmarena-text
   entry: gemma-4-26b-a4b
   name: Gemma 4 26B A4B
@@ -164,17 +164,17 @@ scores:
   ci:
   - 1427
   - 1442
-  rank: 91
-  votes: 6090
+  rank: 94
+  votes: 6060
 - benchmark: lmarena-text
   entry: granite-4-2-30b
   name: Granite 4.2 30B
   score: 1361
   ci:
-  - 1351
-  - 1372
-  rank: 199
-  votes: 3389
+  - 1350
+  - 1371
+  rank: 207
+  votes: 3304
 - benchmark: lmarena-text
   entry: glm-4-7-flash
   name: GLM-4.7-Flash
@@ -182,26 +182,26 @@ scores:
   ci:
   - 1345
   - 1356
-  rank: 210
-  votes: 12008
+  rank: 217
+  votes: 11916
 - benchmark: lmarena-text
   entry: nemotron-3-5-lightning-30b-a3b
   name: NVIDIA-Nemotron-3.5-Lightning-30B-A3B (NVFP4)
-  score: 1331
+  score: 1330
   ci:
-  - 1326
-  - 1336
-  rank: 229
-  votes: 24230
+  - 1324
+  - 1335
+  rank: 238
+  votes: 25011
 - benchmark: lmarena-text
   entry: granite-4-2-8b
   name: Granite 4.2 8B
   score: 1319
   ci:
-  - 1308
+  - 1307
   - 1330
-  rank: 240
-  votes: 3251
+  rank: 248
+  votes: 3174
 - benchmark: lmarena-text
   entry: olmo-3-1-32b-instruct
   name: Olmo 3.1 32B Instruct
@@ -209,35 +209,35 @@ scores:
   ci:
   - 1305
   - 1317
-  rank: 245
-  votes: 11805
+  rank: 253
+  votes: 11723
 - benchmark: lmarena-text
   entry: granite-4-2-3b
   name: Granite 4.2 3B
   score: 1293
   ci:
-  - 1282
-  - 1305
-  rank: 256
-  votes: 3249
+  - 1281
+  - 1304
+  rank: 264
+  votes: 3169
 - benchmark: lmarena-text
   entry: gpt-oss-20b
   name: gpt-oss-20b
-  score: 1287
+  score: 1288
   ci:
   - 1281
   - 1294
-  rank: 263
-  votes: 10416
+  rank: 270
+  votes: 10393
 - benchmark: lmarena-text
   entry: olmo-3-1-32b-think
   name: Olmo 3.1 32B Think
   score: 1271
   ci:
   - 1264
-  - 1279
-  rank: 283
-  votes: 8299
+  - 1278
+  rank: 292
+  votes: 8241
 - benchmark: vectara-hhem
   entry: gemma-4-26b-a4b
   name: google/gemma-4-26b-a4b-it
