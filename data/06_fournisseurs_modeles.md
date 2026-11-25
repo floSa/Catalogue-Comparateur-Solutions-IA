@@ -3,14 +3,14 @@
 
 # Fournisseurs de modèles
 
-11 laboratoires suivis. Généré le 2026-11-18 depuis `catalog/`.
+11 laboratoires suivis. Généré le 2026-11-25 depuis `catalog/`.
 
 ## Anthropic
 
 - **Pays :** US
 - **Tarifs :** [https://claude.com/pricing](https://claude.com/pricing)
 - **Documentation :** [https://docs.claude.com/en/docs/about-claude/models](https://docs.claude.com/en/docs/about-claude/models)
-- **Modèles au catalogue :** 27 · **tarifés :** 19
+- **Modèles au catalogue :** 22 · **tarifés :** 19
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
@@ -36,12 +36,12 @@
 
 **Meilleurs scores mesurés**
 
-- `claude-fable-5-1` — MirrorCode 93.3% · ARC-AGI-2 90.0% · APEX-Agents 68.6%
 - `claude-opus-5-5` — MirrorCode 95.6% · ARC-AGI-2 93.3% · GPQA diamond 90.6%
 - `claude-sonnet-5-5` — MirrorCode 97.8% · GPQA diamond 95.6% · ARC-AGI-2 83.9%
 - `claude-fable-5` — ARC-AGI-2 89.2% · GPQA diamond 85.9% · MirrorCode 70.0%
+- `claude-fable-5-1` — MirrorCode 93.3% · ARC-AGI-2 90.0% · APEX-Agents 68.6%
 - `claude-haiku-5-5` — GPQA diamond 89.6% · MirrorCode 78.9% · ARC-AGI-2 61.3%
-- `claude-opus-5` — GPQA diamond 93.9% · ARC-AGI-2 90.4% · MirrorCode 87.8%
+- `claude-fable-5-2` — GPQA diamond 93.9% · ARC-AGI-2 93.8% · APEX-Agents 80.1%
 
 ## OpenAI
 
@@ -97,16 +97,16 @@
 - `gpt-6-astra` — GPQA diamond 95.8% · ARC-AGI-2 95.0% · DeepSWE 74.1%
 - `gpt-5.6-sol` — GPQA diamond 93.5% · ARC-AGI-2 92.5% · DeepSWE 72.7%
 - `gpt-5.6-luna` — GPQA diamond 91.6% · DeepSWE 67.2% · ARC-AGI-2 59.5%
-- `gpt-5.6-terra` — GPQA diamond 93.3% · ARC-AGI-2 83.9% · DeepSWE 69.6%
 - `gpt-6.1-sol` — GPQA diamond 95.4% · ARC-AGI-2 94.2% · MirrorCode 61.1%
 - `gpt-5.5` — GPQA diamond 90.7% · ARC-AGI-2 85.0% · DeepSWE 67.0%
+- `gpt-5.6-terra` — GPQA diamond 93.3% · ARC-AGI-2 82.5% · DeepSWE 69.6%
 
 ## Google DeepMind
 
 - **Pays :** US
 - **Tarifs :** [https://aistudio.google.com/docs/pricing](https://aistudio.google.com/docs/pricing)
 - **Documentation :** [https://ai.google.dev/gemini-api/docs/models](https://ai.google.dev/gemini-api/docs/models)
-- **Modèles au catalogue :** 16 · **tarifés :** 8
+- **Modèles au catalogue :** 15 · **tarifés :** 8
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
@@ -126,7 +126,7 @@
 - `gemini-3.7-flash` — GPQA diamond 94.8% · ARC-AGI-2 84.6% · APEX-Agents 67.8%
 - `gemini-4-carbon` — GPQA diamond 96.5% · ARC-AGI-2 94.2% · APEX-Agents 84.2%
 - `gemini-3.1-pro-preview` — GPQA diamond 94.4% · ARC-AGI-2 77.1% · SciCode 58.7%
-- `gemini-3.6-flash` — GPQA diamond 94.1% · ARC-AGI-2 60.4% · SciCode 53.4%
+- `gemini-4-neon` — GPQA diamond 96.3% · ARC-AGI-2 93.8% · APEX-Agents 82.9%
 
 ## DeepSeek
 
@@ -161,7 +161,7 @@
 - **Pays :** CN
 - **Tarifs :** [https://www.alibabacloud.com/help/en/model-studio/model-pricing](https://www.alibabacloud.com/help/en/model-studio/model-pricing)
 - **Documentation :** [https://www.alibabacloud.com/help/en/model-studio](https://www.alibabacloud.com/help/en/model-studio)
-- **Modèles au catalogue :** 27 · **tarifés :** 14
+- **Modèles au catalogue :** 28 · **tarifés :** 15
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
@@ -176,6 +176,7 @@
 | Qwen3.6-Plus | $0.5 | — | $3 | 1000k | 2026-11-12 |
 | Qwen3-Max | $1.2 | — | $6 | — | 2026-09-15 |
 | Qwen3.6-Max (preview) | $1.3 | — | $7.8 | — | 2026-09-15 |
+| Qwen4-Max | $1.5 | — | $4.5 | 1000k | 2026-11-25 |
 | Qwen3.8-Max | $2 | — | $6 | 1000k | 2026-11-12 |
 | Qwen3.8 Max (0902) (unknown) | $2 | — | $6 | 1000k | 2026-11-12 |
 | Qwen3.7-Max | $2.5 | — | $7.5 | 1000k | 2026-11-12 |
@@ -239,7 +240,7 @@
 - `kimi-k3.1-pro` — APEX-Agents 65.5% · SciCode 60.8% · Terminal-Bench 4.1 59.7%
 - `kimi-k2.5` — SciCode 49.0% · HLE 24.4% · ARC-AGI-2 11.8%
 - `kimi-k2.6` — GPQA diamond 90.8% · SciCode 53.5%
-- `fireworks/kimi-k2p5` — GPQA diamond 87.6%
+- `kimi-k3.1-pro-together` — GPQA diamond 94.2% · MirrorCode 43.3%
 
 ## Z.ai (Zhipu AI)
 

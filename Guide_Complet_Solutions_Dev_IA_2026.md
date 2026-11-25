@@ -1,6 +1,6 @@
 # Tandem — guide de référence
 
-**Édition Novembre 2026** · document généré le 2026-11-18 depuis `catalog/` · prochaine révision prévue le 2027-03-15
+**Édition Novembre 2026** · document généré le 2026-11-25 depuis `catalog/` · prochaine révision prévue le 2027-03-15
 
 > [!NOTE]
 > Ce document est **généré**. Toute correction se fait dans `catalog/`, puis `python3 pipeline/build_guide.py`.
@@ -10,9 +10,9 @@
 
 | Couche | Couverture |
 | :-- | :-- |
-| Mesures de benchmark | 1 072 sur 14 benchmarks |
-| Modèles au catalogue | 176 |
-| Tarifs API relevés sur page officielle | 128 / 176 |
+| Mesures de benchmark | 1 051 sur 14 benchmarks |
+| Modèles au catalogue | 171 |
+| Tarifs API relevés sur page officielle | 129 / 171 |
 | Forfaits d'abonnement relevés | 30 |
 | Harnais re-vérifiés | 98 / 98 |
 | Taux de change USD→EUR | 0.8666 — vérifié |
@@ -335,6 +335,7 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 | Z.ai (Zhipu AI) | **GLM-5.2** | — | 1000k | $1.4 | $0.26 | $4.4 | 1,21 € | 3,81 € | 2026-11-12 |
 | Z.ai (Zhipu AI) | **GLM-5.2** | — | 1000k | $1.4 | $0.26 | $4.4 | 1,21 € | 3,81 € | 2026-11-12 |
 | Z.ai (Zhipu AI) | **GLM-5.3** | Flagship raisonnement et code | 1000k | $1.4 | $0.26 | $4.4 | 1,21 € | 3,81 € | 2026-11-12 |
+| Alibaba | **Qwen4-Max** | Flagship | 1000k | $1.5 | — | $4.5 | 1,30 € | 3,90 € | 2026-11-25 |
 | Google DeepMind | **Gemini 4 Hydrogen** | Modèle rapide et économique | 1048k | $1.5 | $0.075 | $7.5 | 1,30 € | 6,50 € | 2026-11-12 |
 | Mistral AI | **Mistral Medium 3.5** | Généraliste équilibré | 256k | $1.5 | — | $7.5 | 1,30 € | 6,50 € | 2026-09-15 |
 | OpenAI | **GPT-5.2** | — | — | $1.75 | $0.175 | $14 | 1,52 € | 12,13 € | 2026-11-12 |
@@ -409,6 +410,7 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 - **Qwen3.7-Plus** — Tarif 0-256k tokens. 256k-1M : 1,20 / 4,80.
 - **Qwen3.7 Plus** — Remise temporaire de 20 % affichée par Alibaba au 24/09/2026. (jusqu'au ?).
 - **Qwen3.7 Plus** — Tarif 0-256k tokens. 256k-1M : 1,20 / 4,80.
+- **Qwen4-Max** — Un seul palier (0 à 1M tokens). Batch (Chine, Pékin) : 0,707 / 2,12. qwen4-max-preview est retiré et routé vers qwen4-max au tarif standard.
 - **Claude Fable 5.2** — Écriture en cache 10,00 $ (TTL 5 min) ou 16,00 $ (TTL 1 h). Mode rapide 16,00 / 80,00. Sortie max 128K. Sorti le 09/11/2026.
 - **Claude Haiku 5.5** — Tarif pour les requêtes ≤100k jetons. Au-delà : 0,50 / 0,05 / 2,50 (écriture en cache 0,625).
 - **DeepSeek Flash** — heures creuses : $0.15 en entrée, $0.6 en sortie (01:00-04:00 et 06:00-10:00, lundi-vendredi).
@@ -466,12 +468,12 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 
 | Benchmark | Ce qu'il mesure | Meilleur score | Modèle | Harnais |
 | :-- | :-- | --: | :-- | :-- |
-| **CursorBench** | Demandes réelles de développeurs tirées des sessions Cursor, notées par de | 60.4% | `gemini-4-carbon_high` | Cursor |
+| **CursorBench** | Demandes réelles de développeurs tirées des sessions Cursor, notées par de | 65.4% | `gemini-4-neon_xhigh` | Cursor |
 | **GPQA diamond** | Questions scientifiques de niveau doctorat, hors de portée d'une recherche | 96.8% | `gpt-6.2-astra_max` | — |
 | **HLE** | Humanity's Last Exam : questions expertes volontairement très difficiles. | 54.8% | `gpt-6-astra_unknown` | — |
 | **Terminal-Bench 4.1** | Tâches multi-étapes en ligne de commande : navigation, exécution, vérifica | 65.8% | `claude-opus-5-5_max` | Claude Code |
 | **APEX-Agents** | Tâches de banque d'affaires, de conseil et de droit dans un environnement  | 84.2% | `gemini-4-carbon_unknown` | — |
-| **ARC-AGI-2** | Raisonnement abstrait sur grilles, résistant à la mémorisation. | 95.0% | `gpt-6-astra_max` | — |
+| **ARC-AGI-2** | Raisonnement abstrait sur grilles, résistant à la mémorisation. | 95.8% | `gpt-6.2-astra_xhigh` | — |
 | **DeepSWE** | Ingénierie logicielle sur tâches longues. | 74.1% | `gpt-6-astra_xhigh` | mini-swe-agent |
 | **FrontierCode** | Modifications de code sur de vrais dépôts, notées sur leur acceptabilité p | 54.6% | `claude-opus-5-5_medium` | claude-code |
 | **FrontierSWE** | Projets d'ingénierie de plusieurs heures (implémentation, performance, rec | 69.9% | `claude-fable-5-2_max` | proximus |
@@ -494,31 +496,24 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 
 Les suffixes `low` à `max` ne désignent pas des modèles différents mais le **budget de raisonnement** accordé au même modèle. Son effet dépasse souvent l'écart entre deux modèles concurrents, et il se paie. Le coût ci-dessous est celui **réellement mesuré pendant le run**, pas un prix au token.
 
-Benchmark de référence sur cet axe : **CursorBench**, mesuré sous un harnais unique (`Cursor`) — l'écart observé s'impute donc au modèle et à son effort, pas au harnais.
+Benchmark de référence sur cet axe : **DeepSWE**, mesuré sous un harnais unique (`mini-swe-agent`) — l'écart observé s'impute donc au modèle et à son effort, pas au harnais.
 
 | Modèle | Effort le plus bas | Effort le plus haut | Gain | Surcoût |
 | :-- | :-- | :-- | --: | --: |
-| `gemini-4-carbon` | low — 58.6% à $11.89 | high — 60.4% à $9.22 | +1.8 pts | ×0.8 |
-| `claude-fable-5-2` | low — 53.2% à $3.94 | max — 60.0% à $32.79 | +6.8 pts | ×8.3 |
-| `claude-opus-5-5` | low — 43.7% à $1.17 | max — 57.8% à $13.43 | +14.1 pts | ×11.5 |
-| `gemini-4-hydrogen` | low — 27.9% à $0.28 | xhigh — 57.8% à $5.86 | +29.9 pts | ×20.9 |
-| `claude-sonnet-5-5` | low — 35.8% à $0.37 | max — 55.5% à $7.05 | +19.7 pts | ×19.1 |
-| `gemini-4-argon` | minimal — 48.8% à $3.54 | high — 52.9% à $4.57 | +4.1 pts | ×1.3 |
-| `claude-fable-5-1` | low — 45.1% à $5.44 | max — 51.8% à $17.28 | +6.7 pts | ×3.2 |
-| `muse-wonder-1.0` | minimal — 34.2% à $0.84 | max — 50.4% à $5.25 | +16.2 pts | ×6.2 |
-| `claude-haiku-5-5` | low — 30.9% à $0.08 | max — 48.4% à $1.12 | +17.5 pts | ×14.0 |
-| `deepseek-v4.1-flash-1017` | low — 44.9% à $0.60 | max — 47.7% à $0.98 | +2.8 pts | ×1.6 |
-| `claude-opus-5` | low — 40.7% à $4.87 | max — 46.6% à $11.95 | +5.9 pts | ×2.5 |
-| `grok-4.7` | low — 33.1% à $1.58 | xhigh — 46.3% à $6.01 | +13.2 pts | ×3.8 |
-| `glm-5.3` | low — 33.3% à $2.04 | max — 42.6% à $5.05 | +9.3 pts | ×2.5 |
-| `gpt-5.6-sol` | low — 24.6% à $0.87 | max — 41.7% à $8.23 | +17.1 pts | ×9.5 |
-| `muse-spark-1.3` | minimal — 24.3% à $0.56 | max — 41.6% à $2.64 | +17.3 pts | ×4.7 |
-| `grok-4.6` | low — 33.4% à $2.25 | xhigh — 41.4% à $6.10 | +8.0 pts | ×2.7 |
-| `gpt-5.6-terra` | low — 25.2% à $0.52 | max — 41.3% à $5.14 | +16.1 pts | ×9.9 |
-| `gemini-3.8-flash` | medium — 37.3% à $4.06 | high — 39.6% à $4.70 | +2.3 pts | ×1.2 |
-| `glm-5.3-flash` | low — 26.9% à $0.15 | max — 36.8% à $0.39 | +9.9 pts | ×2.6 |
-| `gpt-5.6-luna` | low — 16.0% à $0.03 | max — 35.9% à $1.03 | +19.9 pts | ×34.3 |
-| `claude-sonnet-5` | low — 24.1% à $1.39 | max — 34.1% à $7.17 | +10.0 pts | ×5.2 |
+| `gpt-6-astra` | low — 67.0% à $1.60 | max — 73.2% à $7.50 | +6.2 pts | ×4.7 |
+| `gemini-3.8-flash` | medium — 71.0% à $1.97 | high — 73.8% à $2.36 | +2.8 pts | ×1.2 |
+| `claude-opus-5` | low — 58.1% à $1.66 | max — 73.7% à $11.84 | +15.5 pts | ×7.1 |
+| `gpt-5.6-sol` | low — 45.4% à $1.07 | max — 72.7% à $8.39 | +27.3 pts | ×7.8 |
+| `claude-fable-5` | low — 59.6% à $3.76 | max — 69.7% à $21.63 | +10.1 pts | ×5.8 |
+| `gpt-5.6-terra` | low — 24.1% à $0.43 | max — 69.6% à $4.95 | +45.6 pts | ×11.6 |
+| `grok-4.6` | low — 41.6% à $1.04 | xhigh — 66.7% à $5.50 | +25.1 pts | ×5.3 |
+| `gpt-5.6-luna` | low — 1.6% à $0.07 | max — 67.2% à $3.03 | +65.6 pts | ×41.8 |
+| `gpt-5.5` | low — 27.0% à $1.20 | xhigh — 67.0% à $7.23 | +40.1 pts | ×6.0 |
+| `gemini-3.7-flash` | low — 53.8% à $1.83 | high — 65.3% à $2.18 | +11.5 pts | ×1.2 |
+| `claude-opus-4-8` | low — 40.8% à $2.29 | max — 59.0% à $13.22 | +18.2 pts | ×5.8 |
+| `claude-sonnet-5` | low — 30.5% à $2.19 | max — 53.8% à $26.40 | +23.3 pts | ×12.1 |
+| `glm-5.2` | high — 36.3% à $2.84 | max — 43.8% à $3.92 | +7.5 pts | ×1.4 |
+| `gemini-3.5-flash` | medium — 37.4% à $7.34 | high — 36.1% à $3.45 | -1.3 pts | ×0.5 |
 
 Un gain faible pour un surcoût élevé signale que l'effort supplémentaire ne s'achète plus. Certains modèles **régressent** au palier maximal.
 

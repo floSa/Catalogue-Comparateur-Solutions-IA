@@ -3,7 +3,7 @@
 
 # Agents CLI
 
-31 outils au catalogue. Généré le 2026-11-18 depuis `catalog/tools.yaml`.
+31 outils au catalogue. Généré le 2026-11-25 depuis `catalog/tools.yaml`.
 
 ## Aider
 
