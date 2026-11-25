@@ -348,6 +348,19 @@ models:
     output_per_1m: 4.0
   context_source: https://platform.kimi.ai/docs/pricing
   verified_on: '2026-11-12'
+- id: qwen4-max
+  lab: alibaba
+  display_name: Qwen4-Max
+  api_model_id: qwen4-max
+  role: Flagship
+  pricing:
+    input_per_1m: 1.5
+    output_per_1m: 4.5
+  tier_note: 'Un seul palier (0 à 1M tokens). Batch (Chine, Pékin) : 0,707 / 2,12. qwen4-max-preview est
+    retiré et routé vers qwen4-max au tarif standard.'
+  context_window: 1000000
+  context_source: https://www.alibabacloud.com/help/en/model-studio/qwen4-max
+  verified_on: '2026-11-25'
 - id: qwen3.8-max
   lab: alibaba
   display_name: Qwen3.8-Max
