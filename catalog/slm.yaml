@@ -858,6 +858,43 @@ entries:
   motif: (^|-)gpt\-oss\-20b(-|$)
   verified_on: '2026-10-29'
   depot_cree: '2025-08-04'
+- id: inkling-2-mini
+  nom: Inkling 2 Mini
+  famille: Inkling
+  editeur: Thinking Machines Lab
+  pays: US
+  sortie: '2026-11-20'
+  params_total_b: 26.39
+  params_actifs_b: 3.4
+  architecture: moe
+  archi_note: 'MoE à transformeur « bouclé » : 24 couches, les 12 du milieu exécutées 3 fois (48 applications
+    par jeton), 8 experts sur 128 par jeton ; carte : 3,4 Md actifs, 5,4 Md actifs effectifs avec les
+    trois passes'
+  contexte_k: 1000
+  modalites:
+  - texte
+  - image
+  raisonnement: true
+  licence: Apache-2.0
+  licence_url: https://www.apache.org/licenses/LICENSE-2.0
+  licence_classe: libre
+  licence_note: null
+  langues: anglais et « support multilingue général » ; liste non publiée (français non nommé)
+  francais: null
+  materiel_cite: 1× NVIDIA DGX Spark ou Mac Apple silicon avec 32 Go ou plus ; autres GPU possibles, 32
+    Go de VRAM recommandés (checkpoint ~20 Go)
+  quantif_officielles:
+  - NVFP4 + MXFP8 (mixte, natif)
+  url: https://huggingface.co/thinkingmachines/Inkling-2-Mini
+  url_annonce: null
+  scores_editeur: []
+  non_verifie: 'Scores de la carte (tableau HTML) tous sur des bancs hors liste (SWE-Bench Verified bash
+    only, Terminal Bench, MMMU Pro, HLE, etc.) : non relevés. Raisonnement : la carte parle de chaîne
+    de pensée et d''« effort de raisonnement » minimal qui ne le désactive pas ; pas de mode thinking/non-thinking
+    nommé. Contexte « jusqu''à 1M jetons » lu sur la carte (1000 retenu). Les GGUF cités sont tiers (Unsloth),
+    non comptés comme quantifications officielles. Laboratoire hors liste des éditeurs déjà présents.'
+  motif: (^|-)inkling\-2\-mini(-|$)
+  verified_on: '2026-11-25'
 - id: olmo-3-1-32b-think
   nom: Olmo 3.1 32B Think
   famille: OLMo
