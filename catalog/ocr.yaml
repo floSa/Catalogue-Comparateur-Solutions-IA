@@ -57,6 +57,36 @@ entries:
   - Scores ParseBench mesurés par LlamaIndex, qui maintient ce benchmark.
   - Langue de la fiche limitée à l'anglais dans les métadonnées.
   verified_on: '2026-11-25'
+- id: minicpm-ocr-jev
+  nom: MiniCPM-OCR Jev
+  famille: modele
+  editeur: OpenBMB
+  sortie: '2026-10-23'
+  parametres: 2B
+  base: Qwen/Qwen3.5-2B (tête de langage remplacée par une tête de classification binaire)
+  licence: Apache-2.0
+  licence_classe: libre
+  licence_note: null
+  francais: false
+  francais_note: Métadonnées de langue « en » et « zh » seulement.
+  inference:
+  - vLLM
+  - SGLang
+  - llama.cpp
+  - Ollama
+  - FlagOS
+  sortie_format: 'Pas un lecteur de pages : reçoit l''image d''une région et un résultat OCR candidat,
+    renvoie un score de 0 à 1 (plus haut = plus probablement correct) ; sert à valider, trier pour relecture
+    humaine ou choisir entre plusieurs OCR'
+  url: https://huggingface.co/openbmb/MiniCPM-OCR-Jev
+  url_code: https://github.com/OpenBMB/MiniCPM-OCR
+  non_verifie:
+  - 'Date de sortie : la fiche n''en donne pas ; date retenue = création du dépôt Hugging Face.'
+  - 'Modèle de contrôle de la justesse d''un OCR, pas un OCR : à ne pas classer avec les lecteurs de documents.'
+  - 'Mémoire GPU minimale : non écrite sur la fiche (renvoi vers la FAQ).'
+  - Scores AUROC sur JevOCRBench lus sur une image (benchmark hors catalogue).
+  - Guide d'API cloud indiqué comme « stub — being written ».
+  verified_on: '2026-11-25'
 - id: minicpm-ocr-1.0
   nom: MiniCPM-OCR 1.0
   famille: modele
