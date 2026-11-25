@@ -60,6 +60,7 @@ ALIASES: dict[str, str] = {
     "Inkling Small 2": "inkling-2-small",    # Epoch : « Inkling 2 Small », même date (05/11/2026)
     "MiniMax M3": "MiniMax-M3",              # nom affiché vide côté Epoch
     "Hy4 Preview": "hy4-preview",            # Epoch : « Tencent Hy4 preview »
+    "Gemini 3.1 Pro": "gemini-3.1-pro-preview",  # Epoch : seule version, même date (19/02/2026)
 }
 
 EFFORTS = {"low", "medium", "high", "xhigh", "max", "minimal"}
