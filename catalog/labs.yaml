@@ -92,7 +92,7 @@ labs:
     status: official_pricing_page
   tooling:
     checked_on: '2026-10-08'
-    note: 'Mistral Vibe Code : CLI, extension VS Code, JetBrains et Zed via ACP, agents distants.'
+    note: 'Mistral Vibe Code : CLI, extension VS Code, JetBrains et Zed via ACP, agents distants ; Vibe Desktop (macOS, Windows) depuis la mi-novembre 2026.'
 - id: moonshot
   name: Moonshot
   country: CN

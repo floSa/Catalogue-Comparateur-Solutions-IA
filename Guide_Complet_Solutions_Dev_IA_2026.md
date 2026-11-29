@@ -14,7 +14,7 @@
 | Modèles au catalogue | 171 |
 | Tarifs API relevés sur page officielle | 127 / 171 |
 | Forfaits d'abonnement relevés | 30 |
-| Harnais re-vérifiés | 98 / 98 |
+| Harnais re-vérifiés | 99 / 99 |
 | Taux de change USD→EUR | 0.8666 — vérifié |
 
 ---
@@ -113,6 +113,7 @@ L'interface développeur : le logiciel avec lequel on travaille, et qui exécute
 | [Qwen Studio](https://chat.qwen.ai) | Alibaba | gratuit | — |
 | [Reasonix](https://reasonix.io) | Reasonix (communauté) | BYOK, modèles locaux, MCP, gratuit | — |
 | [Superset](https://superset.sh) | Superset | BYOK, gratuit | — |
+| [Vibe Desktop](https://docs.mistral.ai/vibe/code/desktop) | Mistral AI | — | Free, Pro, Team, Enterprise |
 | [Warp](https://www.warp.dev) | Warp | BYOK, modèles locaux, MCP, gratuit | — |
 | [ZCode](https://zcode.z.ai/en) | Z.ai (Zhipu AI) | BYOK, MCP, gratuit | Lite, Pro, Max |
 | [Zenflow (Zencoder)](https://zencoder.ai) | Zencoder | BYOK, MCP | — |

@@ -926,6 +926,43 @@ tools:
   caps_checked_on: '2026-10-28'
   caps_note: Mode Free documenté (« The same key works in Free mode ») + préréglage llamacpp 127.0.0.1:8080
     ; CLI sous Apache-2.0.
+- id: mistral-vibe-desktop
+  name: Vibe Desktop
+  vendor: Mistral AI
+  category: desktop_app
+  layer: 1
+  status: active
+  url: https://docs.mistral.ai/vibe/code/desktop
+  pricing_url: https://mistral.ai/pricing
+  plans:
+  - mistral-free
+  - mistral-pro
+  - mistral-team
+  - mistral-enterprise
+  note: Application desktop de Vibe (ex-Le Chat) pour macOS et Windows, Linux annoncé « bientôt ». Sessions
+    de code locales (fichiers, shell et environnement de la machine) ou dans un bac à sable cloud sur des
+    dépôts connectés, tâches parallèles via des worktrees Git. Les sessions locales partagent le moteur
+    d'agent et les journaux de la CLI, sans l'embarquer. Sortie à la mi-novembre 2026 selon la presse (17
+    ou 18/11) ; la documentation Mistral ne date pas le lancement.
+  verification:
+    status: official_docs
+    verified_on: '2026-11-29'
+    finding: La page produit et la documentation ne disent pas quels forfaits donnent accès à l'application,
+      ni son modèle par défaut (la maquette de la page affiche Mistral Large 4). Le forfait Pro est présenté
+      comme nécessaire aux agents et aux tâches longues. Licence et dépôt de l'application non indiqués.
+  compliance:
+    status: unverified
+    verified_on: null
+    note: Conformité non relevée à cette édition.
+  byok: null
+  mcp: null
+  local_models: null
+  free: null
+  caps_sources:
+    free: https://mistral.ai/products/vibe
+  caps_checked_on: '2026-11-29'
+  caps_note: BYOK, MCP et modèles locaux non documentés pour l'application desktop à cette date (la CLI
+    les documente, pas l'application) ; accès par forfait non précisé.
 - id: muse-code
   name: Muse Code
   vendor: Meta

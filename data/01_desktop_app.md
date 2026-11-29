@@ -3,7 +3,7 @@
 
 # Applications desktop
 
-27 outils au catalogue. Généré le 2026-11-29 depuis `catalog/tools.yaml`.
+28 outils au catalogue. Généré le 2026-11-29 depuis `catalog/tools.yaml`.
 
 ## ChatGPT Desktop
 
@@ -241,6 +241,20 @@ Agent de code open-source (MIT) disponible en application de bureau (Studio, con
 - **Capacités :** BYOK, gratuit
 
 « The IDE for parallel agents » : application de bureau (macOS, Linux expérimental) pour piloter plusieurs agents de code en parallèle. Code source sous licence Elastic-2.0. Free ; Pro 20 $ ; Team 60 $ ; Ultra 200 $/utilisateur/mois. L'éditeur annonce un changement de nom prochain.
+
+## Vibe Desktop
+
+- **Éditeur :** Mistral AI
+- **Site :** [https://docs.mistral.ai/vibe/code/desktop](https://docs.mistral.ai/vibe/code/desktop)
+- **Tarifs :** [https://mistral.ai/pricing](https://mistral.ai/pricing)
+- **Statut :** active
+- **Capacités :** —
+- **Forfait Free :** gratuit — 0,00 € HT · 0,00 € TTC
+- **Forfait Pro :** $14.99 — 12,99 € HT · 15,59 € TTC
+- **Forfait Team :** $24.99/u — 21,66 € HT · 25,99 € TTC
+- **Forfait Enterprise :** — — — HT · — TTC
+
+Application desktop de Vibe (ex-Le Chat) pour macOS et Windows, Linux annoncé « bientôt ». Sessions de code locales (fichiers, shell et environnement de la machine) ou dans un bac à sable cloud sur des dépôts connectés, tâches parallèles via des worktrees Git. Les sessions locales partagent le moteur d'agent et les journaux de la CLI, sans l'embarquer. Sortie à la mi-novembre 2026 selon la presse (17 ou 18/11) ; la documentation Mistral ne date pas le lancement.
 
 ## Warp
 
