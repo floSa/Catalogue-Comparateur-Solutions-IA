@@ -2274,8 +2274,9 @@ models:
       url: null
       verified_on: null
       status: no_public_price
-      note: 'Marqué explicitement DÉPRÉCIÉ dans la documentation Mistral : le modèle reste appelable un
-        temps mais a quitté la grille tarifaire.'
+      note: 'Retiré par Mistral : dépréciation le 27/02/2026, retrait le 31/03/2026, remplaçant Mistral
+        Medium 3.5 (docs.mistral.ai/models/overview, relevé le 29/11/2026). Le modèle a quitté la grille
+        tarifaire.'
 - id: ministral-3-14b-2512
   lab: mistral
   display_name: Ministral 3 14B

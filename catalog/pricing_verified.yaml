@@ -1124,8 +1124,9 @@ no_public_price:
   - kimi-k2.5
   - grok-4-20
   - muse-spark
-- reason: 'Marqué explicitement DÉPRÉCIÉ dans la documentation Mistral : le modèle reste appelable un
-    temps mais a quitté la grille tarifaire.'
+- reason: 'Retiré par Mistral : dépréciation le 27/02/2026, retrait le 31/03/2026, remplaçant Mistral
+    Medium 3.5 (docs.mistral.ai/models/overview, relevé le 29/11/2026). Le modèle a quitté la grille
+    tarifaire.'
   models:
   - devstral-small-2512
 - reason: 'Déprécié par Mistral depuis le 31/10/2026 (retrait annoncé le 30/04/2027, remplaçant Mistral
