@@ -195,7 +195,7 @@
 - **Pays :** FR
 - **Tarifs :** [https://docs.mistral.ai/inference/pricing](https://docs.mistral.ai/inference/pricing)
 - **Documentation :** [https://docs.mistral.ai/getting-started/models/models_overview/](https://docs.mistral.ai/getting-started/models/models_overview/)
-- **Modèles au catalogue :** 11 · **tarifés :** 8
+- **Modèles au catalogue :** 11 · **tarifés :** 7
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
@@ -204,7 +204,6 @@
 | Mistral Small 4 | $0.15 | — | $0.6 | 256k | 2026-11-12 |
 | Ministral 3 14B | $0.2 | — | $0.2 | — | 2026-11-12 |
 | Codestral | $0.3 | — | $0.9 | — | 2026-11-12 |
-| Mistral Large 3 | $0.5 | — | $1.5 | 256k | 2026-09-15 |
 | Mistral Large 4 | $0.7 | $0.07 | $2.1 | 1000k | 2026-11-12 |
 | Mistral Large 4 Preview (high) | $0.7 | $0.07 | $2.1 | 1000k | 2026-11-12 |
 

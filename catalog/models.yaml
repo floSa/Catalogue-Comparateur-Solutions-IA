@@ -2348,17 +2348,14 @@ models:
   api_model_id: mistral-large-2512
   role: Flagship
   pricing:
-    input_per_1m: 0.5
-    output_per_1m: 1.5
     currency: USD
     source:
-      url: https://docs.mistral.ai/inference/pricing
-      verified_on: '2026-09-15'
-      status: official_pricing_page
-      note: mistral.ai/pricing ne porte pas la grille par modèle ; elle vit dans la doc. Les identifiants
-        versionnés viennent de docs.mistral.ai/models/overview.
-  context_window: 256000
-  context_source: https://docs.mistral.ai/models/mistral-large-3-25-12
+      url: null
+      verified_on: null
+      status: no_public_price
+      note: 'Déprécié par Mistral depuis le 31/10/2026 (retrait annoncé le 30/04/2027, remplaçant Mistral
+        Large 4 ; vaut pour Medium 3.5 et Large 3) et absent de la grille tarifaire relevée le 29/11/2026
+        : le modèle reste appelable jusqu''au retrait mais n''est plus tarifé (docs.mistral.ai/models/overview).'
 - id: mistral-large-4
   lab: mistral
   display_name: Mistral Large 4
@@ -2454,8 +2451,8 @@ models:
       verified_on: null
       status: no_public_price
       note: 'Déprécié par Mistral depuis le 31/10/2026 (retrait annoncé le 30/04/2027, remplaçant Mistral
-        Large 4) et absent de la grille tarifaire relevée le 29/11/2026 : le modèle reste appelable jusqu''au
-        retrait mais n''est plus tarifé (docs.mistral.ai/models/overview).'
+        Large 4 ; vaut pour Medium 3.5 et Large 3) et absent de la grille tarifaire relevée le 29/11/2026
+        : le modèle reste appelable jusqu''au retrait mais n''est plus tarifé (docs.mistral.ai/models/overview).'
 - id: mistral-small-2603
   lab: mistral
   display_name: Mistral Small 4

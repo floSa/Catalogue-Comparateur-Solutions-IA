@@ -12,7 +12,7 @@
 | :-- | :-- |
 | Mesures de benchmark | 1 051 sur 14 benchmarks |
 | Modèles au catalogue | 171 |
-| Tarifs API relevés sur page officielle | 128 / 171 |
+| Tarifs API relevés sur page officielle | 127 / 171 |
 | Forfaits d'abonnement relevés | 30 |
 | Harnais re-vérifiés | 98 / 98 |
 | Taux de change USD→EUR | 0.8666 — vérifié |
@@ -303,7 +303,6 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 | Alibaba | **Qwen3.7-Plus** | Généraliste équilibré | 1000k | $0.4 | — | $1.6 | 0,35 € | 1,39 € | 2026-11-12 |
 | Alibaba | **Qwen3.7 Plus** | Généraliste équilibré | 1000k | $0.4 | — | $1.6 | 0,35 € | 1,39 € | 2026-11-12 |
 | Alibaba | **Qwen3.6-Plus** | — | 1000k | $0.5 | — | $3 | 0,43 € | 2,60 € | 2026-11-12 |
-| Mistral AI | **Mistral Large 3** | Flagship | 256k | $0.5 | — | $1.5 | 0,43 € | 1,30 € | 2026-09-15 |
 | Z.ai (Zhipu AI) | **GLM-4.7** | — | 200k | $0.6 | $0.11 | $2.2 | 0,52 € | 1,91 € | 2026-11-12 |
 | Mistral AI | **Mistral Large 4** | Flagship multimodal, poids ouverts | 1000k | $0.7 | $0.07 | $2.1 | 0,61 € | 1,82 € | 2026-11-12 |
 | Mistral AI | **Mistral Large 4 Preview (high)** | Flagship multimodal, poids ouverts | 1000k | $0.7 | $0.07 | $2.1 | 0,61 € | 1,82 € | 2026-11-12 |
