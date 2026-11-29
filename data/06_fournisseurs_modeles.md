@@ -3,7 +3,7 @@
 
 # Fournisseurs de modèles
 
-11 laboratoires suivis. Généré le 2026-11-25 depuis `catalog/`.
+11 laboratoires suivis. Généré le 2026-11-29 depuis `catalog/`.
 
 ## Anthropic
 
@@ -195,7 +195,7 @@
 - **Pays :** FR
 - **Tarifs :** [https://docs.mistral.ai/inference/pricing](https://docs.mistral.ai/inference/pricing)
 - **Documentation :** [https://docs.mistral.ai/getting-started/models/models_overview/](https://docs.mistral.ai/getting-started/models/models_overview/)
-- **Modèles au catalogue :** 11 · **tarifés :** 9
+- **Modèles au catalogue :** 11 · **tarifés :** 8
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
@@ -207,7 +207,6 @@
 | Mistral Large 3 | $0.5 | — | $1.5 | 256k | 2026-09-15 |
 | Mistral Large 4 | $0.7 | $0.07 | $2.1 | 1000k | 2026-11-12 |
 | Mistral Large 4 Preview (high) | $0.7 | $0.07 | $2.1 | 1000k | 2026-11-12 |
-| Mistral Medium 3.5 | $1.5 | — | $7.5 | 256k | 2026-09-15 |
 
 **Meilleurs scores mesurés**
 

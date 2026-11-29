@@ -468,16 +468,6 @@ models:
   context_window: 1000000
   context_source: https://www.alibabacloud.com/help/en/model-studio/qwen3-5-flash
   verified_on: '2026-11-12'
-- id: mistral-medium-2604
-  lab: mistral
-  display_name: Mistral Medium 3.5
-  api_model_id: mistral-medium-2604
-  role: Généraliste équilibré
-  pricing:
-    input_per_1m: 1.5
-    output_per_1m: 7.5
-  context_window: 256000
-  context_source: https://docs.mistral.ai/models/mistral-medium-3-5-26-04
 - id: mistral-large-2512
   lab: mistral
   display_name: Mistral Large 3
@@ -1148,6 +1138,11 @@ no_public_price:
     temps mais a quitté la grille tarifaire.'
   models:
   - devstral-small-2512
+- reason: 'Déprécié par Mistral depuis le 31/10/2026 (retrait annoncé le 30/04/2027, remplaçant Mistral
+    Large 4) et absent de la grille tarifaire relevée le 29/11/2026 : le modèle reste appelable jusqu''au
+    retrait mais n''est plus tarifé (docs.mistral.ai/models/overview).'
+  models:
+  - mistral-medium-2604
 - reason: 'Retiré de la grille officielle du fournisseur au 24/09/2026. Les scores restent publiables
     — ils ont été mesurés — mais plus aucun tarif ne s''applique : le modèle n''est plus vendu. OpenAI
     a sorti toute la gamme GPT-5.x de sa page le même jour, MiniMax ses M2 antérieurs à la 2.7.'

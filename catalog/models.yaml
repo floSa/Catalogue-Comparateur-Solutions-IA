@@ -4,7 +4,7 @@ _generated:
   basis: Identités de modèles observées dans les données de benchmark Epoch AI (CC-BY).
   warning: 'AMORCE. Les champs tarifaires sont vides et marqués `unverified` : ils doivent être renseignés
     depuis la page /pricing officielle de chaque lab. Voir protocol/04_collecte_donnees.md.'
-  pricing_applied_on: '2026-11-25'
+  pricing_applied_on: '2026-11-29'
 models:
 - id: qwen3-max
   lab: alibaba
@@ -2445,20 +2445,17 @@ models:
   epoch_model_versions:
   - mistral-medium-2604
   status: active
-  api_model_id: mistral-medium-2604
+  api_model_id: mistral-medium-3-5
   role: Généraliste équilibré
   pricing:
-    input_per_1m: 1.5
-    output_per_1m: 7.5
     currency: USD
     source:
-      url: https://docs.mistral.ai/inference/pricing
-      verified_on: '2026-09-15'
-      status: official_pricing_page
-      note: mistral.ai/pricing ne porte pas la grille par modèle ; elle vit dans la doc. Les identifiants
-        versionnés viennent de docs.mistral.ai/models/overview.
-  context_window: 256000
-  context_source: https://docs.mistral.ai/models/mistral-medium-3-5-26-04
+      url: null
+      verified_on: null
+      status: no_public_price
+      note: 'Déprécié par Mistral depuis le 31/10/2026 (retrait annoncé le 30/04/2027, remplaçant Mistral
+        Large 4) et absent de la grille tarifaire relevée le 29/11/2026 : le modèle reste appelable jusqu''au
+        retrait mais n''est plus tarifé (docs.mistral.ai/models/overview).'
 - id: mistral-small-2603
   lab: mistral
   display_name: Mistral Small 4
