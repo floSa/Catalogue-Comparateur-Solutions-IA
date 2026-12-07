@@ -1772,6 +1772,60 @@ entries:
     pour la vidéo).
   motif: (^|-)glm\-4\.6v\-flash(-|$)
   verified_on: '2026-10-29'
+- id: minicpm5-15b-a2-5b
+  nom: MiniCPM5-15B-A2.5B
+  famille: MiniCPM
+  editeur: OpenBMB (ModelBest / Tsinghua)
+  pays: CN
+  sortie: '2026-11-18'
+  params_total_b: 15.0
+  params_actifs_b: 2.5
+  architecture: moe
+  archi_note: 'MiniCPMMoE (MiniCPM5MoEForCausalLM) : 28 couches, couche 0 dense puis 27 couches MoE, 160
+    experts routés dont 16 activés plus 1 partagé, attention à portes en GQA (32 têtes Q, 2 têtes KV).
+    Raisonnement hybride (mode thinking). Variantes publiées le même jour : SFT, Midtrain et Base.'
+  contexte_k: 524
+  modalites:
+  - texte
+  raisonnement: true
+  licence: Apache-2.0
+  licence_url: https://github.com/OpenBMB/MiniCPM/blob/main/LICENSE
+  licence_classe: libre
+  licence_note: null
+  langues: anglais, chinois (métadonnées de la fiche)
+  francais: false
+  materiel_cite: 'cible embarquée : l''éditeur annonce 52 jetons/s sur iPhone 18 Pro Max sans contrainte
+    mémoire, 30 jetons/s avec environ 3 Go (auto-déclaré)'
+  quantif_officielles:
+  - GGUF
+  - GPTQ
+  - MLX
+  - LiteRT
+  url: https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B
+  url_annonce: https://github.com/OpenBMB/MiniCPM
+  scores_editeur:
+  - benchmark: MMLU-Pro
+    score: 83.5
+    source: https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B
+  - benchmark: AIME 2025
+    score: 97.3
+    source: https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B
+  - benchmark: LiveCodeBench v6
+    score: 82.1
+    source: https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B
+  - benchmark: BFCL v4
+    score: 65.1
+    source: https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B
+  - benchmark: SWE-Bench Verified (harnais mswe-2.4.6)
+    score: 68.4
+    source: https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B
+  non_verifie: 'Scores lus dans l''image SVG de la fiche, évaluations internes en mode thinking sauf mention
+    contraire : à recouper. Marquage « * » (relevé Artificial Analysis) non isolé ligne par ligne, d''où
+    l''absence de GPQA-Diamond. Terminal-Bench v2.1 (50,2) non repris : harnais mswe-2.4.6 comme pour
+    SWE-Bench, comparaison avec la 2.0 impossible. Annonce de l''éditeur « AA-Index 11, premier sous 20B
+    » non vérifiée.'
+  motif: (^|-)minicpm5\-15b\-a2\.5b(-|$)
+  verified_on: '2026-12-07'
 - id: minicpm5-2b
   nom: MiniCPM5-2B
   famille: MiniCPM
