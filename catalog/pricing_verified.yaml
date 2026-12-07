@@ -482,6 +482,21 @@ models:
   promo_note: 'MiniMax affiche « permanent 50% off » : ce tarif est promotionnel.'
   context_source: https://platform.minimax.io/docs/guides/pricing-paygo
   verified_on: '2026-11-12'
+- id: MiniMax-M4
+  lab: minimax
+  display_name: MiniMax-M4
+  api_model_id: MiniMax-M4
+  context_window: 1000000
+  role: Flagship agentique
+  pricing:
+    input_per_1m: 0.8
+    input_cached_per_1m: 0.05
+    output_per_1m: 3.1
+  tier_note: 'Un seul tarif, sans palier de contexte. Réflexion toujours active (effort low à max, défaut
+    max). Poids annoncés « bientôt » (dépôt GitHub MiniMax-AI/MiniMax-M4, 03/12/2026) : ni poids ni licence
+    publiés à cette date.'
+  context_source: https://platform.minimax.io/docs/guides/text-generation
+  verified_on: '2026-12-07'
 - id: MiniMax-M2.7
   lab: minimax
   display_name: MiniMax-M2.7

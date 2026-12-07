@@ -337,7 +337,7 @@
 - **Pays :** CN
 - **Tarifs :** [https://platform.minimax.io/docs/guides/pricing-paygo](https://platform.minimax.io/docs/guides/pricing-paygo)
 - **Documentation :** [https://platform.minimax.io/docs](https://platform.minimax.io/docs)
-- **Modèles au catalogue :** 5 · **tarifés :** 4
+- **Modèles au catalogue :** 6 · **tarifés :** 5
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
@@ -345,6 +345,7 @@
 | MiniMax-M2.7 | $0.3 | $0.06 | $1.2 | — | 2026-09-15 |
 | MiniMax-M3 | $0.3 | $0.06 | $1.2 | 1000k | 2026-11-12 |
 | MiniMax-M3_none | $0.3 | $0.06 | $1.2 | 1000k | 2026-11-12 |
+| MiniMax-M4 | $0.8 | $0.05 | $3.1 | 1000k | 2026-12-07 |
 
 **Meilleurs scores mesurés**
 

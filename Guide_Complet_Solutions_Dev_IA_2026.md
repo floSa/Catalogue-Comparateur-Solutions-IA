@@ -11,8 +11,8 @@
 | Couche | Couverture |
 | :-- | :-- |
 | Mesures de benchmark | 1 058 sur 14 benchmarks |
-| Modèles au catalogue | 169 |
-| Tarifs API relevés sur page officielle | 129 / 169 |
+| Modèles au catalogue | 170 |
+| Tarifs API relevés sur page officielle | 130 / 170 |
 | Forfaits d'abonnement relevés | 30 |
 | Harnais re-vérifiés | 99 / 99 |
 | Taux de change USD→EUR | 0.8666 — vérifié |
@@ -312,6 +312,7 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 | OpenAI | **GPT-5.4 mini** | — | — | $0.75 | $0.075 | $4.5 | 0,65 € | 3,90 € | 2026-11-12 |
 | OpenAI | **GPT-5.4 mini (high)** | — | — | $0.75 | $0.075 | $4.5 | 0,65 € | 3,90 € | 2026-11-12 |
 | OpenAI | **GPT-5.4 mini (none)** | — | — | $0.75 | $0.075 | $4.5 | 0,65 € | 3,90 € | 2026-11-12 |
+| MiniMax | **MiniMax-M4** | Flagship agentique | 1000k | $0.8 | $0.05 | $3.1 | 0,69 € | 2,69 € | 2026-12-07 |
 | Moonshot | **Kimi K2.6** | — | 262k | $0.95 | $0.16 | $4 | 0,82 € | 3,47 € | 2026-11-12 |
 | Moonshot | **Kimi K2.7 Code** | Dédié développement logiciel | 262k | $0.95 | $0.19 | $4 | 0,82 € | 3,47 € | 2026-11-12 |
 | Amazon | **Amazon Ergo 1.0** | Agentique et code, poids ouverts | 1000k | $1 | $0.03 | $3 | 0,87 € | 2,60 € | 2026-12-07 |
@@ -444,6 +445,7 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 - **MiniMax-M3** — Tarif ≤512k tokens d'entrée. Au-delà : 0,60 / 0,12 / 2,40.
 - **MiniMax-M3_none** — MiniMax affiche « permanent 50% off » : ce tarif est promotionnel. (jusqu'au ?).
 - **MiniMax-M3_none** — Tarif ≤512k tokens d'entrée. Au-delà : 0,60 / 0,12 / 2,40.
+- **MiniMax-M4** — Un seul tarif, sans palier de contexte. Réflexion toujours active (effort low à max, défaut max). Poids annoncés « bientôt » (dépôt GitHub MiniMax-AI/MiniMax-M4, 03/12/2026) : ni poids ni licence publiés à cette date.
 - **Mistral Large 4** — Disponibilité générale le 05/11/2026 (licence Mistral Ecosystem Open Weight License). Tarif ramené de 1,36 / 0,14 / 4,18 (préversion, relevé le 23/10) à 0,70 / 0,07 / 2,10 ; aucune promotion affichée. (jusqu'au ?).
 - **Mistral Large 4 Preview (high)** — Disponibilité générale le 05/11/2026 (licence Mistral Ecosystem Open Weight License). Tarif ramené de 1,36 / 0,14 / 4,18 (préversion, relevé le 23/10) à 0,70 / 0,07 / 2,10 ; aucune promotion affichée. (jusqu'au ?).
 - **Kimi K3** — Écriture en cache facturée 3,00 $ (TTL 5 min, par défaut) ou 6,00 $ (TTL 1 h).
