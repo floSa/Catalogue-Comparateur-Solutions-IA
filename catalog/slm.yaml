@@ -1476,6 +1476,44 @@ entries:
   non_verifie: Langues non listées. Statut vis-à-vis du seuil de 35 Md à trancher (35,95 Md au compteur).
   motif: (^|-)qwen3\.6\-35b\-a3b(-|$)
   verified_on: '2026-10-29'
+- id: qwen4-35b-a3b
+  nom: Qwen4-35B-A3B
+  famille: Qwen
+  editeur: Alibaba (Qwen)
+  pays: CN
+  sortie: '2026-12-03'
+  params_total_b: 35
+  params_actifs_b: 3
+  architecture: moe
+  archi_note: 'AU SEUIL : nominal éditeur « 35B with 3B activated, plus 20B n-gram embedding and 2B MTP »,
+    soit 56,82 Md au compteur safetensors (embeddings n-gram de 20 Md et module MTP de 2 Md inclus).
+    MoE 256 experts dont 8 routés et 1 partagé, 40 couches, attention hybride Gated DeltaNet et Qwen Sparse
+    Attention. Premier modèle ouvert de la série Qwen4 ; le seul publié par Qwen à cette date (Qwen4-Max
+    reste réservé à l''API).'
+  contexte_k: 1048
+  modalites:
+  - texte
+  - image
+  - video
+  raisonnement: null
+  licence: Apache-2.0
+  licence_url: https://huggingface.co/Qwen/Qwen4-35B-A3B
+  licence_classe: libre
+  licence_note: null
+  langues: non relevées
+  francais: null
+  materiel_cite: null
+  quantif_officielles:
+  - FP8
+  url: https://huggingface.co/Qwen/Qwen4-35B-A3B
+  url_annonce: null
+  scores_editeur: []
+  non_verifie: 'Scores de la fiche fournis en image (score.png) : non relevés. Langues et mode de raisonnement
+    non lus. Contexte 1 048 576 jetons lu dans config.json (max_position_embeddings). Le compte de 56,82
+    Md dépasse nettement le seuil de 35 Md : retenu sur la taille nominale annoncée par l''éditeur, à trancher.
+    Page de l''annonce Qwen4-Max non lisible (rendu côté client).'
+  motif: (^|-)qwen4\-35b\-a3b(-|$)
+  verified_on: '2026-12-07'
 - id: qwen3-5-9b
   nom: Qwen3.5-9B
   famille: Qwen

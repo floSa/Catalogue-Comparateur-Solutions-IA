@@ -560,6 +560,31 @@ models:
       priced_as: qwen3.8-max
   context_window: 1000000
   context_source: https://www.alibabacloud.com/help/en/model-studio/qwen3-8-max
+- id: qwen4-35b-a3b
+  lab: alibaba
+  display_name: Qwen4-35B-A3B
+  released_on: null
+  accessibility: null
+  benchmark_records: 0
+  epoch_model_versions: []
+  status: active
+  api_model_id: qwen4-35b-a3b
+  context_window: 1048576
+  context_source: https://huggingface.co/Qwen/Qwen4-35B-A3B/raw/main/config.json
+  role: Open source, MoE 3 Md actifs
+  pricing:
+    input_per_1m: 0.06
+    output_per_1m: 0.36
+    currency: USD
+    source:
+      url: https://www.alibabacloud.com/help/en/model-studio/model-pricing
+      verified_on: '2026-12-07'
+      status: official_pricing_page
+      note: Grille région Singapour (International). La région Chine continentale est sensiblement moins
+        chère — elle n'est pas relevée ici.
+    tier_note: 'Un seul palier (0 à 1M tokens), mêmes tarifs en modes thinking et non-thinking. Autres
+      régions (Pékin, Hong Kong, Francfort, Virginie, Tokyo) : 0,057 / 0,339. Entrée max 991K, sortie
+      max 128K côté API.'
 - id: qwen4-max
   lab: alibaba
   display_name: Qwen4-Max
@@ -2214,8 +2239,6 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: MiniMax-M4
-  context_window: 1000000
-  context_source: https://platform.minimax.io/docs/guides/text-generation
   role: Flagship agentique
   pricing:
     input_per_1m: 0.8
@@ -2230,6 +2253,8 @@ models:
     tier_note: 'Un seul tarif, sans palier de contexte. Réflexion toujours active (effort low à max, défaut
       max). Poids annoncés « bientôt » (dépôt GitHub MiniMax-AI/MiniMax-M4, 03/12/2026) : ni poids ni
       licence publiés à cette date.'
+  context_window: 1000000
+  context_source: https://platform.minimax.io/docs/guides/text-generation
 - id: codestral-2508
   lab: mistral
   display_name: Codestral

@@ -161,12 +161,13 @@
 - **Pays :** CN
 - **Tarifs :** [https://www.alibabacloud.com/help/en/model-studio/model-pricing](https://www.alibabacloud.com/help/en/model-studio/model-pricing)
 - **Documentation :** [https://www.alibabacloud.com/help/en/model-studio](https://www.alibabacloud.com/help/en/model-studio)
-- **Modèles au catalogue :** 28 · **tarifés :** 15
+- **Modèles au catalogue :** 29 · **tarifés :** 16
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
 | Qwen3.7-Flash | $0.03 | — | $0.13 | 1000k | 2026-11-12 |
 | Qwen3.7 Flash | $0.03 | — | $0.13 | 1000k | 2026-11-12 |
+| Qwen4-35B-A3B | $0.06 | — | $0.36 | 1048k | 2026-12-07 |
 | Qwen3.5-Flash | $0.1 | — | $0.4 | 1000k | 2026-11-12 |
 | Qwen3.8-Flash | $0.15 | — | $0.47 | 1000k | 2026-11-12 |
 | Qwen3.6-Flash | $0.25 | — | $1.5 | 1000k | 2026-11-12 |

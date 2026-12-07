@@ -11,8 +11,8 @@
 | Couche | Couverture |
 | :-- | :-- |
 | Mesures de benchmark | 1 058 sur 14 benchmarks |
-| Modèles au catalogue | 170 |
-| Tarifs API relevés sur page officielle | 130 / 170 |
+| Modèles au catalogue | 171 |
+| Tarifs API relevés sur page officielle | 131 / 171 |
 | Forfaits d'abonnement relevés | 30 |
 | Harnais re-vérifiés | 99 / 99 |
 | Taux de change USD→EUR | 0.8666 — vérifié |
@@ -271,6 +271,7 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 | Z.ai (Zhipu AI) | **GLM-4.7-Flash** | Gratuit avec limites de débit | 200k | gratuit | gratuit | gratuit | 0,00 € | 0,00 € | 2026-11-12 |
 | Alibaba | **Qwen3.7-Flash** | Flash économique | 1000k | $0.03 | — | $0.13 | 0,03 € | 0,11 € | 2026-11-12 |
 | Alibaba | **Qwen3.7 Flash** | Flash économique | 1000k | $0.03 | — | $0.13 | 0,03 € | 0,11 € | 2026-11-12 |
+| Alibaba | **Qwen4-35B-A3B** | Open source, MoE 3 Md actifs | 1048k | $0.06 | — | $0.36 | 0,05 € | 0,31 € | 2026-12-07 |
 | Alibaba | **Qwen3.5-Flash** | — | 1000k | $0.1 | — | $0.4 | 0,09 € | 0,35 € | 2026-11-12 |
 | Anthropic | **Claude Haiku 5.5** | Rapide et économique (classification, extraction, routage) | 1000k | $0.1 | $0.01 | $0.5 | 0,09 € | 0,43 € | 2026-11-12 |
 | Meta AI | **Muse Ember 1.0** | Modèle économique | 1000k | $0.1 | $0.004 | $0.5 | 0,09 € | 0,43 € | 2026-11-12 |
@@ -412,6 +413,7 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 - **Qwen3.7-Plus** — Tarif 0-256k tokens. 256k-1M : 1,20 / 4,80.
 - **Qwen3.7 Plus** — Remise temporaire de 20 % affichée par Alibaba au 24/09/2026. (jusqu'au ?).
 - **Qwen3.7 Plus** — Tarif 0-256k tokens. 256k-1M : 1,20 / 4,80.
+- **Qwen4-35B-A3B** — Un seul palier (0 à 1M tokens), mêmes tarifs en modes thinking et non-thinking. Autres régions (Pékin, Hong Kong, Francfort, Virginie, Tokyo) : 0,057 / 0,339. Entrée max 991K, sortie max 128K côté API.
 - **Qwen4-Max** — Un seul palier (0 à 1M tokens). Batch (Chine, Pékin) : 0,707 / 2,12. qwen4-max-preview est retiré et routé vers qwen4-max au tarif standard.
 - **Amazon Ergo 1.0** — Profil d'inférence Global. Profil US : 1,10 / 0,033 / 3,30. Standard, Flex et Batch au même tarif ; écriture de cache 1,25 $ (30 min). Inférence inter-régions uniquement, identifiant de base non appelable (us.amazon.ergo-1.0 ou global.amazon.ergo-1.0).
 - **Claude Fable 5.2** — Écriture en cache 10,00 $ (TTL 5 min) ou 16,00 $ (TTL 1 h). Mode rapide 16,00 / 80,00. Sortie max 128K. Sorti le 09/11/2026.
