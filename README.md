@@ -139,20 +139,20 @@ resterait à faire — le plan de travail s'en charge.
 
 | Couche | Couverture | Source |
 |---|---|---|
-| Benchmarks | 1 051 mesures, 14 classements, modèles des 12 derniers mois | Epoch AI (jeu daté) + tbench.ai pour Terminal-Bench 4.1 |
-| dont coût réellement mesuré | 302 mesures | même source, colonne de coût d'exécution |
-| dont effort de raisonnement connu | 786 mesures | même source, colonne de protocole |
-| Modèles | 171, 11 fournisseurs | identités issues des mesures, jamais inventées |
-| Tarifs API | 92 tarifs relevés, couvrant 129 modèles · 35 sans tarif éditeur | page tarifaire officielle du fournisseur, ou son annonce quand le modèle n'y figure pas encore |
+| Benchmarks | 1 058 mesures, 14 classements, modèles des 12 derniers mois | Epoch AI (jeu daté) + tbench.ai pour Terminal-Bench 4.1 |
+| dont coût réellement mesuré | 304 mesures | même source, colonne de coût d'exécution |
+| dont effort de raisonnement connu | 795 mesures | même source, colonne de protocole |
+| Modèles | 171, 12 fournisseurs | identités issues des mesures, jamais inventées |
+| Tarifs API | 94 tarifs relevés, couvrant 131 modèles · 33 sans tarif éditeur | page tarifaire officielle du fournisseur, ou son annonce quand le modèle n'y figure pas encore |
 | Forfaits d'abonnement | 30 paliers, 9 éditeurs | page tarifaire officielle |
-| Harnais et passerelles | 98 fiches, dont 95 vivantes publiées | documentation ou tarifs de l'éditeur |
-| OCR | 55 fiches (41 modèles, 8 moteurs, 6 chaînes de conversion), 225 scores sur 6 vues de benchmark | fiche Hugging Face ou dépôt de l'éditeur ; classements officiels des benchmarks |
-| Modèles de décision | 23 fiches, 3 classements (Jev Decision Index, JevBench, Artificial Analysis), 669 scores | fiche Hugging Face ou page de l'éditeur ; données JSON des classements |
-| Petits modèles ouverts (SLM) | 51 fiches (≤ 35 Md, grands laboratoires, sortis depuis août 2025), 35 scores tiers sur 4 classements + 145 scores publiés par les éditeurs sur 8 benchmarks | fiche Hugging Face de l'éditeur ; Epoch AI, LMArena, Vectara |
+| Harnais et passerelles | 99 fiches, dont 96 vivantes publiées | documentation ou tarifs de l'éditeur |
+| OCR | 57 fiches (43 modèles, 8 moteurs, 6 chaînes de conversion), 227 scores sur 6 vues de benchmark | fiche Hugging Face ou dépôt de l'éditeur ; classements officiels des benchmarks |
+| Modèles de décision | 23 fiches, 3 classements (Jev Decision Index, JevBench, Artificial Analysis), 657 scores | fiche Hugging Face ou page de l'éditeur ; données JSON des classements |
+| Petits modèles ouverts (SLM) | 53 fiches (≤ 35 Md, grands laboratoires, sortis depuis août 2025), 40 scores tiers sur 4 classements + 149 scores publiés par les éditeurs sur 8 benchmarks | fiche Hugging Face de l'éditeur ; Epoch AI, LMArena, Vectara |
 | Balayage des fournisseurs | 11 sur 11 | recherche outil par outil, y compris les absences |
 | Taux de change | 1 EUR = 1,1539 USD | taux de référence BCE du 15/09/2026 |
 
-**« Sans tarif éditeur » n'est pas un trou.** 35 modèles n'auront jamais de ligne
+**« Sans tarif éditeur » n'est pas un trou.** 33 modèles n'auront jamais de ligne
 tarifaire : poids ouverts facturés par l'hébergeur qui les sert, générations retirées de
 la grille, identifiants de passerelle, pré-versions jamais commercialisées. Chacun porte
 son motif dans [catalog/pricing_verified.yaml](catalog/pricing_verified.yaml). Les
