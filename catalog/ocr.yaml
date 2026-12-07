@@ -164,6 +164,39 @@ entries:
   - 'Scores Real5 / OmniDocBench v1.5 auto-déclarés : seulement en image sur la fiche, non relevés.'
   - Couverture linguistique de la 1.6 et présence explicite du français.
   verified_on: '2026-10-28'
+- id: paddleocr-vl-1.8
+  nom: PaddleOCR-VL-1.8
+  famille: modele
+  editeur: Baidu (PaddlePaddle)
+  sortie: '2026-12-03'
+  parametres: 0.9B
+  base: 'Modèle de reconnaissance de l''architecture PaddleOCR-VL-1.5/1.6 (seuls les poids changent, 958
+    588 736 paramètres comme la 1.6) ; le changement porte sur le modèle de mise en page PP-DocLayoutV4
+    (quadrilatères, correction de déformation, ordre de lecture)'
+  licence: Apache-2.0
+  licence_classe: libre
+  licence_note: Licence lue dans les métadonnées de la fiche ; la fiche porte un commentaire « à confirmer ».
+  francais: false
+  francais_note: null
+  inference:
+  - PaddlePaddle
+  - transformers
+  - vLLM
+  - llama.cpp
+  sortie_format: 'Markdown et JSON (pipeline PaddleOCR, version 3.8.0 où VL-1.8 devient le pipeline par
+    défaut) ; tableaux, formules, graphiques, sceaux'
+  url: https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8
+  url_code: https://github.com/PaddlePaddle/PaddleOCR
+  non_verifie:
+  - 'Date : la fiche et la version 3.8.0 de PaddleOCR annoncent le 03/12/2026 ; le dépôt Hugging Face est
+    créé depuis le 31/08/2026 et le README porte un commentaire « confirmer la date de sortie ».'
+  - 'Scores éditeur non repris faute de comparabilité : MDPBench 91,02 (2 810 images, protocole propre à
+    la fiche, la ligne 1.6 du catalogue est à 78,9 sur le classement officiel), Wild-OmniDocBench, CMLOCRBench
+    et CHAOS-Bench (bancs internes).'
+  - 'Couverture linguistique : la fiche cite huit langues de minorités chinoises ; le français n''est pas
+    nommé.'
+  - Version 1.7 inexistante (aucun dépôt ni document officiel).
+  verified_on: '2026-12-07'
 - id: unlimited-ocr
   nom: Unlimited-OCR
   famille: modele

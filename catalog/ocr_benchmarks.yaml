@@ -1,5 +1,5 @@
 _meta:
-  verified_on: '2026-11-25'
+  verified_on: '2026-12-07'
   note: 'Benchmarks OCR et scores. provenance : officiel = mesuré par l''auteur du benchmark ; editeur
     = publié par l''éditeur du modèle ; tiers = mesuré par un autre acteur (OpenBMB, LightOn…). Un score
     éditeur ou tiers n''est retenu que si le classement officiel n''en a pas.'
@@ -20,7 +20,7 @@ benchmarks:
   auteur: OpenDataLab (Shanghai AI Laboratory) — Ouyang et al.
   article: https://arxiv.org/abs/2412.07626
   classement: https://github.com/opendatalab/OmniDocBench#end-to-end-evaluation
-  mis_a_jour: '2026-11-23'
+  mis_a_jour: '2026-12-07'
   juge_et_partie:
   - mineru2.5-pro
   - mineru
@@ -45,8 +45,10 @@ benchmarks:
   mis_a_jour: '2026-11-02'
   juge_et_partie:
   - paddleocr-vl-1.6
+  - paddleocr-vl-1.8
   - paddleocr
-  conflit_note: PaddlePaddle publie PaddleOCR-VL, 1er du classement (PaddleOCR-VL-1.6, 93.19).
+  conflit_note: PaddlePaddle publie PaddleOCR-VL, 1er du classement (PaddleOCR-VL-1.6, 93.19) ; la 1.8
+    (94,67) n'y figure qu'en auto-déclaré.
   francais: false
   verified_on: '2026-11-25'
 - id: olmocr-bench
@@ -177,6 +179,18 @@ scores:
   source_url: https://github.com/opendatalab/OmniDocBench#end-to-end-evaluation
   date: '2026-09-11'
   verified_on: '2026-10-28'
+- benchmark: omnidocbench
+  model: PaddleOCR-VL-1.8
+  entry: paddleocr-vl-1.8
+  type: null
+  score: 97.43
+  ci95: null
+  provenance: officiel
+  measured_by: OpenDataLab (mainteneurs OmniDocBench) — protocole par ligne non documenté (relance interne
+    ou résultats fournis) ; la fiche éditeur donne 97,44
+  source_url: https://github.com/opendatalab/OmniDocBench#end-to-end-evaluation
+  date: '2026-12-07'
+  verified_on: '2026-12-07'
 - benchmark: omnidocbench
   model: PaddleOCR-VL-1.6
   entry: paddleocr-vl-1.6
@@ -672,6 +686,18 @@ scores:
   source_url: https://github.com/allenai/olmocr/blob/main/olmocr/bench/README.md#results
   date: null
   verified_on: '2026-10-28'
+- benchmark: real5-omnidocbench
+  model: PaddleOCR-VL-1.8
+  entry: paddleocr-vl-1.8
+  type: null
+  score: 94.67
+  ci95: null
+  provenance: editeur
+  measured_by: Baidu (PaddlePaddle), auto-déclaré sur la fiche Hugging Face ; classement officiel du jeu de
+    données non consulté
+  source_url: https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8
+  date: '2026-12-03'
+  verified_on: '2026-12-07'
 - benchmark: real5-omnidocbench
   model: PaddleOCR-VL-1.6
   entry: paddleocr-vl-1.6
