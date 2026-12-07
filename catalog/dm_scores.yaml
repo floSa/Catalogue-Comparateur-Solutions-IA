@@ -1,10 +1,10 @@
 _generated:
   by: pipeline/dm_ingest.py
-  'on': '2026-11-25'
+  'on': '2026-12-07'
   upstream: Jev Decision Index — Decision Index 0.4.1
   upstream_url: https://huggingface.co/spaces/multimodalart/jev-decision-index
   data_url: https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json
-  upstream_generated_utc: '2026-11-21T14:35:36Z'
+  upstream_generated_utc: '2026-12-06T14:10:12Z'
   hardware: 1 x NVIDIA RTX PRO 6000
   domains:
     knowledge: Knowledge & Reasoning
@@ -16,11 +16,51 @@ _generated:
   jevbench:
     url: https://benchmarkheaven.com/jev-models
     api: https://benchmarkheaven.com/api/jevbench/latest
-    revision: v1.8.21
+    revision: v1.8.28
     headline: capability = moyenne exactitude + calibration, systèmes sous les plafonds de coût et de
       latence
   warning: Fichier généré. Relancer pipeline/dm_ingest.py, ne pas éditer.
 scores:
+- benchmark: jev-decision-index
+  name: REAX 1.4
+  engine: reax-1.4
+  kind: inference technique
+  base_model: null
+  params_b: 88.6
+  weights_url: https://huggingface.co/decisionmodels/REAX-1.4
+  code_url: null
+  score: 74.78
+  public: 75.63
+  tie_band: 1
+  coverage: 1
+  domains:
+    knowledge: 65.9
+    language: 77.2
+    retrieval: 77.7
+    tools: 89.1
+    arts: 68.0
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
+  name: Duumvir Decider (31B)
+  engine: duumvir-decider
+  kind: inference technique
+  base_model: google/gemma-4-31B-it
+  params_b: 35.7
+  weights_url: https://huggingface.co/tardellirs/duumvir-decider
+  code_url: null
+  score: 74.31
+  public: 75.42
+  tie_band: 1
+  coverage: 1
+  domains:
+    knowledge: 65.9
+    language: 77.0
+    retrieval: 76.9
+    tools: 88.6
+    arts: 69.1
+  licence: apache-2.0
+  licence_classe: libre
 - benchmark: jev-decision-index
   name: karpo-decision-31B
   engine: karpo-decision-31b
@@ -31,7 +71,7 @@ scores:
   code_url: null
   score: 73.86
   public: 75.05
-  tie_band: 1
+  tie_band: 2
   coverage: 0.9987
   domains:
     knowledge: 65.5
@@ -42,6 +82,24 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
+  name: LaaC (31B)
+  engine: koa-decisions
+  kind: full fine-tune
+  base_model: google/gemma-4-31B-it
+  params_b: 31.3
+  weights_url: https://huggingface.co/SF-Foundation-DS
+  code_url: null
+  score: 73.45
+  public: 75.46
+  tie_band: 2
+  coverage: 1
+  domains:
+    knowledge: 65.9
+    language: 77.0
+    retrieval: 77.0
+    tools: 89.4
+    arts: 67.4
+- benchmark: jev-decision-index
   name: GLiDE 27B
   engine: glide-v1.2.1-loop
   kind: full fine-tune
@@ -51,7 +109,7 @@ scores:
   code_url: null
   score: 73.37
   public: 72.49
-  tie_band: 1
+  tie_band: 2
   coverage: 1
   domains:
     knowledge: 62.3
@@ -71,7 +129,7 @@ scores:
   code_url: null
   score: 73.04
   public: 73.96
-  tie_band: 1
+  tie_band: 2
   coverage: 0.9987
   domains:
     knowledge: 63.5
@@ -79,26 +137,6 @@ scores:
     retrieval: 76.3
     tools: 87.5
     arts: 65.0
-  licence: apache-2.0
-  licence_classe: libre
-- benchmark: jev-decision-index
-  name: REAX 1.3
-  engine: reax-1.3
-  kind: inference technique
-  base_model: null
-  params_b: 57.4
-  weights_url: https://huggingface.co/decisionmodels/REAX-1.3
-  code_url: null
-  score: 72.64
-  public: 73.71
-  tie_band: 2
-  coverage: 1
-  domains:
-    knowledge: 65.0
-    language: 75.5
-    retrieval: 73.6
-    tools: 88.7
-    arts: 64.5
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
@@ -111,7 +149,7 @@ scores:
   code_url: null
   score: 72.28
   public: 72.93
-  tie_band: 2
+  tie_band: 3
   coverage: 1
   domains:
     knowledge: 62.9
@@ -131,7 +169,7 @@ scores:
   code_url: null
   score: 72.25
   public: 73
-  tie_band: 2
+  tie_band: 3
   coverage: 1
   domains:
     knowledge: 62.2
@@ -151,7 +189,7 @@ scores:
   code_url: null
   score: 72.12
   public: 71.45
-  tie_band: 2
+  tie_band: 3
   coverage: 1
   domains:
     knowledge: 64.4
@@ -171,7 +209,7 @@ scores:
   code_url: null
   score: 72.11
   public: 70.37
-  tie_band: 2
+  tie_band: 3
   coverage: 1
   domains:
     knowledge: 61.4
@@ -191,7 +229,7 @@ scores:
   code_url: null
   score: 71.8
   public: 75.34
-  tie_band: 2
+  tie_band: 3
   coverage: 1
   domains:
     knowledge: 67.8
@@ -222,6 +260,66 @@ scores:
   licence: cc-by-sa-4.0
   licence_classe: null
 - benchmark: jev-decision-index
+  name: APUS Reflex 2.2 (27B)
+  engine: apus-reflex2.2-jd400
+  kind: inference technique
+  base_model: Qwen/Qwen3.8-27B
+  params_b: 26.9
+  weights_url: https://huggingface.co/gump2049/APUS_Reflex2.2
+  code_url: null
+  score: 71.55
+  public: 73.91
+  tie_band: 3
+  coverage: 1
+  domains:
+    knowledge: 63.8
+    language: 75.7
+    retrieval: 75.4
+    tools: 89.7
+    arts: 63.6
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
+  name: Sieve 31B v4
+  engine: sieve-31b-v4
+  kind: full fine-tune
+  base_model: google/gemma-4-31B-it
+  params_b: 31.3
+  weights_url: https://huggingface.co/sthanika-ai/Sieve-31B-v4
+  code_url: null
+  score: 71.52
+  public: 72.01
+  tie_band: 3
+  coverage: 1
+  domains:
+    knowledge: 62.5
+    language: 71.8
+    retrieval: 75.9
+    tools: 87.2
+    arts: 61.6
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
+  name: Cerno 31B v1
+  engine: cerno-31b-v1
+  kind: full fine-tune
+  base_model: google/gemma-4-31B-it
+  params_b: 32.1
+  weights_url: https://huggingface.co/apertixai/cerno-31b-v1
+  code_url: null
+  score: 71.33
+  public: 71.45
+  tie_band: 4
+  coverage: 1
+  domains:
+    knowledge: 61.4
+    language: 72.6
+    retrieval: 74.0
+    tools: 86.5
+    arts: 61.8
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
   name: munku (Gemma 4 31B)
   engine: munku
   kind: full fine-tune
@@ -231,7 +329,7 @@ scores:
   code_url: null
   score: 71.25
   public: 71.1
-  tie_band: 3
+  tie_band: 4
   coverage: 1
   domains:
     knowledge: 59.2
@@ -239,26 +337,6 @@ scores:
     retrieval: 73.3
     tools: 86.8
     arts: 62.0
-  licence: apache-2.0
-  licence_classe: libre
-- benchmark: jev-decision-index
-  name: Sieve 31B v3
-  engine: sieve-31b-v3
-  kind: full fine-tune
-  base_model: google/gemma-4-31B-it
-  params_b: 31.3
-  weights_url: https://huggingface.co/sthanika-ai/Sieve-31B-v3
-  code_url: null
-  score: 71.1
-  public: 71.68
-  tie_band: 3
-  coverage: 1
-  domains:
-    knowledge: 61.2
-    language: 71.6
-    retrieval: 76.1
-    tools: 86.9
-    arts: 62.3
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
@@ -271,7 +349,7 @@ scores:
   code_url: null
   score: 70.86
   public: 69.82
-  tie_band: 3
+  tie_band: 4
   coverage: 1
   domains:
     knowledge: 58.9
@@ -311,7 +389,7 @@ scores:
   code_url: null
   score: 70.3
   public: 70.27
-  tie_band: 4
+  tie_band: 5
   coverage: 1
   domains:
     knowledge: 59.4
@@ -331,7 +409,7 @@ scores:
   code_url: null
   score: 70.3
   public: 73.39
-  tie_band: 4
+  tie_band: 5
   coverage: 1
   domains:
     knowledge: 62.5
@@ -351,7 +429,7 @@ scores:
   code_url: null
   score: 70.18
   public: 71.57
-  tie_band: 4
+  tie_band: 5
   coverage: 1
   domains:
     knowledge: 62.3
@@ -359,6 +437,26 @@ scores:
     retrieval: 71.8
     tools: 87.8
     arts: 63.5
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
+  name: Stealth Sheep 27B
+  engine: stealth-sheep-27b
+  kind: full fine-tune
+  base_model: Qwen/Qwen3.8-27B
+  params_b: 26.1
+  weights_url: https://huggingface.co/yabel/stealth-sheep-27b
+  code_url: null
+  score: 70.15
+  public: 73.3
+  tie_band: 5
+  coverage: 1
+  domains:
+    knowledge: 62.1
+    language: 76.1
+    retrieval: 73.8
+    tools: 88.2
+    arts: 66.7
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
@@ -371,7 +469,7 @@ scores:
   code_url: null
   score: 70.03
   public: 72.74
-  tie_band: 4
+  tie_band: 5
   coverage: 1
   domains:
     knowledge: 61.4
@@ -391,7 +489,7 @@ scores:
   code_url: null
   score: 69.92
   public: 70.05
-  tie_band: 4
+  tie_band: 5
   coverage: 1
   domains:
     knowledge: 60.0
@@ -411,7 +509,7 @@ scores:
   code_url: null
   score: 69.75
   public: 73.13
-  tie_band: 4
+  tie_band: 5
   coverage: 1
   domains:
     knowledge: 63.2
@@ -451,7 +549,7 @@ scores:
   code_url: null
   score: 69.39
   public: 70.28
-  tie_band: 5
+  tie_band: 6
   coverage: 1
   domains:
     knowledge: 60.8
@@ -471,7 +569,7 @@ scores:
   code_url: null
   score: 69.14
   public: 65.79
-  tie_band: 5
+  tie_band: 6
   coverage: 1
   domains:
     knowledge: 53.9
@@ -491,7 +589,7 @@ scores:
   code_url: null
   score: 68.96
   public: 69.73
-  tie_band: 5
+  tie_band: 6
   coverage: 0.9999
   domains:
     knowledge: 57.1
@@ -502,6 +600,26 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
+  name: Starlord 27B v2.1 Preview
+  engine: starlord-27b-v2.1-preview
+  kind: full fine-tune
+  base_model: Qwen/Qwen3.8-27B
+  params_b: 27.4
+  weights_url: https://huggingface.co/xsdfasfgsa/Starlord-27B-v2.1-preview
+  code_url: null
+  score: 68.84
+  public: 80.91
+  tie_band: 6
+  coverage: 1
+  domains:
+    knowledge: 82.0
+    language: 76.4
+    retrieval: 78.7
+    tools: 91.1
+    arts: 75.5
+  licence: cc-by-nc-nd-4.0
+  licence_classe: non_commercial
+- benchmark: jev-decision-index
   name: baselabs mammoth-1 (27B)
   engine: mammoth-1
   kind: full fine-tune
@@ -511,7 +629,7 @@ scores:
   code_url: null
   score: 68.44
   public: 75.34
-  tie_band: 6
+  tie_band: 7
   coverage: 1
   domains:
     knowledge: 68.0
@@ -522,6 +640,26 @@ scores:
   licence: other
   licence_classe: null
 - benchmark: jev-decision-index
+  name: IF-YFXJ-27B v1
+  engine: if-yfxj-27b-v1
+  kind: LoRA
+  base_model: Qwen/Qwen3.8-27B
+  params_b: 27.4
+  weights_url: https://huggingface.co/peng12345/IF-YFXJ-27B-v1
+  code_url: null
+  score: 68.42
+  public: 72.6
+  tie_band: 7
+  coverage: 1
+  domains:
+    knowledge: 60.0
+    language: 76.8
+    retrieval: 77.0
+    tools: 86.0
+    arts: 61.3
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
   name: Piccolo 27B
   engine: piccolo-27b
   kind: full fine-tune
@@ -531,7 +669,7 @@ scores:
   code_url: null
   score: 68.4
   public: 68.08
-  tie_band: 6
+  tie_band: 7
   coverage: 1
   domains:
     knowledge: 55.3
@@ -551,7 +689,7 @@ scores:
   code_url: null
   score: 68.23
   public: 71.88
-  tie_band: 6
+  tie_band: 7
   coverage: 0.9999
   domains:
     knowledge: 57.9
@@ -571,7 +709,7 @@ scores:
   code_url: null
   score: 68.1
   public: 62.8
-  tie_band: 6
+  tie_band: 7
   coverage: 1
   domains:
     knowledge: 52.3
@@ -591,7 +729,7 @@ scores:
   code_url: https://github.com/ALERIA-ML/aleria-judge/tree/v1.1.2
   score: 68.08
   public: 64.66
-  tie_band: 6
+  tie_band: 7
   coverage: 1
   domains:
     knowledge: 53.0
@@ -609,7 +747,7 @@ scores:
   code_url: null
   score: 67.98
   public: 67.74
-  tie_band: 6
+  tie_band: 7
   coverage: 1
   domains:
     knowledge: 55.3
@@ -629,7 +767,7 @@ scores:
   code_url: null
   score: 67.95
   public: 67.32
-  tie_band: 6
+  tie_band: 7
   coverage: 1
   domains:
     knowledge: 55.2
@@ -637,8 +775,6 @@ scores:
     retrieval: 67.0
     tools: 85.2
     arts: 51.0
-  licence: apache-2.0
-  licence_classe: libre
 - benchmark: jev-decision-index
   name: StartLux-Decision v1.1 27B
   engine: startlux-decision-v1.1-27b-instant
@@ -649,7 +785,7 @@ scores:
   code_url: null
   score: 67.92
   public: 72.88
-  tie_band: 6
+  tie_band: 7
   coverage: 1
   domains:
     knowledge: 60.7
@@ -669,7 +805,7 @@ scores:
   code_url: null
   score: 67.68
   public: 70.66
-  tie_band: 6
+  tie_band: 7
   coverage: 1
   domains:
     knowledge: 58.9
@@ -689,7 +825,7 @@ scores:
   code_url: null
   score: 67.67
   public: 69.72
-  tie_band: 6
+  tie_band: 7
   coverage: 1
   domains:
     knowledge: 60.7
@@ -707,7 +843,7 @@ scores:
   code_url: null
   score: 67.62
   public: 68.19
-  tie_band: 6
+  tie_band: 7
   coverage: 1
   domains:
     knowledge: 54.4
@@ -727,7 +863,7 @@ scores:
   code_url: null
   score: 67.57
   public: 65.46
-  tie_band: 6
+  tie_band: 7
   coverage: 1
   domains:
     knowledge: 53.8
@@ -747,7 +883,7 @@ scores:
   code_url: https://github.com/1000luca/FlexDM/tree/v1.0
   score: 67.56
   public: 63.63
-  tie_band: 6
+  tie_band: 7
   coverage: 1
   domains:
     knowledge: 51.1
@@ -765,7 +901,7 @@ scores:
   code_url: null
   score: 67.54
   public: 65.47
-  tie_band: 6
+  tie_band: 7
   coverage: 1
   domains:
     knowledge: 55.5
@@ -785,7 +921,7 @@ scores:
   code_url: null
   score: 67.48
   public: 68.03
-  tie_band: 7
+  tie_band: 8
   coverage: 1
   domains:
     knowledge: 56.9
@@ -805,7 +941,7 @@ scores:
   code_url: null
   score: 67.35
   public: 62.76
-  tie_band: 7
+  tie_band: 8
   coverage: 1
   domains:
     knowledge: 51.8
@@ -825,7 +961,7 @@ scores:
   code_url: null
   score: 67.31
   public: 71.62
-  tie_band: 7
+  tie_band: 8
   coverage: 1
   domains:
     knowledge: 58.9
@@ -836,26 +972,6 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
-  name: Starlord 27B v2.0 Preview
-  engine: starlord-27b-v2.0-preview
-  kind: full fine-tune
-  base_model: Qwen/Qwen3.8-27B
-  params_b: 27.4
-  weights_url: https://huggingface.co/xsdfasfgsa/Starlord-27B-v2.0-preview
-  code_url: null
-  score: 67.29
-  public: 78.5
-  tie_band: 7
-  coverage: 1
-  domains:
-    knowledge: 79.2
-    language: 75.1
-    retrieval: 77.4
-    tools: 89.7
-    arts: 67.0
-  licence: cc-by-nc-nd-4.0
-  licence_classe: non_commercial
-- benchmark: jev-decision-index
   name: vLLM-SR d3 (27B)
   engine: vllm-sr-d3-v310
   kind: full fine-tune
@@ -865,7 +981,7 @@ scores:
   code_url: null
   score: 67.15
   public: 65.45
-  tie_band: 7
+  tie_band: 8
   coverage: 1
   domains:
     knowledge: 55.3
@@ -883,7 +999,7 @@ scores:
   code_url: null
   score: 66.96
   public: 62.03
-  tie_band: 7
+  tie_band: 8
   coverage: 1
   domains:
     knowledge: 50.7
@@ -903,7 +1019,7 @@ scores:
   code_url: null
   score: 66.88
   public: 66.46
-  tie_band: 7
+  tie_band: 8
   coverage: 0.9993
   domains:
     knowledge: 55.8
@@ -921,7 +1037,7 @@ scores:
   code_url: null
   score: 66.6
   public: 67.52
-  tie_band: 7
+  tie_band: 8
   coverage: 1
   domains:
     knowledge: 57.1
@@ -939,7 +1055,7 @@ scores:
   code_url: null
   score: 66.53
   public: 68.98
-  tie_band: 8
+  tie_band: 9
   coverage: 1
   domains:
     knowledge: 60.1
@@ -959,7 +1075,7 @@ scores:
   code_url: null
   score: 66.47
   public: 65.52
-  tie_band: 8
+  tie_band: 9
   coverage: 1
   domains:
     knowledge: 52.8
@@ -979,7 +1095,7 @@ scores:
   code_url: null
   score: 66.26
   public: 69.35
-  tie_band: 8
+  tie_band: 9
   coverage: 1
   domains:
     knowledge: 53.5
@@ -999,7 +1115,7 @@ scores:
   code_url: null
   score: 66.15
   public: 67.58
-  tie_band: 8
+  tie_band: 9
   coverage: 1
   domains:
     knowledge: 56.6
@@ -1017,7 +1133,7 @@ scores:
   code_url: null
   score: 66.03
   public: 64.27
-  tie_band: 8
+  tie_band: 9
   coverage: 1
   domains:
     knowledge: 50.3
@@ -1037,7 +1153,7 @@ scores:
   code_url: null
   score: 65.94
   public: 65.47
-  tie_band: 8
+  tie_band: 9
   coverage: 1
   domains:
     knowledge: 52.0
@@ -1057,7 +1173,7 @@ scores:
   code_url: null
   score: 65.77
   public: 70.72
-  tie_band: 8
+  tie_band: 9
   coverage: 1
   domains:
     knowledge: 55.0
@@ -1077,7 +1193,7 @@ scores:
   code_url: null
   score: 65.74
   public: 65.41
-  tie_band: 8
+  tie_band: 9
   coverage: 0.9995
   domains:
     knowledge: 52.9
@@ -1095,7 +1211,7 @@ scores:
   code_url: null
   score: 65.21
   public: 74.66
-  tie_band: 9
+  tie_band: 10
   coverage: 0.9858
   domains:
     knowledge: 64.7
@@ -1115,7 +1231,7 @@ scores:
   code_url: null
   score: 64.85
   public: 59.31
-  tie_band: 9
+  tie_band: 10
   coverage: 1
   domains:
     knowledge: 48.0
@@ -1135,7 +1251,7 @@ scores:
   code_url: null
   score: 64.81
   public: 64.94
-  tie_band: 9
+  tie_band: 10
   coverage: 1
   domains:
     knowledge: 52.4
@@ -1155,7 +1271,7 @@ scores:
   code_url: null
   score: 64.75
   public: 65.39
-  tie_band: 9
+  tie_band: 10
   coverage: 1
   domains:
     knowledge: 51.1
@@ -1175,7 +1291,7 @@ scores:
   code_url: https://github.com/wcole3/jev-brain/tree/di-0.3-gemma-4-31b-r2
   score: 64.61
   public: 61.69
-  tie_band: 9
+  tie_band: 10
   coverage: 1
   domains:
     knowledge: 48.6
@@ -1193,7 +1309,7 @@ scores:
   code_url: null
   score: 64.57
   public: 68.21
-  tie_band: 9
+  tie_band: 10
   coverage: 1
   domains:
     knowledge: 55.1
@@ -1213,7 +1329,7 @@ scores:
   code_url: null
   score: 64.4
   public: 60.46
-  tie_band: 9
+  tie_band: 10
   coverage: 1
   domains:
     knowledge: 48.2
@@ -1224,25 +1340,25 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
-  name: IF-decision-27B v1
-  engine: if-decision-27b-v1
-  kind: LoRA
+  name: FlyAI-Decision-27B
+  engine: flyai-decision-27b
+  kind: full fine-tune
   base_model: Qwen/Qwen3.8-27B
   params_b: 27.4
-  weights_url: https://huggingface.co/peng12345/IF-decision-27b
+  weights_url: https://huggingface.co/FlyaiLab/FlyAI-Decision-27B
   code_url: null
-  score: 64.24
-  public: 70.92
-  tie_band: 10
+  score: 64.25
+  public: 65.74
+  tie_band: 11
   coverage: 1
   domains:
-    knowledge: 55.9
-    language: 75.4
-    retrieval: 76.3
-    tools: 86.5
-    arts: 59.0
-  licence: apache-2.0
-  licence_classe: libre
+    knowledge: 52.2
+    language: 73.0
+    retrieval: 64.8
+    tools: 80.2
+    arts: 57.4
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
 - benchmark: jev-decision-index
   name: Darwin-27B-RSI-Decision
   engine: darwin-27b-rsi-decision
@@ -1253,7 +1369,7 @@ scores:
   code_url: null
   score: 64.18
   public: 68.77
-  tie_band: 10
+  tie_band: 11
   coverage: 1
   domains:
     knowledge: 54.0
@@ -1273,7 +1389,7 @@ scores:
   code_url: null
   score: 63.83
   public: 61.78
-  tie_band: 10
+  tie_band: 11
   coverage: 1
   domains:
     knowledge: 51.0
@@ -1293,7 +1409,7 @@ scores:
   code_url: https://github.com/MorrisZJ/anyjev-l0-gemma
   score: 63.65
   public: 59.79
-  tie_band: 10
+  tie_band: 11
   coverage: 1
   domains:
     knowledge: 47.8
@@ -1301,6 +1417,26 @@ scores:
     retrieval: 63.5
     tools: 76.4
     arts: 48.0
+- benchmark: jev-decision-index
+  name: PKU-KCL-Meteor-9B v1.5
+  engine: pku-kcl-meteor-9b-v1.5
+  kind: full fine-tune
+  base_model: Qwen/Qwen3.5-9B
+  params_b: 8.4
+  weights_url: https://huggingface.co/chiranko/PKU-KCL-Meteor-v1.5-9B
+  code_url: null
+  score: 63.55
+  public: 70.48
+  tie_band: 11
+  coverage: 1
+  domains:
+    knowledge: 56.2
+    language: 73.4
+    retrieval: 72.4
+    tools: 88.3
+    arts: 63.2
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
 - benchmark: jev-decision-index
   name: Quyet-1.2-Large
   engine: quyet-1.2-large
@@ -1311,7 +1447,7 @@ scores:
   code_url: null
   score: 63.06
   public: 62.73
-  tie_band: 11
+  tie_band: 12
   coverage: 1
   domains:
     knowledge: 53.2
@@ -1331,7 +1467,7 @@ scores:
   code_url: https://github.com/krishna-gogineni-765/deck31b
   score: 63.05
   public: 58.19
-  tie_band: 11
+  tie_band: 12
   coverage: 0.9481
   domains:
     knowledge: 46.7
@@ -1349,7 +1485,7 @@ scores:
   code_url: https://github.com/aminry/decisio
   score: 62.68
   public: 58.09
-  tie_band: 11
+  tie_band: 12
   coverage: 1
   domains:
     knowledge: 47.2
@@ -1367,7 +1503,7 @@ scores:
   code_url: null
   score: 62.48
   public: 68.77
-  tie_band: 11
+  tie_band: 12
   coverage: 1
   domains:
     knowledge: 51.7
@@ -1387,7 +1523,7 @@ scores:
   code_url: null
   score: 62.33
   public: 69.37
-  tie_band: 11
+  tie_band: 12
   coverage: 1
   domains:
     knowledge: 54.1
@@ -1407,7 +1543,7 @@ scores:
   code_url: null
   score: 61.96
   public: 64.1
-  tie_band: 12
+  tie_band: 13
   coverage: 1
   domains:
     knowledge: 53.3
@@ -1418,6 +1554,26 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
+  name: Starlord 9B v2.1 Preview
+  engine: starlord-9b-v2.1-preview
+  kind: full fine-tune
+  base_model: Qwen/Qwen3.5-9B
+  params_b: 9.4
+  weights_url: https://huggingface.co/xsdfasfgsa/Starlord-9B-v2.1-preview
+  code_url: null
+  score: 61.72
+  public: 79.44
+  tie_band: 13
+  coverage: 1
+  domains:
+    knowledge: 79.0
+    language: 74.3
+    retrieval: 78.5
+    tools: 91.1
+    arts: 74.3
+  licence: cc-by-nc-nd-4.0
+  licence_classe: non_commercial
+- benchmark: jev-decision-index
   name: Decider chat · Gemma-4-31B
   engine: decider-chat-gemma4-31b
   kind: inference technique
@@ -1427,7 +1583,7 @@ scores:
   code_url: https://github.com/Mapika/decider
   score: 61.63
   public: 57.79
-  tie_band: 12
+  tie_band: 13
   coverage: 0.76
   domains:
     knowledge: 45.5
@@ -1445,7 +1601,7 @@ scores:
   code_url: null
   score: 61.49
   public: 65.1
-  tie_band: 12
+  tie_band: 13
   coverage: 1
   domains:
     knowledge: 46.7
@@ -1465,7 +1621,7 @@ scores:
   code_url: null
   score: 61.48
   public: 70.55
-  tie_band: 12
+  tie_band: 13
   coverage: 1
   domains:
     knowledge: 56.8
@@ -1485,7 +1641,7 @@ scores:
   code_url: null
   score: 61.46
   public: 69.55
-  tie_band: 12
+  tie_band: 13
   coverage: 1
   domains:
     knowledge: 57.5
@@ -1505,7 +1661,7 @@ scores:
   code_url: null
   score: 61.12
   public: 57.7
-  tie_band: 12
+  tie_band: 13
   coverage: 0.9993
   domains:
     knowledge: 42.8
@@ -1525,7 +1681,7 @@ scores:
   code_url: null
   score: 60.27
   public: 58.36
-  tie_band: 13
+  tie_band: 14
   coverage: 0.9995
   domains:
     knowledge: 44.8
@@ -1545,7 +1701,7 @@ scores:
   code_url: null
   score: 60.26
   public: 72.24
-  tie_band: 13
+  tie_band: 14
   coverage: 1
   domains:
     knowledge: 60.6
@@ -1565,7 +1721,7 @@ scores:
   code_url: null
   score: 60.24
   public: 60.7
-  tie_band: 13
+  tie_band: 14
   coverage: 1
   domains:
     knowledge: 57.1
@@ -1583,7 +1739,7 @@ scores:
   code_url: null
   score: 60.14
   public: 66.26
-  tie_band: 13
+  tie_band: 14
   coverage: 1
   domains:
     knowledge: 52.1
@@ -1603,7 +1759,7 @@ scores:
   code_url: null
   score: 60.12
   public: 63.3
-  tie_band: 13
+  tie_band: 14
   coverage: 1
   domains:
     knowledge: 45.6
@@ -1623,7 +1779,7 @@ scores:
   code_url: null
   score: 59.97
   public: 57.15
-  tie_band: 13
+  tie_band: 14
   coverage: 0.9993
   domains:
     knowledge: 42.5
@@ -1643,7 +1799,7 @@ scores:
   code_url: null
   score: 59.89
   public: 68.02
-  tie_band: 13
+  tie_band: 14
   coverage: 1
   domains:
     knowledge: 56.8
@@ -1663,7 +1819,7 @@ scores:
   code_url: null
   score: 59.82
   public: 65.55
-  tie_band: 13
+  tie_band: 14
   coverage: 1
   domains:
     knowledge: 51.6
@@ -1683,7 +1839,7 @@ scores:
   code_url: null
   score: 59.75
   public: 71.97
-  tie_band: 13
+  tie_band: 14
   coverage: 1
   domains:
     knowledge: 60.5
@@ -1703,7 +1859,7 @@ scores:
   code_url: null
   score: 59.65
   public: 58.92
-  tie_band: 13
+  tie_band: 14
   coverage: 1
   domains:
     knowledge: 44.9
@@ -1723,7 +1879,7 @@ scores:
   code_url: null
   score: 59.56
   public: 56.69
-  tie_band: 13
+  tie_band: 14
   coverage: 1
   domains:
     knowledge: 45.7
@@ -1743,7 +1899,7 @@ scores:
   code_url: null
   score: 59.44
   public: 59.46
-  tie_band: 13
+  tie_band: 14
   coverage: 1
   domains:
     knowledge: 45.5
@@ -1754,6 +1910,44 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
+  name: SingVL S1 4B (v2)
+  engine: singvl-4b-v2
+  kind: full fine-tune
+  base_model: null
+  params_b: 4.5
+  weights_url: https://huggingface.co/inclusionAI/SingVL_S1_4B
+  code_url: null
+  score: 59.35
+  public: 70.95
+  tie_band: 15
+  coverage: 1
+  domains:
+    knowledge: 57.0
+    language: 73.9
+    retrieval: 73.2
+    tools: 87.9
+    arts: 64.0
+- benchmark: jev-decision-index
+  name: PKU-KCL-Meteor-4B v1.5
+  engine: pku-kcl-meteor-4b-v1.5
+  kind: full fine-tune
+  base_model: Qwen/Qwen3.5-4B
+  params_b: 4.5
+  weights_url: https://huggingface.co/chiranko/PKU-KCL-Meteor-v1.5-4B
+  code_url: null
+  score: 59.25
+  public: 69.43
+  tie_band: 15
+  coverage: 1
+  domains:
+    knowledge: 53.9
+    language: 71.6
+    retrieval: 73.2
+    tools: 88.4
+    arts: 61.5
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
+- benchmark: jev-decision-index
   name: Jev 1.13
   engine: jev-1.13.0
   kind: hosted API
@@ -1763,7 +1957,7 @@ scores:
   code_url: null
   score: 59.22
   public: 57.96
-  tie_band: 14
+  tie_band: 15
   coverage: 1
   domains:
     knowledge: 53.9
@@ -1781,7 +1975,7 @@ scores:
   code_url: null
   score: 59.19
   public: 69.28
-  tie_band: 14
+  tie_band: 15
   coverage: 0.9993
   domains:
     knowledge: 53.7
@@ -1801,7 +1995,7 @@ scores:
   code_url: null
   score: 59.07
   public: 63.62
-  tie_band: 14
+  tie_band: 15
   coverage: 1
   domains:
     knowledge: 52.0
@@ -1821,7 +2015,7 @@ scores:
   code_url: null
   score: 58.98
   public: 66.83
-  tie_band: 14
+  tie_band: 15
   coverage: 1
   domains:
     knowledge: 49.4
@@ -1841,7 +2035,7 @@ scores:
   code_url: null
   score: 58.95
   public: 56.59
-  tie_band: 14
+  tie_band: 15
   coverage: 0.9995
   domains:
     knowledge: 43.3
@@ -1861,7 +2055,7 @@ scores:
   code_url: null
   score: 58.84
   public: 59.23
-  tie_band: 14
+  tie_band: 15
   coverage: 1
   domains:
     knowledge: 47.3
@@ -1881,7 +2075,7 @@ scores:
   code_url: https://github.com/caiovicentino/eikos
   score: 58.79
   public: 52.85
-  tie_band: 14
+  tie_band: 15
   coverage: 0.76
   domains:
     knowledge: 40.0
@@ -1901,7 +2095,7 @@ scores:
   code_url: https://github.com/kshetrajna12/reflex
   score: 58.77
   public: 57.34
-  tie_band: 14
+  tie_band: 15
   coverage: 1
   domains:
     knowledge: 37.3
@@ -1919,7 +2113,7 @@ scores:
   code_url: null
   score: 58.6
   public: 65.64
-  tie_band: 14
+  tie_band: 15
   coverage: 1
   domains:
     knowledge: 51.7
@@ -1939,7 +2133,7 @@ scores:
   code_url: null
   score: 58.42
   public: 65.51
-  tie_band: 14
+  tie_band: 16
   coverage: 1
   domains:
     knowledge: 50.4
@@ -1959,7 +2153,7 @@ scores:
   code_url: null
   score: 58.36
   public: 69
-  tie_band: 14
+  tie_band: 16
   coverage: 1
   domains:
     knowledge: 52.3
@@ -1970,6 +2164,26 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
+  name: Starlord 4B v2.1 Preview
+  engine: starlord-4b-v2.1-preview
+  kind: full fine-tune
+  base_model: Qwen/Qwen3.5-4B
+  params_b: 4.5
+  weights_url: https://huggingface.co/xsdfasfgsa/Starlord-4B-v2.1-preview
+  code_url: null
+  score: 58.12
+  public: 77.86
+  tie_band: 16
+  coverage: 1
+  domains:
+    knowledge: 76.6
+    language: 72.2
+    retrieval: 77.9
+    tools: 90.3
+    arts: 72.9
+  licence: cc-by-nc-nd-4.0
+  licence_classe: non_commercial
+- benchmark: jev-decision-index
   name: StartLux-Decision v1.1 9B
   engine: startlux-decision-v1.1-9b-instant
   kind: full fine-tune
@@ -1979,7 +2193,7 @@ scores:
   code_url: null
   score: 58.07
   public: 69.98
-  tie_band: 15
+  tie_band: 16
   coverage: 1
   domains:
     knowledge: 53.4
@@ -1999,7 +2213,7 @@ scores:
   code_url: null
   score: 58.01
   public: 56.97
-  tie_band: 15
+  tie_band: 16
   coverage: 1
   domains:
     knowledge: 46.0
@@ -2019,7 +2233,7 @@ scores:
   code_url: null
   score: 57.61
   public: 59.73
-  tie_band: 15
+  tie_band: 16
   coverage: 1
   domains:
     knowledge: 42.6
@@ -2039,7 +2253,7 @@ scores:
   code_url: null
   score: 57.35
   public: 53.64
-  tie_band: 15
+  tie_band: 17
   coverage: 1
   domains:
     knowledge: 41.4
@@ -2047,8 +2261,6 @@ scores:
     retrieval: 53.7
     tools: 73.5
     arts: 41.6
-  licence: apache-2.0
-  licence_classe: libre
 - benchmark: jev-decision-index
   name: Piccolo 9B
   engine: piccolo-9b
@@ -2059,7 +2271,7 @@ scores:
   code_url: null
   score: 57.34
   public: 60.3
-  tie_band: 15
+  tie_band: 17
   coverage: 1
   domains:
     knowledge: 44.4
@@ -2067,6 +2279,46 @@ scores:
     retrieval: 66.2
     tools: 75.1
     arts: 45.7
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
+  name: Nexus SmallDecision 26B-A4B v2.0
+  engine: nexus-smalldecision-26b-a4b
+  kind: LoRA
+  base_model: nvidia/Gemma-4-26B-A4B-NVFP4
+  params_b: 25.8
+  weights_url: https://huggingface.co/nexus-syntegra/Nexus-SmallDecision-26B-A4B-v2.0-SystemOne-Jev
+  code_url: null
+  score: 57.31
+  public: 53.54
+  tie_band: 17
+  coverage: 1
+  domains:
+    knowledge: 39.6
+    language: 58.1
+    retrieval: 60.0
+    tools: 69.0
+    arts: 36.2
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
+  name: Domr-Decide-Loop-4B v1
+  engine: domr-decide-loop-4b-v1
+  kind: full fine-tune
+  base_model: perplexity-ai/pplx-decider-flash-v1.3
+  params_b: 4.5
+  weights_url: https://huggingface.co/runelab-ai/Domr-Decide-Loop-4B-v1
+  code_url: null
+  score: 57.31
+  public: 63.89
+  tie_band: 17
+  coverage: 1
+  domains:
+    knowledge: 49.6
+    language: 68.4
+    retrieval: 67.4
+    tools: 84.4
+    arts: 44.6
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
@@ -2079,7 +2331,7 @@ scores:
   code_url: null
   score: 57.25
   public: 68.01
-  tie_band: 15
+  tie_band: 17
   coverage: 0.9993
   domains:
     knowledge: 51.4
@@ -2099,7 +2351,7 @@ scores:
   code_url: https://github.com/featherless-ai/simple-jev
   score: 56.99
   public: 56.05
-  tie_band: 16
+  tie_band: 17
   coverage: 0.76
   domains:
     knowledge: 36.9
@@ -2107,44 +2359,6 @@ scores:
     retrieval: 63.2
     tools: 76.2
     arts: 40.8
-- benchmark: jev-decision-index
-  name: Starlord 4B Preview
-  engine: starlord-4b-preview
-  kind: full fine-tune
-  base_model: Qwen/Qwen3.5-4B
-  params_b: 4.5
-  weights_url: https://huggingface.co/xsdfasfgsa/Starlord-4B-preview
-  code_url: null
-  score: 56.94
-  public: 74.55
-  tie_band: 16
-  coverage: 1
-  domains:
-    knowledge: 71.4
-    language: 70.1
-    retrieval: 78.0
-    tools: 88.2
-    arts: 62.5
-  licence: cc-by-nc-nd-4.0
-  licence_classe: non_commercial
-- benchmark: jev-decision-index
-  name: SingVL S1 4B
-  engine: singvl-s1-4b
-  kind: full fine-tune
-  base_model: null
-  params_b: 4.5
-  weights_url: https://huggingface.co/inclusionAI/SingVL_S1_4B
-  code_url: null
-  score: 56.75
-  public: 69.76
-  tie_band: 16
-  coverage: 1
-  domains:
-    knowledge: 54.9
-    language: 73.7
-    retrieval: 72.4
-    tools: 86.3
-    arts: 62.3
 - benchmark: jev-decision-index
   name: Tern-35B-A3B
   engine: tern-35b-a3b
@@ -2155,7 +2369,7 @@ scores:
   code_url: null
   score: 56.62
   public: 59.01
-  tie_band: 16
+  tie_band: 17
   coverage: 0.9997
   domains:
     knowledge: 43.2
@@ -2175,7 +2389,7 @@ scores:
   code_url: https://github.com/invergent-ai/surogate
   score: 56.42
   public: 58.28
-  tie_band: 16
+  tie_band: 18
   coverage: 0.76
   domains:
     knowledge: 46.0
@@ -2195,7 +2409,7 @@ scores:
   code_url: null
   score: 56.22
   public: 59.68
-  tie_band: 16
+  tie_band: 18
   coverage: 1
   domains:
     knowledge: 43.7
@@ -2215,7 +2429,7 @@ scores:
   code_url: null
   score: 55.99
   public: 66.76
-  tie_band: 17
+  tie_band: 18
   coverage: 1
   domains:
     knowledge: 47.3
@@ -2235,7 +2449,7 @@ scores:
   code_url: null
   score: 55.93
   public: 63.19
-  tie_band: 17
+  tie_band: 18
   coverage: 1
   domains:
     knowledge: 49.5
@@ -2255,7 +2469,7 @@ scores:
   code_url: null
   score: 55.92
   public: 58.21
-  tie_band: 17
+  tie_band: 18
   coverage: 1
   domains:
     knowledge: 45.1
@@ -2266,6 +2480,26 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
+  name: DawDun-4B v1
+  engine: dawdun-4b-v1
+  kind: full fine-tune
+  base_model: Qwen/Qwen3.5-4B
+  params_b: 4.5
+  weights_url: https://huggingface.co/Doffe/DawDun-4B-v1
+  code_url: null
+  score: 55.89
+  public: 68.5
+  tie_band: 18
+  coverage: 1
+  domains:
+    knowledge: 50.6
+    language: 72.4
+    retrieval: 74.7
+    tools: 86.8
+    arts: 58.7
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
+- benchmark: jev-decision-index
   name: Valen-Decision 1.5 9B
   engine: valen-1.5-9b
   kind: full fine-tune
@@ -2275,7 +2509,7 @@ scores:
   code_url: null
   score: 55.85
   public: 70.61
-  tie_band: 17
+  tie_band: 18
   coverage: 0.9859
   domains:
     knowledge: 55.0
@@ -2295,7 +2529,7 @@ scores:
   code_url: null
   score: 55.57
   public: 53.42
-  tie_band: 17
+  tie_band: 18
   coverage: 0.9993
   domains:
     knowledge: 41.2
@@ -2303,6 +2537,26 @@ scores:
     retrieval: 54.4
     tools: 73.2
     arts: 39.0
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
+  name: eshbartur (Qwen3.5 4B)
+  engine: eshbartur
+  kind: LoRA + head
+  base_model: Qwen/Qwen3.5-4B
+  params_b: 4.2
+  weights_url: https://huggingface.co/plantwaterer/eshbartur
+  code_url: null
+  score: 55.57
+  public: 63.23
+  tie_band: 18
+  coverage: 1
+  domains:
+    knowledge: 44.8
+    language: 66.9
+    retrieval: 69.1
+    tools: 82.8
+    arts: 53.9
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
@@ -2315,7 +2569,7 @@ scores:
   code_url: null
   score: 55.39
   public: 63.2
-  tie_band: 17
+  tie_band: 19
   coverage: 1
   domains:
     knowledge: 43.1
@@ -2335,7 +2589,7 @@ scores:
   code_url: null
   score: 55.35
   public: 62.3
-  tie_band: 17
+  tie_band: 19
   coverage: 1
   domains:
     knowledge: 44.7
@@ -2355,7 +2609,7 @@ scores:
   code_url: null
   score: 55.29
   public: 57.67
-  tie_band: 17
+  tie_band: 19
   coverage: 1
   domains:
     knowledge: 41.9
@@ -2375,7 +2629,7 @@ scores:
   code_url: null
   score: 55.14
   public: 63.35
-  tie_band: 17
+  tie_band: 19
   coverage: 1
   domains:
     knowledge: 49.0
@@ -2393,7 +2647,7 @@ scores:
   code_url: null
   score: 54.92
   public: 61.71
-  tie_band: 18
+  tie_band: 19
   coverage: 1
   domains:
     knowledge: 52.8
@@ -2413,7 +2667,7 @@ scores:
   code_url: null
   score: 54.92
   public: 70.45
-  tie_band: 18
+  tie_band: 19
   coverage: 1
   domains:
     knowledge: 56.0
@@ -2433,7 +2687,7 @@ scores:
   code_url: null
   score: 54.8
   public: 67.81
-  tie_band: 18
+  tie_band: 19
   coverage: 1
   domains:
     knowledge: 50.2
@@ -2453,7 +2707,7 @@ scores:
   code_url: https://github.com/Mapika/decider
   score: 54.67
   public: 51.57
-  tie_band: 18
+  tie_band: 19
   coverage: 0.76
   domains:
     knowledge: 38.3
@@ -2471,7 +2725,7 @@ scores:
   code_url: null
   score: 54.29
   public: 60.06
-  tie_band: 18
+  tie_band: 20
   coverage: 1
   domains:
     knowledge: 41.4
@@ -2491,7 +2745,7 @@ scores:
   code_url: null
   score: 54.27
   public: 57.79
-  tie_band: 18
+  tie_band: 20
   coverage: 1
   domains:
     knowledge: 43.3
@@ -2511,7 +2765,7 @@ scores:
   code_url: null
   score: 54.09
   public: 52.68
-  tie_band: 18
+  tie_band: 20
   coverage: 0.9481
   domains:
     knowledge: 36.5
@@ -2531,7 +2785,7 @@ scores:
   code_url: null
   score: 53.96
   public: 61.69
-  tie_band: 19
+  tie_band: 20
   coverage: 0.9999
   domains:
     knowledge: 40.8
@@ -2551,7 +2805,7 @@ scores:
   code_url: null
   score: 53.88
   public: 65.05
-  tie_band: 19
+  tie_band: 20
   coverage: 1
   domains:
     knowledge: 46.7
@@ -2571,7 +2825,7 @@ scores:
   code_url: null
   score: 53.62
   public: 52.28
-  tie_band: 19
+  tie_band: 20
   coverage: 1
   domains:
     knowledge: 35.5
@@ -2591,7 +2845,7 @@ scores:
   code_url: null
   score: 53.5
   public: 58.03
-  tie_band: 19
+  tie_band: 20
   coverage: 1
   domains:
     knowledge: 43.7
@@ -2602,6 +2856,26 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
+  name: Saif 4B v2.1
+  engine: saif-4b-v2.1
+  kind: full fine-tune
+  base_model: Qwen/Qwen3.5-4B
+  params_b: 4.2
+  weights_url: https://huggingface.co/GyrTechnology/saif-4b
+  code_url: null
+  score: 53.35
+  public: 62.94
+  tie_band: 21
+  coverage: 1
+  domains:
+    knowledge: 41.4
+    language: 68.1
+    retrieval: 68.6
+    tools: 83.7
+    arts: 56.0
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
+- benchmark: jev-decision-index
   name: Verdin-4B v1.2
   engine: verdin-4b-v1.2
   kind: full fine-tune
@@ -2611,7 +2885,7 @@ scores:
   code_url: null
   score: 53.12
   public: 61.84
-  tie_band: 19
+  tie_band: 21
   coverage: 1
   domains:
     knowledge: 43.6
@@ -2631,7 +2905,7 @@ scores:
   code_url: null
   score: 53.05
   public: 65.3
-  tie_band: 20
+  tie_band: 21
   coverage: 1
   domains:
     knowledge: 50.1
@@ -2651,7 +2925,7 @@ scores:
   code_url: null
   score: 53.02
   public: 62.17
-  tie_band: 20
+  tie_band: 21
   coverage: 1
   domains:
     knowledge: 43.6
@@ -2671,7 +2945,7 @@ scores:
   code_url: null
   score: 52.85
   public: 51.9
-  tie_band: 20
+  tie_band: 21
   coverage: 1
   domains:
     knowledge: 35.0
@@ -2691,7 +2965,7 @@ scores:
   code_url: null
   score: 52.83
   public: 58.51
-  tie_band: 20
+  tie_band: 21
   coverage: 1
   domains:
     knowledge: 38.2
@@ -2711,7 +2985,7 @@ scores:
   code_url: null
   score: 52.79
   public: 67.02
-  tie_band: 20
+  tie_band: 21
   coverage: 1
   domains:
     knowledge: 49.4
@@ -2731,7 +3005,7 @@ scores:
   code_url: null
   score: 52.76
   public: 61.25
-  tie_band: 20
+  tie_band: 21
   coverage: 1
   domains:
     knowledge: 47.9
@@ -2751,7 +3025,7 @@ scores:
   code_url: null
   score: 52.6
   public: 57.37
-  tie_band: 20
+  tie_band: 21
   coverage: 1
   domains:
     knowledge: 38.0
@@ -2771,7 +3045,7 @@ scores:
   code_url: null
   score: 52.55
   public: 51.4
-  tie_band: 20
+  tie_band: 21
   coverage: 1
   domains:
     knowledge: 31.4
@@ -2791,7 +3065,7 @@ scores:
   code_url: null
   score: 52.21
   public: 64.85
-  tie_band: 20
+  tie_band: 22
   coverage: 1
   domains:
     knowledge: 49.5
@@ -2802,6 +3076,24 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
+  name: LemonDecider 4B v3.2
+  engine: lemondecider-4b-v3.2
+  kind: full fine-tune
+  base_model: Qwen/Qwen3.5-4B
+  params_b: 4.5
+  weights_url: https://huggingface.co/inclusionAI/LemonDecider
+  code_url: null
+  score: 52.14
+  public: 64.25
+  tie_band: 22
+  coverage: 0.9993
+  domains:
+    knowledge: 45.2
+    language: 67.5
+    retrieval: 73.0
+    tools: 80.1
+    arts: 58.5
+- benchmark: jev-decision-index
   name: LatentMesh Blitz 4B v1
   engine: latentmesh-blitz-4b-v1
   kind: LoRA
@@ -2811,7 +3103,7 @@ scores:
   code_url: null
   score: 51.94
   public: 59.66
-  tie_band: 21
+  tie_band: 22
   coverage: 1
   domains:
     knowledge: 37.9
@@ -2822,26 +3114,6 @@ scores:
   licence: other
   licence_classe: null
 - benchmark: jev-decision-index
-  name: Saif 4B v2
-  engine: saif-4b-v2
-  kind: full fine-tune
-  base_model: Qwen/Qwen3.5-4B
-  params_b: 4.2
-  weights_url: https://huggingface.co/GyrTechnology/saif-4b
-  code_url: null
-  score: 51.68
-  public: 57.71
-  tie_band: 21
-  coverage: 1
-  domains:
-    knowledge: 34.2
-    language: 63.4
-    retrieval: 59.9
-    tools: 83.1
-    arts: 53.1
-  licence: cc-by-nc-4.0
-  licence_classe: non_commercial
-- benchmark: jev-decision-index
   name: vev-4b-v2
   engine: vev-4b-v2
   kind: LoRA
@@ -2851,7 +3123,7 @@ scores:
   code_url: null
   score: 51.11
   public: 60.32
-  tie_band: 21
+  tie_band: 23
   coverage: 1
   domains:
     knowledge: 38.6
@@ -2871,7 +3143,7 @@ scores:
   code_url: null
   score: 51.06
   public: 57.19
-  tie_band: 21
+  tie_band: 23
   coverage: 0.9983
   domains:
     knowledge: 41.0
@@ -2891,7 +3163,7 @@ scores:
   code_url: null
   score: 50.9
   public: 51.53
-  tie_band: 22
+  tie_band: 23
   coverage: 1
   domains:
     knowledge: 35.3
@@ -2911,7 +3183,7 @@ scores:
   code_url: https://github.com/aminry/decisio
   score: 50.82
   public: 48.43
-  tie_band: 22
+  tie_band: 23
   coverage: 1
   domains:
     knowledge: 33.4
@@ -2929,7 +3201,7 @@ scores:
   code_url: null
   score: 50.11
   public: 68.97
-  tie_band: 22
+  tie_band: 24
   coverage: 1
   domains:
     knowledge: 52.4
@@ -2949,7 +3221,7 @@ scores:
   code_url: null
   score: 50
   public: 57.14
-  tie_band: 22
+  tie_band: 24
   coverage: 1
   domains:
     knowledge: 40.0
@@ -2969,7 +3241,7 @@ scores:
   code_url: null
   score: 49.97
   public: 54.9
-  tie_band: 23
+  tie_band: 24
   coverage: 1
   domains:
     knowledge: 39.8
@@ -2989,7 +3261,7 @@ scores:
   code_url: null
   score: 49.93
   public: 60.61
-  tie_band: 23
+  tie_band: 24
   coverage: 1
   domains:
     knowledge: 42.3
@@ -3009,7 +3281,7 @@ scores:
   code_url: null
   score: 49.87
   public: 69.01
-  tie_band: 23
+  tie_band: 24
   coverage: 0.9859
   domains:
     knowledge: 51.5
@@ -3029,7 +3301,7 @@ scores:
   code_url: null
   score: 49.82
   public: 59.59
-  tie_band: 23
+  tie_band: 24
   coverage: 1
   domains:
     knowledge: 44.1
@@ -3049,7 +3321,7 @@ scores:
   code_url: null
   score: 49.68
   public: 60
-  tie_band: 23
+  tie_band: 24
   coverage: 1
   domains:
     knowledge: 40.8
@@ -3069,7 +3341,7 @@ scores:
   code_url: https://github.com/JoshuaSP/open-jev
   score: 49.53
   public: 50.14
-  tie_band: 23
+  tie_band: 24
   coverage: 0.76
   domains:
     knowledge: 32.5
@@ -3077,6 +3349,26 @@ scores:
     retrieval: 58.4
     tools: 70.2
     arts: 32.0
+- benchmark: jev-decision-index
+  name: mentat-Spice-4B
+  engine: mentat-spice-4b
+  kind: LoRA
+  base_model: Qwen/Qwen3.5-4B
+  params_b: 4.5
+  weights_url: https://huggingface.co/yunqu/mentat-Spice-4B
+  code_url: null
+  score: 49.43
+  public: 72.83
+  tie_band: 24
+  coverage: 0.9998
+  domains:
+    knowledge: 66.2
+    language: 68.2
+    retrieval: 74.5
+    tools: 85.6
+    arts: 75.1
+  licence: apache-2.0
+  licence_classe: libre
 - benchmark: jev-decision-index
   name: Decision 4B Preview (EpochEcho)
   engine: epochecho-decision-4b-preview
@@ -3087,7 +3379,7 @@ scores:
   code_url: null
   score: 49.17
   public: 57.72
-  tie_band: 23
+  tie_band: 25
   coverage: 1
   domains:
     knowledge: 42.1
@@ -3107,7 +3399,7 @@ scores:
   code_url: null
   score: 48.91
   public: 55.17
-  tie_band: 24
+  tie_band: 25
   coverage: 1
   domains:
     knowledge: 38.3
@@ -3127,7 +3419,7 @@ scores:
   code_url: null
   score: 48.88
   public: 61.95
-  tie_band: 24
+  tie_band: 25
   coverage: 1
   domains:
     knowledge: 45.0
@@ -3147,7 +3439,7 @@ scores:
   code_url: https://github.com/aminry/decisio
   score: 48.75
   public: 49.72
-  tie_band: 24
+  tie_band: 25
   coverage: 1
   domains:
     knowledge: 30.8
@@ -3165,7 +3457,7 @@ scores:
   code_url: null
   score: 48.52
   public: 53.83
-  tie_band: 24
+  tie_band: 25
   coverage: 0.9971
   domains:
     knowledge: 36.0
@@ -3185,7 +3477,7 @@ scores:
   code_url: null
   score: 47.99
   public: 59.37
-  tie_band: 25
+  tie_band: 26
   coverage: 1
   domains:
     knowledge: 36.7
@@ -3205,7 +3497,7 @@ scores:
   code_url: https://github.com/akivet/Mica/tree/4adbdd398d6e2a9ca0a63b1e3d3b49240f03cee5
   score: 47.7
   public: 57.56
-  tie_band: 25
+  tie_band: 26
   coverage: 1
   domains:
     knowledge: 38.8
@@ -3225,7 +3517,7 @@ scores:
   code_url: null
   score: 47.67
   public: 47.59
-  tie_band: 25
+  tie_band: 26
   coverage: 1
   domains:
     knowledge: 36.8
@@ -3243,7 +3535,7 @@ scores:
   code_url: null
   score: 47.54
   public: 46.74
-  tie_band: 25
+  tie_band: 26
   coverage: 1
   domains:
     knowledge: 34.9
@@ -3263,7 +3555,7 @@ scores:
   code_url: null
   score: 47.21
   public: 63.73
-  tie_band: 25
+  tie_band: 26
   coverage: 1
   domains:
     knowledge: 43.6
@@ -3283,7 +3575,7 @@ scores:
   code_url: null
   score: 47
   public: 53.35
-  tie_band: 26
+  tie_band: 27
   coverage: 1
   domains:
     knowledge: 38.2
@@ -3303,7 +3595,7 @@ scores:
   code_url: null
   score: 46.86
   public: 61.46
-  tie_band: 26
+  tie_band: 27
   coverage: 0.9999
   domains:
     knowledge: 38.5
@@ -3321,7 +3613,7 @@ scores:
   code_url: null
   score: 46.64
   public: 47.7
-  tie_band: 26
+  tie_band: 27
   coverage: 0.76
   domains:
     knowledge: 35.9
@@ -3341,7 +3633,7 @@ scores:
   code_url: https://github.com/EldanRing/winnow-inference
   score: 46.57
   public: 50.66
-  tie_band: 26
+  tie_band: 27
   coverage: 0.76
   domains:
     knowledge: 34.8
@@ -3349,6 +3641,26 @@ scores:
     retrieval: 54.0
     tools: 71.0
     arts: 31.4
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
+  name: Aplomb 2
+  engine: aplomb-2
+  kind: full fine-tune
+  base_model: Qwen/Qwen3.5-4B
+  params_b: 4.5
+  weights_url: https://huggingface.co/empiriolabsai/aplomb-2
+  code_url: null
+  score: 46.29
+  public: 58.83
+  tie_band: 27
+  coverage: 1
+  domains:
+    knowledge: 42.3
+    language: 60.4
+    retrieval: 68.4
+    tools: 78.9
+    arts: 41.7
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
@@ -3361,7 +3673,7 @@ scores:
   code_url: null
   score: 46.25
   public: 59.16
-  tie_band: 26
+  tie_band: 27
   coverage: 1
   domains:
     knowledge: 39.9
@@ -3381,7 +3693,7 @@ scores:
   code_url: null
   score: 46.24
   public: 46.52
-  tie_band: 26
+  tie_band: 27
   coverage: 1
   domains:
     knowledge: 31.7
@@ -3401,7 +3713,7 @@ scores:
   code_url: null
   score: 45.97
   public: 46.76
-  tie_band: 27
+  tie_band: 28
   coverage: 0.9999
   domains:
     knowledge: 35.5
@@ -3421,7 +3733,7 @@ scores:
   code_url: null
   score: 45.78
   public: 58.08
-  tie_band: 27
+  tie_band: 28
   coverage: 1
   domains:
     knowledge: 44.6
@@ -3441,7 +3753,7 @@ scores:
   code_url: null
   score: 45.78
   public: 50.81
-  tie_band: 27
+  tie_band: 28
   coverage: 1
   domains:
     knowledge: 29.2
@@ -3461,7 +3773,7 @@ scores:
   code_url: null
   score: 45.76
   public: 48.27
-  tie_band: 27
+  tie_band: 28
   coverage: 0.9481
   domains:
     knowledge: 31.7
@@ -3481,7 +3793,7 @@ scores:
   code_url: null
   score: 45.59
   public: 55.52
-  tie_band: 27
+  tie_band: 28
   coverage: 0.9985
   domains:
     knowledge: 39.2
@@ -3501,7 +3813,7 @@ scores:
   code_url: null
   score: 45.57
   public: 49.83
-  tie_band: 27
+  tie_band: 28
   coverage: 0.9998
   domains:
     knowledge: 34.4
@@ -3521,7 +3833,7 @@ scores:
   code_url: null
   score: 45.52
   public: 55.19
-  tie_band: 27
+  tie_band: 28
   coverage: 1
   domains:
     knowledge: 35.6
@@ -3541,7 +3853,7 @@ scores:
   code_url: null
   score: 45.04
   public: 56.54
-  tie_band: 28
+  tie_band: 29
   coverage: 1
   domains:
     knowledge: 53.8
@@ -3561,7 +3873,7 @@ scores:
   code_url: null
   score: 44.89
   public: 47.62
-  tie_band: 28
+  tie_band: 29
   coverage: 1
   domains:
     knowledge: 31.6
@@ -3581,7 +3893,7 @@ scores:
   code_url: null
   score: 44.43
   public: 56.15
-  tie_band: 28
+  tie_band: 29
   coverage: 1
   domains:
     knowledge: 53.0
@@ -3601,7 +3913,7 @@ scores:
   code_url: https://github.com/kikoncuo/jevfire
   score: 44.39
   public: 49.8
-  tie_band: 28
+  tie_band: 29
   coverage: 0.76
   domains:
     knowledge: 30.2
@@ -3619,7 +3931,7 @@ scores:
   code_url: null
   score: 44.1
   public: 46.06
-  tie_band: 29
+  tie_band: 30
   coverage: 1
   domains:
     knowledge: 29.1
@@ -3639,7 +3951,7 @@ scores:
   code_url: https://github.com/tic-top/llm2jev
   score: 44.08
   public: 46.96
-  tie_band: 29
+  tie_band: 30
   coverage: 0.76
   domains:
     knowledge: 30.9
@@ -3659,7 +3971,7 @@ scores:
   code_url: null
   score: 43.98
   public: 78.56
-  tie_band: 29
+  tie_band: 30
   coverage: 0.9999
   domains:
     knowledge: 64.8
@@ -3679,7 +3991,7 @@ scores:
   code_url: null
   score: 43.9
   public: 50.82
-  tie_band: 29
+  tie_band: 30
   coverage: 1
   domains:
     knowledge: 31.0
@@ -3699,7 +4011,7 @@ scores:
   code_url: null
   score: 43.83
   public: 41.04
-  tie_band: 29
+  tie_band: 30
   coverage: 0.76
   domains:
     knowledge: 26.1
@@ -3719,7 +4031,7 @@ scores:
   code_url: null
   score: 43.23
   public: 38.07
-  tie_band: 29
+  tie_band: 30
   coverage: 0.6037
   domains:
     knowledge: 27.8
@@ -3739,7 +4051,7 @@ scores:
   code_url: null
   score: 43.22
   public: 60.64
-  tie_band: 29
+  tie_band: 30
   coverage: 1
   domains:
     knowledge: 37.9
@@ -3750,6 +4062,46 @@ scores:
   licence: other
   licence_classe: null
 - benchmark: jev-decision-index
+  name: Starlord 2B v2.1 Preview
+  engine: starlord-2b-v2.1-preview
+  kind: full fine-tune
+  base_model: Qwen/Qwen3.5-2B
+  params_b: 2.2
+  weights_url: https://huggingface.co/xsdfasfgsa/Starlord-2B-v2.1-preview
+  code_url: null
+  score: 43.17
+  public: 70.6
+  tie_band: 31
+  coverage: 1
+  domains:
+    knowledge: 60.9
+    language: 66.1
+    retrieval: 75.7
+    tools: 87.4
+    arts: 66.1
+  licence: cc-by-nc-nd-4.0
+  licence_classe: non_commercial
+- benchmark: jev-decision-index
+  name: vLLM-SR d3.1-nano (2B)
+  engine: vllm-sr-d3.1-nano
+  kind: full fine-tune
+  base_model: Qwen/Qwen3.5-2B
+  params_b: 2.2
+  weights_url: https://huggingface.co/vllm-sr/d3.1-nano
+  code_url: null
+  score: 43.1
+  public: 62.96
+  tie_band: 31
+  coverage: 1
+  domains:
+    knowledge: 42.6
+    language: 62.7
+    retrieval: 72.8
+    tools: 85.9
+    arts: 54.4
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
   name: Standard One 8B SH (v4)
   engine: standard-one-8b-sh-v4
   kind: LoRA + head
@@ -3759,7 +4111,7 @@ scores:
   code_url: null
   score: 42.93
   public: 57.4
-  tie_band: 30
+  tie_band: 31
   coverage: 1
   domains:
     knowledge: 36.9
@@ -3779,7 +4131,7 @@ scores:
   code_url: null
   score: 42.74
   public: 59.87
-  tie_band: 30
+  tie_band: 31
   coverage: 1
   domains:
     knowledge: 36.7
@@ -3788,26 +4140,6 @@ scores:
     tools: 84.9
     arts: 55.3
   licence: cc-by-nc-4.0
-  licence_classe: non_commercial
-- benchmark: jev-decision-index
-  name: Starlord 2B v2.0 Preview
-  engine: starlord-2b-v2.0-preview
-  kind: full fine-tune
-  base_model: Qwen/Qwen3.5-2B
-  params_b: 2.2
-  weights_url: https://huggingface.co/xsdfasfgsa/Starlord-2B-v2.0-preview
-  code_url: null
-  score: 42.45
-  public: 66.93
-  tie_band: 30
-  coverage: 1
-  domains:
-    knowledge: 53.3
-    language: 64.3
-    retrieval: 75.3
-    tools: 85.4
-    arts: 58.5
-  licence: cc-by-nc-nd-4.0
   licence_classe: non_commercial
 - benchmark: jev-decision-index
   name: Diorite G4 E4B v1.0
@@ -3819,7 +4151,7 @@ scores:
   code_url: null
   score: 42.25
   public: 51.27
-  tie_band: 30
+  tie_band: 32
   coverage: 1
   domains:
     knowledge: 28.5
@@ -3839,7 +4171,7 @@ scores:
   code_url: null
   score: 42.15
   public: 43.28
-  tie_band: 30
+  tie_band: 32
   coverage: 1
   domains:
     knowledge: 30.7
@@ -3859,7 +4191,7 @@ scores:
   code_url: https://github.com/bespokelabsai/nimble
   score: 42.06
   public: 39.9
-  tie_band: 30
+  tie_band: 32
   coverage: 0.76
   domains:
     knowledge: 30.5
@@ -3879,7 +4211,7 @@ scores:
   code_url: null
   score: 41.73
   public: 41.88
-  tie_band: 31
+  tie_band: 32
   coverage: 1
   domains:
     knowledge: 29.0
@@ -3899,7 +4231,7 @@ scores:
   code_url: null
   score: 41.65
   public: 57.06
-  tie_band: 31
+  tie_band: 32
   coverage: 1
   domains:
     knowledge: 37.4
@@ -3919,7 +4251,7 @@ scores:
   code_url: null
   score: 41.09
   public: 60.7
-  tie_band: 31
+  tie_band: 33
   coverage: 1
   domains:
     knowledge: 35.0
@@ -3939,7 +4271,7 @@ scores:
   code_url: null
   score: 40.96
   public: 50.06
-  tie_band: 31
+  tie_band: 33
   coverage: 1
   domains:
     knowledge: 33.9
@@ -3959,7 +4291,7 @@ scores:
   code_url: null
   score: 40.91
   public: 41.54
-  tie_band: 31
+  tie_band: 33
   coverage: 1
   domains:
     knowledge: 30.8
@@ -3979,7 +4311,7 @@ scores:
   code_url: null
   score: 40.87
   public: 44.8
-  tie_band: 31
+  tie_band: 33
   coverage: 1
   domains:
     knowledge: 28.7
@@ -3999,7 +4331,7 @@ scores:
   code_url: null
   score: 40.75
   public: 44.21
-  tie_band: 32
+  tie_band: 33
   coverage: 0.9999
   domains:
     knowledge: 31.4
@@ -4010,26 +4342,6 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
-  name: Aplomb 1
-  engine: aplomb-1
-  kind: LoRA + head
-  base_model: Qwen/Qwen3.5-4B
-  params_b: 5.3
-  weights_url: https://huggingface.co/empiriolabsai/aplomb-1
-  code_url: null
-  score: 40.75
-  public: 43.49
-  tie_band: 32
-  coverage: 1
-  domains:
-    knowledge: 29.8
-    language: 47.2
-    retrieval: 44.5
-    tools: 61.6
-    arts: 34.0
-  licence: other
-  licence_classe: null
-- benchmark: jev-decision-index
   name: Hopper (G) 1.2
   engine: hopper-g-1.2
   kind: LoRA
@@ -4039,7 +4351,7 @@ scores:
   code_url: https://github.com/hopit-ai/hopper
   score: 40.17
   public: 41.15
-  tie_band: 32
+  tie_band: 34
   coverage: 0.76
   domains:
     knowledge: 24.6
@@ -4059,7 +4371,7 @@ scores:
   code_url: null
   score: 40.11
   public: 59.23
-  tie_band: 32
+  tie_band: 34
   coverage: 1
   domains:
     knowledge: 36.2
@@ -4079,7 +4391,7 @@ scores:
   code_url: null
   score: 39.8
   public: 42.7
-  tie_band: 33
+  tie_band: 34
   coverage: 1
   domains:
     knowledge: 26.4
@@ -4099,7 +4411,7 @@ scores:
   code_url: null
   score: 39.79
   public: 58.08
-  tie_band: 33
+  tie_band: 34
   coverage: 1
   domains:
     knowledge: 36.3
@@ -4119,7 +4431,7 @@ scores:
   code_url: null
   score: 39.72
   public: 62.22
-  tie_band: 33
+  tie_band: 34
   coverage: 1
   domains:
     knowledge: 41.8
@@ -4139,7 +4451,7 @@ scores:
   code_url: https://github.com/tic-top/llm2jev
   score: 39.56
   public: 42.82
-  tie_band: 33
+  tie_band: 34
   coverage: 0.76
   domains:
     knowledge: 26.5
@@ -4159,7 +4471,7 @@ scores:
   code_url: null
   score: 39.45
   public: 52.12
-  tie_band: 33
+  tie_band: 34
   coverage: 1
   domains:
     knowledge: 34.7
@@ -4179,7 +4491,7 @@ scores:
   code_url: null
   score: 39.12
   public: 38.43
-  tie_band: 33
+  tie_band: 35
   coverage: 1
   domains:
     knowledge: 26.0
@@ -4199,7 +4511,7 @@ scores:
   code_url: https://github.com/internlm/Intern-Decision
   score: 38.69
   public: 38
-  tie_band: 34
+  tie_band: 35
   coverage: 0.76
   domains:
     knowledge: 23.0
@@ -4219,7 +4531,7 @@ scores:
   code_url: https://github.com/Davipar/djev-dev
   score: 38.15
   public: 40.89
-  tie_band: 34
+  tie_band: 36
   coverage: 0.76
   domains:
     knowledge: 25.9
@@ -4237,7 +4549,7 @@ scores:
   code_url: null
   score: 38.07
   public: 52.23
-  tie_band: 34
+  tie_band: 36
   coverage: 1
   domains:
     knowledge: 27.6
@@ -4257,7 +4569,7 @@ scores:
   code_url: null
   score: 37.97
   public: 61.89
-  tie_band: 34
+  tie_band: 36
   coverage: 0.9859
   domains:
     knowledge: 38.2
@@ -4277,7 +4589,7 @@ scores:
   code_url: https://github.com/vllm-project/vllm/pull/57250
   score: 37.6
   public: 37.75
-  tie_band: 35
+  tie_band: 36
   coverage: 0.76
   domains:
     knowledge: 25.7
@@ -4295,7 +4607,7 @@ scores:
   code_url: https://github.com/TokenRhythm/NeoHorse/tree/main/jev
   score: 37.26
   public: 37
-  tie_band: 35
+  tie_band: 36
   coverage: 0.76
   domains:
     knowledge: 23.6
@@ -4315,7 +4627,7 @@ scores:
   code_url: null
   score: 36.88
   public: 58.67
-  tie_band: 35
+  tie_band: 37
   coverage: 1
   domains:
     knowledge: 36.0
@@ -4335,7 +4647,7 @@ scores:
   code_url: null
   score: 36.59
   public: 41.14
-  tie_band: 36
+  tie_band: 37
   coverage: 1
   domains:
     knowledge: 25.9
@@ -4355,7 +4667,7 @@ scores:
   code_url: https://github.com/Mapika/decider
   score: 36.3
   public: 41.19
-  tie_band: 36
+  tie_band: 37
   coverage: 0.76
   domains:
     knowledge: 27.7
@@ -4375,7 +4687,7 @@ scores:
   code_url: null
   score: 35.91
   public: 63.3
-  tie_band: 36
+  tie_band: 38
   coverage: 1
   domains:
     knowledge: 45.1
@@ -4395,7 +4707,7 @@ scores:
   code_url: null
   score: 35.91
   public: 54.32
-  tie_band: 36
+  tie_band: 38
   coverage: 1
   domains:
     knowledge: 29.0
@@ -4415,7 +4727,7 @@ scores:
   code_url: https://github.com/Abhinavexists/lev
   score: 35.47
   public: 39.2
-  tie_band: 37
+  tie_band: 38
   coverage: 0.76
   domains:
     knowledge: 22.8
@@ -4435,7 +4747,7 @@ scores:
   code_url: null
   score: 35.41
   public: 42.68
-  tie_band: 37
+  tie_band: 38
   coverage: 1
   domains:
     knowledge: 23.1
@@ -4455,7 +4767,7 @@ scores:
   code_url: null
   score: 35.13
   public: 46.74
-  tie_band: 37
+  tie_band: 38
   coverage: 1
   domains:
     knowledge: 23.8
@@ -4475,7 +4787,7 @@ scores:
   code_url: null
   score: 34.93
   public: 37.95
-  tie_band: 37
+  tie_band: 39
   coverage: 1
   domains:
     knowledge: 26.3
@@ -4495,7 +4807,7 @@ scores:
   code_url: null
   score: 34.45
   public: 53.51
-  tie_band: 38
+  tie_band: 39
   coverage: 1
   domains:
     knowledge: 30.9
@@ -4515,7 +4827,7 @@ scores:
   code_url: null
   score: 34.44
   public: 48.15
-  tie_band: 38
+  tie_band: 39
   coverage: 1
   domains:
     knowledge: 22.3
@@ -4535,7 +4847,7 @@ scores:
   code_url: null
   score: 34.43
   public: 37.96
-  tie_band: 38
+  tie_band: 39
   coverage: 1
   domains:
     knowledge: 25.2
@@ -4555,7 +4867,7 @@ scores:
   code_url: null
   score: 34.39
   public: 51.1
-  tie_band: 38
+  tie_band: 39
   coverage: 1
   domains:
     knowledge: 25.9
@@ -4575,7 +4887,7 @@ scores:
   code_url: null
   score: 34.36
   public: 30.72
-  tie_band: 38
+  tie_band: 39
   coverage: 0.9549
   domains:
     knowledge: 19.2
@@ -4595,7 +4907,7 @@ scores:
   code_url: null
   score: 34.3
   public: 42.22
-  tie_band: 38
+  tie_band: 39
   coverage: 1
   domains:
     knowledge: 25.3
@@ -4615,7 +4927,7 @@ scores:
   code_url: https://github.com/vllm-project/vllm/pull/57250
   score: 34.25
   public: 32.69
-  tie_band: 38
+  tie_band: 39
   coverage: 0.6927
   domains:
     knowledge: 25.0
@@ -4633,7 +4945,7 @@ scores:
   code_url: null
   score: 34
   public: 38.35
-  tie_band: 38
+  tie_band: 40
   coverage: 0.9481
   domains:
     knowledge: 32.2
@@ -4653,7 +4965,7 @@ scores:
   code_url: https://github.com/togethercomputer/tev1
   score: 33.73
   public: 29.51
-  tie_band: 38
+  tie_band: 40
   coverage: 0.6909
   domains:
     knowledge: 24.3
@@ -4671,7 +4983,7 @@ scores:
   code_url: null
   score: 33.59
   public: 51.1
-  tie_band: 38
+  tie_band: 40
   coverage: 1
   domains:
     knowledge: 24.8
@@ -4691,7 +5003,7 @@ scores:
   code_url: null
   score: 33.58
   public: 49.02
-  tie_band: 38
+  tie_band: 40
   coverage: 1
   domains:
     knowledge: 26.1
@@ -4702,6 +5014,26 @@ scores:
   licence: other
   licence_classe: null
 - benchmark: jev-decision-index
+  name: Starlord 0.8B v2.1 Preview
+  engine: starlord-0.8b-v2.1-preview
+  kind: full fine-tune
+  base_model: Qwen/Qwen3.5-0.8B
+  params_b: 0.9
+  weights_url: https://huggingface.co/xsdfasfgsa/Starlord-0.8B-v2.1-preview
+  code_url: null
+  score: 33.41
+  public: 61.61
+  tie_band: 40
+  coverage: 1
+  domains:
+    knowledge: 42.7
+    language: 56.6
+    retrieval: 73.0
+    tools: 85.0
+    arts: 57.9
+  licence: cc-by-nc-nd-4.0
+  licence_classe: non_commercial
+- benchmark: jev-decision-index
   name: Adjudex-0.8B v6
   engine: adjudex-0.8b-v6
   kind: full fine-tune
@@ -4711,7 +5043,7 @@ scores:
   code_url: null
   score: 33.05
   public: 55.09
-  tie_band: 39
+  tie_band: 41
   coverage: 0.9993
   domains:
     knowledge: 30.6
@@ -4731,7 +5063,7 @@ scores:
   code_url: https://github.com/EldanRing/winnow-inference
   score: 32.72
   public: 40.86
-  tie_band: 39
+  tie_band: 41
   coverage: 0.76
   domains:
     knowledge: 22.8
@@ -4751,7 +5083,7 @@ scores:
   code_url: null
   score: 32.55
   public: 51.29
-  tie_band: 39
+  tie_band: 41
   coverage: 0.9901
   domains:
     knowledge: 32.2
@@ -4771,7 +5103,7 @@ scores:
   code_url: null
   score: 32.47
   public: 51.99
-  tie_band: 39
+  tie_band: 41
   coverage: 0.9999
   domains:
     knowledge: 24.6
@@ -4789,7 +5121,7 @@ scores:
   code_url: null
   score: 32.23
   public: 34.01
-  tie_band: 39
+  tie_band: 41
   coverage: 1
   domains:
     knowledge: 24.7
@@ -4809,7 +5141,7 @@ scores:
   code_url: https://github.com/metask-ai/metask-jev
   score: 32.17
   public: 27.58
-  tie_band: 39
+  tie_band: 41
   coverage: 0.6927
   domains:
     knowledge: 21.6
@@ -4829,7 +5161,7 @@ scores:
   code_url: https://github.com/csabag/ryotide
   score: 31.99
   public: 37.28
-  tie_band: 40
+  tie_band: 42
   coverage: 1
   domains:
     knowledge: 20.9
@@ -4847,7 +5179,7 @@ scores:
   code_url: null
   score: 31.33
   public: 32.47
-  tie_band: 40
+  tie_band: 42
   coverage: 1
   domains:
     knowledge: 19.5
@@ -4867,7 +5199,7 @@ scores:
   code_url: null
   score: 31.12
   public: 48.99
-  tie_band: 40
+  tie_band: 42
   coverage: 1
   domains:
     knowledge: 24.3
@@ -4887,7 +5219,7 @@ scores:
   code_url: null
   score: 31.1
   public: 30.49
-  tie_band: 40
+  tie_band: 42
   coverage: 0.76
   domains:
     knowledge: 22.8
@@ -4907,7 +5239,7 @@ scores:
   code_url: null
   score: 31.09
   public: 56.12
-  tie_band: 40
+  tie_band: 42
   coverage: 1
   domains:
     knowledge: 33.3
@@ -4918,6 +5250,46 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
+  name: vLLM-SR vela3.1-fast (Vela 3.1, 0.4B)
+  engine: vela3.1-fast
+  kind: full fine-tune
+  base_model: dmis-lab/UltraBERT-380M
+  params_b: 0.4
+  weights_url: https://huggingface.co/vllm-sr/vela3.1-fast
+  code_url: null
+  score: 30.89
+  public: 51.12
+  tie_band: 43
+  coverage: 1
+  domains:
+    knowledge: 21.4
+    language: 53.4
+    retrieval: 67.3
+    tools: 76.9
+    arts: 42.3
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
+  name: SearchJev-0.8B v2
+  engine: searchjev-0.8b
+  kind: full fine-tune
+  base_model: Qwen/Qwen3.5-0.8B
+  params_b: 0.8
+  weights_url: https://huggingface.co/SearchJev/SearchJev-0.8B-v2
+  code_url: null
+  score: 30.78
+  public: 52.74
+  tie_band: 43
+  coverage: 1
+  domains:
+    knowledge: 29.3
+    language: 48.3
+    retrieval: 65.0
+    tools: 79.4
+    arts: 51.4
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
+- benchmark: jev-decision-index
   name: vera-core-2
   engine: vera-core-2
   kind: full fine-tune
@@ -4927,7 +5299,7 @@ scores:
   code_url: null
   score: 30.6
   public: 41.28
-  tie_band: 41
+  tie_band: 43
   coverage: 1
   domains:
     knowledge: 21.4
@@ -4938,6 +5310,26 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
+  name: Saif 0.8B Lightning v2
+  engine: saif-0.8b-lightning-v2
+  kind: full fine-tune
+  base_model: Qwen/Qwen3.5-0.8B
+  params_b: 0.8
+  weights_url: https://huggingface.co/GyrTechnology/saif-0.8b-lightning
+  code_url: null
+  score: 30.57
+  public: 53.65
+  tie_band: 43
+  coverage: 1
+  domains:
+    knowledge: 25.8
+    language: 53.7
+    retrieval: 67.6
+    tools: 78.7
+    arts: 51.9
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
+- benchmark: jev-decision-index
   name: Crivo-Prumo 1B
   engine: crivo-prumo-1b
   kind: inference technique
@@ -4947,7 +5339,7 @@ scores:
   code_url: null
   score: 30.49
   public: 52.88
-  tie_band: 41
+  tie_band: 43
   coverage: 1
   domains:
     knowledge: 34.2
@@ -4967,7 +5359,7 @@ scores:
   code_url: https://github.com/MantisShrimpdev/jobe
   score: 30.35
   public: 32.93
-  tie_band: 41
+  tie_band: 43
   coverage: 0.76
   domains:
     knowledge: 18.4
@@ -4985,7 +5377,7 @@ scores:
   code_url: null
   score: 30.09
   public: 43.17
-  tie_band: 41
+  tie_band: 43
   coverage: 1
   domains:
     knowledge: 20.1
@@ -5005,7 +5397,7 @@ scores:
   code_url: null
   score: 29.58
   public: 48.76
-  tie_band: 42
+  tie_band: 44
   coverage: 1
   domains:
     knowledge: 26.1
@@ -5025,7 +5417,7 @@ scores:
   code_url: null
   score: 29.37
   public: 42.79
-  tie_band: 42
+  tie_band: 44
   coverage: 1
   domains:
     knowledge: 19.1
@@ -5045,7 +5437,7 @@ scores:
   code_url: null
   score: 29.35
   public: 51.36
-  tie_band: 42
+  tie_band: 44
   coverage: 0.9998
   domains:
     knowledge: 24.8
@@ -5056,26 +5448,6 @@ scores:
   licence: other
   licence_classe: null
 - benchmark: jev-decision-index
-  name: vLLM-SR vela3-fast (Vela 3.0, 0.4B)
-  engine: vela3-fast
-  kind: full fine-tune
-  base_model: dmis-lab/UltraBERT-380M
-  params_b: 0.4
-  weights_url: https://huggingface.co/vllm-sr/vela3-fast
-  code_url: null
-  score: 29.27
-  public: 50.36
-  tie_band: 42
-  coverage: 1
-  domains:
-    knowledge: 21.2
-    language: 53.1
-    retrieval: 66.9
-    tools: 73.7
-    arts: 43.1
-  licence: apache-2.0
-  licence_classe: libre
-- benchmark: jev-decision-index
   name: Crivo-1B
   engine: crivo-1b
   kind: full fine-tune
@@ -5085,7 +5457,7 @@ scores:
   code_url: null
   score: 29.25
   public: 47.77
-  tie_band: 42
+  tie_band: 44
   coverage: 1
   domains:
     knowledge: 18.5
@@ -5105,7 +5477,7 @@ scores:
   code_url: null
   score: 29.24
   public: 44.51
-  tie_band: 42
+  tie_band: 44
   coverage: 1
   domains:
     knowledge: 19.6
@@ -5125,7 +5497,7 @@ scores:
   code_url: null
   score: 29.21
   public: 32.44
-  tie_band: 42
+  tie_band: 44
   coverage: 1
   domains:
     knowledge: 17.9
@@ -5133,6 +5505,26 @@ scores:
     retrieval: 40.0
     tools: 56.9
     arts: 22.6
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
+  name: vLLM-SR vela3.1-pico (Vela 3.1, 0.4B)
+  engine: vela3.1-pico-380m
+  kind: full fine-tune
+  base_model: dmis-lab/UltraBERT-380M
+  params_b: 0.4
+  weights_url: https://huggingface.co/vllm-sr/vela3.1-pico-380m
+  code_url: null
+  score: 28.91
+  public: 50.51
+  tie_band: 44
+  coverage: 1
+  domains:
+    knowledge: 20.5
+    language: 51.8
+    retrieval: 65.9
+    tools: 77.6
+    arts: 44.3
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
@@ -5145,7 +5537,7 @@ scores:
   code_url: null
   score: 28.88
   public: 53.79
-  tie_band: 42
+  tie_band: 44
   coverage: 1
   domains:
     knowledge: 28.5
@@ -5165,7 +5557,7 @@ scores:
   code_url: https://github.com/genai-craft/openvons
   score: 28.78
   public: 28.66
-  tie_band: 42
+  tie_band: 44
   coverage: 0.76
   domains:
     knowledge: 19.5
@@ -5183,7 +5575,7 @@ scores:
   code_url: null
   score: 28.37
   public: 27.66
-  tie_band: 43
+  tie_band: 45
   coverage: 1
   domains:
     knowledge: 14.0
@@ -5191,6 +5583,26 @@ scores:
     retrieval: 32.7
     tools: 42.2
     arts: 16.9
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
+  name: vLLM-SR vela3.1-pico (Vela 3.1, 0.15B)
+  engine: vela3.1-pico-150m
+  kind: full fine-tune
+  base_model: dmis-lab/UltraBERT-150M
+  params_b: 0.2
+  weights_url: https://huggingface.co/vllm-sr/vela3.1-pico-150m
+  code_url: null
+  score: 28.21
+  public: 47.17
+  tie_band: 45
+  coverage: 1
+  domains:
+    knowledge: 22.1
+    language: 44.5
+    retrieval: 62.3
+    tools: 72.3
+    arts: 42.6
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
@@ -5203,7 +5615,7 @@ scores:
   code_url: null
   score: 27.77
   public: 47.42
-  tie_band: 43
+  tie_band: 45
   coverage: 1
   domains:
     knowledge: 17.8
@@ -5223,7 +5635,7 @@ scores:
   code_url: null
   score: 27.6
   public: 54.71
-  tie_band: 43
+  tie_band: 45
   coverage: 0.9859
   domains:
     knowledge: 27.9
@@ -5243,7 +5655,7 @@ scores:
   code_url: null
   score: 27.07
   public: 26.4
-  tie_band: 44
+  tie_band: 46
   coverage: 1
   domains:
     knowledge: 13.4
@@ -5263,7 +5675,7 @@ scores:
   code_url: https://github.com/TheoLeeCJ/openjev
   score: 26.71
   public: 26.5
-  tie_band: 44
+  tie_band: 46
   coverage: 0.6863
   domains:
     knowledge: 17.9
@@ -5281,7 +5693,7 @@ scores:
   code_url: null
   score: 26.61
   public: 41.27
-  tie_band: 44
+  tie_band: 46
   coverage: 1
   domains:
     knowledge: 18.1
@@ -5301,7 +5713,7 @@ scores:
   code_url: null
   score: 26.54
   public: 37.44
-  tie_band: 44
+  tie_band: 46
   coverage: 1
   domains:
     knowledge: 15.3
@@ -5321,7 +5733,7 @@ scores:
   code_url: null
   score: 26.49
   public: 47.1
-  tie_band: 44
+  tie_band: 46
   coverage: 0.9998
   domains:
     knowledge: 20.6
@@ -5332,26 +5744,6 @@ scores:
   licence: other
   licence_classe: null
 - benchmark: jev-decision-index
-  name: Saif 0.8B Lightning v0.3
-  engine: saif-0.8b-lightning-v0.3
-  kind: full fine-tune
-  base_model: Qwen/Qwen3.5-0.8B
-  params_b: 0.8
-  weights_url: https://huggingface.co/GyrTechnology/saif-0.8b-lightning
-  code_url: null
-  score: 26.37
-  public: 47.75
-  tie_band: 44
-  coverage: 1
-  domains:
-    knowledge: 24.8
-    language: 43.9
-    retrieval: 64.1
-    tools: 68.1
-    arts: 47.1
-  licence: cc-by-nc-4.0
-  licence_classe: non_commercial
-- benchmark: jev-decision-index
   name: vLLM-SR d3-lite (0.8B)
   engine: vllm-sr-d3-lite
   kind: full fine-tune
@@ -5361,7 +5753,7 @@ scores:
   code_url: null
   score: 26.16
   public: 36.93
-  tie_band: 45
+  tie_band: 47
   coverage: 1
   domains:
     knowledge: 18.6
@@ -5381,7 +5773,7 @@ scores:
   code_url: null
   score: 25.81
   public: 29.58
-  tie_band: 45
+  tie_band: 47
   coverage: 1
   domains:
     knowledge: 10.9
@@ -5401,7 +5793,7 @@ scores:
   code_url: null
   score: 25.29
   public: 39.26
-  tie_band: 45
+  tie_band: 47
   coverage: 1
   domains:
     knowledge: 16.6
@@ -5421,7 +5813,7 @@ scores:
   code_url: null
   score: 24.86
   public: 45.5
-  tie_band: 46
+  tie_band: 48
   coverage: 1
   domains:
     knowledge: 27.1
@@ -5441,7 +5833,7 @@ scores:
   code_url: https://github.com/FLock-io/this-that-model
   score: 24.85
   public: 28.65
-  tie_band: 46
+  tie_band: 48
   coverage: 0.76
   domains:
     knowledge: 16.6
@@ -5461,7 +5853,7 @@ scores:
   code_url: null
   score: 24.67
   public: 42.75
-  tie_band: 46
+  tie_band: 48
   coverage: 1
   domains:
     knowledge: 13.8
@@ -5481,7 +5873,7 @@ scores:
   code_url: null
   score: 24.52
   public: 42.02
-  tie_band: 46
+  tie_band: 48
   coverage: 0.9998
   domains:
     knowledge: 18.4
@@ -5501,7 +5893,7 @@ scores:
   code_url: null
   score: 24.26
   public: 28.53
-  tie_band: 46
+  tie_band: 48
   coverage: 1
   domains:
     knowledge: 11.9
@@ -5521,7 +5913,7 @@ scores:
   code_url: null
   score: 23.74
   public: 39.79
-  tie_band: 47
+  tie_band: 49
   coverage: 1
   domains:
     knowledge: 11.5
@@ -5541,7 +5933,7 @@ scores:
   code_url: null
   score: 23.65
   public: 29.75
-  tie_band: 47
+  tie_band: 49
   coverage: 0.76
   domains:
     knowledge: 17.2
@@ -5561,7 +5953,7 @@ scores:
   code_url: null
   score: 23.64
   public: 30.05
-  tie_band: 47
+  tie_band: 49
   coverage: 0.9999
   domains:
     knowledge: 16.2
@@ -5581,7 +5973,7 @@ scores:
   code_url: null
   score: 23.58
   public: 35.79
-  tie_band: 47
+  tie_band: 49
   coverage: 1
   domains:
     knowledge: 13.5
@@ -5601,7 +5993,7 @@ scores:
   code_url: https://github.com/r-ms/mini-jev
   score: 22.81
   public: 21.25
-  tie_band: 48
+  tie_band: 50
   coverage: 0.6927
   domains:
     knowledge: 15.8
@@ -5619,7 +6011,7 @@ scores:
   code_url: null
   score: 22.11
   public: 37.5
-  tie_band: 48
+  tie_band: 50
   coverage: 1
   domains:
     knowledge: 13.2
@@ -5639,7 +6031,7 @@ scores:
   code_url: null
   score: 21.9
   public: 22.16
-  tie_band: 49
+  tie_band: 51
   coverage: 1
   domains:
     knowledge: 10.4
@@ -5659,7 +6051,7 @@ scores:
   code_url: null
   score: 21.49
   public: 25.78
-  tie_band: 49
+  tie_band: 51
   coverage: 1
   domains:
     knowledge: 11.3
@@ -5679,7 +6071,7 @@ scores:
   code_url: https://github.com/internlm/Intern-Decision
   score: 20.93
   public: 19.26
-  tie_band: 50
+  tie_band: 52
   coverage: 0.76
   domains:
     knowledge: 12.0
@@ -5699,7 +6091,7 @@ scores:
   code_url: null
   score: 20.88
   public: 38.75
-  tie_band: 50
+  tie_band: 52
   coverage: 1
   domains:
     knowledge: 20.2
@@ -5719,7 +6111,7 @@ scores:
   code_url: null
   score: 20.82
   public: 32.26
-  tie_band: 50
+  tie_band: 52
   coverage: 1
   domains:
     knowledge: 14.3
@@ -5739,7 +6131,7 @@ scores:
   code_url: null
   score: 20.6
   public: 30.68
-  tie_band: 50
+  tie_band: 52
   coverage: 1
   domains:
     knowledge: 15.0
@@ -5759,7 +6151,7 @@ scores:
   code_url: null
   score: 19.85
   public: 33.51
-  tie_band: 51
+  tie_band: 53
   coverage: 0.9995
   domains:
     knowledge: 9.7
@@ -5779,7 +6171,7 @@ scores:
   code_url: null
   score: 19.51
   public: 32.82
-  tie_band: 51
+  tie_band: 53
   coverage: 1
   domains:
     knowledge: 5.0
@@ -5799,7 +6191,7 @@ scores:
   code_url: null
   score: 19.24
   public: 37.89
-  tie_band: 51
+  tie_band: 53
   coverage: 1
   domains:
     knowledge: 9.9
@@ -5819,7 +6211,7 @@ scores:
   code_url: null
   score: 19.18
   public: 18.32
-  tie_band: 51
+  tie_band: 53
   coverage: 1
   domains:
     knowledge: 8.6
@@ -5839,7 +6231,7 @@ scores:
   code_url: null
   score: 18.52
   public: 37.31
-  tie_band: 52
+  tie_band: 54
   coverage: 1
   domains:
     knowledge: 14.4
@@ -5859,7 +6251,7 @@ scores:
   code_url: null
   score: 18.37
   public: 20.57
-  tie_band: 52
+  tie_band: 54
   coverage: 0.9999
   domains:
     knowledge: 7.0
@@ -5879,7 +6271,7 @@ scores:
   code_url: null
   score: 18.26
   public: 34.38
-  tie_band: 52
+  tie_band: 54
   coverage: 1
   domains:
     knowledge: 8.3
@@ -5899,7 +6291,7 @@ scores:
   code_url: null
   score: 17.98
   public: 22.45
-  tie_band: 52
+  tie_band: 54
   coverage: 0.9992
   domains:
     knowledge: 11.6
@@ -5917,7 +6309,7 @@ scores:
   code_url: null
   score: 17.84
   public: 31.34
-  tie_band: 52
+  tie_band: 54
   coverage: 0.9995
   domains:
     knowledge: 12.0
@@ -5937,7 +6329,7 @@ scores:
   code_url: null
   score: 17.69
   public: 28.82
-  tie_band: 52
+  tie_band: 54
   coverage: 1
   domains:
     knowledge: 11.1
@@ -5957,7 +6349,7 @@ scores:
   code_url: null
   score: 17.6
   public: 27.27
-  tie_band: 53
+  tie_band: 55
   coverage: 0.9995
   domains:
     knowledge: 7.9
@@ -5977,7 +6369,7 @@ scores:
   code_url: null
   score: 17.31
   public: 22.02
-  tie_band: 53
+  tie_band: 55
   coverage: 0.9542
   domains:
     knowledge: 12.4
@@ -5995,7 +6387,7 @@ scores:
   code_url: null
   score: 17.22
   public: 28.85
-  tie_band: 53
+  tie_band: 55
   coverage: 0.9995
   domains:
     knowledge: 11.7
@@ -6015,7 +6407,7 @@ scores:
   code_url: null
   score: 16.8
   public: 25.94
-  tie_band: 53
+  tie_band: 55
   coverage: 1
   domains:
     knowledge: 3.8
@@ -6035,7 +6427,7 @@ scores:
   code_url: https://github.com/Hanno-Labs/jev-compatible-server
   score: 16.54
   public: 20.55
-  tie_band: 54
+  tie_band: 56
   coverage: 0.76
   domains:
     knowledge: 4.8
@@ -6055,7 +6447,7 @@ scores:
   code_url: null
   score: 16.43
   public: 16.68
-  tie_band: 54
+  tie_band: 56
   coverage: 0.9996
   domains:
     knowledge: 6.4
@@ -6075,7 +6467,7 @@ scores:
   code_url: null
   score: 16.36
   public: 34.32
-  tie_band: 54
+  tie_band: 56
   coverage: 0.9995
   domains:
     knowledge: 23.1
@@ -6095,7 +6487,7 @@ scores:
   code_url: null
   score: 16.3
   public: 16.78
-  tie_band: 54
+  tie_band: 56
   coverage: 1
   domains:
     knowledge: 7.0
@@ -6115,7 +6507,7 @@ scores:
   code_url: null
   score: 16.02
   public: 31.92
-  tie_band: 54
+  tie_band: 56
   coverage: 1
   domains:
     knowledge: 18.0
@@ -6135,7 +6527,7 @@ scores:
   code_url: null
   score: 15.98
   public: 33.16
-  tie_band: 54
+  tie_band: 56
   coverage: 1
   domains:
     knowledge: 7.7
@@ -6155,7 +6547,7 @@ scores:
   code_url: null
   score: 15.62
   public: 32.09
-  tie_band: 55
+  tie_band: 57
   coverage: 0.9993
   domains:
     knowledge: 8.0
@@ -6175,7 +6567,7 @@ scores:
   code_url: https://github.com/tic-top/llm2jev
   score: 15.46
   public: 19.37
-  tie_band: 55
+  tie_band: 57
   coverage: 0.76
   domains:
     knowledge: 8.2
@@ -6195,7 +6587,7 @@ scores:
   code_url: null
   score: 15.24
   public: 14.11
-  tie_band: 55
+  tie_band: 57
   coverage: 0.9992
   domains:
     knowledge: 8.7
@@ -6213,7 +6605,7 @@ scores:
   code_url: null
   score: 14.53
   public: 25.65
-  tie_band: 56
+  tie_band: 58
   coverage: 1
   domains:
     knowledge: 13.2
@@ -6233,7 +6625,7 @@ scores:
   code_url: null
   score: 14.23
   public: 27.34
-  tie_band: 56
+  tie_band: 58
   coverage: 1
   domains:
     knowledge: 2.7
@@ -6253,7 +6645,7 @@ scores:
   code_url: null
   score: 14.08
   public: 29.79
-  tie_band: 56
+  tie_band: 58
   coverage: 1
   domains:
     knowledge: 17.1
@@ -6273,7 +6665,7 @@ scores:
   code_url: null
   score: 13.99
   public: 20.14
-  tie_band: 56
+  tie_band: 58
   coverage: 1
   domains:
     knowledge: 17.0
@@ -6293,7 +6685,7 @@ scores:
   code_url: null
   score: 13.86
   public: 19.05
-  tie_band: 56
+  tie_band: 58
   coverage: 0.9794
   domains:
     knowledge: 13.5
@@ -6313,7 +6705,7 @@ scores:
   code_url: null
   score: 13.74
   public: 12.57
-  tie_band: 56
+  tie_band: 58
   coverage: 1
   domains:
     knowledge: 6.0
@@ -6333,7 +6725,7 @@ scores:
   code_url: https://github.com/internlm/Intern-Decision
   score: 12.71
   public: 11.81
-  tie_band: 57
+  tie_band: 59
   coverage: 0.76
   domains:
     knowledge: 6.8
@@ -6353,7 +6745,7 @@ scores:
   code_url: null
   score: 12.5
   public: 17
-  tie_band: 57
+  tie_band: 59
   coverage: 0.993
   domains:
     knowledge: 5.4
@@ -6373,7 +6765,7 @@ scores:
   code_url: https://github.com/togethercomputer/tev1
   score: 12.47
   public: 13.1
-  tie_band: 57
+  tie_band: 59
   coverage: 0.6909
   domains:
     knowledge: 6.8
@@ -6391,7 +6783,7 @@ scores:
   code_url: null
   score: 12.4
   public: 13.01
-  tie_band: 57
+  tie_band: 59
   coverage: 0.9992
   domains:
     knowledge: 4.0
@@ -6409,7 +6801,7 @@ scores:
   code_url: null
   score: 11.99
   public: 28.4
-  tie_band: 57
+  tie_band: 59
   coverage: 1
   domains:
     knowledge: 5.4
@@ -6429,7 +6821,7 @@ scores:
   code_url: null
   score: 11.75
   public: 17.9
-  tie_band: 58
+  tie_band: 60
   coverage: 1
   domains:
     knowledge: 6.6
@@ -6449,7 +6841,7 @@ scores:
   code_url: null
   score: 11.65
   public: 13.86
-  tie_band: 58
+  tie_band: 60
   coverage: 0.9996
   domains:
     knowledge: 9.3
@@ -6469,7 +6861,7 @@ scores:
   code_url: null
   score: 11.65
   public: 22.15
-  tie_band: 58
+  tie_band: 60
   coverage: 1
   domains:
     knowledge: 1.2
@@ -6489,7 +6881,7 @@ scores:
   code_url: https://github.com/Hanno-Labs/jev-compatible-server
   score: 11.04
   public: 14.5
-  tie_band: 58
+  tie_band: 60
   coverage: 0.76
   domains:
     knowledge: 2.6
@@ -6509,7 +6901,7 @@ scores:
   code_url: null
   score: 11
   public: 19.59
-  tie_band: 58
+  tie_band: 60
   coverage: 1
   domains:
     knowledge: 10.1
@@ -6529,7 +6921,7 @@ scores:
   code_url: https://github.com/moganai/lavoir
   score: 10.85
   public: 8.85
-  tie_band: 58
+  tie_band: 60
   coverage: 0.7594
   domains:
     knowledge: 2.8
@@ -6549,7 +6941,7 @@ scores:
   code_url: https://github.com/fastino-ai/GLiNER2
   score: 10.14
   public: 11.48
-  tie_band: 59
+  tie_band: 61
   coverage: 0.76
   domains:
     knowledge: 2.3
@@ -6569,7 +6961,7 @@ scores:
   code_url: https://github.com/NandhaKishorM/laya
   score: 9.21
   public: 6.19
-  tie_band: 60
+  tie_band: 62
   coverage: 0.7594
   domains:
     knowledge: 2.9
@@ -6589,7 +6981,7 @@ scores:
   code_url: null
   score: 8.78
   public: 10.28
-  tie_band: 60
+  tie_band: 62
   coverage: 0.6028
   domains:
     knowledge: 5.4
@@ -6609,7 +7001,7 @@ scores:
   code_url: null
   score: 8.18
   public: 6.78
-  tie_band: 61
+  tie_band: 63
   coverage: 0.7406
   domains:
     knowledge: 6.6
@@ -6629,7 +7021,7 @@ scores:
   code_url: https://huggingface.co/harshatheg/Qwen-2.5-1B-RLCD
   score: 7.85
   public: 4.02
-  tie_band: 61
+  tie_band: 63
   coverage: 0.76
   domains:
     knowledge: 1.4
@@ -6647,7 +7039,7 @@ scores:
   code_url: null
   score: 7.66
   public: 7.44
-  tie_band: 61
+  tie_band: 63
   coverage: 0.9992
   domains:
     knowledge: 2.5
@@ -6665,7 +7057,7 @@ scores:
   code_url: null
   score: 7.41
   public: 6.99
-  tie_band: 61
+  tie_band: 63
   coverage: 0.9257
   domains:
     knowledge: 0.8
@@ -6685,7 +7077,7 @@ scores:
   code_url: https://github.com/Contrastive-LM/CLM
   score: 6.49
   public: 7.41
-  tie_band: 62
+  tie_band: 64
   coverage: 0.76
   domains:
     knowledge: 2.4
@@ -6705,7 +7097,7 @@ scores:
   code_url: https://github.com/logan-markewich/jeff
   score: 6.21
   public: 8.27
-  tie_band: 62
+  tie_band: 64
   coverage: 0.76
   domains:
     knowledge: 2.7
@@ -6723,7 +7115,7 @@ scores:
   code_url: null
   score: 5.86
   public: 1.43
-  tie_band: 62
+  tie_band: 64
   coverage: 0.76
   domains:
     knowledge: 0.8
@@ -6743,7 +7135,7 @@ scores:
   code_url: https://github.com/akash-kamat/system-one-gemma
   score: 5.22
   public: 5.19
-  tie_band: 63
+  tie_band: 65
   coverage: 0.76
   domains:
     knowledge: 1.3
@@ -6761,7 +7153,7 @@ scores:
   code_url: null
   score: 4.96
   public: 19.19
-  tie_band: 63
+  tie_band: 65
   coverage: 0.9479
   domains:
     knowledge: 17.3
@@ -6781,7 +7173,7 @@ scores:
   code_url: null
   score: 4.75
   public: 4.24
-  tie_band: 63
+  tie_band: 65
   coverage: 0.7595
   domains:
     knowledge: 1.4
@@ -6801,7 +7193,7 @@ scores:
   code_url: null
   score: 3.51
   public: 1.6
-  tie_band: 64
+  tie_band: 66
   coverage: 0.9999
   domains:
     knowledge: 0.5
@@ -6819,7 +7211,7 @@ scores:
   code_url: https://github.com/bhubbard/zev-rs
   score: 3.37
   public: 1.55
-  tie_band: 64
+  tie_band: 66
   coverage: 1
   domains:
     knowledge: 0.7
@@ -6837,7 +7229,7 @@ scores:
   code_url: https://github.com/Heman10x-NGU/Verdict-open-jev
   score: 2.04
   public: 1.86
-  tie_band: 65
+  tie_band: 67
   coverage: 0.3069
   domains:
     knowledge: 0.3
@@ -7318,8 +7710,6 @@ scores:
   price_estimated: true
   p50_s: 0.273
   measured_on: '2026-10-22'
-  licence: apache-2.0
-  licence_classe: libre
 - benchmark: jevbench
   name: Quyet-1.2-Large
   engine: quyet-1-2-large
@@ -8188,8 +8578,6 @@ scores:
   price_estimated: true
   p50_s: 0.376
   measured_on: null
-  licence: apache-2.0
-  licence_classe: libre
 - benchmark: jevbench
   name: Nagi-ENORMOUS 27B (nagisanzenin, Qwen3.8-27B LoRA)
   engine: nagi-enormous

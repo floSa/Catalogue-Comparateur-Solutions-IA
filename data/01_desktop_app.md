@@ -3,7 +3,7 @@
 
 # Applications desktop
 
-28 outils au catalogue. Généré le 2026-11-29 depuis `catalog/tools.yaml`.
+28 outils au catalogue. Généré le 2026-12-07 depuis `catalog/tools.yaml`.
 
 ## ChatGPT Desktop
 

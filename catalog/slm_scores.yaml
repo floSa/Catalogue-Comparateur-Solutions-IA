@@ -1,12 +1,19 @@
 _generated:
   by: pipeline/slm_ingest.py
-  'on': '2026-11-25'
+  'on': '2026-12-07'
   epoch: https://epoch.ai/data/benchmark_data.zip
   lmarena: https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
   lmarena_published: '2026-11-22'
   vectara: https://github.com/vectara/hallucination-leaderboard
   warning: Fichier généré. Relancer pipeline/slm_ingest.py, ne pas éditer.
 scores:
+- benchmark: epoch-eci
+  entry: inkling-2-mini
+  name: Inkling 2 Mini
+  score: 151.7
+  ci:
+  - 149.8
+  - 153.6
 - benchmark: epoch-eci
   entry: gemma-4-31b
   name: Gemma 4 31B IT
@@ -19,7 +26,7 @@ scores:
   name: Gemma 4 26B A4B
   score: 141.6
   ci:
-  - 139.1
+  - 139.2
   - 143.9
 - benchmark: epoch-eci
   entry: qwen3-5-9b
@@ -31,10 +38,26 @@ scores:
 - benchmark: epoch-eci
   entry: gpt-oss-20b
   name: gpt-oss-20b
-  score: 134.9
+  score: 135.0
   ci:
-  - 132.3
+  - 132.5
   - 137.3
+- benchmark: gpqa-diamond
+  entry: qwen3-8-27b
+  name: qwen3.8-27b
+  effort: xhigh
+  score: 89.2
+  ci:
+  - 85.4
+  - 93.0
+- benchmark: gpqa-diamond
+  entry: inkling-2-mini
+  name: inkling-2-mini
+  effort: xhigh
+  score: 86.8
+  ci:
+  - 82.9
+  - 90.7
 - benchmark: gpqa-diamond
   entry: glm-4-7-flash
   name: glm-4.7-flash
@@ -83,6 +106,22 @@ scores:
   ci:
   - 67.0
   - 79.4
+- benchmark: otis-aime
+  entry: qwen3-8-27b
+  name: qwen3.8-27b
+  effort: xhigh
+  score: 88.3
+  ci:
+  - 80.3
+  - 96.3
+- benchmark: otis-aime
+  entry: inkling-2-mini
+  name: inkling-2-mini
+  effort: xhigh
+  score: 92.5
+  ci:
+  - 85.9
+  - 99.1
 - benchmark: otis-aime
   entry: glm-4-7-flash
   name: glm-4.7-flash

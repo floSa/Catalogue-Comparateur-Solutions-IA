@@ -548,6 +548,17 @@ models:
   context_window: 256000
   context_source: https://docs.x.ai/docs/models
   verified_on: '2026-11-12'
+- id: glm-5.4
+  lab: zhipu
+  display_name: GLM-5.4
+  role: Flagship raisonnement et code
+  pricing:
+    input_per_1m: 1.4
+    input_cached_per_1m: 0.26
+    output_per_1m: 4.4
+  context_window: 1000000
+  context_source: https://docs.z.ai/guides/overview/overview
+  verified_on: '2026-12-07'
 - id: glm-5.3
   lab: zhipu
   display_name: GLM-5.3
@@ -1088,7 +1099,6 @@ no_public_price:
     Le tarif applicable est celui de la passerelle, relevé en couche 2 — pas celui de l''éditeur.'
   models:
   - fireworks/kimi-k2p5
-  - deepseek/deepseek-v3.2
   - kimi-k3.1-pro-together
 - reason: 'Modèle diffusé en poids ouverts : le laboratoire ne facture pas d''API pour lui. Le coût dépend
     entièrement de l''hébergeur qui le sert, et se relève donc chez lui.'
@@ -1117,24 +1127,20 @@ no_public_price:
   models:
   - gpt-5.5-instant
   - gemini-3-flash-preview
-  - deepseek-chat
-  - deepseek-reasoner
   - deepseek-v4-flash
   - deepseek-v4-flash-0731
   - kimi-k2.5
   - grok-4-20
   - muse-spark
 - reason: 'Retiré par Mistral : dépréciation le 27/02/2026, retrait le 31/03/2026, remplaçant Mistral
-    Medium 3.5 (docs.mistral.ai/models/overview, relevé le 29/11/2026). Le modèle a quitté la grille
-    tarifaire.'
+    Medium 3.5 (docs.mistral.ai/models/overview, relevé le 29/11/2026). Le modèle a quitté la grille tarifaire.'
   models:
   - devstral-small-2512
 - reason: 'Déprécié par Mistral depuis le 31/10/2026 (retrait annoncé le 30/04/2027, remplaçant Mistral
-    Large 4 ; vaut pour Medium 3.5 et Large 3) et absent de la grille tarifaire relevée le 29/11/2026 : le modèle reste appelable jusqu''au
-    retrait mais n''est plus tarifé (docs.mistral.ai/models/overview).'
+    Large 4 ; vaut pour Medium 3.5 et Large 3) et absent de la grille tarifaire relevée le 29/11/2026
+    : le modèle reste appelable jusqu''au retrait mais n''est plus tarifé (docs.mistral.ai/models/overview).'
   models:
   - mistral-medium-2604
-  - mistral-large-2512
 - reason: 'Retiré de la grille officielle du fournisseur au 24/09/2026. Les scores restent publiables
     — ils ont été mesurés — mais plus aucun tarif ne s''applique : le modèle n''est plus vendu. OpenAI
     a sorti toute la gamme GPT-5.x de sa page le même jour, MiniMax ses M2 antérieurs à la 2.7.'

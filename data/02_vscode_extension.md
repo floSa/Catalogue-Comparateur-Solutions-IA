@@ -3,7 +3,7 @@
 
 # Extensions VS Code
 
-10 outils au catalogue. Généré le 2026-11-29 depuis `catalog/tools.yaml`.
+10 outils au catalogue. Généré le 2026-12-07 depuis `catalog/tools.yaml`.
 
 ## CodeGPT
 

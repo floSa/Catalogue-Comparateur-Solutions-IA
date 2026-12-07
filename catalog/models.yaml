@@ -1,10 +1,10 @@
 _generated:
   by: pipeline/seed_catalog.py
-  'on': '2026-11-25'
+  'on': '2026-12-07'
   basis: Identités de modèles observées dans les données de benchmark Epoch AI (CC-BY).
   warning: 'AMORCE. Les champs tarifaires sont vides et marqués `unverified` : ils doivent être renseignés
     depuis la page /pricing officielle de chaque lab. Voir protocol/04_collecte_donnees.md.'
-  pricing_applied_on: '2026-11-29'
+  pricing_applied_on: '2026-12-07'
 models:
 - id: qwen3-max
   lab: alibaba
@@ -383,7 +383,7 @@ models:
   display_name: Qwen3.7-Max
   released_on: '2026-05-19'
   accessibility: API access
-  benchmark_records: 2
+  benchmark_records: 3
   epoch_model_versions:
   - qwen3.7-max
   status: active
@@ -458,7 +458,7 @@ models:
   display_name: Qwen3.8 27B
   released_on: '2026-08-14'
   accessibility: Open weights (unrestricted)
-  benchmark_records: 7
+  benchmark_records: 8
   epoch_model_versions:
   - qwen3.8-27b
   - qwen3.8-27b_low
@@ -565,7 +565,7 @@ models:
   display_name: Qwen4-Max
   released_on: '2026-11-16'
   accessibility: API access
-  benchmark_records: 1
+  benchmark_records: 4
   epoch_model_versions:
   - qwen4-max_high
   - qwen4-max_low
@@ -1163,26 +1163,6 @@ models:
       note: anthropic.com/pricing redirige (301) vers claude.com/pricing.
   context_window: 1000000
   context_source: https://platform.claude.com/docs/en/about-claude/models/overview
-- id: deepseek-chat
-  lab: deepseek
-  display_name: deepseek-chat
-  released_on: '2025-12-01'
-  accessibility: Open weights (unrestricted)
-  benchmark_records: 1
-  epoch_model_versions:
-  - deepseek-chat
-  status: active
-  api_model_id: null
-  role: null
-  pricing:
-    currency: USD
-    source:
-      url: null
-      verified_on: null
-      status: no_public_price
-      note: 'Génération retirée de la grille officielle du laboratoire au 15/09/2026. Le score reste publiable
-        — il a été mesuré — mais le tarif ne l''est plus : le modèle n''est plus vendu à ce prix, ni à
-        aucun autre.'
 - id: deepseek-flash
   lab: deepseek
   display_name: DeepSeek Flash
@@ -1211,26 +1191,6 @@ models:
     tier_note: L'alias `deepseek-flash` sert DeepSeek-V4.1-Flash-1017 depuis le 17/10/2026.
   context_window: 1000000
   context_source: https://api-docs.deepseek.com/quick_start/pricing
-- id: deepseek-reasoner
-  lab: deepseek
-  display_name: DeepSeek-V3.2 (Thinking)
-  released_on: '2025-12-01'
-  accessibility: Open weights (unrestricted)
-  benchmark_records: 1
-  epoch_model_versions:
-  - deepseek-reasoner
-  status: active
-  api_model_id: null
-  role: null
-  pricing:
-    currency: USD
-    source:
-      url: null
-      verified_on: null
-      status: no_public_price
-      note: 'Génération retirée de la grille officielle du laboratoire au 15/09/2026. Le score reste publiable
-        — il a été mesuré — mais le tarif ne l''est plus : le modèle n''est plus vendu à ce prix, ni à
-        aucun autre.'
 - id: deepseek-v4-flash
   lab: deepseek
   display_name: DeepSeek v4 Flash (high)
@@ -1523,25 +1483,6 @@ models:
       variant_note: '`none` est un réglage d''exécution du modèle `deepseek-v4.1-flash`, pas une référence
         facturée distincte : même tarif unitaire.'
   context_window: 1000000
-- id: deepseek/deepseek-v3.2
-  lab: deepseek
-  display_name: DeepSeek-V3.2 (Thinking; Novita)
-  released_on: '2025-12-01'
-  accessibility: Open weights (unrestricted)
-  benchmark_records: 2
-  epoch_model_versions:
-  - deepseek/deepseek-v3.2
-  status: active
-  api_model_id: null
-  role: null
-  pricing:
-    currency: USD
-    source:
-      url: null
-      verified_on: null
-      status: no_public_price
-      note: 'Identifiant de passerelle : le préfixe désigne le revendeur qui sert le modèle, pas le laboratoire.
-        Le tarif applicable est celui de la passerelle, relevé en couche 2 — pas celui de l''éditeur.'
 - id: gemini-3-deep-think-preview
   lab: google
   display_name: Gemini 3 Deep Think
@@ -1944,7 +1885,7 @@ models:
   display_name: Muse Ember 1.0
   released_on: '2026-11-09'
   accessibility: API access
-  benchmark_records: 3
+  benchmark_records: 4
   epoch_model_versions:
   - muse-ember-1.0_high
   - muse-ember-1.0_low
@@ -2337,26 +2278,6 @@ models:
       status: official_pricing_page
       note: mistral.ai/pricing ne porte pas la grille par modèle ; elle vit dans la doc. Les identifiants
         versionnés viennent de docs.mistral.ai/models/overview.
-- id: mistral-large-2512
-  lab: mistral
-  display_name: Mistral Large 3
-  released_on: '2025-12-02'
-  accessibility: Open weights (unrestricted)
-  benchmark_records: 1
-  epoch_model_versions:
-  - mistral-large-2512
-  status: active
-  api_model_id: mistral-large-2512
-  role: Flagship
-  pricing:
-    currency: USD
-    source:
-      url: null
-      verified_on: null
-      status: no_public_price
-      note: 'Déprécié par Mistral depuis le 31/10/2026 (retrait annoncé le 30/04/2027, remplaçant Mistral
-        Large 4 ; vaut pour Medium 3.5 et Large 3) et absent de la grille tarifaire relevée le 29/11/2026
-        : le modèle reste appelable jusqu''au retrait mais n''est plus tarifé (docs.mistral.ai/models/overview).'
 - id: mistral-large-4
   lab: mistral
   display_name: Mistral Large 4
@@ -2443,8 +2364,8 @@ models:
   epoch_model_versions:
   - mistral-medium-2604
   status: active
-  api_model_id: mistral-medium-3-5
-  role: Généraliste équilibré
+  api_model_id: null
+  role: null
   pricing:
     currency: USD
     source:
@@ -2588,7 +2509,7 @@ models:
   display_name: Kimi K3
   released_on: '2026-07-16'
   accessibility: Open weights (non-commercial)
-  benchmark_records: 17
+  benchmark_records: 16
   epoch_model_versions:
   - kimi-k3_high
   - kimi-k3_low
@@ -3670,7 +3591,7 @@ models:
   display_name: GPT-6.2 Sol
   released_on: '2026-11-17'
   accessibility: API access
-  benchmark_records: 8
+  benchmark_records: 10
   epoch_model_versions:
   - gpt-6.2-sol_high
   - gpt-6.2-sol_low
@@ -4074,3 +3995,28 @@ models:
       status: official_pricing_page
   context_window: 1000000
   context_source: https://docs.z.ai/guides/llm/glm-5.3-flash
+- id: glm-5.4
+  lab: zhipu
+  display_name: GLM-5.4
+  released_on: '2026-11-23'
+  accessibility: API access
+  benchmark_records: 2
+  epoch_model_versions:
+  - glm-5.4_high
+  - glm-5.4_low
+  - glm-5.4_max
+  - glm-5.4_unknown
+  status: active
+  api_model_id: null
+  role: Flagship raisonnement et code
+  pricing:
+    input_per_1m: 1.4
+    input_cached_per_1m: 0.26
+    output_per_1m: 4.4
+    currency: USD
+    source:
+      url: https://docs.z.ai/guides/overview/pricing
+      verified_on: '2026-12-07'
+      status: official_pricing_page
+  context_window: 1000000
+  context_source: https://docs.z.ai/guides/overview/overview

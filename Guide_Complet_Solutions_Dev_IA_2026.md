@@ -1,6 +1,6 @@
 # Tandem — guide de référence
 
-**Édition Novembre 2026** · document généré le 2026-11-29 depuis `catalog/` · prochaine révision prévue le 2027-03-15
+**Édition Novembre 2026** · document généré le 2026-12-07 depuis `catalog/` · prochaine révision prévue le 2027-03-15
 
 > [!NOTE]
 > Ce document est **généré**. Toute correction se fait dans `catalog/`, puis `python3 pipeline/build_guide.py`.
@@ -10,9 +10,9 @@
 
 | Couche | Couverture |
 | :-- | :-- |
-| Mesures de benchmark | 1 051 sur 14 benchmarks |
-| Modèles au catalogue | 171 |
-| Tarifs API relevés sur page officielle | 127 / 171 |
+| Mesures de benchmark | 1 057 sur 14 benchmarks |
+| Modèles au catalogue | 168 |
+| Tarifs API relevés sur page officielle | 128 / 168 |
 | Forfaits d'abonnement relevés | 30 |
 | Harnais re-vérifiés | 99 / 99 |
 | Taux de change USD→EUR | 0.8666 — vérifié |
@@ -335,6 +335,7 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 | Z.ai (Zhipu AI) | **GLM-5.2** | — | 1000k | $1.4 | $0.26 | $4.4 | 1,21 € | 3,81 € | 2026-11-12 |
 | Z.ai (Zhipu AI) | **GLM-5.2** | — | 1000k | $1.4 | $0.26 | $4.4 | 1,21 € | 3,81 € | 2026-11-12 |
 | Z.ai (Zhipu AI) | **GLM-5.3** | Flagship raisonnement et code | 1000k | $1.4 | $0.26 | $4.4 | 1,21 € | 3,81 € | 2026-11-12 |
+| Z.ai (Zhipu AI) | **GLM-5.4** | Flagship raisonnement et code | 1000k | $1.4 | $0.26 | $4.4 | 1,21 € | 3,81 € | 2026-12-07 |
 | Alibaba | **Qwen4-Max** | Flagship | 1000k | $1.5 | — | $4.5 | 1,30 € | 3,90 € | 2026-11-25 |
 | Google DeepMind | **Gemini 4 Hydrogen** | Modèle rapide et économique | 1048k | $1.5 | $0.075 | $7.5 | 1,30 € | 6,50 € | 2026-11-12 |
 | OpenAI | **GPT-5.2** | — | — | $1.75 | $0.175 | $14 | 1,52 € | 12,13 € | 2026-11-12 |

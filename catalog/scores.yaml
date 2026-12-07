@@ -1,12 +1,107 @@
 _generated:
   by: pipeline/epoch_ingest.py --scores
-  'on': '2026-11-25'
+  'on': '2026-12-07'
   upstream: Epoch AI — Capabilities & Benchmarking (CC-BY 4.0)
   upstream_url: https://epoch.ai/benchmarks
-  filter: modèles publiés à partir du 2025-11-25
-  since: '2025-11-25'
+  filter: modèles publiés à partir du 2025-12-07
+  since: '2025-12-07'
   warning: Fichier généré. Ne pas éditer à la main.
 scores:
+- benchmark: GPQA diamond
+  model_version: glm-5.4_max
+  model_base: glm-5.4
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: Z.ai (Zhipu AI)
+  harness: null
+  harness_org: null
+  score: 0.9053
+  unit: fraction
+  raw_score: null
+  stderr: 0.0176
+  protocol: null
+  model_released_on: '2026-11-23'
+  run_date: '2026-12-03'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FiX99FekibijLF69a6xSPvf.eval
+- benchmark: GPQA diamond
+  model_version: Ergo
+  model_base: Ergo
+  effort: null
+  cost_usd: null
+  model_display: null
+  organization: Amazon
+  harness: null
+  harness_org: null
+  score: 0.9154
+  unit: fraction
+  raw_score: null
+  stderr: 0.0167
+  protocol: null
+  model_released_on: '2026-12-01'
+  run_date: '2026-12-02'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FKnePW5CKfnPUogPwmptYFa.eval
+- benchmark: GPQA diamond
+  model_version: qwen3.8-27b_xhigh
+  model_base: qwen3.8-27b
+  effort: xhigh
+  cost_usd: null
+  model_display: null
+  organization: Alibaba
+  harness: null
+  harness_org: null
+  score: 0.892
+  unit: fraction
+  raw_score: null
+  stderr: 0.0196
+  protocol: null
+  model_released_on: '2026-08-14'
+  run_date: '2026-12-01'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FDaHSiK6jEVJXKi5zRoyUfg.eval
+- benchmark: GPQA diamond
+  model_version: gpt-6.2-sol_max
+  model_base: gpt-6.2-sol
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.9621
+  unit: fraction
+  raw_score: null
+  stderr: 0.0133
+  protocol: null
+  model_released_on: '2026-11-17'
+  run_date: '2026-11-27'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FD2iF9SqjZaKyP3dyi7vHDq.eval
+- benchmark: GPQA diamond
+  model_version: inkling-2-mini_xhigh
+  model_base: inkling-2-mini
+  effort: xhigh
+  cost_usd: null
+  model_display: null
+  organization: Thinking Machines
+  harness: null
+  harness_org: null
+  score: 0.8681
+  unit: fraction
+  raw_score: null
+  stderr: 0.02
+  protocol: null
+  model_released_on: '2026-11-20'
+  run_date: '2026-11-25'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FBprTp4gfi2vmANoqed5g9C.eval
 - benchmark: GPQA diamond
   model_version: qwen4-max_xhigh
   model_base: qwen4-max
@@ -64,6 +159,25 @@ scores:
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
   evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FXRQWGQeJDNvVcvSYCn247P.eval
+- benchmark: GPQA diamond
+  model_version: seed-1.8_high
+  model_base: seed-1.8
+  effort: high
+  cost_usd: null
+  model_display: null
+  organization: ByteDance
+  harness: null
+  harness_org: null
+  score: 0.8106
+  unit: fraction
+  raw_score: null
+  stderr: 0.0237
+  protocol: null
+  model_released_on: '2025-12-18'
+  run_date: '2026-11-09'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FacJVeUGikwfGFdzMug4gmd.eval
 - benchmark: GPQA diamond
   model_version: claude-fable-5-2_max
   model_base: claude-fable-5-2
@@ -2174,25 +2288,6 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FB8MaPUe3EYwUZASsNqE7C9.eval
 - benchmark: GPQA diamond
-  model_version: deepseek-chat
-  model_base: deepseek-chat
-  effort: null
-  cost_usd: null
-  model_display: null
-  organization: DeepSeek
-  harness: null
-  harness_org: null
-  score: 0.7121
-  unit: fraction
-  raw_score: null
-  stderr: 0.0323
-  protocol: null
-  model_released_on: '2025-12-01'
-  run_date: '2026-07-16'
-  provenance: independent_run
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F6osoAGM4euiAAksriYyLtj.eval
-- benchmark: GPQA diamond
   model_version: gpt-5.4-2026-03-05_medium
   model_base: gpt-5.4-2026-03-05
   effort: medium
@@ -2898,25 +2993,6 @@ scores:
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
   evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FoAu9CZSNPZgwiwKnoNpM8Q.eval
-- benchmark: GPQA diamond
-  model_version: deepseek-reasoner
-  model_base: deepseek-reasoner
-  effort: null
-  cost_usd: null
-  model_display: null
-  organization: DeepSeek
-  harness: null
-  harness_org: null
-  score: 0.8342
-  unit: fraction
-  raw_score: null
-  stderr: 0.0202
-  protocol: null
-  model_released_on: '2025-12-01'
-  run_date: '2025-12-16'
-  provenance: independent_run
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FCDdjbqiYYPtEBGoZLMPM3n.eval
 - benchmark: GPQA diamond
   model_version: gpt-5.2-2025-12-11_xhigh
   model_base: gpt-5.2-2025-12-11
@@ -4658,6 +4734,25 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: APEX-Agents
+  model_version: qwen4-max_unknown
+  model_base: qwen4-max
+  effort: null
+  cost_usd: null
+  model_display: Qwen4-Max
+  organization: Alibaba
+  harness: null
+  harness_org: null
+  score: 0.674
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-16'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: APEX-Agents
   model_version: gpt-6.2-sol_max
   model_base: gpt-6.2-sol
   effort: max
@@ -5147,6 +5242,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-07-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: APEX-Agents
+  model_version: inkling-2-mini_unknown
+  model_base: inkling-2-mini
+  effort: null
+  cost_usd: null
+  model_display: Inkling 2 Mini
+  organization: Thinking Machines
+  harness: null
+  harness_org: null
+  score: 0.509
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-20'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -5679,25 +5793,6 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-06-04'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: APEX-Agents
-  model_version: deepseek/deepseek-v3.2
-  model_base: deepseek/deepseek-v3.2
-  effort: null
-  cost_usd: null
-  model_display: DeepSeek-V3.2
-  organization: DeepSeek
-  harness: null
-  harness_org: null
-  score: 0.213
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-12-01'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -6723,6 +6818,44 @@ scores:
   source_url: https://cognition.com/frontiercode
   evidence_url: null
 - benchmark: MirrorCode
+  model_version: gpt-6.2-sol_max
+  model_base: gpt-6.2-sol
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.7
+  unit: fraction
+  raw_score: null
+  stderr: 0.1106
+  protocol: null
+  model_released_on: '2026-11-17'
+  run_date: '2026-11-27'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FAysxiyQVs8SxyfUpr6ASfJ.eval
+- benchmark: MirrorCode
+  model_version: qwen4-max_xhigh
+  model_base: qwen4-max
+  effort: xhigh
+  cost_usd: null
+  model_display: null
+  organization: Alibaba
+  harness: null
+  harness_org: null
+  score: 0.4778
+  unit: fraction
+  raw_score: null
+  stderr: 0.1125
+  protocol: null
+  model_released_on: '2026-11-16'
+  run_date: '2026-11-21'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F44TVnFtXhLtSszbkuZaduk.eval
+- benchmark: MirrorCode
   model_version: gemini-4-neon_xhigh
   model_base: gemini-4-neon
   effort: xhigh
@@ -6741,6 +6874,25 @@ scores:
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
+- benchmark: MirrorCode
+  model_version: muse-ember-1.0_max
+  model_base: muse-ember-1.0
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: Meta AI
+  harness: null
+  harness_org: null
+  score: 0.4
+  unit: fraction
+  raw_score: null
+  stderr: 0.1064
+  protocol: null
+  model_released_on: '2026-11-09'
+  run_date: '2026-11-19'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fd2xo2DpHpiLLCze3CZUqjA.eval
 - benchmark: MirrorCode
   model_version: kimi-k3.1-pro-together_max
   model_base: kimi-k3.1-pro-together
@@ -6852,6 +7004,25 @@ scores:
   protocol: null
   model_released_on: '2026-10-26'
   run_date: '2026-10-30'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: MirrorCode
+  model_version: qwen3.7-max
+  model_base: qwen3.7-max
+  effort: null
+  cost_usd: null
+  model_display: null
+  organization: Alibaba
+  harness: null
+  harness_org: null
+  score: 0.1111
+  unit: fraction
+  raw_score: null
+  stderr: 0.0721
+  protocol: null
+  model_released_on: '2026-05-19'
+  run_date: '2026-10-29'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
@@ -7463,25 +7634,6 @@ scores:
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
   evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fj3QzF2QVnNghvyFneqEuiu.eval
-- benchmark: MirrorCode
-  model_version: kimi-k3_max
-  model_base: kimi-k3
-  effort: max
-  cost_usd: null
-  model_display: null
-  organization: Moonshot
-  harness: null
-  harness_org: null
-  score: 0.5444
-  unit: fraction
-  raw_score: null
-  stderr: 0.1144
-  protocol: null
-  model_released_on: '2026-07-16'
-  run_date: '2026-09-03'
-  provenance: independent_run
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbeEmcaWF8wxsWTLD5bMYxi.eval
 - benchmark: MirrorCode
   model_version: gemini-3.8-flash_high
   model_base: gemini-3.8-flash
@@ -11707,6 +11859,25 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
+  model_version: inkling-2-mini_xhigh
+  model_base: inkling-2-mini
+  effort: xhigh
+  cost_usd: null
+  model_display: Inkling 2 Mini (XHigh)
+  organization: Thinking Machines
+  harness: null
+  harness_org: null
+  score: 0.4931
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-20'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
   model_version: gpt-5.6-luna_xhigh
   model_base: gpt-5.6-luna
   effort: xhigh
@@ -12861,25 +13032,6 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-03-17'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: ARC-AGI-2
-  model_version: deepseek/deepseek-v3.2
-  model_base: deepseek/deepseek-v3.2
-  effort: null
-  cost_usd: 0.12
-  model_display: Deepseek V3.2
-  organization: DeepSeek
-  harness: null
-  harness_org: null
-  score: 0.0403
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-12-01'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -14481,25 +14633,6 @@ scores:
   source_url: https://artificialanalysis.ai/evaluations/scicode
   evidence_url: null
 - benchmark: SciCode
-  model_version: nova-2.0-pro-preview_medium
-  model_base: nova-2.0-pro-preview
-  effort: medium
-  cost_usd: null
-  model_display: Nova 2.0 Pro Preview (medium)
-  organization: Amazon
-  harness: null
-  harness_org: null
-  score: 0.4271
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-12-02'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://artificialanalysis.ai/evaluations/scicode
-  evidence_url: null
-- benchmark: SciCode
   model_version: Ring-2.6-1T
   model_base: Ring-2.6-1T
   effort: null
@@ -14614,25 +14747,6 @@ scores:
   source_url: https://artificialanalysis.ai/evaluations/scicode
   evidence_url: null
 - benchmark: SciCode
-  model_version: mistral-large-2512
-  model_base: mistral-large-2512
-  effort: null
-  cost_usd: null
-  model_display: Mistral Large 3
-  organization: Mistral AI
-  harness: null
-  harness_org: null
-  score: 0.3657
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-12-02'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://artificialanalysis.ai/evaluations/scicode
-  evidence_url: null
-- benchmark: SciCode
   model_version: trinity-large-thinking
   model_base: trinity-large-thinking
   effort: null
@@ -14704,25 +14818,6 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2025-12-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://artificialanalysis.ai/evaluations/scicode
-  evidence_url: null
-- benchmark: SciCode
-  model_version: nova-2.0-pro-preview_none
-  model_base: nova-2.0-pro-preview
-  effort: null
-  cost_usd: null
-  model_display: Nova 2.0 Pro Preview (Non-reasoning)
-  organization: Amazon
-  harness: null
-  harness_org: null
-  score: 0.2812
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-12-02'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://artificialanalysis.ai/evaluations/scicode
@@ -15027,25 +15122,6 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://artificialanalysis.ai/evaluations/scicode
-  evidence_url: null
-- benchmark: SciCode
-  model_version: nova-2.0-pro-preview_low
-  model_base: nova-2.0-pro-preview
-  effort: low
-  cost_usd: null
-  model_display: Nova 2.0 Pro Preview (low)
-  organization: Amazon
-  harness: null
-  harness_org: null
-  score: 0.3866
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-12-02'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://artificialanalysis.ai/evaluations/scicode
@@ -19992,6 +20068,27 @@ scores:
   source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
 - benchmark: Terminal-Bench 4.1
+  model_version: qwen4-max_xhigh
+  model_base: qwen4-max
+  effort: xhigh
+  cost_usd: 3.8985
+  model_display: Qwen4 Max
+  organization: Alibaba
+  harness: mini-swe-agent
+  harness_org: SWE-agent
+  score: 0.4515
+  unit: fraction
+  raw_score: 45.15
+  stderr: 0.0181
+  protocol:
+    Trials: '330'
+    Pass@5: '0.697'
+  model_released_on: '2026-11-16'
+  run_date: '2026-12-01'
+  provenance: independent_leaderboard
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
+  evidence_url: null
+- benchmark: Terminal-Bench 4.1
   model_version: claude-fable-5_max
   model_base: claude-fable-5
   effort: max
@@ -20009,6 +20106,27 @@ scores:
     Pass@5: '0.6818'
   model_released_on: '2026-06-09'
   run_date: '2026-11-03'
+  provenance: independent_leaderboard
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
+  evidence_url: null
+- benchmark: Terminal-Bench 4.1
+  model_version: glm-5.4_max
+  model_base: glm-5.4
+  effort: max
+  cost_usd: 4.5995
+  model_display: GLM 5.4
+  organization: Z.ai (Zhipu AI)
+  harness: Claude Code
+  harness_org: Anthropic
+  score: 0.4424
+  unit: fraction
+  raw_score: 44.24
+  stderr: 0.0171
+  protocol:
+    Trials: '330'
+    Pass@5: '0.6364'
+  model_released_on: '2026-12-02'
+  run_date: '2026-12-03'
   provenance: independent_leaderboard
   source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null

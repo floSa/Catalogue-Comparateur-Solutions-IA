@@ -3,7 +3,7 @@
 
 # Fournisseurs de modèles
 
-11 laboratoires suivis. Généré le 2026-11-29 depuis `catalog/`.
+11 laboratoires suivis. Généré le 2026-12-07 depuis `catalog/`.
 
 ## Anthropic
 
@@ -133,7 +133,7 @@
 - **Pays :** CN
 - **Tarifs :** [https://api-docs.deepseek.com/quick_start/pricing](https://api-docs.deepseek.com/quick_start/pricing)
 - **Documentation :** [https://api-docs.deepseek.com](https://api-docs.deepseek.com)
-- **Modèles au catalogue :** 15 · **tarifés :** 9
+- **Modèles au catalogue :** 12 · **tarifés :** 9
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
@@ -154,7 +154,7 @@
 - `deepseek-v4.1-flash-1017` — GPQA diamond 93.2% · ARC-AGI-2 78.1% · APEX-Agents 69.8%
 - `deepseek-v4-flash-0731` — GPQA diamond 91.0% · ARC-AGI-2 61.4% · SciCode 49.9%
 - `deepseek-v4-pro` — GPQA diamond 90.9% · SciCode 50.0% · FrontierCode 17.6%
-- `deepseek/deepseek-v3.2` — APEX-Agents 21.3% · ARC-AGI-2 4.0%
+- `deepseek-v4-flash` — SciCode 44.9%
 
 ## Alibaba
 
@@ -185,17 +185,17 @@
 
 - `qwen3.8-max` — GPQA diamond 92.7% · APEX-Agents 63.3% · DeepSWE 57.5%
 - `qwen3.8-max-0902` — GPQA diamond 92.3% · SciCode 52.1% · MirrorCode 47.8%
+- `qwen3.8-27b` — GPQA diamond 89.2% · APEX-Agents 47.5% · SciCode 46.6%
+- `qwen4-max` — GPQA diamond 94.0% · APEX-Agents 67.4% · MirrorCode 47.8%
+- `qwen3.7-max` — GPQA diamond 90.9% · SciCode 49.5% · MirrorCode 11.1%
 - `qwen3.7-plus` — GPQA diamond 87.9% · SciCode 46.1% · FrontierCode 10.2%
-- `qwen3.8-27b` — APEX-Agents 47.5% · SciCode 46.6% · ARC-AGI-2 42.4%
-- `qwen3.5-35b-a3b` — GPQA diamond 83.5% · SciCode 29.3%
-- `qwen3.5-397b-a17b` — GPQA diamond 86.4% · APEX-Agents 24.9%
 
 ## Mistral AI
 
 - **Pays :** FR
 - **Tarifs :** [https://docs.mistral.ai/inference/pricing](https://docs.mistral.ai/inference/pricing)
 - **Documentation :** [https://docs.mistral.ai/getting-started/models/models_overview/](https://docs.mistral.ai/getting-started/models/models_overview/)
-- **Modèles au catalogue :** 11 · **tarifés :** 7
+- **Modèles au catalogue :** 10 · **tarifés :** 7
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
@@ -213,7 +213,6 @@
 - `mistral-large-4-0-oss` — GPQA diamond 90.1% · Terminal-Bench 4.1 27.6%
 - `mistral-medium-2604` — SciCode 40.2% · FrontierCode 8.0%
 - `devstral-small-2512` — SciCode 28.8%
-- `mistral-large-2512` — SciCode 36.6%
 
 ## Moonshot
 
@@ -245,7 +244,7 @@
 - **Pays :** CN
 - **Tarifs :** [https://docs.z.ai/guides/overview/pricing](https://docs.z.ai/guides/overview/pricing)
 - **Documentation :** [https://docs.z.ai](https://docs.z.ai)
-- **Modèles au catalogue :** 9 · **tarifés :** 9
+- **Modèles au catalogue :** 10 · **tarifés :** 10
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
@@ -258,6 +257,7 @@
 | GLM-5.2 | $1.4 | $0.26 | $4.4 | 1000k | 2026-11-12 |
 | GLM-5.2 | $1.4 | $0.26 | $4.4 | 1000k | 2026-11-12 |
 | GLM-5.3 | $1.4 | $0.26 | $4.4 | 1000k | 2026-11-12 |
+| GLM-5.4 | $1.4 | $0.26 | $4.4 | 1000k | 2026-12-07 |
 
 **Meilleurs scores mesurés**
 
@@ -313,8 +313,8 @@
 - `muse-spark-1.3` — SciCode 59.7% · APEX-Agents 58.6% · MirrorCode 54.4%
 - `muse-wonder-1.0` — APEX-Agents 66.1% · SciCode 60.3% · GDP.pdf 54.8%
 - `Muse-Spark-Open-816B-A42B` — GPQA diamond 88.6% · SciCode 58.5% · ARC-AGI-2 57.5%
+- `muse-ember-1.0` — APEX-Agents 64.3% · GDP.pdf 49.2% · MirrorCode 40.0%
 - `muse-spark-1.2` — SciCode 57.4% · DeepSWE 54.9% · APEX-Agents 45.4%
-- `muse-ember-1.0` — APEX-Agents 64.3% · GDP.pdf 49.2% · Terminal-Bench 4.1 30.6%
 - `muse-spark` — GPQA diamond 89.8% · SciCode 51.5% · HLE 40.6%
 
 ## MiniMax

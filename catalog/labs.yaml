@@ -1,6 +1,6 @@
 _generated:
   by: pipeline/seed_catalog.py
-  'on': '2026-11-25'
+  'on': '2026-12-07'
   basis: Identités de modèles observées dans les données de benchmark Epoch AI (CC-BY).
   warning: 'AMORCE. Les champs tarifaires sont vides et marqués `unverified` : ils doivent être renseignés
     depuis la page /pricing officielle de chaque lab. Voir protocol/04_collecte_donnees.md.'
@@ -55,7 +55,7 @@ labs:
   pricing_url: https://api-docs.deepseek.com/quick_start/pricing
   api_docs_url: https://api-docs.deepseek.com
   console_url: https://platform.deepseek.com
-  model_count_tracked: 14
+  model_count_tracked: 11
   source:
     url: https://api-docs.deepseek.com/quick_start/pricing
     verified_on: '2026-09-15'
@@ -85,14 +85,15 @@ labs:
   pricing_url: https://docs.mistral.ai/inference/pricing
   api_docs_url: https://docs.mistral.ai/getting-started/models/models_overview/
   console_url: https://console.mistral.ai
-  model_count_tracked: 5
+  model_count_tracked: 4
   source:
     url: https://docs.mistral.ai/inference/pricing
     verified_on: '2026-09-15'
     status: official_pricing_page
   tooling:
     checked_on: '2026-10-08'
-    note: 'Mistral Vibe Code : CLI, extension VS Code, JetBrains et Zed via ACP, agents distants ; Vibe Desktop (macOS, Windows) depuis la mi-novembre 2026.'
+    note: 'Mistral Vibe Code : CLI, extension VS Code, JetBrains et Zed via ACP, agents distants ; Vibe
+      Desktop (macOS, Windows) depuis la mi-novembre 2026.'
 - id: moonshot
   name: Moonshot
   country: CN
@@ -113,7 +114,7 @@ labs:
   pricing_url: https://docs.z.ai/guides/overview/pricing
   api_docs_url: https://docs.z.ai
   console_url: https://z.ai
-  model_count_tracked: 7
+  model_count_tracked: 8
   source:
     url: https://docs.z.ai/guides/overview/pricing
     verified_on: '2026-09-15'
