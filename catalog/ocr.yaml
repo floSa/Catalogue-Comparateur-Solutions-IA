@@ -197,6 +197,34 @@ entries:
     nommé.'
   - Version 1.7 inexistante (aucun dépôt ni document officiel).
   verified_on: '2026-12-07'
+- id: granite-docling-v2-2b
+  nom: Granite-Docling V2 2B
+  famille: modele
+  editeur: IBM (Granite)
+  sortie: '2026-11-23'
+  parametres: 2.2B
+  base: 'Affiné depuis ibm-granite/granite-4.0-1b (2,2 Md selon la fiche, 2,68 Md au compteur de poids du
+    dépôt) ; sortie au format DocLang'
+  licence: Apache-2.0
+  licence_classe: libre
+  licence_note: null
+  francais: true
+  francais_note: 'Le français figure dans la liste de langues de la fiche (anglais, chinois, japonais, coréen,
+    arabe, allemand, espagnol, français, italien, néerlandais, polonais, portugais) ; niveau de qualité non
+    mesuré.'
+  inference:
+  - MLX
+  sortie_format: DocLang (conversion de pages en document structuré) ; débit annoncé 10,1 pages/s sur H100
+    avec MTP, 6,8 sans
+  url: https://huggingface.co/ibm-granite/granite-docling-v2-2b
+  url_code: https://github.com/docling-project/docling
+  non_verifie:
+  - 'Score OmniDocBench non repris : 95,6 en « content 1 − NED » sur 1 649 pages, protocole propre à IBM
+    (vérité terrain reconvertie et révisée à la main) ; la fiche précise elle-même que ces chiffres ne
+    sont pas comparables aux classements publiés.'
+  - 'Présence au classement officiel OmniDocBench : non relevée.'
+  - 'Runtimes : seules les versions MLX (26/11) sont relevées ; transformers, vLLM et llama.cpp non vérifiés.'
+  verified_on: '2026-12-07'
 - id: unlimited-ocr
   nom: Unlimited-OCR
   famille: modele
