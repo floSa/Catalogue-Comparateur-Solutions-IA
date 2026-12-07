@@ -20320,6 +20320,27 @@ scores:
   source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null
 - benchmark: Terminal-Bench 4.1
+  model_version: Ergo_max
+  model_base: Ergo
+  effort: max
+  cost_usd: 5.1784
+  model_display: Amazon Ergo 1.0
+  organization: Amazon
+  harness: mini-swe-agent
+  harness_org: SWE-agent
+  score: 0.3394
+  unit: fraction
+  raw_score: 33.94
+  stderr: 0.0194
+  protocol:
+    Trials: '330'
+    Pass@5: '0.5909'
+  model_released_on: '2026-12-01'
+  run_date: '2026-12-05'
+  provenance: independent_leaderboard
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
+  evidence_url: null
+- benchmark: Terminal-Bench 4.1
   model_version: muse-ember-1.0_xhigh
   model_base: muse-ember-1.0
   effort: xhigh

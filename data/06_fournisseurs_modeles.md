@@ -3,7 +3,7 @@
 
 # Fournisseurs de modèles
 
-11 laboratoires suivis. Généré le 2026-12-07 depuis `catalog/`.
+12 laboratoires suivis. Généré le 2026-12-07 depuis `catalog/`.
 
 ## Anthropic
 
@@ -316,6 +316,21 @@
 - `muse-ember-1.0` — APEX-Agents 64.3% · GDP.pdf 49.2% · MirrorCode 40.0%
 - `muse-spark-1.2` — SciCode 57.4% · DeepSWE 54.9% · APEX-Agents 45.4%
 - `muse-spark` — GPQA diamond 89.8% · SciCode 51.5% · HLE 40.6%
+
+## Amazon
+
+- **Pays :** US
+- **Tarifs :** [https://aws.amazon.com/bedrock/pricing/](https://aws.amazon.com/bedrock/pricing/)
+- **Documentation :** [https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html](https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html)
+- **Modèles au catalogue :** 1 · **tarifés :** 1
+
+| Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
+| :-- | --: | --: | --: | --: | :-- |
+| Amazon Ergo 1.0 | $1 | $0.03 | $3 | 1000k | 2026-12-07 |
+
+**Meilleurs scores mesurés**
+
+- `Ergo` — GPQA diamond 91.5% · Terminal-Bench 4.1 33.9%
 
 ## MiniMax
 

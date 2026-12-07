@@ -548,6 +548,21 @@ models:
   context_window: 256000
   context_source: https://docs.x.ai/docs/models
   verified_on: '2026-11-12'
+- id: Ergo
+  lab: amazon
+  display_name: Amazon Ergo 1.0
+  api_model_id: amazon.ergo-1.0
+  role: Agentique et code, poids ouverts
+  pricing:
+    input_per_1m: 1.0
+    input_cached_per_1m: 0.03
+    output_per_1m: 3.0
+  tier_note: 'Profil d''inférence Global. Profil US : 1,10 / 0,033 / 3,30. Standard, Flex et Batch au même
+    tarif ; écriture de cache 1,25 $ (30 min). Inférence inter-régions uniquement, identifiant de base non
+    appelable (us.amazon.ergo-1.0 ou global.amazon.ergo-1.0).'
+  context_window: 1000000
+  context_source: https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html
+  verified_on: '2026-12-07'
 - id: glm-5.4
   lab: zhipu
   display_name: GLM-5.4

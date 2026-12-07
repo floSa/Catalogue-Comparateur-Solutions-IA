@@ -150,6 +150,22 @@ labs:
   tooling:
     checked_on: '2026-10-23'
     note: Muse Code (CLI, SDK en préversion).
+- id: amazon
+  name: Amazon
+  country: US
+  pricing_url: https://aws.amazon.com/bedrock/pricing/
+  api_docs_url: https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html
+  console_url: https://console.aws.amazon.com/bedrock
+  model_count_tracked: 1
+  source:
+    url: https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html
+    verified_on: '2026-12-07'
+    status: official_docs
+    note: Grille lue sur la fiche Bedrock du modèle ; aws.amazon.com/bedrock/pricing et aws.amazon.com/nova/pricing
+      n'ont pas livré de tarif lisible. Aucun tarif Nova relevé.
+  tooling:
+    checked_on: '2026-12-07'
+    note: Kiro (IDE) et Kiro CLI ; Ergo disponible dans Kiro en préversion depuis le 01/12/2026.
 - id: minimax
   name: MiniMax
   country: CN

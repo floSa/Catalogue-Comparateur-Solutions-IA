@@ -10,9 +10,9 @@
 
 | Couche | Couverture |
 | :-- | :-- |
-| Mesures de benchmark | 1 057 sur 14 benchmarks |
-| Modèles au catalogue | 168 |
-| Tarifs API relevés sur page officielle | 128 / 168 |
+| Mesures de benchmark | 1 058 sur 14 benchmarks |
+| Modèles au catalogue | 169 |
+| Tarifs API relevés sur page officielle | 129 / 169 |
 | Forfaits d'abonnement relevés | 30 |
 | Harnais re-vérifiés | 99 / 99 |
 | Taux de change USD→EUR | 0.8666 — vérifié |
@@ -314,6 +314,7 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 | OpenAI | **GPT-5.4 mini (none)** | — | — | $0.75 | $0.075 | $4.5 | 0,65 € | 3,90 € | 2026-11-12 |
 | Moonshot | **Kimi K2.6** | — | 262k | $0.95 | $0.16 | $4 | 0,82 € | 3,47 € | 2026-11-12 |
 | Moonshot | **Kimi K2.7 Code** | Dédié développement logiciel | 262k | $0.95 | $0.19 | $4 | 0,82 € | 3,47 € | 2026-11-12 |
+| Amazon | **Amazon Ergo 1.0** | Agentique et code, poids ouverts | 1000k | $1 | $0.03 | $3 | 0,87 € | 2,60 € | 2026-12-07 |
 | Anthropic | **Claude Haiku 4.5** | Flash / économique | 200k | $1 | $0.1 | $5 | 0,87 € | 4,33 € | 2026-11-12 |
 | OpenAI | **GPT-6.1 Terra** | Intermédiaire génération courante | 1050k | $1 | $0.05 | $5 | 0,87 € | 4,33 € | 2026-11-12 |
 | OpenAI | **GPT-6.1 Terra (none)** | Intermédiaire génération courante | 1050k | $1 | $0.05 | $5 | 0,87 € | 4,33 € | 2026-11-12 |
@@ -411,6 +412,7 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 - **Qwen3.7 Plus** — Remise temporaire de 20 % affichée par Alibaba au 24/09/2026. (jusqu'au ?).
 - **Qwen3.7 Plus** — Tarif 0-256k tokens. 256k-1M : 1,20 / 4,80.
 - **Qwen4-Max** — Un seul palier (0 à 1M tokens). Batch (Chine, Pékin) : 0,707 / 2,12. qwen4-max-preview est retiré et routé vers qwen4-max au tarif standard.
+- **Amazon Ergo 1.0** — Profil d'inférence Global. Profil US : 1,10 / 0,033 / 3,30. Standard, Flex et Batch au même tarif ; écriture de cache 1,25 $ (30 min). Inférence inter-régions uniquement, identifiant de base non appelable (us.amazon.ergo-1.0 ou global.amazon.ergo-1.0).
 - **Claude Fable 5.2** — Écriture en cache 10,00 $ (TTL 5 min) ou 16,00 $ (TTL 1 h). Mode rapide 16,00 / 80,00. Sortie max 128K. Sorti le 09/11/2026.
 - **Claude Haiku 5.5** — Tarif pour les requêtes ≤100k jetons. Au-delà : 0,50 / 0,05 / 2,50 (écriture en cache 0,625).
 - **DeepSeek Flash** — heures creuses : $0.15 en entrée, $0.6 en sortie (01:00-04:00 et 06:00-10:00, lundi-vendredi).

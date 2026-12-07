@@ -39,6 +39,10 @@ SOURCES = {
     "mistral":   ("https://docs.mistral.ai/inference/pricing", "official_pricing_page",
                   "mistral.ai/pricing ne porte pas la grille par modèle ; elle vit dans la doc. "
                   "Les identifiants versionnés viennent de docs.mistral.ai/models/overview."),
+    "amazon":    ("https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+                  "official_docs",
+                  "Tarif lu sur la fiche Bedrock du modèle : aws.amazon.com/bedrock/pricing n'a pas pu "
+                  "être lu. Profil d'inférence Global ; le profil US est 10 % plus cher."),
     "minimax":   ("https://platform.minimax.io/docs/guides/pricing-paygo", "official_pricing_page",
                   "platform.minimax.io/docs/price est en 404 : la grille est sous /docs/guides/."),
     "meta":      ("https://dev.meta.ai/models/muse-spark/", "official_pricing_page",
