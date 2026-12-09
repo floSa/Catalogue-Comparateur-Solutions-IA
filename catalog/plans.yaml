@@ -316,3 +316,143 @@ plans:
     url: https://dev.meta.ai/products/muse-code
     verified_on: '2026-10-23'
     status: official_pricing_page
+- id: droid-pro
+  vendor: Factory
+  product: Droid
+  name: Pro
+  price_usd_month: 20
+  includes: Agents Desktop, CLI et SDK, tous les modèles. Facturé par personne ; crédits en dollars non publiés.
+  source:
+    url: https://factory.com/pricing
+    verified_on: '2026-12-09'
+    status: official_pricing_page
+- id: droid-plus
+  vendor: Factory
+  product: Droid
+  name: Plus
+  price_usd_month: 100
+  includes: Tout Pro, environ 5 fois l'usage de Pro. Facturé par personne.
+  source:
+    url: https://factory.com/pricing
+    verified_on: '2026-12-09'
+    status: official_pricing_page
+- id: droid-max
+  vendor: Factory
+  product: Droid
+  name: Max
+  price_usd_month: 200
+  includes: Tout Pro, environ 10 fois l'usage de Pro. Facturé par personne.
+  source:
+    url: https://factory.com/pricing
+    verified_on: '2026-12-09'
+    status: official_pricing_page
+- id: droid-teams
+  vendor: Factory
+  product: Droid
+  name: Teams
+  price_usd_month: 40
+  per_seat: true
+  includes: Tout Pro pour l'équipe, facturation centralisée, jusqu'à 10 sièges. 60 $/mois par équipe en plus des 40 $ par personne.
+  source:
+    url: https://factory.com/pricing
+    verified_on: '2026-12-09'
+    status: official_pricing_page
+- id: bob-pro
+  vendor: IBM
+  product: IBM Bob
+  name: Pro
+  price_usd_month: 20
+  includes: 50 Bobcoins par mois, IDE et CLI (Bob-Shell). « À partir de » 20 $ par instance ; l'abonnement annuel éligible est annoncé à -20 % (offre jusqu'au 31/12/2026), prix non lisible.
+  source:
+    url: https://www.ibm.com/products/ai-coding-agent/pricing
+    verified_on: '2026-12-09'
+    status: official_pricing_page
+- id: bob-pro-plus
+  vendor: IBM
+  product: IBM Bob
+  name: Pro+
+  price_usd_month: 60
+  includes: 180 Bobcoins par mois, mêmes fonctions que Pro. « À partir de » 60 $ par instance.
+  source:
+    url: https://www.ibm.com/products/ai-coding-agent/pricing
+    verified_on: '2026-12-09'
+    status: official_pricing_page
+- id: bob-ultra
+  vendor: IBM
+  product: IBM Bob
+  name: Ultra
+  price_usd_month: 200
+  includes: 1 000 Bobcoins par mois, mêmes fonctions que Pro. « À partir de » 200 $ par instance.
+  source:
+    url: https://www.ibm.com/products/ai-coding-agent/pricing
+    verified_on: '2026-12-09'
+    status: official_pricing_page
+- id: zenflow-pro
+  vendor: Zencoder
+  product: Zenflow
+  name: Pro
+  price_usd_month: 45
+  per_seat: true
+  price_usd_month_annual: 40
+  includes: 30 000 crédits par mois et par siège, BYOK illimité, application de bureau et plugins d'IDE. 40 $/mois avec engagement annuel. Essai de 7 jours. Crédits comptés en unités, non en dollars.
+  source:
+    url: https://zencoder.ai/pricing
+    verified_on: '2026-12-09'
+    status: official_pricing_page
+- id: zenflow-pro-plus
+  vendor: Zencoder
+  product: Zenflow
+  name: Pro Plus
+  price_usd_month: 95
+  per_seat: true
+  price_usd_month_annual: 85
+  includes: Tout Pro, 80 000 crédits par mois et par siège, pool d'équipe, SSO et journaux d'audit. 85 $/mois avec engagement annuel.
+  source:
+    url: https://zencoder.ai/pricing
+    verified_on: '2026-12-09'
+    status: official_pricing_page
+- id: zenflow-pro-max
+  vendor: Zencoder
+  product: Zenflow
+  name: Pro Max
+  price_usd_month: 195
+  per_seat: true
+  price_usd_month_annual: 175
+  includes: Tout Pro Plus, 180 000 crédits par mois et par siège, support prioritaire. 175 $/mois avec engagement annuel.
+  source:
+    url: https://zencoder.ai/pricing
+    verified_on: '2026-12-09'
+    status: official_pricing_page
+- id: hf-pro
+  vendor: Hugging Face
+  product: Hugging Face (Inference Providers)
+  name: PRO
+  price_usd_month: 9
+  credits_usd_month: 2
+  includes: 2 $ de crédits d'inférence par mois, utilisables aussi pour les Spaces et les Jobs ; usage au-delà facturé au tarif du fournisseur, sans marge de Hugging Face.
+  source:
+    url: https://huggingface.co/pricing
+    verified_on: '2026-12-09'
+    status: official_pricing_page
+- id: hf-team
+  vendor: Hugging Face
+  product: Hugging Face (Inference Providers)
+  name: Team
+  price_usd_month: 20
+  per_seat: true
+  includes: 2 $ de crédits d'inférence par siège et par mois (doc Inference Providers), SSO, journaux d'audit, facturation à l'organisation.
+  source:
+    url: https://huggingface.co/pricing
+    verified_on: '2026-12-09'
+    status: official_pricing_page
+- id: hf-enterprise
+  vendor: Hugging Face
+  product: Hugging Face (Inference Providers)
+  name: Enterprise
+  price_usd_month: 500
+  per_seat: true
+  includes: Tout Team, SCIM, support dédié, engagements annuels, suivi d'usage par organisation.
+  source:
+    url: https://huggingface.co/pricing
+    verified_on: '2026-12-09'
+    status: official_pricing_page

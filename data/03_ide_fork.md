@@ -45,6 +45,9 @@ Ancien Windsurf, renommé Devin Desktop le 02/06/2026 par Cognition. Éditeur d�
 - **Tarifs :** [https://www.ibm.com/products/ai-coding-agent/pricing](https://www.ibm.com/products/ai-coding-agent/pricing)
 - **Statut :** active
 - **Capacités :** MCP
+- **Forfait Pro :** $20 — 17,33 € HT · 20,80 € TTC
+- **Forfait Pro+ :** $60 — 52,00 € HT · 62,40 € TTC
+- **Forfait Ultra :** $200 — 173,32 € HT · 207,98 € TTC
 
 Agent de développement d'IBM pour les entreprises : IDE et CLI (Bob Shell), orienté modernisation d'applications. Pro à partir de 20 $, Pro+ 60 $, Ultra 200 $ ; crédits « Bobcoins ». Code fermé.
 

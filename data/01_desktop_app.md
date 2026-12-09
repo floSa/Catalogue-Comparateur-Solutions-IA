@@ -65,6 +65,10 @@ Harnais officiel de DeepSeek, open-source sous MIT, en préversion développeur 
 - **Tarifs :** [https://factory.com/pricing](https://factory.com/pricing)
 - **Statut :** active
 - **Capacités :** BYOK, modèles locaux, MCP
+- **Forfait Pro :** $20 — 17,33 € HT · 20,80 € TTC
+- **Forfait Plus :** $100 — 86,66 € HT · 103,99 € TTC
+- **Forfait Max :** $200 — 173,32 € HT · 207,98 € TTC
+- **Forfait Teams :** $40/u — 34,66 € HT · 41,60 € TTC
 
 Agent de développement de Factory, proposé d'abord en application de bureau (Factory App, macOS et Windows), et aussi en CLI (commande `droid`, mode non interactif `droid exec`) et en SDK. Code fermé. Clés personnelles (OpenAI, Anthropic, fournisseurs open-source) et modèles locaux acceptés en BYOK. Forfaits Pro 20 $/mois, Plus 100 $/mois, Max 200 $/mois ; Teams 60 $/mois + 40 $ par siège.
 
@@ -288,6 +292,9 @@ Environnement de développement agentique (ADE) livré en application de bureau,
 - **Tarifs :** [https://zencoder.ai/pricing](https://zencoder.ai/pricing)
 - **Statut :** active
 - **Capacités :** BYOK, MCP
+- **Forfait Pro :** $45/u — 39,00 € HT · 46,80 € TTC
+- **Forfait Pro Plus :** $95/u — 82,33 € HT · 98,79 € TTC
+- **Forfait Pro Max :** $195/u — 168,99 € HT · 202,78 € TTC
 
 Application de bureau d'orchestration d'agents de code, mise en avant par Zencoder, qui propose aussi des agents pour VS Code et JetBrains. Pro 45 $, Pro Plus 95 $, Pro Max 195 $/utilisateur/mois. Code fermé.
 

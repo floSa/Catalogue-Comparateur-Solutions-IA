@@ -364,8 +364,7 @@ tools:
   verification:
     status: official_pricing_page
     verified_on: '2026-10-08'
-    finding: 'Fiche précédente fausse : Cursor n''indexe plus le dépôt par embeddings, Composer est un
-      modèle et non un mode, et aucun modèle local n''est pris en charge.'
+    finding: 'Constat du 09/12/2026 : cursor.com (page tarifaire, docs) redirige désormais (HTTP 308) vers grok.com et docs.grok.com ; la presse rapporte le rachat d''Anysphere par SpaceX (xAI). Les paliers du catalogue (relevés le 15/09/2026) ne sont plus lisibles à leur adresse d''origine : à re-contrôler sur la nouvelle page. Relevé précédent : Fiche précédente fausse : Cursor n''indexe plus le dépôt par embeddings, Composer est un modèle et non un mode, et aucun modèle local n''est pris en charge.'
   compliance:
     zero_data_retention: true
     sso: true
@@ -1234,6 +1233,11 @@ tools:
   url: https://factory.com
   docs_url: https://docs.factory.com/cli/getting-started/overview
   pricing_url: https://factory.com/pricing
+  plans:
+  - droid-pro
+  - droid-plus
+  - droid-max
+  - droid-teams
   byok: true
   local_models: true
   mcp: true
@@ -1243,7 +1247,7 @@ tools:
     en BYOK. Forfaits Pro 20 $/mois, Plus 100 $/mois, Max 200 $/mois ; Teams 60 $/mois + 40 $ par siège.
   verification:
     status: official_pricing_page
-    verified_on: '2026-10-08'
+    verified_on: '2026-12-09'
     finding: 'Classé à tort en agent CLI le 08/10/2026 : le site met en avant le téléchargement de l''application
       de bureau, la doc place Factory App avant Droid CLI. Domaine migré de factory.ai vers factory.com.
       Gratuité de l''usage en BYOK non précisée.'
@@ -1343,7 +1347,7 @@ tools:
   verification:
     status: official_docs
     verified_on: '2026-10-08'
-    finding: BYOK et modèles locaux non documentés pour la CLI.
+    finding: 'Constat du 09/12/2026 : cursor.com (page tarifaire, docs) redirige désormais (HTTP 308) vers grok.com et docs.grok.com ; la presse rapporte le rachat d''Anysphere par SpaceX (xAI). Les paliers du catalogue (relevés le 15/09/2026) ne sont plus lisibles à leur adresse d''origine : à re-contrôler sur la nouvelle page. Relevé précédent : BYOK et modèles locaux non documentés pour la CLI.'
   compliance:
     status: unverified
     verified_on: null
@@ -1772,13 +1776,17 @@ tools:
   status: active
   url: https://huggingface.co/docs/inference-providers
   pricing_url: https://huggingface.co/docs/inference-providers/pricing
+  plans:
+  - hf-pro
+  - hf-team
+  - hf-enterprise
   byok: true
   note: 'Accès unifié à plusieurs fournisseurs d''inférence via un compte Hugging Face : tarif du fournisseur
     répercuté sans marge ; avec sa propre clé fournisseur, Hugging Face ne facture pas l''appel. Crédits
     inclus : aucun en Free, 2 $/mois en PRO.'
   verification:
     status: official_pricing_page
-    verified_on: '2026-10-08'
+    verified_on: '2026-12-09'
   compliance:
     status: unverified
     verified_on: null
@@ -2508,11 +2516,15 @@ tools:
   status: active
   url: https://www.ibm.com/products/ai-coding-agent
   pricing_url: https://www.ibm.com/products/ai-coding-agent/pricing
+  plans:
+  - bob-pro
+  - bob-pro-plus
+  - bob-ultra
   note: 'Agent de développement d''IBM pour les entreprises : IDE et CLI (Bob Shell), orienté modernisation
     d''applications. Pro à partir de 20 $, Pro+ 60 $, Ultra 200 $ ; crédits « Bobcoins ». Code fermé.'
   verification:
     status: official_pricing_page
-    verified_on: '2026-10-23'
+    verified_on: '2026-12-09'
     finding: La page ne précise pas si l'IDE est dérivé de VS Code.
   compliance:
     status: unverified
@@ -2676,12 +2688,16 @@ tools:
   status: active
   url: https://zencoder.ai
   pricing_url: https://zencoder.ai/pricing
+  plans:
+  - zenflow-pro
+  - zenflow-pro-plus
+  - zenflow-pro-max
   note: Application de bureau d'orchestration d'agents de code, mise en avant par Zencoder, qui propose
     aussi des agents pour VS Code et JetBrains. Pro 45 $, Pro Plus 95 $, Pro Max 195 $/utilisateur/mois.
     Code fermé.
   verification:
     status: official_pricing_page
-    verified_on: '2026-10-23'
+    verified_on: '2026-12-09'
   compliance:
     status: unverified
     verified_on: null
@@ -2898,12 +2914,14 @@ tools:
   status: active
   url: https://www.edenai.co
   pricing_url: https://www.edenai.co/pricing
+  no_subscription: true
   note: 'Passerelle hébergée vers environ 1 000 modèles de 50 fournisseurs : aucune marge sur les modèles,
     5,5 % de frais sur l''achat de crédits.'
   verification:
     status: official_pricing_page
-    verified_on: '2026-10-23'
-    finding: Conditions BYOK non documentées.
+    verified_on: '2026-12-09'
+    finding: 'Offre unique en libre-service, sans abonnement : prix des fournisseurs sans marge, 5,5 % de frais
+      à l''achat de crédits (page du 09/12/2026) ; l''offre « Advanced » est sur devis. Conditions BYOK non documentées.'
   compliance:
     status: unverified
     verified_on: null

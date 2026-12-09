@@ -13,7 +13,7 @@
 | Mesures de benchmark | 1 058 sur 14 benchmarks |
 | Modèles au catalogue | 171 |
 | Tarifs API relevés sur page officielle | 131 / 171 |
-| Forfaits d'abonnement relevés | 30 |
+| Forfaits d'abonnement relevés | 43 |
 | Harnais re-vérifiés | 99 / 99 |
 | Taux de change USD→EUR | 0.8666 — vérifié |
 
@@ -95,7 +95,7 @@ L'interface développeur : le logiciel avec lequel on travaille, et qui exécute
 | [Cline](https://cline.bot) | Cline Bot Inc. | BYOK, modèles locaux, MCP, gratuit | — |
 | [Conductor](https://www.conductor.build) | Melty Labs | BYOK, MCP, gratuit | — |
 | [DeepSeek Harness](https://deepseek.com/harness) | DeepSeek | BYOK, modèles locaux, MCP, gratuit | — |
-| [Droid (Factory)](https://factory.com) | Factory | BYOK, modèles locaux, MCP | — |
+| [Droid (Factory)](https://factory.com) | Factory | BYOK, modèles locaux, MCP | Pro, Plus, Max, Teams |
 | [Dyad](https://dyad.sh) | Dyad | BYOK, modèles locaux, MCP, gratuit | — |
 | [Emdash](https://emdash.com) | General Action | gratuit | — |
 | [Freebuff](https://freebuff.com) | CodebuffAI | MCP, gratuit | — |
@@ -116,7 +116,7 @@ L'interface développeur : le logiciel avec lequel on travaille, et qui exécute
 | [Vibe Desktop](https://docs.mistral.ai/vibe/code/desktop) | Mistral AI | — | Free, Pro, Team, Enterprise |
 | [Warp](https://www.warp.dev) | Warp | BYOK, modèles locaux, MCP, gratuit | — |
 | [ZCode](https://zcode.z.ai/en) | Z.ai (Zhipu AI) | BYOK, MCP, gratuit | Lite, Pro, Max |
-| [Zenflow (Zencoder)](https://zencoder.ai) | Zencoder | BYOK, MCP | — |
+| [Zenflow (Zencoder)](https://zencoder.ai) | Zencoder | BYOK, MCP | Pro, Pro Plus, Pro Max |
 | [stagewise](https://stagewise.io) | stagewise | BYOK, modèles locaux, gratuit | — |
 
 ### 3.2 Extensions VS Code
@@ -141,7 +141,7 @@ L'interface développeur : le logiciel avec lequel on travaille, et qui exécute
 | [CodeBuddy](https://www.codebuddy.ai) | Tencent Cloud | BYOK, modèles locaux, MCP, gratuit | — |
 | [Cursor](https://cursor.com) | Anysphere, Inc. | BYOK, MCP, gratuit | Hobby, Individual, Teams |
 | [Devin Desktop (ex-Windsurf)](https://devin.ai/desktop) | Cognition AI | BYOK, MCP, gratuit | — |
-| [IBM Bob](https://www.ibm.com/products/ai-coding-agent) | IBM | MCP | — |
+| [IBM Bob](https://www.ibm.com/products/ai-coding-agent) | IBM | MCP | Pro, Pro+, Ultra |
 | [Kiro](https://kiro.dev) | Amazon Web Services | MCP, gratuit | — |
 | [TraeCode (Trae)](https://trae.ai) | ByteDance | BYOK, MCP, gratuit | Free, Lite, Pro, Pro+, Ultra |
 | [Void IDE](https://voideditor.com) *(retired)* | Communauté open-source | BYOK, modèles locaux | — |
@@ -197,7 +197,7 @@ Une passerelle n'écrit pas de code : elle donne accès aux modèles. Elle se pl
 | Claude Code Router | musistudio (open-source) | BYOK, modèles locaux, MCP, gratuit | — |
 | [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) | Cloudflare | BYOK, gratuit | — |
 | [Eden AI](https://www.edenai.co) | Eden AI | BYOK | — |
-| [Hugging Face Inference Providers](https://huggingface.co/docs/inference-providers) | Hugging Face | BYOK, MCP | — |
+| [Hugging Face Inference Providers](https://huggingface.co/docs/inference-providers) | Hugging Face | BYOK, MCP | PRO, Team, Enterprise |
 | [Kilo Gateway](https://kilo.ai/gateway) | Kilo-Org | BYOK, gratuit | — |
 | [LiteLLM (proxy)](https://docs.litellm.ai/docs/) | BerriAI | BYOK, modèles locaux, MCP, gratuit | — |
 | [OpenCode Zen](https://opencode.ai/zen) | Anomaly | — | — |
@@ -240,11 +240,21 @@ Montants calculés au taux de 0.8666 $/€ et à une TVA de 20%. La colonne **�
 | ByteDance | Trae | **Pro** | $10 | 8,67 € | 10,40 € | 20 $ d'usage, 10 tâches simultanées, essai de 7 jours. | [page](https://trae.ai/pricing) |
 | ByteDance | Trae | **Pro+** | $30 | 26,00 € | 31,20 € | 3,5× l'usage de Pro, 15 tâches simultanées. | [page](https://trae.ai/pricing) |
 | ByteDance | Trae | **Ultra** | $100 | 86,66 € | 103,99 € | 20× l'usage de Pro, accès anticipé aux modèles, 20 tâches simultanées. | [page](https://trae.ai/pricing) |
+| Factory | Droid | **Pro** | $20 | 17,33 € | 20,80 € | Agents Desktop, CLI et SDK, tous les modèles. Facturé par personne ; crédits en dollars non publiés. | [page](https://factory.com/pricing) |
+| Factory | Droid | **Teams** | $40/u | 34,66 € | 41,60 € | Tout Pro pour l'équipe, facturation centralisée, jusqu'à 10 sièges. 60 $/mois par équipe en plus des 40 $ par personne. | [page](https://factory.com/pricing) |
+| Factory | Droid | **Plus** | $100 | 86,66 € | 103,99 € | Tout Pro, environ 5 fois l'usage de Pro. Facturé par personne. | [page](https://factory.com/pricing) |
+| Factory | Droid | **Max** | $200 | 173,32 € | 207,98 € | Tout Pro, environ 10 fois l'usage de Pro. Facturé par personne. | [page](https://factory.com/pricing) |
 | GitHub | GitHub Copilot | **Free** | gratuit | 0,00 € | 0,00 € | 2 000 complétions/mois, 24+ modèles dont Haiku 4.5 et GPT-5 mini. | [page](https://github.com/features/copilot/plans) |
 | GitHub | GitHub Copilot | **Pro** | $10 | 8,67 € | 10,40 € | Complétion et next-edit illimitées, 15 $ de crédits mensuels. | [page](https://github.com/features/copilot/plans) |
 | GitHub | GitHub Copilot | **Pro+** | $39 | 33,80 € | 40,56 € | 70 $ de crédits mensuels, 4x+ l'usage de Pro. | [page](https://github.com/features/copilot/plans) |
 | GitHub | GitHub Copilot | **Max** | $100 | 86,66 € | 103,99 € | 200 $ de crédits mensuels, 2,9x+ l'usage de Pro+. | [page](https://github.com/features/copilot/plans) |
 | Google | Antigravity | **Individuel** | gratuit | 0,00 € | 0,00 € | Application de bureau et CLI sans abonnement. Offre organisation via Google Cloud, tarif non publié. | [page](https://antigravity.google/pricing) |
+| Hugging Face | Hugging Face (Inference Providers) | **PRO** | $9 | 7,80 € | 9,36 € | 2 $ de crédits d'inférence par mois, utilisables aussi pour les Spaces et les Jobs ; usage au-delà facturé au tarif du fournisseur, sans marge de Hugging Face. | [page](https://huggingface.co/pricing) |
+| Hugging Face | Hugging Face (Inference Providers) | **Team** | $20/u | 17,33 € | 20,80 € | 2 $ de crédits d'inférence par siège et par mois (doc Inference Providers), SSO, journaux d'audit, facturation à l'organisation. | [page](https://huggingface.co/pricing) |
+| Hugging Face | Hugging Face (Inference Providers) | **Enterprise** | $500/u | 433,30 € | 519,96 € | Tout Team, SCIM, support dédié, engagements annuels, suivi d'usage par organisation. | [page](https://huggingface.co/pricing) |
+| IBM | IBM Bob | **Pro** | $20 | 17,33 € | 20,80 € | 50 Bobcoins par mois, IDE et CLI (Bob-Shell). « À partir de » 20 $ par instance ; l'abonnement annuel éligible est annoncé à -20 % (offre jusqu'au 31/12/2026), prix non lisible. | [page](https://www.ibm.com/products/ai-coding-agent/pricing) |
+| IBM | IBM Bob | **Pro+** | $60 | 52,00 € | 62,40 € | 180 Bobcoins par mois, mêmes fonctions que Pro. « À partir de » 60 $ par instance. | [page](https://www.ibm.com/products/ai-coding-agent/pricing) |
+| IBM | IBM Bob | **Ultra** | $200 | 173,32 € | 207,98 € | 1 000 Bobcoins par mois, mêmes fonctions que Pro. « À partir de » 200 $ par instance. | [page](https://www.ibm.com/products/ai-coding-agent/pricing) |
 | Meta | Muse Code | **Everyday Usage** | $5 | 4,33 € | 5,20 € | 10 à 50 requêtes par tranche de 5 heures, mode vocal, recherche web. | [page](https://developer.meta.com/ai/products/muse-code/) |
 | Meta | Muse Code | **High Usage** | $15 | 13,00 € | 15,60 € | 5x l'usage de l'offre de base. | [page](https://developer.meta.com/ai/products/muse-code/) |
 | Meta | Muse Code | **Power Usage** | $50 | 43,33 € | 52,00 € | 20x l'usage de l'offre de base, accès anticipé aux nouveautés, quotas de fichiers supérieurs. | [page](https://developer.meta.com/ai/products/muse-code/) |
@@ -259,6 +269,9 @@ Montants calculés au taux de 0.8666 $/€ et à une TVA de 20%. La colonne **�
 | Zed Industries | Zed | **Personal** | gratuit | 0,00 € | 0,00 € | 2 000 prédictions d'édition acceptées. BYOK et agents externes illimités. | [page](https://zed.dev/pricing) |
 | Zed Industries | Zed | **Pro** | $10 | 8,67 € | 10,40 € | Prédictions illimitées, 5 $ de tokens inclus, facturation à l'usage au-delà. | [page](https://zed.dev/pricing) |
 | Zed Industries | Zed | **Business** | $30/u | 26,00 € | 31,20 € | Politiques de modèles à l'échelle de l'organisation, gouvernance des données, RBAC. | [page](https://zed.dev/pricing) |
+| Zencoder | Zenflow | **Pro** | $45/u | 39,00 € | 46,80 € | 30 000 crédits par mois et par siège, BYOK illimité, application de bureau et plugins d'IDE. 40 $/mois avec engagement annuel. Essai de 7 jours. Crédits comptés en unités, non en dollars. | [page](https://zencoder.ai/pricing) |
+| Zencoder | Zenflow | **Pro Plus** | $95/u | 82,33 € | 98,79 € | Tout Pro, 80 000 crédits par mois et par siège, pool d'équipe, SSO et journaux d'audit. 85 $/mois avec engagement annuel. | [page](https://zencoder.ai/pricing) |
+| Zencoder | Zenflow | **Pro Max** | $195/u | 168,99 € | 202,78 € | Tout Pro Plus, 180 000 crédits par mois et par siège, support prioritaire. 175 $/mois avec engagement annuel. | [page](https://zencoder.ai/pricing) |
 
 ---
 
