@@ -115,6 +115,7 @@ def build_payload() -> dict:
     dm, dms = load("dm.yaml"), load("dm_scores.yaml")
     slm, slms = load("slm.yaml"), load("slm_scores.yaml")
     archi = load("archi.yaml")  # structure lue dans les config.json (pipeline/hf_config_ingest.py)
+    hf_dep = load("hf_depots.yaml").get("depots", {})
     # Fenêtre glissante : un modèle sorti il y a plus de 18 mois quitte la page à la génération suivante.
     lim = (date.today() - timedelta(days=548)).isoformat()
     slm["entries"] = [e for e in slm.get("entries", []) if str(e.get("sortie") or e.get("depot_cree")) >= lim]
@@ -173,6 +174,8 @@ def build_payload() -> dict:
         "prices": price,
         "priced_models": priced_models,
         "plans": plans,
+        "hf": {k: {"url": hf_dep.get(k, {}).get("url"), "structure": v}
+               for k, v in archi.get("llm", {}).items()},
         # Les blocs `verification` et les notes de conformité documentent le
         # travail d'audit, pas le sujet : ils restent dans le catalogue mais ne
         # sont pas embarqués dans la page.
@@ -2521,6 +2524,11 @@ function ficheHTML(k,id){
       ['Tarif relevé le',pr&&pr.on?esc(pr.on):'']])]);
     const sc=scoresLLM(id);
     rub.push(['Scores'+(sc.n?` (${sc.n} classements)`:''),sc.html||'<p class="fn">Aucune mesure indépendante rattachée à ce modèle.</p>']);
+    const hf=D.hf[id];
+    if(hf){const e2={structure:hf.structure,url:hf.url},st=structureBloc(e2);
+      if(st)rub.push(['Structure interne (lue dans le fichier de l’éditeur)',st]);
+      liens.push(['Fiche de l’éditeur (modèle card) — Hugging Face',hf.url]);
+      const hv=hfv(hf.url);if(hv)liens.push(['Graphe d’architecture sur hfviewer.com (service tiers)',hv]);}
     if(lab)liens.push(['Page tarifaire du laboratoire',lab.pricing_url]);
     if(pr&&pr.src)liens.push(['Source du tarif',pr.src]);
     if(pm&&pm.ctx_src)liens.push(['Source de la fenêtre de contexte',pm.ctx_src]);

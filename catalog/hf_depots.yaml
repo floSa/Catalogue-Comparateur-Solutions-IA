@@ -1,0 +1,107 @@
+_generated:
+  note: Fichier manuel. Dépôt Hugging Face officiel (organisation de l'éditeur) de chaque modèle à poids ouverts du classement
+    ; config.json vérifié (HTTP 200). Une variante (raisonnement, hébergeur) pointe vers le dépôt du modèle de base.
+  verified_on: '2026-12-09'
+depots:
+  qwen3.8-27b:
+    url: https://huggingface.co/Qwen/Qwen3.8-27B
+    verified_on: '2026-12-09'
+  kimi-k3.1-pro-together:
+    url: https://huggingface.co/moonshotai/Kimi-K3.1-Pro
+    verified_on: '2026-12-09'
+  kimi-k3.1-pro:
+    url: https://huggingface.co/moonshotai/Kimi-K3.1-Pro
+    verified_on: '2026-12-09'
+  mistral-large-4-0-oss:
+    url: https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B
+    verified_on: '2026-12-09'
+  deepseek-v4.1-flash-1017:
+    url: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017
+    verified_on: '2026-12-09'
+  deepseek-v4.1-flash:
+    url: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash
+    verified_on: '2026-12-09'
+  qwen3.5-35b-a3b:
+    url: https://huggingface.co/Qwen/Qwen3.5-35B-A3B
+    verified_on: '2026-12-09'
+  qwen3.5-9B:
+    url: https://huggingface.co/Qwen/Qwen3.5-9B
+    verified_on: '2026-12-09'
+  glm-5.3-flash:
+    url: https://huggingface.co/zai-org/GLM-5.3-Flash
+    verified_on: '2026-12-09'
+  glm-5.3:
+    url: https://huggingface.co/zai-org/GLM-5.3
+    verified_on: '2026-12-09'
+  deepseek-v4-pro-0813:
+    url: https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813
+    verified_on: '2026-12-09'
+  MiniMax-M3:
+    url: https://huggingface.co/MiniMaxAI/MiniMax-M3
+    verified_on: '2026-12-09'
+  glm-5.2:
+    url: https://huggingface.co/zai-org/GLM-5.2
+    verified_on: '2026-12-09'
+  glm-5.1:
+    url: https://huggingface.co/zai-org/GLM-5.1
+    verified_on: '2026-12-09'
+  kimi-k3:
+    url: https://huggingface.co/moonshotai/Kimi-K3
+    verified_on: '2026-12-09'
+  kimi-k2.7-code:
+    url: https://huggingface.co/moonshotai/Kimi-K2.7-Code
+    verified_on: '2026-12-09'
+  qwen3.6-27b:
+    url: https://huggingface.co/Qwen/Qwen3.6-27B
+    verified_on: '2026-12-09'
+  qwen3.5-397b-a17b:
+    url: https://huggingface.co/Qwen/Qwen3.5-397B-A17B
+    verified_on: '2026-12-09'
+  qwen3.6-35b-a3b:
+    url: https://huggingface.co/Qwen/Qwen3.6-35B-A3B
+    verified_on: '2026-12-09'
+  gemma-4-31b-it:
+    url: https://huggingface.co/google/gemma-4-31b-it
+    verified_on: '2026-12-09'
+  gemma-4-26b-a4b-it:
+    url: https://huggingface.co/google/gemma-4-26b-a4b-it
+    verified_on: '2026-12-09'
+  gemma-4-26b-a4b:
+    url: https://huggingface.co/google/gemma-4-26b-a4b-it
+    verified_on: '2026-12-09'
+  deepseek-v4-pro:
+    url: https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro
+    verified_on: '2026-12-09'
+  deepseek-v4-flash-0731:
+    url: https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731
+    verified_on: '2026-12-09'
+  deepseek-v4-flash:
+    url: https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash
+    verified_on: '2026-12-09'
+  kimi-k2.6:
+    url: https://huggingface.co/moonshotai/Kimi-K2.6
+    verified_on: '2026-12-09'
+  glm-5:
+    url: https://huggingface.co/zai-org/GLM-5
+    verified_on: '2026-12-09'
+  fireworks/kimi-k2p5:
+    url: https://huggingface.co/moonshotai/Kimi-K2.5
+    verified_on: '2026-12-09'
+  kimi-k2.5:
+    url: https://huggingface.co/moonshotai/Kimi-K2.5
+    verified_on: '2026-12-09'
+  glm-4.7:
+    url: https://huggingface.co/zai-org/GLM-4.7
+    verified_on: '2026-12-09'
+  MiniMax-M2.5:
+    url: https://huggingface.co/MiniMaxAI/MiniMax-M2.5
+    verified_on: '2026-12-09'
+  MiniMax-M2.7:
+    url: https://huggingface.co/MiniMaxAI/MiniMax-M2.7
+    verified_on: '2026-12-09'
+  devstral-small-2512:
+    url: https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512
+    verified_on: '2026-12-09'
+  qwen3.5-122b-a10b:
+    url: https://huggingface.co/Qwen/Qwen3.5-122B-A10B
+    verified_on: '2026-12-09'

@@ -105,3 +105,15 @@ class TestOrdreDesCouches(unittest.TestCase):
         self.assertIn("ordre_couches", page)
         self.assertIn("function diagramme", page)
 
+
+class TestModelesGeneralistes(unittest.TestCase):
+    def test_depots_manuels_lus_et_dans_la_page(self):
+        man = yaml.safe_load((ROOT / "catalog" / "hf_depots.yaml").read_text(encoding="utf-8"))["depots"]
+        a = yaml.safe_load((ROOT / "catalog" / "archi.yaml").read_text(encoding="utf-8"))["llm"]
+        self.assertEqual(set(man), set(a))
+        for k, v in man.items():
+            self.assertIsNotNone(h.depot(v["url"]), k)
+            self.assertTrue(v.get("verified_on"), k)
+        page = (ROOT / "site" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('"hf":{', page)
+

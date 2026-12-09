@@ -3,6 +3,1222 @@ _generated:
   'on': '2026-12-09'
   basis: config.json du dépôt Hugging Face de l'éditeur ; valeurs recopiées, jamais calculées.
   warning: GÉNÉRÉ — ne pas éditer à la main.
+llm:
+  qwen3.8-27b:
+    statut: lu
+    depot: Qwen/Qwen3.8-27B
+    source: https://huggingface.co/Qwen/Qwen3.8-27B/blob/main/config.json
+    type: qwen3_5
+    couches: 64
+    taille_cachee: 5120
+    tetes: 24
+    tetes_kv: 4
+    vocabulaire: 248320
+    contexte_max: 262144
+    experts: null
+    experts_actifs: null
+    experts_partages: null
+    fenetre_glissante: null
+    taille_ffn: 17408
+    taille_ffn_expert: null
+    types_de_couches:
+      linear_attention: 48
+      full_attention: 16
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    sous_modeles:
+    - vision
+  kimi-k3.1-pro-together:
+    statut: lu
+    depot: moonshotai/Kimi-K3.1-Pro
+    source: https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/main/config.json
+    type: kimi_k31
+    couches: 93
+    taille_cachee: 7168
+    tetes: 96
+    tetes_kv: 96
+    vocabulaire: 163840
+    contexte_max: 1048576
+    experts: 896
+    experts_actifs: null
+    experts_partages: 2
+    fenetre_glissante: null
+    taille_ffn: 33792
+    taille_ffn_expert: 3072
+    types_de_couches: null
+    ordre_couches: null
+    sous_modeles:
+    - vision
+  kimi-k3.1-pro:
+    statut: lu
+    depot: moonshotai/Kimi-K3.1-Pro
+    source: https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/main/config.json
+    type: kimi_k31
+    couches: 93
+    taille_cachee: 7168
+    tetes: 96
+    tetes_kv: 96
+    vocabulaire: 163840
+    contexte_max: 1048576
+    experts: 896
+    experts_actifs: null
+    experts_partages: 2
+    fenetre_glissante: null
+    taille_ffn: 33792
+    taille_ffn_expert: 3072
+    types_de_couches: null
+    ordre_couches: null
+    sous_modeles:
+    - vision
+  mistral-large-4-0-oss:
+    statut: lu
+    depot: mistralai/Mistral-Large-4-1T-A52B
+    source: https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/config.json
+    type: mistral_large4
+    couches: 72
+    taille_cachee: 6144
+    tetes: 64
+    tetes_kv: 64
+    vocabulaire: 204800
+    contexte_max: 1048576
+    experts: 128
+    experts_actifs: 4
+    experts_partages: 1
+    fenetre_glissante: null
+    taille_ffn: 24576
+    taille_ffn_expert: 6144
+    types_de_couches:
+      indexed_attention: 72
+    ordre_couches:
+    - - indexed_attention
+      - 72
+    sous_modeles:
+    - quantization
+    - vision
+  deepseek-v4.1-flash-1017:
+    statut: lu
+    depot: deepseek-ai/DeepSeek-V4.1-Flash-1017
+    source: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/main/config.json
+    type: deepseek_v41
+    couches: 40
+    taille_cachee: 5120
+    tetes: 64
+    tetes_kv: 1
+    vocabulaire: 129280
+    contexte_max: 1048576
+    experts: 384
+    experts_actifs: 6
+    experts_partages: 1
+    fenetre_glissante: 128
+    taille_ffn: null
+    taille_ffn_expert: 2304
+    types_de_couches: null
+    ordre_couches: null
+    sous_modeles:
+    - quantization
+    - vision
+  deepseek-v4.1-flash:
+    statut: lu
+    depot: deepseek-ai/DeepSeek-V4.1-Flash
+    source: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/main/config.json
+    type: deepseek_v41
+    couches: 40
+    taille_cachee: 5120
+    tetes: 64
+    tetes_kv: 1
+    vocabulaire: 129280
+    contexte_max: 1048576
+    experts: 384
+    experts_actifs: 6
+    experts_partages: 1
+    fenetre_glissante: 128
+    taille_ffn: null
+    taille_ffn_expert: 2304
+    types_de_couches: null
+    ordre_couches: null
+    sous_modeles:
+    - quantization
+    - vision
+  qwen3.5-35b-a3b:
+    statut: lu
+    depot: Qwen/Qwen3.5-35B-A3B
+    source: https://huggingface.co/Qwen/Qwen3.5-35B-A3B/blob/main/config.json
+    type: qwen3_5_moe
+    couches: 40
+    taille_cachee: 2048
+    tetes: 16
+    tetes_kv: 2
+    vocabulaire: 248320
+    contexte_max: 262144
+    experts: 256
+    experts_actifs: 8
+    experts_partages: null
+    fenetre_glissante: null
+    taille_ffn: null
+    taille_ffn_expert: 512
+    types_de_couches:
+      linear_attention: 30
+      full_attention: 10
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    sous_modeles:
+    - vision
+  qwen3.5-9B:
+    statut: lu
+    depot: Qwen/Qwen3.5-9B
+    source: https://huggingface.co/Qwen/Qwen3.5-9B/blob/main/config.json
+    type: qwen3_5
+    couches: 32
+    taille_cachee: 4096
+    tetes: 16
+    tetes_kv: 4
+    vocabulaire: 248320
+    contexte_max: 262144
+    experts: null
+    experts_actifs: null
+    experts_partages: null
+    fenetre_glissante: null
+    taille_ffn: 12288
+    taille_ffn_expert: null
+    types_de_couches:
+      linear_attention: 24
+      full_attention: 8
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    sous_modeles:
+    - vision
+  glm-5.3-flash:
+    statut: lu
+    depot: zai-org/GLM-5.3-Flash
+    source: https://huggingface.co/zai-org/GLM-5.3-Flash/blob/main/config.json
+    type: glm5_next
+    couches: 45
+    taille_cachee: 4096
+    tetes: 64
+    tetes_kv: 64
+    vocabulaire: 154880
+    contexte_max: 1048576
+    experts: 288
+    experts_actifs: 8
+    experts_partages: 1
+    fenetre_glissante: null
+    taille_ffn: 12288
+    taille_ffn_expert: 2048
+    types_de_couches:
+      linear_attention: 34
+      deepseek_sparse_attention: 11
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - deepseek_sparse_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - deepseek_sparse_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - deepseek_sparse_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - deepseek_sparse_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - deepseek_sparse_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - deepseek_sparse_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - deepseek_sparse_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - deepseek_sparse_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - deepseek_sparse_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - deepseek_sparse_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - deepseek_sparse_attention
+      - 1
+    - - linear_attention
+      - 1
+    sous_modeles:
+    - quantization
+    - vision
+  glm-5.3:
+    statut: lu
+    depot: zai-org/GLM-5.3
+    source: https://huggingface.co/zai-org/GLM-5.3/blob/main/config.json
+    type: glm_moe_dsa
+    couches: 78
+    taille_cachee: 6144
+    tetes: 64
+    tetes_kv: 64
+    vocabulaire: 154880
+    contexte_max: 1048576
+    experts: 256
+    experts_actifs: 8
+    experts_partages: 1
+    fenetre_glissante: null
+    taille_ffn: 12288
+    taille_ffn_expert: 2048
+    types_de_couches: null
+    ordre_couches: null
+    sous_modeles:
+    - quantization
+  deepseek-v4-pro-0813:
+    statut: lu
+    depot: deepseek-ai/DeepSeek-V4-Pro-0813
+    source: https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813/blob/main/config.json
+    type: deepseek_v4
+    couches: 61
+    taille_cachee: 7168
+    tetes: 128
+    tetes_kv: 1
+    vocabulaire: 129280
+    contexte_max: 1048576
+    experts: 384
+    experts_actifs: 6
+    experts_partages: 1
+    fenetre_glissante: 128
+    taille_ffn: null
+    taille_ffn_expert: 3072
+    types_de_couches: null
+    ordre_couches: null
+    sous_modeles:
+    - quantization
+  MiniMax-M3:
+    statut: lu
+    depot: MiniMaxAI/MiniMax-M3
+    source: https://huggingface.co/MiniMaxAI/MiniMax-M3/blob/main/config.json
+    type: minimax_m3_vl
+    couches: 60
+    taille_cachee: 6144
+    tetes: 64
+    tetes_kv: 4
+    vocabulaire: 200064
+    contexte_max: 1048576
+    experts: 128
+    experts_actifs: 4
+    experts_partages: 1
+    fenetre_glissante: null
+    taille_ffn: 3072
+    taille_ffn_expert: null
+    types_de_couches: null
+    ordre_couches: null
+    sous_modeles:
+    - img_token_compression
+    - vision
+  glm-5.2:
+    statut: lu
+    depot: zai-org/GLM-5.2
+    source: https://huggingface.co/zai-org/GLM-5.2/blob/main/config.json
+    type: glm_moe_dsa
+    couches: 78
+    taille_cachee: 6144
+    tetes: 64
+    tetes_kv: 64
+    vocabulaire: 154880
+    contexte_max: 1048576
+    experts: 256
+    experts_actifs: 8
+    experts_partages: 1
+    fenetre_glissante: null
+    taille_ffn: 12288
+    taille_ffn_expert: 2048
+    types_de_couches: null
+    ordre_couches: null
+    sous_modeles: null
+  glm-5.1:
+    statut: lu
+    depot: zai-org/GLM-5.1
+    source: https://huggingface.co/zai-org/GLM-5.1/blob/main/config.json
+    type: glm_moe_dsa
+    couches: 78
+    taille_cachee: 6144
+    tetes: 64
+    tetes_kv: 64
+    vocabulaire: 154880
+    contexte_max: 202752
+    experts: 256
+    experts_actifs: 8
+    experts_partages: 1
+    fenetre_glissante: null
+    taille_ffn: 12288
+    taille_ffn_expert: 2048
+    types_de_couches: null
+    ordre_couches: null
+    sous_modeles: null
+  kimi-k3:
+    statut: lu
+    depot: moonshotai/Kimi-K3
+    source: https://huggingface.co/moonshotai/Kimi-K3/blob/main/config.json
+    type: kimi_k3
+    couches: 93
+    taille_cachee: 7168
+    tetes: 96
+    tetes_kv: 96
+    vocabulaire: 163840
+    contexte_max: 1048576
+    experts: 896
+    experts_actifs: null
+    experts_partages: 2
+    fenetre_glissante: null
+    taille_ffn: 33792
+    taille_ffn_expert: 3072
+    types_de_couches: null
+    ordre_couches: null
+    sous_modeles:
+    - vision
+  kimi-k2.7-code:
+    statut: lu
+    depot: moonshotai/Kimi-K2.7-Code
+    source: https://huggingface.co/moonshotai/Kimi-K2.7-Code/blob/main/config.json
+    type: kimi_k25
+    couches: 61
+    taille_cachee: 7168
+    tetes: 64
+    tetes_kv: 64
+    vocabulaire: 163840
+    contexte_max: 262144
+    experts: 384
+    experts_actifs: 8
+    experts_partages: 1
+    fenetre_glissante: null
+    taille_ffn: 18432
+    taille_ffn_expert: 2048
+    types_de_couches: null
+    ordre_couches: null
+    sous_modeles:
+    - vision
+  qwen3.6-27b:
+    statut: lu
+    depot: Qwen/Qwen3.6-27B
+    source: https://huggingface.co/Qwen/Qwen3.6-27B/blob/main/config.json
+    type: qwen3_5
+    couches: 64
+    taille_cachee: 5120
+    tetes: 24
+    tetes_kv: 4
+    vocabulaire: 248320
+    contexte_max: 262144
+    experts: null
+    experts_actifs: null
+    experts_partages: null
+    fenetre_glissante: null
+    taille_ffn: 17408
+    taille_ffn_expert: null
+    types_de_couches:
+      linear_attention: 48
+      full_attention: 16
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    sous_modeles:
+    - vision
+  qwen3.5-397b-a17b:
+    statut: lu
+    depot: Qwen/Qwen3.5-397B-A17B
+    source: https://huggingface.co/Qwen/Qwen3.5-397B-A17B/blob/main/config.json
+    type: qwen3_5_moe
+    couches: 60
+    taille_cachee: 4096
+    tetes: 32
+    tetes_kv: 2
+    vocabulaire: 248320
+    contexte_max: 262144
+    experts: 512
+    experts_actifs: 10
+    experts_partages: null
+    fenetre_glissante: null
+    taille_ffn: null
+    taille_ffn_expert: 1024
+    types_de_couches:
+      linear_attention: 45
+      full_attention: 15
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    sous_modeles:
+    - vision
+  qwen3.6-35b-a3b:
+    statut: lu
+    depot: Qwen/Qwen3.6-35B-A3B
+    source: https://huggingface.co/Qwen/Qwen3.6-35B-A3B/blob/main/config.json
+    type: qwen3_5_moe
+    couches: 40
+    taille_cachee: 2048
+    tetes: 16
+    tetes_kv: 2
+    vocabulaire: 248320
+    contexte_max: 262144
+    experts: 256
+    experts_actifs: 8
+    experts_partages: null
+    fenetre_glissante: null
+    taille_ffn: null
+    taille_ffn_expert: 512
+    types_de_couches:
+      linear_attention: 30
+      full_attention: 10
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    sous_modeles:
+    - vision
+  gemma-4-31b-it:
+    statut: lu
+    depot: google/gemma-4-31b-it
+    source: https://huggingface.co/google/gemma-4-31b-it/blob/main/config.json
+    type: gemma4
+    couches: 60
+    taille_cachee: 5376
+    tetes: 32
+    tetes_kv: 16
+    vocabulaire: 262144
+    contexte_max: 262144
+    experts: null
+    experts_actifs: null
+    experts_partages: null
+    fenetre_glissante: 1024
+    taille_ffn: 21504
+    taille_ffn_expert: null
+    types_de_couches:
+      sliding_attention: 50
+      full_attention: 10
+    ordre_couches:
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    sous_modeles:
+    - vision
+  gemma-4-26b-a4b-it:
+    statut: lu
+    depot: google/gemma-4-26b-a4b-it
+    source: https://huggingface.co/google/gemma-4-26b-a4b-it/blob/main/config.json
+    type: gemma4
+    couches: 30
+    taille_cachee: 2816
+    tetes: 16
+    tetes_kv: 8
+    vocabulaire: 262144
+    contexte_max: 262144
+    experts: 128
+    experts_actifs: 8
+    experts_partages: null
+    fenetre_glissante: 1024
+    taille_ffn: 2112
+    taille_ffn_expert: 704
+    types_de_couches:
+      sliding_attention: 25
+      full_attention: 5
+    ordre_couches:
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    sous_modeles:
+    - vision
+  gemma-4-26b-a4b:
+    statut: lu
+    depot: google/gemma-4-26b-a4b-it
+    source: https://huggingface.co/google/gemma-4-26b-a4b-it/blob/main/config.json
+    type: gemma4
+    couches: 30
+    taille_cachee: 2816
+    tetes: 16
+    tetes_kv: 8
+    vocabulaire: 262144
+    contexte_max: 262144
+    experts: 128
+    experts_actifs: 8
+    experts_partages: null
+    fenetre_glissante: 1024
+    taille_ffn: 2112
+    taille_ffn_expert: 704
+    types_de_couches:
+      sliding_attention: 25
+      full_attention: 5
+    ordre_couches:
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    sous_modeles:
+    - vision
+  deepseek-v4-pro:
+    statut: lu
+    depot: deepseek-ai/DeepSeek-V4-Pro
+    source: https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/blob/main/config.json
+    type: deepseek_v4
+    couches: 61
+    taille_cachee: 7168
+    tetes: 128
+    tetes_kv: 1
+    vocabulaire: 129280
+    contexte_max: 1048576
+    experts: 384
+    experts_actifs: 6
+    experts_partages: 1
+    fenetre_glissante: 128
+    taille_ffn: null
+    taille_ffn_expert: 3072
+    types_de_couches: null
+    ordre_couches: null
+    sous_modeles:
+    - quantization
+  deepseek-v4-flash-0731:
+    statut: lu
+    depot: deepseek-ai/DeepSeek-V4-Flash-0731
+    source: https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731/blob/main/config.json
+    type: deepseek_v4
+    couches: 43
+    taille_cachee: 4096
+    tetes: 64
+    tetes_kv: 1
+    vocabulaire: 129280
+    contexte_max: 1048576
+    experts: 256
+    experts_actifs: 6
+    experts_partages: 1
+    fenetre_glissante: 128
+    taille_ffn: null
+    taille_ffn_expert: 2048
+    types_de_couches: null
+    ordre_couches: null
+    sous_modeles:
+    - quantization
+  deepseek-v4-flash:
+    statut: lu
+    depot: deepseek-ai/DeepSeek-V4-Flash
+    source: https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/main/config.json
+    type: deepseek_v4
+    couches: 43
+    taille_cachee: 4096
+    tetes: 64
+    tetes_kv: 1
+    vocabulaire: 129280
+    contexte_max: 1048576
+    experts: 256
+    experts_actifs: 6
+    experts_partages: 1
+    fenetre_glissante: 128
+    taille_ffn: null
+    taille_ffn_expert: 2048
+    types_de_couches: null
+    ordre_couches: null
+    sous_modeles:
+    - quantization
+  kimi-k2.6:
+    statut: lu
+    depot: moonshotai/Kimi-K2.6
+    source: https://huggingface.co/moonshotai/Kimi-K2.6/blob/main/config.json
+    type: kimi_k25
+    couches: 61
+    taille_cachee: 7168
+    tetes: 64
+    tetes_kv: 64
+    vocabulaire: 163840
+    contexte_max: 262144
+    experts: 384
+    experts_actifs: 8
+    experts_partages: 1
+    fenetre_glissante: null
+    taille_ffn: 18432
+    taille_ffn_expert: 2048
+    types_de_couches: null
+    ordre_couches: null
+    sous_modeles:
+    - vision
+  glm-5:
+    statut: lu
+    depot: zai-org/GLM-5
+    source: https://huggingface.co/zai-org/GLM-5/blob/main/config.json
+    type: glm_moe_dsa
+    couches: 78
+    taille_cachee: 6144
+    tetes: 64
+    tetes_kv: 64
+    vocabulaire: 154880
+    contexte_max: 202752
+    experts: 256
+    experts_actifs: 8
+    experts_partages: 1
+    fenetre_glissante: null
+    taille_ffn: 12288
+    taille_ffn_expert: 2048
+    types_de_couches: null
+    ordre_couches: null
+    sous_modeles: null
+  fireworks/kimi-k2p5:
+    statut: lu
+    depot: moonshotai/Kimi-K2.5
+    source: https://huggingface.co/moonshotai/Kimi-K2.5/blob/main/config.json
+    type: kimi_k25
+    couches: 61
+    taille_cachee: 7168
+    tetes: 64
+    tetes_kv: 64
+    vocabulaire: 163840
+    contexte_max: 262144
+    experts: 384
+    experts_actifs: 8
+    experts_partages: 1
+    fenetre_glissante: null
+    taille_ffn: 18432
+    taille_ffn_expert: 2048
+    types_de_couches: null
+    ordre_couches: null
+    sous_modeles:
+    - vision
+  kimi-k2.5:
+    statut: lu
+    depot: moonshotai/Kimi-K2.5
+    source: https://huggingface.co/moonshotai/Kimi-K2.5/blob/main/config.json
+    type: kimi_k25
+    couches: 61
+    taille_cachee: 7168
+    tetes: 64
+    tetes_kv: 64
+    vocabulaire: 163840
+    contexte_max: 262144
+    experts: 384
+    experts_actifs: 8
+    experts_partages: 1
+    fenetre_glissante: null
+    taille_ffn: 18432
+    taille_ffn_expert: 2048
+    types_de_couches: null
+    ordre_couches: null
+    sous_modeles:
+    - vision
+  glm-4.7:
+    statut: lu
+    depot: zai-org/GLM-4.7
+    source: https://huggingface.co/zai-org/GLM-4.7/blob/main/config.json
+    type: glm4_moe
+    couches: 92
+    taille_cachee: 5120
+    tetes: 96
+    tetes_kv: 8
+    vocabulaire: 151552
+    contexte_max: 202752
+    experts: 160
+    experts_actifs: 8
+    experts_partages: 1
+    fenetre_glissante: null
+    taille_ffn: 12288
+    taille_ffn_expert: 1536
+    types_de_couches: null
+    ordre_couches: null
+    sous_modeles: null
+  MiniMax-M2.5:
+    statut: lu
+    depot: MiniMaxAI/MiniMax-M2.5
+    source: https://huggingface.co/MiniMaxAI/MiniMax-M2.5/blob/main/config.json
+    type: minimax_m2
+    couches: 62
+    taille_cachee: 3072
+    tetes: 48
+    tetes_kv: 8
+    vocabulaire: 200064
+    contexte_max: 196608
+    experts: 256
+    experts_actifs: 8
+    experts_partages: null
+    fenetre_glissante: null
+    taille_ffn: 1536
+    taille_ffn_expert: null
+    types_de_couches: null
+    ordre_couches: null
+    sous_modeles:
+    - quantization
+  MiniMax-M2.7:
+    statut: lu
+    depot: MiniMaxAI/MiniMax-M2.7
+    source: https://huggingface.co/MiniMaxAI/MiniMax-M2.7/blob/main/config.json
+    type: minimax_m2
+    couches: 62
+    taille_cachee: 3072
+    tetes: 48
+    tetes_kv: 8
+    vocabulaire: 200064
+    contexte_max: 204800
+    experts: 256
+    experts_actifs: 8
+    experts_partages: null
+    fenetre_glissante: null
+    taille_ffn: 1536
+    taille_ffn_expert: null
+    types_de_couches: null
+    ordre_couches: null
+    sous_modeles:
+    - quantization
+  devstral-small-2512:
+    statut: lu
+    depot: mistralai/Devstral-Small-2-24B-Instruct-2512
+    source: https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512/blob/main/config.json
+    type: mistral3
+    couches: 40
+    taille_cachee: 5120
+    tetes: 32
+    tetes_kv: 8
+    vocabulaire: 131072
+    contexte_max: 393216
+    experts: null
+    experts_actifs: null
+    experts_partages: null
+    fenetre_glissante: null
+    taille_ffn: 32768
+    taille_ffn_expert: null
+    types_de_couches: null
+    ordre_couches: null
+    sous_modeles:
+    - quantization
+    - vision
+  qwen3.5-122b-a10b:
+    statut: lu
+    depot: Qwen/Qwen3.5-122B-A10B
+    source: https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/main/config.json
+    type: qwen3_5_moe
+    couches: 48
+    taille_cachee: 3072
+    tetes: 32
+    tetes_kv: 2
+    vocabulaire: 248320
+    contexte_max: 262144
+    experts: 256
+    experts_actifs: 8
+    experts_partages: null
+    fenetre_glissante: null
+    taille_ffn: null
+    taille_ffn_expert: 1024
+    types_de_couches:
+      linear_attention: 36
+      full_attention: 12
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    sous_modeles:
+    - vision
 slm:
   gemma-4-e2b:
     statut: lu

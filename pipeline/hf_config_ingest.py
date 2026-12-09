@@ -115,6 +115,12 @@ def main() -> int:
     args = ap.parse_args()
 
     cibles: list[tuple[str, str, str, str]] = []
+    # Modèles généralistes à poids ouverts : dépôt relevé à la main dans catalog/hf_depots.yaml.
+    man = yaml.safe_load((CATALOG / "hf_depots.yaml").read_text(encoding="utf-8")) or {}
+    for mid, v in (man.get("depots") or {}).items():
+        d = depot(v.get("url"))
+        if d:
+            cibles.append(("llm", mid, *d))
     for sec, fichier in SECTIONS.items():
         doc = yaml.safe_load((CATALOG / fichier).read_text(encoding="utf-8"))
         for e in doc.get("entries", []):
@@ -125,7 +131,7 @@ def main() -> int:
     with ThreadPoolExecutor(max_workers=8) as ex:
         res = list(ex.map(lambda c: fetch(c[2], c[3], args.force_download), cibles))
 
-    sortie: dict[str, dict] = {s: {} for s in SECTIONS}
+    sortie: dict[str, dict] = {s: {} for s in ("llm", *SECTIONS)}
     ok = 0
     for (sec, eid, org, repo), (code, cfg) in zip(cibles, res):
         src = f"https://huggingface.co/{org}/{repo}/blob/main/config.json"
