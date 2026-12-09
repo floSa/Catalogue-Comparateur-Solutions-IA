@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import argparse
 import collections
+import itertools
 import json
 import urllib.error
 import urllib.request
@@ -43,6 +44,8 @@ ALIAS = {
     "experts_actifs": ("num_experts_per_tok", "top_k_experts", "moe_k", "moe_top_k"),
     "experts_partages": ("n_shared_experts", "moe_num_shared_experts", "num_shared_experts"),
     "fenetre_glissante": ("sliding_window",),
+    "taille_ffn": ("intermediate_size", "ffn_hidden_size", "ffn_dim", "n_inner"),
+    "taille_ffn_expert": ("moe_intermediate_size", "expert_intermediate_size"),
 }
 # Dans une config multimodale, le langage est dans une sous-section.
 SOUS_SECTIONS = ("text_config", "llm_config", "language_config")
@@ -98,6 +101,9 @@ def parse(cfg: dict) -> dict:
     lt = texte.get("layer_types")
     out["types_de_couches"] = (dict(collections.Counter(lt))
                                if isinstance(lt, list) and all(isinstance(x, str) for x in lt) else None)
+    # Ordre réel des couches, en séquences : [[type, nombre], …] (lu tel quel, jamais déduit).
+    out["ordre_couches"] = ([[k, len(list(g))] for k, g in itertools.groupby(lt)]
+                            if out["types_de_couches"] else None)
     out["sous_modeles"] = sorted(k[:-7] for k in cfg if k.endswith("_config") and isinstance(cfg[k], dict)
                                  and k not in SOUS_SECTIONS) or None
     return out

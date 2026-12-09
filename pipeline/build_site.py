@@ -263,6 +263,9 @@ h2 .en-h{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink-3)
 .fh .kd{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--s1)}
 .fh h2{margin:2px 0 4px}
 .back{margin:10px 0 0;font-size:13px}
+.dg{max-width:620px;margin:6px auto}
+.ord{display:flex;gap:1px;height:22px}
+.ord i{flex:1;min-width:2px;border-radius:1px}
 .fp h3{margin:0 0 10px;font-size:15px}
 .fp h4{margin:16px 0 6px;font-size:13px}
 .fg{display:grid;grid-template-columns:minmax(150px,220px) 1fr;gap:6px 16px;margin:0;font-size:13.5px}
@@ -2402,13 +2405,46 @@ const barre=(parts,legende)=>{const T=parts.reduce((a,p)=>a+p.n,0)||1;
     `<i style="width:${p.n/T*100}%;background:var(${p.c})" title="${esc(p.l)}"></i>`).join('')}</div>`+
     `<div class="lg">${parts.map(p=>`<span><i style="background:var(${p.c})"></i>${esc(p.l)}</span>`).join('')}</div>`;};
 const COLS=['--s1','--s3','--s2','--s4','--s5','--s7'];
+// Schéma de l'architecture, dessiné ici à partir du seul config.json (rien n'est déduit).
+// shortcut : décodeur générique (embedding → N blocs → sortie) ; un montage atypique n'est pas redessiné.
+const TC={full_attention:'--s1',sliding_attention:'--s3',linear_attention:'--s2'};
+function diagramme(e){const s=e.structure,W=560,bw=300,x0=(W-bw)/2;let y=8;const sv=mk('svg',{viewBox:'0 0 '+W+' 10',width:'100%',role:'img',
+  'aria-label':'Schéma de l’architecture, lu dans config.json'});
+  const box=(t1,t2,h,c,dash)=>{const g=mk('g');g.append(mk('rect',{x:x0,y,width:bw,height:h,rx:8,fill:'none',stroke:cv(c),'stroke-width':1.6,
+      'stroke-dasharray':dash?'5 4':''}));
+    const a=mk('text',{x:W/2,y:y+(t2?h/2-3:h/2+4),'text-anchor':'middle',class:'lbl','font-weight':600});a.textContent=t1;g.append(a);
+    if(t2){const b=mk('text',{x:W/2,y:y+h/2+13,'text-anchor':'middle',class:'ax'});b.textContent=t2;g.append(b);}
+    sv.append(g);y+=h;};
+  const fl=()=>{sv.append(mk('line',{x1:W/2,x2:W/2,y1:y,y2:y+14,stroke:cv('--ink-3'),'stroke-width':1.4}));y+=14;};
+  const H=s.taille_cachee,n=v=>v.toLocaleString('fr-FR');
+  const vis=(s.sous_modeles||[]).includes('vision')||(s.sous_modeles||[]).includes('vision_config');
+  if(vis){box('Encodeur d’image','sous-modèle « vision » du fichier',44,'--ink-3',true);fl();}
+  box('Jetons en entrée',s.vocabulaire?'vocabulaire de '+n(s.vocabulaire)+' jetons':'',40,'--ink-3');fl();
+  box('Plongement (embedding)',s.vocabulaire&&H?n(s.vocabulaire)+' × '+n(H):'',40,'--ink-3');fl();
+  // Bloc répété N fois : attention puis feed-forward.
+  const hb=132,yb=y;sv.append(mk('rect',{x:x0-14,y:yb,width:bw+28,height:hb,rx:11,fill:cv('--grid'),opacity:.35}));
+  const tb=mk('text',{x:x0-6,y:yb+15,class:'ax'});tb.textContent='× '+s.couches+' couches';sv.append(tb);y=yb+24;
+  const att=[s.tetes?s.tetes+' têtes':'',s.tetes_kv?s.tetes_kv+' clé-valeur':'',s.fenetre_glissante?'fenêtre '+n(s.fenetre_glissante):''].filter(Boolean).join(' · ');
+  box('Attention',att,44,'--s1');fl();
+  let ff,fd;
+  if(s.experts){ff='Feed-forward · experts (MoE)';fd=n(s.experts)+' experts'+(s.experts_actifs?', '+s.experts_actifs+' actifs par jeton':'')
+      +(s.experts_partages?' + '+s.experts_partages+' partagé(s)':'')+(s.taille_ffn_expert?' · '+n(s.taille_ffn_expert)+' chacun':'');}
+  else{ff='Feed-forward dense';fd=s.taille_ffn?n(H||'?')+' → '+n(s.taille_ffn)+' → '+n(H||'?'):'';}
+  box(ff,fd,44,s.experts?'--s2':'--s3');y=yb+hb+6;fl();
+  box('Normalisation finale','',34,'--ink-3');fl();
+  box('Tête de sortie',s.vocabulaire&&H?n(H)+' → '+n(s.vocabulaire)+' (jetons suivants)':'',40,'--ink-3');
+  sv.setAttribute('viewBox','0 0 '+W+' '+(y+8));return sv.outerHTML;}
+function ordre(s){const o=s.ordre_couches;if(!o)return '';
+  const cells=o.flatMap(([t,k])=>Array(k).fill(t));
+  return `<h4>Les ${cells.length} couches dans l’ordre</h4><div class="ord" role="img" aria-label="Types de couches dans l’ordre">`+
+    cells.map((t,i)=>`<i style="background:var(${TC[t]||'--ink-3'})" title="couche ${i+1} : ${esc(TCOUCHE[t]||t)}"></i>`).join('')+'</div>'+
+    `<div class="lg">${[...new Set(cells)].map(t=>`<span><i style="background:var(${TC[t]||'--ink-3'})"></i>${esc(TCOUCHE[t]||t)}</span>`).join('')}</div>`;}
 function schema(e){const s=e.structure;if(!s||s.statut!=='lu')return '';
   const out=[];
-  if(s.couches){const t=s.types_de_couches;
-    out.push(`<h4>Couches (${s.couches})</h4>`+(t?barre(Object.entries(t).map(([k,v],i)=>({n:v,c:COLS[i%6],l:`${v} ${TCOUCHE[k]||k}`})),
-      'Répartition des couches par type')
-      :barre([{n:s.couches,c:'--s1',l:`${s.couches} couches`}],'Nombre de couches'))
-      +(t?'<p class="fn">L’ordre des couches n’est pas conservé : seule leur répartition est lue dans le fichier.</p>':''));}
+  if(s.couches)out.push(`<h4>Schéma</h4><div class="dg">${diagramme(e)}</div>`
+    +'<p class="fn">Dessiné ici à partir du seul fichier config.json : ce qu’il ne déclare pas n’est pas dessiné. Le graphe détaillé, bloc par bloc, est sur hfviewer.com (lien plus bas).</p>');
+  if(s.couches&&!s.ordre_couches)out.push(barre([{n:s.couches,c:'--s1',l:`${s.couches} couches`}],'Nombre de couches'));
+  out.push(ordre(s));
   if(s.experts&&s.experts_actifs)out.push(`<h4>Experts : ${s.experts_actifs} actifs sur ${nf(s.experts)} par jeton</h4>`+
     barre([{n:s.experts_actifs,c:'--s2',l:`${s.experts_actifs} actifs`},{n:s.experts-s.experts_actifs,c:'--grid',l:`${nf(s.experts-s.experts_actifs)} en veille`}],'Experts actifs'));
   if(e.params_total_b&&e.params_actifs_b)out.push(`<h4>Paramètres : ${md(e.params_actifs_b)} actifs sur ${md(e.params_total_b)}</h4>`+

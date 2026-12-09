@@ -79,3 +79,29 @@ class TestCatalogueGenere(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestOrdreDesCouches(unittest.TestCase):
+    def test_ordre_lu_tel_quel_et_somme_egale_couches(self):
+        cfg = {"model_type": "x", "num_hidden_layers": 6,
+               "layer_types": ["sliding_attention"] * 2 + ["full_attention"] + ["sliding_attention"] * 2 + ["full_attention"]}
+        r = h.parse(cfg)
+        self.assertEqual(r["ordre_couches"], [["sliding_attention", 2], ["full_attention", 1],
+                                              ["sliding_attention", 2], ["full_attention", 1]])
+        self.assertEqual(sum(n for _, n in r["ordre_couches"]), r["couches"])
+
+    def test_sans_layer_types_rien_n_est_invente(self):
+        self.assertIsNone(h.parse({"num_hidden_layers": 4})["ordre_couches"])
+
+    def test_catalogue_ordre_coherent(self):
+        a = yaml.safe_load((ROOT / "catalog" / "archi.yaml").read_text(encoding="utf-8"))
+        for sec in ("slm", "ocr", "dm"):
+            for k, e in a[sec].items():
+                if e.get("ordre_couches"):
+                    self.assertEqual(sum(n for _, n in e["ordre_couches"]), e["couches"], k)
+
+    def test_page_embarque_le_schema(self):
+        page = (ROOT / "site" / "index.html").read_text(encoding="utf-8")
+        self.assertIn("ordre_couches", page)
+        self.assertIn("function diagramme", page)
+

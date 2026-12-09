@@ -19,9 +19,40 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: 512
+    taille_ffn: 6144
+    taille_ffn_expert: null
     types_de_couches:
       sliding_attention: 28
       full_attention: 7
+    ordre_couches:
+    - - sliding_attention
+      - 4
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 4
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 4
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 4
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 4
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 4
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 4
+    - - full_attention
+      - 1
     sous_modeles:
     - audio
     - vision
@@ -40,9 +71,40 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: 512
+    taille_ffn: 10240
+    taille_ffn_expert: null
     types_de_couches:
       sliding_attention: 35
       full_attention: 7
+    ordre_couches:
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
     sous_modeles:
     - audio
     - vision
@@ -61,9 +123,44 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: 1024
+    taille_ffn: 15360
+    taille_ffn_expert: null
     types_de_couches:
       sliding_attention: 40
       full_attention: 8
+    ordre_couches:
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
     sous_modeles:
     - audio
     - vision
@@ -82,9 +179,32 @@ slm:
     experts_actifs: 8
     experts_partages: null
     fenetre_glissante: 1024
+    taille_ffn: 2112
+    taille_ffn_expert: 704
     types_de_couches:
       sliding_attention: 25
       full_attention: 5
+    ordre_couches:
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   gemma-4-31b:
@@ -102,9 +222,52 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: 1024
+    taille_ffn: 21504
+    taille_ffn_expert: null
     types_de_couches:
       sliding_attention: 50
       full_attention: 10
+    ordre_couches:
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   muse-glimmer-30b:
@@ -122,9 +285,64 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: 2048
+    taille_ffn: 19968
+    taille_ffn_expert: null
     types_de_couches:
       sliding_attention: 39
       full_attention: 13
+    ordre_couches:
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   phi-4-reasoning-vision-15b:
@@ -142,7 +360,10 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 17920
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - vision
   aion-1-0-instruct-2-3b:
@@ -160,9 +381,30 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: 2048
+    taille_ffn: 8192
+    taille_ffn_expert: null
     types_de_couches:
       sliding_attention: 21
       full_attention: 7
+    ordre_couches:
+    - - sliding_attention
+      - 2
+    - - full_attention
+      - 3
+    - - sliding_attention
+      - 4
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 1
+    - - full_attention
+      - 2
+    - - sliding_attention
+      - 11
     sous_modeles: null
   ministral-3-3b:
     statut: lu
@@ -179,7 +421,10 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 9216
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - quantization
     - vision
@@ -198,7 +443,10 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 14336
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - quantization
     - vision
@@ -217,7 +465,10 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 16384
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - quantization
     - vision
@@ -236,7 +487,10 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 32768
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - quantization
     - vision
@@ -255,7 +509,10 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 8192
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles: null
   granite-4-2-8b:
     statut: lu
@@ -272,7 +529,10 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 12800
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles: null
   granite-4-2-30b:
     statut: lu
@@ -289,7 +549,10 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 32768
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles: null
   nemotron-3-5-lightning-30b-a3b:
     statut: lu
@@ -306,7 +569,10 @@ slm:
     experts_actifs: 6
     experts_partages: 1
     fenetre_glissante: null
+    taille_ffn: 1856
+    taille_ffn_expert: 1856
     types_de_couches: null
+    ordre_couches: null
     sous_modeles: null
   nemotron-3-5-bolt-e4b:
     statut: lu
@@ -323,9 +589,40 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: 512
+    taille_ffn: 10240
+    taille_ffn_expert: null
     types_de_couches:
       sliding_attention: 35
       full_attention: 7
+    ordre_couches:
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
     sous_modeles:
     - audio
     - vision
@@ -344,7 +641,10 @@ slm:
     experts_actifs: 6
     experts_partages: 1
     fenetre_glissante: null
+    taille_ffn: 1856
+    taille_ffn_expert: 1856
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - sound
     - vision
@@ -363,9 +663,60 @@ slm:
     experts_actifs: 4
     experts_partages: null
     fenetre_glissante: 128
+    taille_ffn: 2880
+    taille_ffn_expert: null
     types_de_couches:
       sliding_attention: 12
       full_attention: 12
+    ordre_couches:
+    - - sliding_attention
+      - 1
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 1
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 1
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 1
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 1
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 1
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 1
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 1
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 1
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 1
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 1
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 1
+    - - full_attention
+      - 1
     sous_modeles:
     - quantization
   inkling-2-mini:
@@ -383,7 +734,10 @@ slm:
     experts_actifs: 8
     experts_partages: 0
     fenetre_glissante: null
+    taille_ffn: 1152
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - mtp
     - quantization
@@ -403,9 +757,76 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: 4096
+    taille_ffn: 27648
+    taille_ffn_expert: null
     types_de_couches:
       sliding_attention: 48
       full_attention: 16
+    ordre_couches:
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles: null
   olmo-3-1-32b-instruct:
     statut: lu
@@ -422,9 +843,76 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: 4096
+    taille_ffn: 27648
+    taille_ffn_expert: null
     types_de_couches:
       sliding_attention: 48
       full_attention: 16
+    ordre_couches:
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles: null
   olmo-3-7b-think:
     statut: lu
@@ -441,9 +929,44 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: 4096
+    taille_ffn: 11008
+    taille_ffn_expert: null
     types_de_couches:
       sliding_attention: 24
       full_attention: 8
+    ordre_couches:
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles: null
   olmo-3-7b-instruct:
     statut: lu
@@ -460,9 +983,44 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: 4096
+    taille_ffn: 11008
+    taille_ffn_expert: null
     types_de_couches:
       sliding_attention: 24
       full_attention: 8
+    ordre_couches:
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles: null
   lfm3-1-7b:
     statut: lu
@@ -479,10 +1037,59 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: 256
+    taille_ffn: 7680
+    taille_ffn_expert: null
     types_de_couches:
       conv: 13
       full_attention: 6
       sliding_attention: 5
+    ordre_couches:
+    - - conv
+      - 2
+    - - full_attention
+      - 1
+    - - conv
+      - 1
+    - - sliding_attention
+      - 1
+    - - conv
+      - 1
+    - - full_attention
+      - 1
+    - - conv
+      - 1
+    - - sliding_attention
+      - 1
+    - - conv
+      - 1
+    - - full_attention
+      - 1
+    - - conv
+      - 1
+    - - sliding_attention
+      - 1
+    - - conv
+      - 1
+    - - full_attention
+      - 1
+    - - conv
+      - 1
+    - - sliding_attention
+      - 1
+    - - conv
+      - 1
+    - - full_attention
+      - 1
+    - - conv
+      - 1
+    - - sliding_attention
+      - 1
+    - - conv
+      - 1
+    - - full_attention
+      - 1
+    - - conv
+      - 1
     sous_modeles: null
   lfm3-vl-2b:
     statut: lu
@@ -499,10 +1106,59 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: 256
+    taille_ffn: 7680
+    taille_ffn_expert: null
     types_de_couches:
       conv: 13
       full_attention: 6
       sliding_attention: 5
+    ordre_couches:
+    - - conv
+      - 2
+    - - full_attention
+      - 1
+    - - conv
+      - 1
+    - - sliding_attention
+      - 1
+    - - conv
+      - 1
+    - - full_attention
+      - 1
+    - - conv
+      - 1
+    - - sliding_attention
+      - 1
+    - - conv
+      - 1
+    - - full_attention
+      - 1
+    - - conv
+      - 1
+    - - sliding_attention
+      - 1
+    - - conv
+      - 1
+    - - full_attention
+      - 1
+    - - conv
+      - 1
+    - - sliding_attention
+      - 1
+    - - conv
+      - 1
+    - - full_attention
+      - 1
+    - - conv
+      - 1
+    - - sliding_attention
+      - 1
+    - - conv
+      - 1
+    - - full_attention
+      - 1
+    - - conv
+      - 1
     sous_modeles:
     - vision
   lfm3-omni-2b:
@@ -520,10 +1176,59 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: 256
+    taille_ffn: 7680
+    taille_ffn_expert: null
     types_de_couches:
       conv: 13
       full_attention: 6
       sliding_attention: 5
+    ordre_couches:
+    - - conv
+      - 2
+    - - full_attention
+      - 1
+    - - conv
+      - 1
+    - - sliding_attention
+      - 1
+    - - conv
+      - 1
+    - - full_attention
+      - 1
+    - - conv
+      - 1
+    - - sliding_attention
+      - 1
+    - - conv
+      - 1
+    - - full_attention
+      - 1
+    - - conv
+      - 1
+    - - sliding_attention
+      - 1
+    - - conv
+      - 1
+    - - full_attention
+      - 1
+    - - conv
+      - 1
+    - - sliding_attention
+      - 1
+    - - conv
+      - 1
+    - - full_attention
+      - 1
+    - - conv
+      - 1
+    - - sliding_attention
+      - 1
+    - - conv
+      - 1
+    - - full_attention
+      - 1
+    - - conv
+      - 1
     sous_modeles:
     - audio_encoder
     - depth
@@ -543,9 +1248,54 @@ slm:
     experts_actifs: 4
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 11776
+    taille_ffn_expert: 1536
     types_de_couches:
       conv: 30
       full_attention: 10
+    ordre_couches:
+    - - conv
+      - 2
+    - - full_attention
+      - 1
+    - - conv
+      - 3
+    - - full_attention
+      - 1
+    - - conv
+      - 3
+    - - full_attention
+      - 1
+    - - conv
+      - 3
+    - - full_attention
+      - 1
+    - - conv
+      - 3
+    - - full_attention
+      - 1
+    - - conv
+      - 3
+    - - full_attention
+      - 1
+    - - conv
+      - 3
+    - - full_attention
+      - 1
+    - - conv
+      - 3
+    - - full_attention
+      - 1
+    - - conv
+      - 3
+    - - full_attention
+      - 1
+    - - conv
+      - 3
+    - - full_attention
+      - 1
+    - - conv
+      - 1
     sous_modeles: null
   north-mini-code-1-0:
     statut: lu
@@ -562,9 +1312,62 @@ slm:
     experts_actifs: 8
     experts_partages: 0
     fenetre_glissante: 4096
+    taille_ffn: 768
+    taille_ffn_expert: null
     types_de_couches:
       full_attention: 13
       sliding_attention: 36
+    ordre_couches:
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles: null
   north-micro-vision-instruct:
     statut: lu
@@ -581,9 +1384,40 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: 4096
+    taille_ffn: 6144
+    taille_ffn_expert: null
     types_de_couches:
       sliding_attention: 21
       full_attention: 7
+    ordre_couches:
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - fusion
     - vision
@@ -602,7 +1436,10 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 12288
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles: null
   exaone-4-5-33b:
     statut: lu
@@ -619,9 +1456,76 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: 4096
+    taille_ffn: 27392
+    taille_ffn_expert: null
     types_de_couches:
       sliding_attention: 48
       full_attention: 16
+    ordre_couches:
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   qwen3-8-27b:
@@ -639,9 +1543,76 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 17408
+    taille_ffn_expert: null
     types_de_couches:
       linear_attention: 48
       full_attention: 16
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   qwen3-6-35b-a3b:
@@ -659,9 +1630,52 @@ slm:
     experts_actifs: 8
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: null
+    taille_ffn_expert: 512
     types_de_couches:
       linear_attention: 30
       full_attention: 10
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   qwen4-35b-a3b:
@@ -679,9 +1693,52 @@ slm:
     experts_actifs: 8
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: null
+    taille_ffn_expert: 512
     types_de_couches:
       linear_attention: 30
       full_attention: 10
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   qwen3-5-9b:
@@ -699,9 +1756,44 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 12288
+    taille_ffn_expert: null
     types_de_couches:
       linear_attention: 24
       full_attention: 8
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   qwen3-5-4b:
@@ -719,9 +1811,44 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 9216
+    taille_ffn_expert: null
     types_de_couches:
       linear_attention: 24
       full_attention: 8
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   qwen3-5-2b:
@@ -739,9 +1866,36 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 6144
+    taille_ffn_expert: null
     types_de_couches:
       linear_attention: 18
       full_attention: 6
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   qwen3-5-0-8b:
@@ -759,9 +1913,36 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 3584
+    taille_ffn_expert: null
     types_de_couches:
       linear_attention: 18
       full_attention: 6
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   glm-4-7-flash:
@@ -779,7 +1960,10 @@ slm:
     experts_actifs: 4
     experts_partages: 1
     fenetre_glissante: null
+    taille_ffn: 10240
+    taille_ffn_expert: 1536
     types_de_couches: null
+    ordre_couches: null
     sous_modeles: null
   glm-4-6v-flash:
     statut: lu
@@ -796,7 +1980,10 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 13696
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - vision
   minicpm5-15b-a2-5b:
@@ -814,7 +2001,10 @@ slm:
     experts_actifs: 16
     experts_partages: 1
     fenetre_glissante: null
+    taille_ffn: 8192
+    taille_ffn_expert: 512
     types_de_couches: null
+    ordre_couches: null
     sous_modeles: null
   minicpm5-2b:
     statut: lu
@@ -831,7 +2021,10 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 6144
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles: null
   minicpm5-1b:
     statut: lu
@@ -848,7 +2041,10 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 4608
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles: null
   minicpm-v-4-7-35b-a3b:
     statut: lu
@@ -865,9 +2061,52 @@ slm:
     experts_actifs: 8
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: null
+    taille_ffn_expert: 512
     types_de_couches:
       linear_attention: 30
       full_attention: 10
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   minicpm-v-4-7-1b:
@@ -885,9 +2124,36 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 3584
+    taille_ffn_expert: null
     types_de_couches:
       linear_attention: 18
       full_attention: 6
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   minicpm-o-4-5:
@@ -905,7 +2171,10 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 12288
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - audio
     - slice
@@ -926,9 +2195,52 @@ slm:
     experts_actifs: 8
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: null
+    taille_ffn_expert: 512
     types_de_couches:
       linear_attention: 30
       full_attention: 10
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   ernie-4-5-21b-a3b-thinking:
@@ -946,7 +2258,10 @@ slm:
     experts_actifs: 6
     experts_partages: 2
     fenetre_glissante: null
+    taille_ffn: 12288
+    taille_ffn_expert: 1536
     types_de_couches: null
+    ordre_couches: null
     sous_modeles: null
   ernie-4-5-vl-28b-a3b-thinking:
     statut: lu
@@ -963,7 +2278,10 @@ slm:
     experts_actifs: 6
     experts_partages: 2
     fenetre_glissante: null
+    taille_ffn: 12288
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - vision
   ling-3-0-tiny:
@@ -981,7 +2299,10 @@ slm:
     experts_actifs: 8
     experts_partages: 1
     fenetre_glissante: null
+    taille_ffn: 4608
+    taille_ffn_expert: 512
     types_de_couches: null
+    ordre_couches: null
     sous_modeles: null
   step3-vl-10b:
     statut: lu
@@ -998,7 +2319,10 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 12288
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - vision
   nemotron-labs-dory-4b:
@@ -1016,10 +2340,157 @@ slm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: 1024
+    taille_ffn: 7168
+    taille_ffn_expert: null
     types_de_couches:
       sliding_attention: 27
       mlp: 36
       full_attention: 9
+    ordre_couches:
+    - - sliding_attention
+      - 1
+    - - mlp
+      - 1
+    - - sliding_attention
+      - 1
+    - - mlp
+      - 1
+    - - sliding_attention
+      - 1
+    - - mlp
+      - 1
+    - - full_attention
+      - 1
+    - - mlp
+      - 1
+    - - sliding_attention
+      - 1
+    - - mlp
+      - 1
+    - - sliding_attention
+      - 1
+    - - mlp
+      - 1
+    - - sliding_attention
+      - 1
+    - - mlp
+      - 1
+    - - full_attention
+      - 1
+    - - mlp
+      - 1
+    - - sliding_attention
+      - 1
+    - - mlp
+      - 1
+    - - sliding_attention
+      - 1
+    - - mlp
+      - 1
+    - - sliding_attention
+      - 1
+    - - mlp
+      - 1
+    - - full_attention
+      - 1
+    - - mlp
+      - 1
+    - - sliding_attention
+      - 1
+    - - mlp
+      - 1
+    - - sliding_attention
+      - 1
+    - - mlp
+      - 1
+    - - sliding_attention
+      - 1
+    - - mlp
+      - 1
+    - - full_attention
+      - 1
+    - - mlp
+      - 1
+    - - sliding_attention
+      - 1
+    - - mlp
+      - 1
+    - - sliding_attention
+      - 1
+    - - mlp
+      - 1
+    - - sliding_attention
+      - 1
+    - - mlp
+      - 1
+    - - full_attention
+      - 1
+    - - mlp
+      - 1
+    - - sliding_attention
+      - 1
+    - - mlp
+      - 1
+    - - sliding_attention
+      - 1
+    - - mlp
+      - 1
+    - - sliding_attention
+      - 1
+    - - mlp
+      - 1
+    - - full_attention
+      - 1
+    - - mlp
+      - 1
+    - - sliding_attention
+      - 1
+    - - mlp
+      - 1
+    - - sliding_attention
+      - 1
+    - - mlp
+      - 1
+    - - sliding_attention
+      - 1
+    - - mlp
+      - 1
+    - - full_attention
+      - 1
+    - - mlp
+      - 1
+    - - sliding_attention
+      - 1
+    - - mlp
+      - 1
+    - - sliding_attention
+      - 1
+    - - mlp
+      - 1
+    - - sliding_attention
+      - 1
+    - - mlp
+      - 1
+    - - full_attention
+      - 1
+    - - mlp
+      - 1
+    - - sliding_attention
+      - 1
+    - - mlp
+      - 1
+    - - sliding_attention
+      - 1
+    - - mlp
+      - 1
+    - - sliding_attention
+      - 1
+    - - mlp
+      - 1
+    - - full_attention
+      - 1
+    - - mlp
+      - 1
     sous_modeles: null
 ocr:
   ocria-1:
@@ -1037,9 +2508,44 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 9216
+    taille_ffn_expert: null
     types_de_couches:
       linear_attention: 24
       full_attention: 8
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   minicpm-ocr-jev:
@@ -1057,9 +2563,36 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 6144
+    taille_ffn_expert: null
     types_de_couches:
       linear_attention: 18
       full_attention: 6
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   minicpm-ocr-1.0:
@@ -1077,9 +2610,36 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 3584
+    taille_ffn_expert: null
     types_de_couches:
       linear_attention: 18
       full_attention: 6
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   xiaomi-ocr-0:
@@ -1097,9 +2657,36 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 3584
+    taille_ffn_expert: null
     types_de_couches:
       linear_attention: 18
       full_attention: 6
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   paddleocr-vl-1.6:
@@ -1117,7 +2704,10 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 3072
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - vision
   paddleocr-vl-1.8:
@@ -1135,7 +2725,10 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 3072
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - vision
   granite-docling-v2-2b:
@@ -1153,7 +2746,10 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 8192
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - vision
   unlimited-ocr:
@@ -1171,7 +2767,10 @@ ocr:
     experts_actifs: 6
     experts_partages: 2
     fenetre_glissante: null
+    taille_ffn: 6848
+    taille_ffn_expert: 896
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - projector
     - vision
@@ -1190,7 +2789,10 @@ ocr:
     experts_actifs: 6
     experts_partages: 2
     fenetre_glissante: null
+    taille_ffn: 6848
+    taille_ffn_expert: 896
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - projector
     - sparse_attention
@@ -1210,7 +2812,10 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 9728
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - vision
   glm-ocr:
@@ -1228,7 +2833,10 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 4608
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - vision
   hunyuanocr-1.5:
@@ -1246,7 +2854,10 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 3584
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - vision
   wevisdoc-4b:
@@ -1264,7 +2875,10 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 9728
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - vision
   points-reader:
@@ -1282,7 +2896,10 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 11008
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - vision
   mineru2.5-pro:
@@ -1300,8 +2917,13 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 4864
+    taille_ffn_expert: null
     types_de_couches:
       full_attention: 24
+    ordre_couches:
+    - - full_attention
+      - 24
     sous_modeles:
     - vision
   ovisocr2:
@@ -1319,9 +2941,36 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 3584
+    taille_ffn_expert: null
     types_de_couches:
       linear_attention: 18
       full_attention: 6
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   ovisocr3:
@@ -1339,9 +2988,36 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 3584
+    taille_ffn_expert: null
     types_de_couches:
       linear_attention: 18
       full_attention: 6
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   teleocr:
@@ -1359,8 +3035,13 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 3072
+    taille_ffn_expert: null
     types_de_couches:
       full_attention: 28
+    ordre_couches:
+    - - full_attention
+      - 28
     sous_modeles:
     - vision
   lightonocr-3-1b:
@@ -1378,8 +3059,13 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 3072
+    taille_ffn_expert: null
     types_de_couches:
       full_attention: 28
+    ordre_couches:
+    - - full_attention
+      - 28
     sous_modeles:
     - vision
   lightonocr-3-4b:
@@ -1397,9 +3083,44 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 9216
+    taille_ffn_expert: null
     types_de_couches:
       linear_attention: 24
       full_attention: 8
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   lightonocr-3-0.8b:
@@ -1417,9 +3138,36 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 3584
+    taille_ffn_expert: null
     types_de_couches:
       linear_attention: 18
       full_attention: 6
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   lightonocr-2-1b:
@@ -1437,8 +3185,13 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 3072
+    taille_ffn_expert: null
     types_de_couches:
       full_attention: 28
+    ordre_couches:
+    - - full_attention
+      - 28
     sous_modeles:
     - vision
   surya-ocr-2.5:
@@ -1456,9 +3209,36 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 3584
+    taille_ffn_expert: null
     types_de_couches:
       linear_attention: 18
       full_attention: 6
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   surya-ocr-2:
@@ -1476,9 +3256,36 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 3584
+    taille_ffn_expert: null
     types_de_couches:
       linear_attention: 18
       full_attention: 6
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   chandra-ocr-2:
@@ -1496,9 +3303,44 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 9216
+    taille_ffn_expert: null
     types_de_couches:
       linear_attention: 24
       full_attention: 8
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   dots.ocr:
@@ -1516,7 +3358,10 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: 131072
+    taille_ffn: 8960
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - vision
   dots.mocr:
@@ -1534,7 +3379,10 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: 131072
+    taille_ffn: 8960
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - vision
   nanonets-ocr-s:
@@ -1552,7 +3400,10 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: 32768
+    taille_ffn: 11008
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - vision
   nanonets-ocr2-3b:
@@ -1570,8 +3421,13 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 11008
+    taille_ffn_expert: null
     types_de_couches:
       full_attention: 36
+    ordre_couches:
+    - - full_attention
+      - 36
     sous_modeles:
     - vision
   deepseek-ocr-2:
@@ -1589,7 +3445,10 @@ ocr:
     experts_actifs: 6
     experts_partages: 2
     fenetre_glissante: null
+    taille_ffn: 6848
+    taille_ffn_expert: 896
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - projector
     - vision
@@ -1608,7 +3467,10 @@ ocr:
     experts_actifs: 6
     experts_partages: 2
     fenetre_glissante: null
+    taille_ffn: 6848
+    taille_ffn_expert: 896
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - projector
     - vision
@@ -1627,7 +3489,10 @@ ocr:
     experts_actifs: 6
     experts_partages: 2
     fenetre_glissante: null
+    taille_ffn: 6848
+    taille_ffn_expert: 896
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - projector
     - vision
@@ -1646,8 +3511,13 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 18944
+    taille_ffn_expert: null
     types_de_couches:
       full_attention: 28
+    ordre_couches:
+    - - full_attention
+      - 28
     sous_modeles:
     - vision
   granite-docling-258m:
@@ -1665,7 +3535,10 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 1536
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - vision
   smoldocling-256m-preview:
@@ -1683,7 +3556,10 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 1536
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - transformers.js
     - vision
@@ -1702,7 +3578,10 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: 32768
+    taille_ffn: 18944
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - vision
   dolphin-v2:
@@ -1720,7 +3599,10 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: 32768
+    taille_ffn: 11008
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - vision
   monkeyocrv2-b-parsing:
@@ -1738,8 +3620,13 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 3072
+    taille_ffn_expert: null
     types_de_couches:
       full_attention: 28
+    ordre_couches:
+    - - full_attention
+      - 28
     sous_modeles:
     - vision
   firered-ocr:
@@ -1757,7 +3644,10 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 6144
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - vision
   infinity-parser2-pro:
@@ -1775,9 +3665,52 @@ ocr:
     experts_actifs: 8
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: null
+    taille_ffn_expert: 512
     types_de_couches:
       linear_attention: 30
       full_attention: 10
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   logics-parsing-v3:
@@ -1795,9 +3728,36 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 3584
+    taille_ffn_expert: null
     types_de_couches:
       linear_attention: 18
       full_attention: 6
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   ocrflux-3b:
@@ -1815,7 +3775,10 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: 32768
+    taille_ffn: 11008
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles:
     - vision
   ocria-nano-1:
@@ -1833,7 +3796,10 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: null
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles: null
   indra-ocr:
     statut: lu
@@ -1850,7 +3816,10 @@ ocr:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: null
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles: null
 dm:
   liquid-d1:
@@ -1868,10 +3837,59 @@ dm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: 256
+    taille_ffn: 7680
+    taille_ffn_expert: null
     types_de_couches:
       conv: 13
       full_attention: 6
       sliding_attention: 5
+    ordre_couches:
+    - - conv
+      - 2
+    - - full_attention
+      - 1
+    - - conv
+      - 1
+    - - sliding_attention
+      - 1
+    - - conv
+      - 1
+    - - full_attention
+      - 1
+    - - conv
+      - 1
+    - - sliding_attention
+      - 1
+    - - conv
+      - 1
+    - - full_attention
+      - 1
+    - - conv
+      - 1
+    - - sliding_attention
+      - 1
+    - - conv
+      - 1
+    - - full_attention
+      - 1
+    - - conv
+      - 1
+    - - sliding_attention
+      - 1
+    - - conv
+      - 1
+    - - full_attention
+      - 1
+    - - conv
+      - 1
+    - - sliding_attention
+      - 1
+    - - conv
+      - 1
+    - - full_attention
+      - 1
+    - - conv
+      - 1
     sous_modeles:
     - vision
   surogate-rune:
@@ -1899,9 +3917,76 @@ dm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 17408
+    taille_ffn_expert: null
     types_de_couches:
       linear_attention: 48
       full_attention: 16
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   clm-8b:
@@ -1919,7 +4004,10 @@ dm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: null
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles: null
   laya:
     statut: lu
@@ -1936,7 +4024,10 @@ dm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: null
+    taille_ffn_expert: null
     types_de_couches: null
+    ordre_couches: null
     sous_modeles: null
   clef:
     statut: lu
@@ -1953,9 +4044,76 @@ dm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 17408
+    taille_ffn_expert: null
     types_de_couches:
       linear_attention: 48
       full_attention: 16
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   granite-switch-4-1:
@@ -1973,8 +4131,13 @@ dm:
     experts_actifs: 2
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 12800
+    taille_ffn_expert: null
     types_de_couches:
       full_attention: 42
+    ordre_couches:
+    - - full_attention
+      - 42
     sous_modeles: null
   fastino-glide:
     statut: lu
@@ -1991,9 +4154,76 @@ dm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 17408
+    taille_ffn_expert: null
     types_de_couches:
       linear_attention: 48
       full_attention: 16
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   knowline:
@@ -2011,9 +4241,52 @@ dm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: 1024
+    taille_ffn: 21504
+    taille_ffn_expert: null
     types_de_couches:
       sliding_attention: 50
       full_attention: 10
+    ordre_couches:
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   sieve:
@@ -2031,9 +4304,52 @@ dm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: 1024
+    taille_ffn: 21504
+    taille_ffn_expert: null
     types_de_couches:
       sliding_attention: 50
       full_attention: 10
+    ordre_couches:
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   turion-jev:
@@ -2051,9 +4367,52 @@ dm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: 1024
+    taille_ffn: 21504
+    taille_ffn_expert: null
     types_de_couches:
       sliding_attention: 50
       full_attention: 10
+    ordre_couches:
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 5
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   h2o-lightning:
@@ -2076,9 +4435,76 @@ dm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 17408
+    taille_ffn_expert: null
     types_de_couches:
       linear_attention: 48
       full_attention: 16
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
   bespoke-nimble:
@@ -2096,8 +4522,75 @@ dm:
     experts_actifs: null
     experts_partages: null
     fenetre_glissante: null
+    taille_ffn: 17408
+    taille_ffn_expert: null
     types_de_couches:
       linear_attention: 48
       full_attention: 16
+    ordre_couches:
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
+    - - linear_attention
+      - 3
+    - - full_attention
+      - 1
     sous_modeles:
     - vision
