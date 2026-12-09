@@ -7,3 +7,4 @@ __pycache__/
 sources/raw/*.html
 .venv/
 sources/raw/*.md
+sources/raw/hf_config/

@@ -114,6 +114,7 @@ def build_payload() -> dict:
     ocr, ocrb = load("ocr.yaml"), load("ocr_benchmarks.yaml")
     dm, dms = load("dm.yaml"), load("dm_scores.yaml")
     slm, slms = load("slm.yaml"), load("slm_scores.yaml")
+    archi = load("archi.yaml")  # structure lue dans les config.json (pipeline/hf_config_ingest.py)
     # Fenêtre glissante : un modèle sorti il y a plus de 18 mois quitte la page à la génération suivante.
     lim = (date.today() - timedelta(days=548)).isoformat()
     slm["entries"] = [e for e in slm.get("entries", []) if str(e.get("sortie") or e.get("depot_cree")) >= lim]
@@ -137,18 +138,20 @@ def build_payload() -> dict:
     return {
         "tools_ecartes": [{k: e.get(k) for k in ("id", "name", "vendor", "reason")}
                           for e in load("tools.yaml").get("ecartes", [])],
-        "ocr": {"entries": [nett(e) for e in ocr.get("entries", [])],
+        "ocr": {"entries": [dict(nett(e), structure=archi.get("ocr", {}).get(e["id"])) for e in ocr.get("entries", [])],
                 "ecartes": ocr.get("ecartes", []), "classes": ocr.get("licence_classes", {}),
                 "benchmarks": [nett(b) for b in ocrb.get("benchmarks", [])],
                 "rejected": ocrb.get("rejected", []),
                 "scores": [nett(r) for r in ocrb.get("scores", [])]},
-        "dm": {"entries": [{k: v for k, v in e.items() if k not in ("non_verifie", "verified_on", "motif", "poids")}
+        "dm": {"entries": [{**{k: v for k, v in e.items() if k not in ("non_verifie", "verified_on", "motif", "poids")},
+                            "structure": archi.get("dm", {}).get(e["id"])}
                            for e in dm.get("entries", [])],
                "benchmarks": [nett(b) for b in dm.get("benchmarks", [])],
                "rejected": dm.get("rejected", []), "ecartes": dm.get("ecartes", []),
                "domains": (dms.get("_generated") or {}).get("domains", {}),
                "scores": dm_rows},
-        "slm": {"entries": [{k: v for k, v in e.items() if k not in ("non_verifie", "verified_on", "motif", "scores_editeur")}
+        "slm": {"entries": [{**{k: v for k, v in e.items() if k not in ("non_verifie", "verified_on", "motif", "scores_editeur")},
+                             "structure": archi.get("slm", {}).get(e["id"])}
                             for e in slm.get("entries", [])],
                 "benchmarks": slm.get("benchmarks", []), "rejected": slm.get("rejected", []),
                 "seuil": (slm.get("_meta") or {}).get("seuil"),
@@ -1990,6 +1993,16 @@ $('#orlist').innerHTML=O.rejected.map(b=>`<div class="bc"><h3>${esc(b.benchmark)
 ocrRank();
 
 const lien=(u,t)=>u?`<a href="${esc(u)}" rel="noopener">${t}</a>`:'';
+// Structure interne, lue dans le config.json de l'éditeur : affichée ici, donc lisible hors ligne.
+const TCOUCHE={full_attention:'attention complète',linear_attention:'attention linéaire',sliding_attention:'fenêtre glissante'};
+const struct=e=>{const s=e.structure;if(!s||s.statut!=='lu')return '';
+  const n=v=>v.toLocaleString('fr-FR'),L=[];
+  if(s.couches)L.push(`${s.couches} couches`+(s.taille_cachee?` · taille cachée ${n(s.taille_cachee)}`:''));
+  if(s.tetes)L.push(`${s.tetes} têtes`+(s.tetes_kv?` (${s.tetes_kv} clé-valeur)`:''));
+  if(s.experts)L.push(`${n(s.experts)} experts`+(s.experts_actifs?` dont ${s.experts_actifs} actifs par jeton`:''));
+  if(s.types_de_couches)L.push(Object.entries(s.types_de_couches).map(([k,v])=>`${v} ${TCOUCHE[k]||esc(k)}`).join(' · '));
+  if(s.vocabulaire)L.push(`vocabulaire ${n(s.vocabulaire)}`);
+  return L.length?L.map(x=>`<small>${x}</small>`).join('')+`<small><a href="${esc(s.source)}" rel="noopener" title="Valeurs recopiées du fichier de l’éditeur (dépôt ${esc(s.depot)})">config.json · ${esc(s.depot.split('/')[1])}</a></small>`:'';};
 // Service tiers (Embedl), en ligne seulement : rien n'est chargé, le lien ne s'ouvre qu'au clic.
 // Dépôts de modèles Hugging Face uniquement (https://huggingface.co/org/depot, ni datasets ni Space).
 const archi=u=>{const p=(u||'').split('/');
@@ -2004,7 +2017,7 @@ function ocrModeles(){
   $('#otm').innerHTML='<thead><tr><th>Modèle</th><th>Éditeur</th><th>Taille</th><th>Licence</th>'+
     '<th>Français</th><th>Pour le faire tourner</th><th>Sortie</th></tr></thead><tbody>'+
     L.map(e=>`<tr><td><b>${lien(e.url,esc(e.nom))}</b><small>${esc(e.sortie||'')}${archi(e.url)}</small></td>
-      <td>${esc(e.editeur)}</td><td>${esc(e.parametres||'—')}</td><td>${licCell(e)}</td>
+      <td>${esc(e.editeur)}</td><td>${esc(e.parametres||'—')}${struct(e)}</td><td>${licCell(e)}</td>
       <td>${frCell(e)}</td><td>${esc((e.inference||[]).join(', ')||'—')}</td>
       <td><small>${esc(e.sortie_format||'—')}</small></td></tr>`).join('')+'</tbody>';
 }
@@ -2113,7 +2126,7 @@ function dmModeles(){
   $('#dtm').innerHTML='<thead><tr><th>Modèle</th><th>Éditeur</th><th>Tailles</th><th>Licence</th>'+
     '<th>Français</th><th>Entrées · décisions</th><th>Pour le faire tourner</th></tr></thead><tbody>'+
     L.map(e=>`<tr><td><b>${lien(e.url,esc(e.nom))}</b><small>${esc(e.sortie||'')}${archi(e.url)}</small></td>
-      <td>${esc(e.editeur)}</td><td>${esc(e.tailles||'—')}${e.base?`<small>base : ${esc(e.base)}</small>`:''}</td>
+      <td>${esc(e.editeur)}</td><td>${esc(e.tailles||'—')}${e.base?`<small>base : ${esc(e.base)}</small>`:''}${struct(e)}</td>
       <td>${licCell(e)}${e.prix?`<small>${esc(e.prix)}</small>`:''}</td>
       <td>${e.francais?'oui':'non cité'}${e.langues?`<small>${esc(e.langues)}</small>`:''}</td>
       <td>${esc((e.entrees||[]).join(', ')||'—')}<small>${esc((e.types_decision||[]).join(', '))}</small></td>
@@ -2252,7 +2265,7 @@ function slmModeles(){
     '<th>Entrées</th><th>Raisonnement</th><th>Licence</th><th>Français</th><th>Sortie</th></tr></thead><tbody>'+
     L.map(e=>`<tr><td><b>${lien(e.url,esc(e.nom))}</b><small>${esc(e.editeur)} · ${esc(e.pays||'')}${archi(e.url)}</small></td>
       <td>${md(e.params_total_b)}${e.params_actifs_b?`<small>${md(e.params_actifs_b)} actifs</small>`:''}</td>
-      <td title="${esc(e.archi_note||'')}">${ARCH[e.architecture]||'—'}</td>
+      <td title="${esc(e.archi_note||'')}">${ARCH[e.architecture]||'—'}${struct(e)}</td>
       <td class="n">${e.contexte_k?e.contexte_k+' k':'—'}</td>
       <td>${esc((e.modalites||[]).join(', '))}</td>
       <td>${e.raisonnement==null?'—':e.raisonnement?'oui':'non'}</td>

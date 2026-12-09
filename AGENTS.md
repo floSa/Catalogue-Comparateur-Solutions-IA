@@ -23,7 +23,8 @@ Le Guide Markdown et `site/index.html` sont **générés**. Les corriger à la m
 est inutile : le build suivant les écrase. On corrige dans `catalog/`.
 
 Dans `catalog/`, deux fichiers sont eux-mêmes générés et ne s'éditent pas :
-`benchmarks.yaml` et `scores.yaml` (voir `pipeline/epoch_ingest.py`).
+`benchmarks.yaml` et `scores.yaml` (voir `pipeline/epoch_ingest.py`), ainsi que `archi.yaml`
+(voir `pipeline/hf_config_ingest.py`).
 
 ## Les deux règles
 
@@ -62,6 +63,7 @@ python3 pipeline/seed_catalog.py                    # amorce modèles et labs
 python3 pipeline/apply_pricing.py                   # injecte les tarifs relevés
 python3 pipeline/dm_ingest.py --force-download      # modèles de décision (Jev)
 python3 pipeline/slm_ingest.py --force-download     # petits modèles : Epoch, LMArena, Vectara
+python3 pipeline/hf_config_ingest.py --force-download # structure des modèles : config.json Hugging Face (couches, experts…)
 python3 -m unittest discover -s tests                # tests du pipeline
 python3 pipeline/validate.py                        # contrôle qualité (code 1 si erreur)
 python3 pipeline/build_site.py                      # régénère la page
