@@ -97,14 +97,18 @@ Agent de code en terminal conçu pour les modèles ouverts, qui apprend les pré
 
 Agent de terminal de Charm. Code source public sous licence FSL-1.1-MIT : il ne devient open-source au sens strict (MIT) qu'après un délai. Clés personnelles, modèles locaux (Ollama), MCP.
 
-## Cursor CLI
+## Cursor CLI (devenue Grok Build, terminal)
 
 - **Éditeur :** Anysphere, Inc.
-- **Site :** [https://cursor.com/docs/cli/overview](https://cursor.com/docs/cli/overview)
-- **Documentation :** [https://cursor.com/docs/cli/overview](https://cursor.com/docs/cli/overview)
-- **Tarifs :** [https://cursor.com/pricing](https://cursor.com/pricing)
+- **Site :** [https://grok.com/news/cursor-is-now-grok-build](https://grok.com/news/cursor-is-now-grok-build)
+- **Documentation :** [https://docs.grok.com/build/overview](https://docs.grok.com/build/overview)
+- **Tarifs :** [https://grok.com/pricing](https://grok.com/pricing)
 - **Statut :** active
 - **Capacités :** MCP
+- **Forfait Plus :** $8 — 6,93 € HT · 8,32 € TTC
+- **Forfait Premium :** $30 — 26,00 € HT · 31,20 € TTC
+- **Forfait Super :** $100 — 86,66 € HT · 103,99 € TTC
+- **Forfait Ultra :** $200 — 173,32 € HT · 207,98 € TTC
 
 Agent de terminal de Cursor (commande `agent`), rattaché au compte et aux forfaits Cursor. Code fermé.
 
@@ -165,8 +169,13 @@ Chat agentique de GitLab Duo dans le terminal, disponible pour tous depuis le 16
 - **Site :** [https://x.ai/build](https://x.ai/build)
 - **Documentation :** [https://docs.x.ai/build/overview](https://docs.x.ai/build/overview)
 - **Dépôt :** [https://github.com/xai-org/grok-build](https://github.com/xai-org/grok-build)
+- **Tarifs :** [https://grok.com/pricing](https://grok.com/pricing)
 - **Statut :** active
 - **Capacités :** BYOK, modèles locaux, MCP, gratuit
+- **Forfait Plus :** $8 — 6,93 € HT · 8,32 € TTC
+- **Forfait Premium :** $30 — 26,00 € HT · 31,20 € TTC
+- **Forfait Super :** $100 — 86,66 € HT · 103,99 € TTC
+- **Forfait Ultra :** $200 — 173,32 € HT · 207,98 € TTC
 
 Agent de codage et TUI plein écran de xAI, écrit en Rust. Sessions interactives ou headless, connexion par Agent Client Protocol, modèles personnalisés via fichier de configuration. Code de première partie sous Apache-2.0. Authentification par navigateur au premier lancement, ou clé XAI_API_KEY. macOS, Linux, Windows.
 

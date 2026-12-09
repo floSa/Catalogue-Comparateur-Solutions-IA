@@ -82,34 +82,34 @@ plans:
 - id: cursor-hobby
   vendor: Anysphere
   product: Cursor
-  name: Hobby
+  name: Hobby (hérité)
   price_usd_month: 0
-  includes: Requêtes Agent limitées, accès Composer.
+  includes: Palier hérité de Cursor, conservé pour les clients existants. Gratuit.
   source:
-    url: https://cursor.com/pricing
-    verified_on: '2026-09-15'
-    status: official_pricing_page
+    url: https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans
+    verified_on: '2026-12-09'
+    status: official_docs
 - id: cursor-individual
   vendor: Anysphere
   product: Cursor
-  name: Individual
+  name: Pro (hérité)
   price_usd_month: 20
-  includes: Limites étendues sur Agent, modèles frontier, MCP, skills, hooks, agents cloud.
+  includes: Palier hérité de Cursor (ex-Individual), conservé pour les clients existants. Deux pools mensuels (modèles inclus, autres modèles) et usage à la demande.
   source:
-    url: https://cursor.com/pricing
-    verified_on: '2026-09-15'
-    status: official_pricing_page
+    url: https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans
+    verified_on: '2026-12-09'
+    status: official_docs
 - id: cursor-teams
   vendor: Anysphere
   product: Cursor
-  name: Teams
+  name: Teams Standard (hérité)
   price_usd_month: 40
   per_seat: true
-  includes: Facturation centralisée, marketplace interne, SSO SAML/OIDC, mode privé.
+  includes: Palier hérité de Cursor, par utilisateur, conservé pour les clients existants. Le palier Teams Premium coûte 120 $ par utilisateur.
   source:
-    url: https://cursor.com/pricing
-    verified_on: '2026-09-15'
-    status: official_pricing_page
+    url: https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans
+    verified_on: '2026-12-09'
+    status: official_docs
 - id: mistral-free
   vendor: Mistral AI
   product: Mistral Vibe
@@ -454,5 +454,69 @@ plans:
   includes: Tout Team, SCIM, support dédié, engagements annuels, suivi d'usage par organisation.
   source:
     url: https://huggingface.co/pricing
+    verified_on: '2026-12-09'
+    status: official_pricing_page
+- id: cursor-pro-plus
+  vendor: Anysphere
+  product: Cursor
+  name: Pro+ (hérité)
+  price_usd_month: 60
+  includes: Palier hérité de Cursor, conservé pour les clients existants.
+  source:
+    url: https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans
+    verified_on: '2026-12-09'
+    status: official_docs
+- id: cursor-ultra
+  vendor: Anysphere
+  product: Cursor
+  name: Ultra (hérité)
+  price_usd_month: 200
+  includes: Palier hérité de Cursor, conservé pour les clients existants.
+  source:
+    url: https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans
+    verified_on: '2026-12-09'
+    status: official_docs
+- id: grok-plus
+  vendor: SpaceXAI (xAI)
+  product: Grok Build (ex-Cursor)
+  name: Plus
+  price_usd_month: 8
+  price_usd_month_annual: 6.67
+  includes: Pool d'usage partagé entre Grok Build, Grok Chat et API. 80 $/an. Ni agents cloud, ni automatisations, ni Bugbot.
+  source:
+    url: https://grok.com/pricing
+    verified_on: '2026-12-09'
+    status: official_pricing_page
+- id: grok-premium
+  vendor: SpaceXAI (xAI)
+  product: Grok Build (ex-Cursor)
+  name: Premium
+  price_usd_month: 30
+  price_usd_month_annual: 25
+  includes: Usage 4 fois celui de Plus ; agents cloud, automatisations, Bugbot, revue de code IA. 300 $/an. Modèles tiers facturés au tarif API sur crédit prépayé.
+  source:
+    url: https://grok.com/pricing
+    verified_on: '2026-12-09'
+    status: official_pricing_page
+- id: grok-super
+  vendor: SpaceXAI (xAI)
+  product: Grok Build (ex-Cursor)
+  name: Super
+  price_usd_month: 100
+  price_usd_month_annual: 83.33
+  includes: Usage 15 fois celui de Plus, accès prioritaire aux heures de pointe. 1 000 $/an.
+  source:
+    url: https://grok.com/pricing
+    verified_on: '2026-12-09'
+    status: official_pricing_page
+- id: grok-ultra
+  vendor: SpaceXAI (xAI)
+  product: Grok Build (ex-Cursor)
+  name: Ultra
+  price_usd_month: 200
+  price_usd_month_annual: 166.67
+  includes: Usage 50 fois celui de Plus, accès le plus précoce aux nouveautés. 2 000 $/an.
+  source:
+    url: https://grok.com/pricing
     verified_on: '2026-12-09'
     status: official_pricing_page

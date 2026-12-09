@@ -13,7 +13,7 @@
 | Mesures de benchmark | 1 058 sur 14 benchmarks |
 | Modèles au catalogue | 171 |
 | Tarifs API relevés sur page officielle | 131 / 171 |
-| Forfaits d'abonnement relevés | 43 |
+| Forfaits d'abonnement relevés | 49 |
 | Harnais re-vérifiés | 99 / 99 |
 | Taux de change USD→EUR | 0.8666 — vérifié |
 
@@ -139,7 +139,7 @@ L'interface développeur : le logiciel avec lequel on travaille, et qui exécute
 | Outil | Éditeur | Capacités | Forfaits |
 | :-- | :-- | :-- | :-- |
 | [CodeBuddy](https://www.codebuddy.ai) | Tencent Cloud | BYOK, modèles locaux, MCP, gratuit | — |
-| [Cursor](https://cursor.com) | Anysphere, Inc. | BYOK, MCP, gratuit | Hobby, Individual, Teams |
+| [Cursor (devenu Grok Build desktop)](https://grok.com/news/cursor-is-now-grok-build) | Anysphere, Inc. | BYOK, MCP, gratuit | Plus, Premium, Super, Ultra, Hobby (hérité), Pro (hérité), Pro+ (hérité), Ultra (hérité), Teams Standard (hérité) |
 | [Devin Desktop (ex-Windsurf)](https://devin.ai/desktop) | Cognition AI | BYOK, MCP, gratuit | — |
 | [IBM Bob](https://www.ibm.com/products/ai-coding-agent) | IBM | MCP | Pro, Pro+, Ultra |
 | [Kiro](https://kiro.dev) | Amazon Web Services | MCP, gratuit | — |
@@ -160,13 +160,13 @@ L'interface développeur : le logiciel avec lequel on travaille, et qui exécute
 | [Codex CLI](https://learn.chatgpt.com/docs/codex/cli) | OpenAI | BYOK, modèles locaux, MCP, gratuit | — |
 | [Command Code](https://commandcode.ai) | Command Code | BYOK, modèles locaux, MCP | — |
 | [Crush](https://charm.land/) | Charm | BYOK, modèles locaux, MCP, gratuit | — |
-| [Cursor CLI](https://cursor.com/docs/cli/overview) | Anysphere, Inc. | MCP | — |
+| [Cursor CLI (devenue Grok Build, terminal)](https://grok.com/news/cursor-is-now-grok-build) | Anysphere, Inc. | MCP | Plus, Premium, Super, Ultra |
 | DeepCode | HKUDS (Université de Hong Kong) | BYOK, modèles locaux, MCP, gratuit | — |
 | [Forge](https://forgecode.dev) | Tailcall | BYOK, modèles locaux, MCP, gratuit | — |
 | [Gemini CLI](https://geminicli.com) | Google | MCP | — |
 | [GitHub Copilot CLI](https://github.com/features/copilot/cli) | GitHub / Microsoft | BYOK, modèles locaux, MCP, gratuit | — |
 | [GitLab Duo CLI](https://about.gitlab.com/blog/gitlab-duo-cli-generally-available/) | GitLab | MCP | — |
-| [Grok Build](https://x.ai/build) | SpaceXAI (xAI) | BYOK, modèles locaux, MCP, gratuit | — |
+| [Grok Build](https://x.ai/build) | SpaceXAI (xAI) | BYOK, modèles locaux, MCP, gratuit | Plus, Premium, Super, Ultra |
 | [Hermes Agent](https://hermes-agent.nousresearch.com) | Nous Research | BYOK, modèles locaux, MCP, gratuit | — |
 | [Junie CLI](https://junie.jetbrains.com) | JetBrains | BYOK, modèles locaux, MCP, gratuit | — |
 | [Kiro CLI](https://kiro.dev/cli/) | Amazon Web Services | MCP, gratuit | — |
@@ -232,9 +232,11 @@ Montants calculés au taux de 0.8666 $/€ et à une TVA de 20%. La colonne **�
 | Anthropic | Claude | **Free** | gratuit | 0,00 € | 0,00 € | Chat web, iOS, Android et desktop. Claude Code non inclus. | [page](https://claude.com/pricing) |
 | Anthropic | Claude | **Pro** | $20 | 17,33 € | 20,80 € | Usage étendu, accès Opus, projets étendus, Claude for Microsoft 365. Inclut Claude Code. | [page](https://claude.com/pricing) |
 | Anthropic | Claude | **Max** | $100 | 86,66 € | 103,99 € | 5x ou 20x l'usage de Pro, limites de sortie supérieures, accès prioritaire. | [page](https://claude.com/pricing) |
-| Anysphere | Cursor | **Hobby** | gratuit | 0,00 € | 0,00 € | Requêtes Agent limitées, accès Composer. | [page](https://cursor.com/pricing) |
-| Anysphere | Cursor | **Individual** | $20 | 17,33 € | 20,80 € | Limites étendues sur Agent, modèles frontier, MCP, skills, hooks, agents cloud. | [page](https://cursor.com/pricing) |
-| Anysphere | Cursor | **Teams** | $40/u | 34,66 € | 41,60 € | Facturation centralisée, marketplace interne, SSO SAML/OIDC, mode privé. | [page](https://cursor.com/pricing) |
+| Anysphere | Cursor | **Hobby (hérité)** | gratuit | 0,00 € | 0,00 € | Palier hérité de Cursor, conservé pour les clients existants. Gratuit. | [page](https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans) |
+| Anysphere | Cursor | **Pro (hérité)** | $20 | 17,33 € | 20,80 € | Palier hérité de Cursor (ex-Individual), conservé pour les clients existants. Deux pools mensuels (modèles inclus, autres modèles) et usage à la demande. | [page](https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans) |
+| Anysphere | Cursor | **Teams Standard (hérité)** | $40/u | 34,66 € | 41,60 € | Palier hérité de Cursor, par utilisateur, conservé pour les clients existants. Le palier Teams Premium coûte 120 $ par utilisateur. | [page](https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans) |
+| Anysphere | Cursor | **Pro+ (hérité)** | $60 | 52,00 € | 62,40 € | Palier hérité de Cursor, conservé pour les clients existants. | [page](https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans) |
+| Anysphere | Cursor | **Ultra (hérité)** | $200 | 173,32 € | 207,98 € | Palier hérité de Cursor, conservé pour les clients existants. | [page](https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans) |
 | ByteDance | Trae | **Free** | gratuit | 0,00 € | 0,00 € | 5 000 autocomplétions/mois, 2 tâches cloud simultanées. | [page](https://trae.ai/pricing) |
 | ByteDance | Trae | **Lite** | $3 | 2,60 € | 3,12 € | Autocomplétion illimitée, 5 $ d'usage, 2 tâches simultanées. | [page](https://trae.ai/pricing) |
 | ByteDance | Trae | **Pro** | $10 | 8,67 € | 10,40 € | 20 $ d'usage, 10 tâches simultanées, essai de 7 jours. | [page](https://trae.ai/pricing) |
@@ -263,6 +265,10 @@ Montants calculés au taux de 0.8666 $/€ et à une TVA de 20%. La colonne **�
 | Mistral AI | Vibe | **Enterprise** | — | — | — | Tarif sur devis. Modèles et agents personnalisés, journaux d'audit, SSO SAML, marque blanche. | [page](https://mistral.ai/pricing) |
 | Mistral AI | Mistral Vibe | **Pro** | $14.99 | 12,99 € | 15,59 € | Capacité de code étendue, 15 $/mois de crédits API. 5,99 $ pour les étudiants vérifiés. | [page](https://mistral.ai/pricing) |
 | Mistral AI | Mistral Vibe | **Team** | $24.99/u | 21,66 € | 25,99 € | Minimum 50 $/mois, 30 Go de stockage par utilisateur, vérification de domaine. | [page](https://mistral.ai/pricing) |
+| SpaceXAI (xAI) | Grok Build (ex-Cursor) | **Plus** | $8 | 6,93 € | 8,32 € | Pool d'usage partagé entre Grok Build, Grok Chat et API. 80 $/an. Ni agents cloud, ni automatisations, ni Bugbot. | [page](https://grok.com/pricing) |
+| SpaceXAI (xAI) | Grok Build (ex-Cursor) | **Premium** | $30 | 26,00 € | 31,20 € | Usage 4 fois celui de Plus ; agents cloud, automatisations, Bugbot, revue de code IA. 300 $/an. Modèles tiers facturés au tarif API sur crédit prépayé. | [page](https://grok.com/pricing) |
+| SpaceXAI (xAI) | Grok Build (ex-Cursor) | **Super** | $100 | 86,66 € | 103,99 € | Usage 15 fois celui de Plus, accès prioritaire aux heures de pointe. 1 000 $/an. | [page](https://grok.com/pricing) |
+| SpaceXAI (xAI) | Grok Build (ex-Cursor) | **Ultra** | $200 | 173,32 € | 207,98 € | Usage 50 fois celui de Plus, accès le plus précoce aux nouveautés. 2 000 $/an. | [page](https://grok.com/pricing) |
 | Z.ai (Zhipu AI) | ZCode | **Lite** | $12.6 | 10,92 € | 13,10 € | 10 000 crédits hebdomadaires. GLM-5.3 et GLM-5.3-Flash. | [page](https://zcode.z.ai/en) |
 | Z.ai (Zhipu AI) | ZCode | **Pro** | $56 | 48,53 € | 58,24 € | 6× l'usage de Lite. | [page](https://zcode.z.ai/en) |
 | Z.ai (Zhipu AI) | ZCode | **Max** | $117.6 | 101,91 € | 122,29 € | 14× l'usage de Lite. | [page](https://zcode.z.ai/en) |

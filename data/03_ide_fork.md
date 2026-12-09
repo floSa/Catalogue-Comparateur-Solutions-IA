@@ -14,17 +14,23 @@
 
 Environnement de développement IA de Tencent, décliné en IDE, en extension et en CLI (CodeBuddy Code, `npm install -g @tencent-ai/codebuddy-code`). Free 0 $ (100 crédits), Pro 10 $/mois, Team 40 $/siège/mois. Code fermé.
 
-## Cursor
+## Cursor (devenu Grok Build desktop)
 
 - **Éditeur :** Anysphere, Inc.
-- **Site :** [https://cursor.com](https://cursor.com)
-- **Documentation :** [https://cursor.com/docs](https://cursor.com/docs)
-- **Tarifs :** [https://cursor.com/pricing](https://cursor.com/pricing)
+- **Site :** [https://grok.com/news/cursor-is-now-grok-build](https://grok.com/news/cursor-is-now-grok-build)
+- **Documentation :** [https://docs.grok.com/build/overview](https://docs.grok.com/build/overview)
+- **Tarifs :** [https://grok.com/pricing](https://grok.com/pricing)
 - **Statut :** active
 - **Capacités :** BYOK, MCP, gratuit
-- **Forfait Hobby :** gratuit — 0,00 € HT · 0,00 € TTC
-- **Forfait Individual :** $20 — 17,33 € HT · 20,80 € TTC
-- **Forfait Teams :** $40/u — 34,66 € HT · 41,60 € TTC
+- **Forfait Plus :** $8 — 6,93 € HT · 8,32 € TTC
+- **Forfait Premium :** $30 — 26,00 € HT · 31,20 € TTC
+- **Forfait Super :** $100 — 86,66 € HT · 103,99 € TTC
+- **Forfait Ultra :** $200 — 173,32 € HT · 207,98 € TTC
+- **Forfait Hobby (hérité) :** gratuit — 0,00 € HT · 0,00 € TTC
+- **Forfait Pro (hérité) :** $20 — 17,33 € HT · 20,80 € TTC
+- **Forfait Pro+ (hérité) :** $60 — 52,00 € HT · 62,40 € TTC
+- **Forfait Ultra (hérité) :** $200 — 173,32 € HT · 207,98 € TTC
+- **Forfait Teams Standard (hérité) :** $40/u — 34,66 € HT · 41,60 € TTC
 
 Éditeur dérivé de VS Code. Agent intégré, modèle maison Composer, recherche dans le dépôt par « Instant Grep ». Clés personnelles OpenAI, Anthropic, Google, Azure ou Bedrock, routées par les serveurs de Cursor.
 

@@ -345,26 +345,32 @@ tools:
   caps_note: Pages officielles rendues en JS ; « free to use, open to all » lu dans le bundle de qwen.ai.
     Aucune doc officielle sur MCP/BYOK/modèles locaux pour l'app desktop.
 - id: cursor
-  name: Cursor
+  name: Cursor (devenu Grok Build desktop)
   vendor: Anysphere, Inc.
   category: ide_fork
   status: active
-  url: https://cursor.com
-  docs_url: https://cursor.com/docs
-  pricing_url: https://cursor.com/pricing
+  url: https://grok.com/news/cursor-is-now-grok-build
+  docs_url: https://docs.grok.com/build/overview
+  pricing_url: https://grok.com/pricing
   byok: true
   mcp: true
   plans:
+  - grok-plus
+  - grok-premium
+  - grok-super
+  - grok-ultra
   - cursor-hobby
   - cursor-individual
+  - cursor-pro-plus
+  - cursor-ultra
   - cursor-teams
   note: Éditeur dérivé de VS Code. Agent intégré, modèle maison Composer, recherche dans le dépôt par
     « Instant Grep ». Clés personnelles OpenAI, Anthropic, Google, Azure ou Bedrock, routées par les serveurs
     de Cursor.
   verification:
     status: official_pricing_page
-    verified_on: '2026-10-08'
-    finding: 'Constat du 09/12/2026 : cursor.com (page tarifaire, docs) redirige désormais (HTTP 308) vers grok.com et docs.grok.com ; la presse rapporte le rachat d''Anysphere par SpaceX (xAI). Les paliers du catalogue (relevés le 15/09/2026) ne sont plus lisibles à leur adresse d''origine : à re-contrôler sur la nouvelle page. Relevé précédent : Fiche précédente fausse : Cursor n''indexe plus le dépôt par embeddings, Composer est un modèle et non un mode, et aucun modèle local n''est pris en charge.'
+    verified_on: '2026-12-09'
+    finding: "Cursor est devenu Grok Build le 30/11/2026 (annonce officielle https://grok.com/news/cursor-is-now-grok-build) : SpaceX a finalisé le rachat d'Anysphere en août 2026. cursor.com/pricing et la doc redirigent vers grok.com ; les nouveaux clients passent par l'abonnement Grok (Plus 8 $, Premium 30 $, Super 100 $, Ultra 200 $). Les paliers Cursor restent pour les clients existants (« hérités »)."
   compliance:
     zero_data_retention: true
     sso: true
@@ -862,6 +868,12 @@ tools:
   url: https://x.ai/build
   docs_url: https://docs.x.ai/build/overview
   repo_url: https://github.com/xai-org/grok-build
+  pricing_url: https://grok.com/pricing
+  plans:
+  - grok-plus
+  - grok-premium
+  - grok-super
+  - grok-ultra
   install: curl -fsSL https://x.ai/cli/install.sh | bash
   byok: true
   note: Agent de codage et TUI plein écran de xAI, écrit en Rust. Sessions interactives ou headless, connexion
@@ -871,8 +883,8 @@ tools:
   mcp: true
   verification:
     status: official_docs
-    verified_on: '2026-10-08'
-    finding: x.ai répond 403 aux clients automatisés ; README et documentation consultés.
+    verified_on: '2026-12-09'
+    finding: 'Depuis le 30/11/2026, Grok Build est aussi le nom de l''ex-application Cursor (app de bureau) ; ce terminal en est la version compagnon et embarque le harnais de Cursor (Grok Build 2.0). x.ai répond 403 aux clients automatisés.'
   compliance:
     status: unverified
     verified_on: null
@@ -1333,21 +1345,26 @@ tools:
   caps_note: https://github.com/features/copilot/cli redirige vers /features/copilot ; free = plan Copilot
     Free (CLI « Included », quotas mensuels)
 - id: cursor-cli
-  name: Cursor CLI
+  name: Cursor CLI (devenue Grok Build, terminal)
   vendor: Anysphere, Inc.
   category: cli_agent
   layer: 1
   status: active
-  docs_url: https://cursor.com/docs/cli/overview
-  pricing_url: https://cursor.com/pricing
+  docs_url: https://docs.grok.com/build/overview
+  pricing_url: https://grok.com/pricing
+  plans:
+  - grok-plus
+  - grok-premium
+  - grok-super
+  - grok-ultra
   mcp: true
   note: Agent de terminal de Cursor (commande `agent`), rattaché au compte et aux forfaits Cursor. Code
     fermé.
-  url: https://cursor.com/docs/cli/overview
+  url: https://grok.com/news/cursor-is-now-grok-build
   verification:
     status: official_docs
-    verified_on: '2026-10-08'
-    finding: 'Constat du 09/12/2026 : cursor.com (page tarifaire, docs) redirige désormais (HTTP 308) vers grok.com et docs.grok.com ; la presse rapporte le rachat d''Anysphere par SpaceX (xAI). Les paliers du catalogue (relevés le 15/09/2026) ne sont plus lisibles à leur adresse d''origine : à re-contrôler sur la nouvelle page. Relevé précédent : BYOK et modèles locaux non documentés pour la CLI.'
+    verified_on: '2026-12-09'
+    finding: "Cursor est devenu Grok Build le 30/11/2026 (annonce officielle https://grok.com/news/cursor-is-now-grok-build) : SpaceX a finalisé le rachat d'Anysphere en août 2026. cursor.com/pricing et la doc redirigent vers grok.com ; les nouveaux clients passent par l'abonnement Grok (Plus 8 $, Premium 30 $, Super 100 $, Ultra 200 $). Les paliers Cursor restent pour les clients existants (« hérités »)."
   compliance:
     status: unverified
     verified_on: null
