@@ -76,12 +76,27 @@ h2 .en-h{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink-3)
 .lb:hover{border-color:var(--s1)}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 2px}
 .chip{padding:2px 10px;border-radius:99px;background:var(--grid);font-size:12px;color:var(--ink-2)}
-.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-top:14px;flex-wrap:wrap}
+.tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);margin-top:10px;flex-wrap:wrap}
 .tb{background:none;border:0;border-bottom:2px solid transparent;padding:8px 14px;font:inherit;font-size:13.5px;color:var(--ink-3);cursor:pointer}
 .tb[aria-selected=true]{color:var(--ink);border-bottom-color:var(--s1);font-weight:600}
-.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:start}
-@media(max-width:900px){.cols{grid-template-columns:1fr}}
-.fp{margin-top:0;border-top-left-radius:0;border-top-right-radius:0}
+.g2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:16px;align-items:start}
+.g2:has(.fcol:only-child){grid-template-columns:1fr}
+@media(max-width:980px){.g2{grid-template-columns:1fr}}
+.fcol{min-width:0}
+.fp{margin:0;border-top-left-radius:0;border-top-right-radius:0;padding:14px;max-height:calc(100vh - 215px);overflow:auto}
+.cols{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:16px;align-items:start;margin-top:12px}
+@media(max-width:1250px){.cols{grid-template-columns:1fr}}
+.fh .ft{gap:10px 16px}
+.fh .chips{margin:0;flex:1}
+.fh h2{margin:0;font-size:21px}
+.back{margin:6px 0 2px}
+.fg{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:9px 16px}
+.dg{max-width:340px;margin:0}
+.fp h4{margin:12px 0 5px}
+.sr{padding:6px 0;grid-template-columns:minmax(120px,1.1fr) minmax(90px,1fr) minmax(90px,1.2fr);gap:10px}
+.sr .nm small{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.sr .v{font-size:14px}
+.sr .v small{font-size:10.5px;line-height:1.25}
 .bar{display:flex;height:14px;border-radius:4px;overflow:hidden;background:var(--grid)}
 .bar i{display:block;height:100%}
 .lg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--ink-2);margin-top:5px}
@@ -2219,7 +2234,7 @@ const COLS=['--s1','--s3','--s2','--s4','--s5','--s7'];
 // Schéma de l'architecture, dessiné ici à partir du seul config.json (rien n'est déduit).
 // shortcut : décodeur générique (embedding → N blocs → sortie) ; un montage atypique n'est pas redessiné.
 const TC={full_attention:'--s1',sliding_attention:'--s3',linear_attention:'--s2'};
-function diagramme(e){const s=e.structure,W=560,bw=300,x0=(W-bw)/2;let y=8;const sv=mk('svg',{viewBox:'0 0 '+W+' 10',width:'100%',role:'img',
+function diagramme(e){const s=e.structure,W=400,bw=290,x0=(W-bw)/2;let y=8;const sv=mk('svg',{viewBox:'0 0 '+W+' 10',width:'100%',role:'img',
   'aria-label':'Schéma de l’architecture, lu dans config.json'});
   const box=(t1,t2,h,c,dash)=>{const g=mk('g');g.append(mk('rect',{x:x0,y,width:bw,height:h,rx:8,fill:'none',stroke:cv(c),'stroke-width':1.6,
       'stroke-dasharray':dash?'5 4':''}));
@@ -2250,9 +2265,9 @@ function ordre(s){const o=s.ordre_couches;if(!o)return '';
   return `<h4>Les ${cells.length} couches dans l’ordre</h4><div class="ord" role="img" aria-label="Types de couches dans l’ordre">`+
     cells.map((t,i)=>`<i style="background:var(${TC[t]||'--ink-3'})" title="couche ${i+1} : ${esc(TCOUCHE[t]||t)}"></i>`).join('')+'</div>'+
     `<div class="lg">${[...new Set(cells)].map(t=>`<span><i style="background:var(${TC[t]||'--ink-3'})"></i>${esc(TCOUCHE[t]||t)}</span>`).join('')}</div>`;}
-function schema(e){const s=e.structure;if(!s||s.statut!=='lu')return '';
-  const out=[];
-  if(s.couches)out.push(`<h4>Schéma</h4><div class="dg">${diagramme(e)}</div>`
+function schema(e){const s=e.structure;if(!s||s.statut!=='lu')return ['',''];
+  const out=[],dg=[];
+  if(s.couches)dg.push(`<div class="dg">${diagramme(e)}</div>`
     +'<p class="fn">Dessiné ici à partir du seul fichier config.json : ce qu’il ne déclare pas n’est pas dessiné. Le graphe détaillé, bloc par bloc, est sur hfviewer.com (bouton en haut de la page).</p>');
   if(s.couches&&!s.ordre_couches)out.push(barre([{n:s.couches,c:'--s1',l:`${s.couches} couches`}],'Nombre de couches'));
   out.push(ordre(s));
@@ -2260,10 +2275,10 @@ function schema(e){const s=e.structure;if(!s||s.statut!=='lu')return '';
     barre([{n:s.experts_actifs,c:'--s2',l:`${s.experts_actifs} actifs`},{n:s.experts-s.experts_actifs,c:'--grid',l:`${nf(s.experts-s.experts_actifs)} en veille`}],'Experts actifs'));
   if(e.params_total_b&&e.params_actifs_b)out.push(`<h4>Paramètres : ${md(e.params_actifs_b)} actifs sur ${md(e.params_total_b)}</h4>`+
     barre([{n:e.params_actifs_b,c:'--s2',l:`${md(e.params_actifs_b)} actifs`},{n:Math.max(e.params_total_b-e.params_actifs_b,0),c:'--grid',l:'le reste'}],'Paramètres actifs'));
-  return out.join('');}
+  return [dg.join(''),out.join('')];}
 function structureBloc(e){const s=e.structure;if(!s)return '';
   if(s.statut!=='lu')return `<p class="fn">Le fichier de configuration du dépôt ${esc(s.depot)} n’a pas pu être lu (HTTP ${s.http||'?'}).</p>`;
-  return '<div class="cols"><div>'+dl([['Type de modèle',esc(s.type||'')],['Couches',s.couches??''],['Taille cachée',s.taille_cachee?nf(s.taille_cachee):''],
+  return dl([['Type de modèle',esc(s.type||'')],['Couches',s.couches??''],['Taille cachée',s.taille_cachee?nf(s.taille_cachee):''],
     ['Têtes d’attention',s.tetes?`${s.tetes}`+(s.tetes_kv?` (${s.tetes_kv} clé-valeur)`:''):''],
     ['Experts',s.experts?nf(s.experts)+(s.experts_actifs?` dont ${s.experts_actifs} actifs par jeton`:''):''],
     ['Experts partagés',s.experts_partages?s.experts_partages:''],
@@ -2271,12 +2286,13 @@ function structureBloc(e){const s=e.structure;if(!s)return '';
     ['Contexte maximal (config)',s.contexte_max?nf(s.contexte_max):''],
     ['Vocabulaire',s.vocabulaire?nf(s.vocabulaire):''],
     ['Sous-modèles',esc(LST(s.sous_modeles))],
-    ['Lu dans',lienExt(s.source,'config.json · '+esc(s.depot))]])+'</div><div>'+schema(e)+'</div></div>';}
+    ['Lu dans',lienExt(s.source,'config.json · '+esc(s.depot))]])+(()=>{const [a,b]=schema(e);
+      return `<div class="cols"><div>${a}</div><div>${b}</div></div>`;})();}
 // Position d'un score parmi tous ceux du même classement (ticks gris = autres modèles).
 const strip=(vals,mine,fmt=nf)=>{const all=vals.concat(mine),lo=Math.min(...all),hi=Math.max(...all);
   const pos=v=>hi>lo?(v-lo)/(hi-lo)*100:50;
-  return `<div class="strip"><u></u>${vals.map(v=>`<b style="left:${pos(v)}%"></b>`).join('')}${mine.map(v=>`<em style="left:${pos(v)}%"></em>`).join('')}</div>`+
-    `<div class="ends"><span>${fmt(lo)}</span><span>${vals.length?vals.length+' autres modèles':'aucun autre modèle'}</span><span>${fmt(hi)}</span></div>`;};
+  return `<div class="strip" title="${vals.length?'Position parmi les '+(vals.length+1)+' modèles mesurés':'seul modèle mesuré'}"><u></u>${vals.map(v=>`<b style="left:${pos(v)}%"></b>`).join('')}${mine.map(v=>`<em style="left:${pos(v)}%"></em>`).join('')}</div>`+
+    `<div class="ends"><span>${fmt(lo)}</span><span></span><span>${fmt(hi)}</span></div>`;};
 const srow=(nom,court,val,sub,peers,mine,src,fmt)=>`<div class="sr"><div class="nm"><b>${nom}</b><small>${esc(court||'')}</small></div>`+
   `<div>${peers.length||mine.length?strip(peers,mine,fmt):''}</div><div class="v">${val}<small>${sub}</small>${src?`<small>${lienExt(src,'source')}</small>`:''}</div></div>`;
 function scoresEntree(k,id){
@@ -2358,10 +2374,14 @@ function ficheHTML(k,id){
   const lk=[btn('Model card',main),btn(k==='llm'?'Tarifs':'Annonce',third),btn('Graphe d’architecture',hfv(main))].join('');
   const autres=liens.length?`<p class="fn">Autres liens : ${liens.map(([l,u])=>lienExt(u,esc(l))).join(' · ')}</p>`:'';
   rub[0][1]+=autres;
-  const tabs=rub.map(([t],i)=>`<button class="tb" role="tab" data-i="${i}" aria-selected="${i===0}">${t}</button>`).join('');
+  // Deux colonnes sur un écran : à gauche En bref / Réserves, à droite Structure / Scores.
+  const col=t=>/^(En bref|Réserves)/.test(t)||(k==='llm'&&t==='Structure')?0:1;
+  const colonne=n=>{const L=rub.filter(([t])=>col(t)===n);if(!L.length)return '';
+    return `<div class="fcol"><div class="tabs" role="tablist">${L.map(([t],i)=>`<button class="tb" role="tab" data-i="${i}" aria-selected="${i===0}">${t}</button>`).join('')}</div>`+
+      L.map(([,h],i)=>`<div class="panel fp" role="tabpanel"${i?' hidden':''}>${h}</div>`).join('')+'</div>';};
   return `<p class="back"><a href="#" id="fback">← Retour</a></p><header class="fh"><div class="ft"><div><span class="kd">${KD.nom}</span><h2>${nom}</h2></div>`+
-    `<div class="lks">${lk}</div></div><div class="chips">${chips.map(c=>`<span class="chip">${c}</span>`).join('')}</div></header>`+
-    `<div class="tabs" role="tablist">${tabs}</div>`+rub.map(([,h],i)=>`<div class="panel fp" role="tabpanel"${i?' hidden':''}>${h}</div>`).join('');}
+    `<div class="chips">${chips.map(c=>`<span class="chip">${c}</span>`).join('')}</div><div class="lks">${lk}</div></div></header>`+
+    `<div class="g2">${colonne(0)}${colonne(1)}</div>`;}
 function route(){
   const m=/^#fiche\/(slm|ocr|dm|llm)\/(.+)$/.exec(location.hash||'');
   const el=$('#s-fiche');
@@ -2372,9 +2392,9 @@ function route(){
   el.innerHTML=h;showSection('fiche',false);window.scrollTo(0,0);
   document.title=`${el.querySelector('h2').textContent} — Tandem`;}
 $('#s-fiche').addEventListener('click',e=>{if(e.target.id==='fback'){e.preventDefault();location.hash='';return;}
-  const b=e.target.closest('.tb');if(!b)return;const el=$('#s-fiche');
-  el.querySelectorAll('.tb').forEach(x=>x.setAttribute('aria-selected',String(x===b)));
-  el.querySelectorAll('.fp').forEach((x,i)=>x.hidden=(i!==+b.dataset.i));});
+  const b=e.target.closest('.tb');if(!b)return;const c=b.closest('.fcol');
+  c.querySelectorAll('.tb').forEach(x=>x.setAttribute('aria-selected',String(x===b)));
+  c.querySelectorAll('.fp').forEach((x,i)=>x.hidden=(i!==+b.dataset.i));});
 window.addEventListener('hashchange',route);
 
 
