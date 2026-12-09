@@ -138,20 +138,23 @@ def build_payload() -> dict:
     return {
         "tools_ecartes": [{k: e.get(k) for k in ("id", "name", "vendor", "reason")}
                           for e in load("tools.yaml").get("ecartes", [])],
-        "ocr": {"entries": [dict(nett(e), structure=archi.get("ocr", {}).get(e["id"])) for e in ocr.get("entries", [])],
+        "ocr": {"entries": [dict(nett(e), structure=archi.get("ocr", {}).get(e["id"]), nv=e.get("non_verifie"),
+                         vo=e.get("verified_on")) for e in ocr.get("entries", [])],
                 "ecartes": ocr.get("ecartes", []), "classes": ocr.get("licence_classes", {}),
                 "benchmarks": [nett(b) for b in ocrb.get("benchmarks", [])],
                 "rejected": ocrb.get("rejected", []),
                 "scores": [nett(r) for r in ocrb.get("scores", [])]},
         "dm": {"entries": [{**{k: v for k, v in e.items() if k not in ("non_verifie", "verified_on", "motif", "poids")},
-                            "structure": archi.get("dm", {}).get(e["id"])}
+                            "structure": archi.get("dm", {}).get(e["id"]),
+                            "nv": e.get("non_verifie"), "vo": e.get("verified_on")}
                            for e in dm.get("entries", [])],
                "benchmarks": [nett(b) for b in dm.get("benchmarks", [])],
                "rejected": dm.get("rejected", []), "ecartes": dm.get("ecartes", []),
                "domains": (dms.get("_generated") or {}).get("domains", {}),
                "scores": dm_rows},
         "slm": {"entries": [{**{k: v for k, v in e.items() if k not in ("non_verifie", "verified_on", "motif", "scores_editeur")},
-                             "structure": archi.get("slm", {}).get(e["id"])}
+                             "structure": archi.get("slm", {}).get(e["id"]),
+                             "nv": e.get("non_verifie"), "vo": e.get("verified_on")}
                             for e in slm.get("entries", [])],
                 "benchmarks": slm.get("benchmarks", []), "rejected": slm.get("rejected", []),
                 "seuil": (slm.get("_meta") or {}).get("seuil"),
@@ -256,6 +259,34 @@ h2 .en-h{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink-3)
 .note b{color:var(--ink)}
 .note.bad{border-left-color:var(--bad)}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:18px;margin:14px 0}
+/* fiche d'un modèle */
+.fh .kd{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--s1)}
+.fh h2{margin:2px 0 4px}
+.back{margin:10px 0 0;font-size:13px}
+.fp h3{margin:0 0 10px;font-size:15px}
+.fp h4{margin:16px 0 6px;font-size:13px}
+.fg{display:grid;grid-template-columns:minmax(150px,220px) 1fr;gap:6px 16px;margin:0;font-size:13.5px}
+.fg dt{color:var(--ink-3)}
+.fg dd{margin:0;overflow-wrap:anywhere}
+.bar{display:flex;height:14px;border-radius:4px;overflow:hidden;background:var(--grid)}
+.bar i{display:block;height:100%}
+.lg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--ink-2);margin-top:5px}
+.lg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px;font-style:normal}
+.fn{color:var(--ink-3);font-size:12px;margin:8px 0 0}
+.sr{display:grid;grid-template-columns:minmax(150px,260px) 1fr minmax(110px,200px);gap:14px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}
+.sr:first-of-type{border-top:0}
+.sr .nm small,.sr .v small{display:block;color:var(--ink-3);font-size:11px;font-weight:400}
+.sr .v{text-align:right;font-variant-numeric:tabular-nums;font-size:15px;font-weight:600}
+.strip{position:relative;height:18px}
+.strip u{position:absolute;left:0;right:0;top:8px;height:2px;background:var(--grid)}
+.strip b{position:absolute;top:4px;width:2px;height:10px;background:var(--line-strong)}
+.strip em{position:absolute;top:0;width:10px;height:18px;margin-left:-5px;border-radius:3px;background:var(--s1)}
+.ends{display:flex;justify-content:space-between;font-size:10.5px;color:var(--ink-3)}
+.nv{margin:0;padding-left:18px;font-size:13px;color:var(--ink-2)}
+.res{margin:0;padding-left:18px;line-height:1.7}
+.det{margin-top:12px}
+@media(max-width:700px){.fg{grid-template-columns:1fr}.sr{grid-template-columns:1fr}.sr .v{text-align:left}}
+
 nav.tabs{display:flex;width:100%;margin:10px 0 4px;border-bottom:1px solid var(--line)}
 nav.tabs button{flex:1 1 0;background:none;border:0;border-bottom:2px solid transparent;
  color:var(--ink-3);padding:9px 6px 8px;font:inherit;cursor:pointer;text-align:center;
@@ -791,6 +822,8 @@ section[role="tabpanel"]{min-height:calc(100vh - 200px)}
   </div>
 </section>
 
+<section id="s-fiche" role="tabpanel" hidden></section>
+
 <section id="s-methode" role="tabpanel" hidden>
   <h2>Méthodologie</h2>
   <div class="seg" id="met-cat" role="group" aria-label="Sous-sections">
@@ -816,6 +849,7 @@ section[role="tabpanel"]{min-height:calc(100vh - 200px)}
 <script id="payload" type="application/json">__DATA__</script>
 <script>
 const D=JSON.parse(document.getElementById('payload').textContent);
+let CUR='mesures',FROM='mesures',SCR=0,INIT=true;
 const $=s=>document.querySelector(s), tip=$('#tip');
 // ── listes déroulantes ─────────────────────────────────────────────────────
 // Le menu d'un <select> natif est dessiné par le navigateur : ni sa hauteur ni
@@ -974,6 +1008,8 @@ function wire(el,html){el.style.cursor='pointer';
   el.setAttribute('tabindex','0');el.setAttribute('role','img');
   el.addEventListener('focus',e=>show({clientX:el.getBoundingClientRect().left+40,
     clientY:el.getBoundingClientRect().top+40},html));el.addEventListener('blur',hide);}
+const llmClic=(el,id)=>{const go=()=>{location.hash='fiche/llm/'+encodeURIComponent(id);};
+  el.addEventListener('click',go);el.addEventListener('keydown',e=>{if(e.key==='Enter')go();});};
 // ── échelle logarithmique ──────────────────────────────────────────────────
 // Un prix ne se lit pas sur une échelle linéaire : entre 0,03 $ et 30 $ il y a
 // trois décades, et tout le bas de gamme se retrouve collé à l'axe.
@@ -1042,6 +1078,7 @@ function rank(){
       [a,z].forEach(p=>g.append(mk('line',{x1:p,x2:p,y1:y+6,y2:y+15,
         stroke:cv('--ink-2'),'stroke-width':1.5})));}
     const vt=mk('text',{x:W-R+7,y:y+14,class:'val'});vt.textContent=pct(s.s,unit);g.append(vt);
+    llmClic(g,(s.mb||s.m));
     wire(g,`<b>${esc(s.d||s.m)}</b>${esc(s.o)}<br>${pct(s.s,unit)}${s.ef?' (effort '+esc(s.ef)+')':''}`+
       (s.e?` ± ${(1.96*s.e*100).toFixed(1)} pts (IC95)`:'')+
       ((s.autres||[]).length?'<br>autres efforts : '+s.autres.map(o=>`${esc(o.ef||'?')} ${pct(o.s,unit)}`).join(' · '):'')+
@@ -1125,6 +1162,7 @@ function time(){
     const g=mk('g');
     g.append(mk('circle',{cx:x(s.r),cy:y(s.s),r:5,fill:c,
       stroke:cv('--panel'),'stroke-width':2}));
+    llmClic(g,(s.mb||s.m));
     wire(g,`<b>${esc(s.d||s.m)}</b>${esc(s.o)}<br>${pct(s.s)} — publié le ${esc(s.r)}`);
     sv.append(g);});
   legend(sv,r,W);
@@ -1249,6 +1287,7 @@ function price(){
   r.forEach(s=>{const c=cv(LABC[s.l]||'--ink-3'),g=mk('g');
     g.append(mk('circle',{cx:x(D.prices[s.m].in),cy:y(s.s),r:5.5,fill:c,
       stroke:cv('--panel'),'stroke-width':2}));
+    llmClic(g,(s.mb||s.m));
     wire(g,`<b>${esc(s.d||s.m)}</b>${esc(s.o)}<br>${pct(s.s)} pour `+
       `<b>$${D.prices[s.m].in}</b> le million de tokens d'entrée`+
       `<i>prix affiché au catalogue, pas un coût de tâche mesuré</i>`);
@@ -1416,6 +1455,7 @@ function frontier(){
       const rad=row.v.length>1?3+2.4*i/Math.max(1,row.v.length-1):4.6;
       gg.append(mk('circle',{cx:x(p.c),cy:y(p.s),r:rad,fill:c,
         stroke:cv('--panel'),'stroke-width':1.8}));
+      llmClic(gg,(p.mb||p.m));
       wire(gg,`<b>${esc(p.d||p.m)}</b>${esc(p.o)}`+
         (p.ef?`<br>effort : <b>${esc(p.ef)}</b>`:'')+
         `<br>score <b>${(p.s*100).toFixed(1)}%</b> pour <b>$${p.c.toFixed(2)}</b> par tâche`+
@@ -1489,6 +1529,7 @@ function budget(){
     gg.append(mk('rect',{x:L,y:y+3,width:Math.max(2,x(s.s)-L),height:15,rx:4,fill:c}));
     const vt=mk('text',{x:W-R+7,y:y+15,class:'val'});
     vt.textContent=`${(s.s*100).toFixed(1)}% · $${s.c.toFixed(2)}`;gg.append(vt);
+    llmClic(gg,(s.mb||s.m));
     wire(gg,`<b>${esc(s.d||s.m)}</b>${esc(s.o)}<br>`+
       `meilleur résultat sous ${cap} $ : <b>${(s.s*100).toFixed(1)}%</b> pour `+
       `<b>$${s.c.toFixed(2)}</b>`+(s.ef?`<br>à l'effort <b>${esc(s.ef)}</b>`:'')+
@@ -1553,6 +1594,7 @@ function api(){
         stroke:cv('--panel'),'stroke-width':1.8}));}
     const vt=mk('text',{x:W-R+7,y:y+15,class:'val'});
     vt.textContent=m.in?`$${m.in} / $${m.out??'—'}`:'gratuit';g.append(vt);
+    llmClic(g,m.id);
     wire(g,`<b>${esc(m.name)}</b>${esc(m.api_id||m.id)}<br>`+
       `entrée <b>$${m.in}</b> · cache $${m.cached??'—'} · sortie <b>$${m.out??'—'}</b> /1M`+
       (m.ctx?`<br>fenêtre de contexte : ${fenetre(m.ctx)}`:'')+
@@ -1572,7 +1614,7 @@ function api(){
   $('#tbl').innerHTML='<thead><tr><th>Modèle</th><th>Identifiant API</th>'+
     '<th class="n">Entrée</th><th class="n">Cache</th><th class="n">Sortie</th>'+
     '<th class="n">Fenêtre</th></tr></thead><tbody>'+
-    r.map(m=>`<tr><td>${esc(m.name)}</td><td>${esc(m.api_id||'—')}</td>`+
+    r.map(m=>`<tr><td>${fiche('llm',m.id,esc(m.name))}</td><td>${esc(m.api_id||'—')}</td>`+
       `<td class="n">$${m.in}</td><td class="n">${m.cached!=null?'$'+m.cached:'—'}</td>`+
       `<td class="n">${m.out!=null?'$'+m.out:'—'}</td>`+
       `<td class="n">${fenetre(m.ctx)}</td></tr>`).join('')+'</tbody>';
@@ -1721,8 +1763,9 @@ function allerBench(nom,vue){
 [bsel,lsel,$('#llic'),$('#top'),$('#eff'),$('#bud')].forEach(el=>el.addEventListener('change',draw));
 
 // ── navigation par onglets ────────────────────────────────────────────────
-const SEC=['mesures','harnais','passerelles','ocr','dm','slm','methode'];
+const SEC=['mesures','harnais','passerelles','ocr','dm','slm','methode','fiche'];
 function showSection(name,remonter){
+  CUR=name;
   SEC.forEach(x=>{const el=$('#s-'+x);if(el)el.hidden=(x!==name);});
   [...$('#nav').children].forEach(b=>
     b.setAttribute('aria-selected',String(b.dataset.s===name)));
@@ -1732,7 +1775,7 @@ function showSection(name,remonter){
     const doux=!matchMedia('(prefers-reduced-motion: reduce)').matches;
     $('#nav').scrollIntoView({block:'start',behavior:doux?'smooth':'auto'});
   }
-  try{localStorage.setItem('tandem.section',name);}catch(e){}
+  try{if(name!=='fiche')localStorage.setItem('tandem.section',name);}catch(e){}
 }
 $('#nav').addEventListener('click',e=>{const b=e.target.closest('button');
   if(b)showSection(b.dataset.s,true);});
@@ -1992,6 +2035,7 @@ $('#orj').textContent=`Benchmarks écartés (${O.rejected.length}) — et pourqu
 $('#orlist').innerHTML=O.rejected.map(b=>`<div class="bc"><h3>${esc(b.benchmark)}</h3><p>${esc(b.motif)}</p></div>`).join('');
 ocrRank();
 
+const fiche=(k,id,t)=>`<a href="#fiche/${k}/${encodeURIComponent(id)}">${t}</a>`;
 const lien=(u,t)=>u?`<a href="${esc(u)}" rel="noopener">${t}</a>`:'';
 // Structure interne, lue dans le config.json de l'éditeur : affichée ici, donc lisible hors ligne.
 const TCOUCHE={full_attention:'attention complète',linear_attention:'attention linéaire',sliding_attention:'fenêtre glissante'};
@@ -2005,9 +2049,11 @@ const struct=e=>{const s=e.structure;if(!s||s.statut!=='lu')return '';
   return L.length?L.map(x=>`<small>${x}</small>`).join('')+`<small><a href="${esc(s.source)}" rel="noopener" title="Valeurs recopiées du fichier de l’éditeur (dépôt ${esc(s.depot)})">config.json · ${esc(s.depot.split('/')[1])}</a></small>`:'';};
 // Service tiers (Embedl), en ligne seulement : rien n'est chargé, le lien ne s'ouvre qu'au clic.
 // Dépôts de modèles Hugging Face uniquement (https://huggingface.co/org/depot, ni datasets ni Space).
-const archi=u=>{const p=(u||'').split('/');
+const hfv=u=>{const p=(u||'').split('/');
   return p.length===5&&p[0]==='https:'&&p[2]==='huggingface.co'&&p[3]&&p[4]&&!/[?#]/.test(p[4])
-    ?` <span style="white-space:nowrap">· <a href="https://hfviewer.com/${esc(p[3])}/${esc(p[4])}" target="_blank" rel="noopener noreferrer" title="Graphe d’architecture sur hfviewer.com : service tiers, en ligne ; la première ouverture d’un modèle peut prendre quelques minutes">architecture ↗</a></span>`:'';};
+    ?`https://hfviewer.com/${esc(p[3])}/${esc(p[4])}`:null;};
+const archi=u=>{const v=hfv(u);
+  return v?` <span style="white-space:nowrap">· <a href="${v}" target="_blank" rel="noopener noreferrer" title="Graphe d’architecture sur hfviewer.com : service tiers, en ligne ; la première ouverture d’un modèle peut prendre quelques minutes">architecture ↗</a></span>`:'';};
 const licCell=e=>`${lchip(e.licence_classe)}<small>${esc(e.licence)}</small>${e.licence_note?`<small>${esc(e.licence_note)}</small>`:''}`;
 const frCell=e=>`${e.francais?'oui':'non cité'}${e.francais_note?`<small>${esc(e.francais_note)}</small>`:''}`;
 const parNom=(a,c)=>a.nom.localeCompare(c.nom,'fr');
@@ -2016,7 +2062,7 @@ function ocrModeles(){
   const L=O.entries.filter(e=>e.famille==='modele'&&(!OFL||e.licence_classe===OFL)).sort(parNom);
   $('#otm').innerHTML='<thead><tr><th>Modèle</th><th>Éditeur</th><th>Taille</th><th>Licence</th>'+
     '<th>Français</th><th>Pour le faire tourner</th><th>Sortie</th></tr></thead><tbody>'+
-    L.map(e=>`<tr><td><b>${lien(e.url,esc(e.nom))}</b><small>${esc(e.sortie||'')}${archi(e.url)}</small></td>
+    L.map(e=>`<tr><td><b>${fiche('ocr',e.id,esc(e.nom))}</b><small>${esc(e.sortie||'')}${archi(e.url)}</small></td>
       <td>${esc(e.editeur)}</td><td>${esc(e.parametres||'—')}${struct(e)}</td><td>${licCell(e)}</td>
       <td>${frCell(e)}</td><td>${esc((e.inference||[]).join(', ')||'—')}</td>
       <td><small>${esc(e.sortie_format||'—')}</small></td></tr>`).join('')+'</tbody>';
@@ -2028,7 +2074,7 @@ $('#ofl').innerHTML=`<button data-l="" aria-pressed="true">Toutes (${O.entries.f
 $('#ofl').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
   OFL=b.dataset.l;$('#ofl').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));ocrModeles();});
 ocrModeles();
-const outilRow=(e,chaine)=>`<tr><td><b>${lien(e.url,esc(e.nom))}</b><small>${esc(e.editeur)}</small></td>
+const outilRow=(e,chaine)=>`<tr><td><b>${fiche('ocr',e.id,esc(e.nom))}</b><small>${esc(e.editeur)}</small></td>
   <td>${licCell(e)}</td><td>${frCell(e)}</td>
   <td>${e.gpu_requis?'GPU requis':'CPU possible'}${e.materiel_note?`<small>${esc(e.materiel_note)}</small>`:''}</td>
   ${chaine?`<td><small>${esc(e.ocr_defaut||'—')}</small></td>`:''}
@@ -2051,7 +2097,7 @@ function ocrCover(){
   couverture($('#ocov'),{
     groupes:['modele','moteur','chaine'].map(f=>({nom:FAML[f][0].toUpperCase()+FAML[f].slice(1)+'s',
       lignes:O.entries.filter(e=>e.famille===f&&nb(e)>=min).sort((a,c)=>nb(c)-nb(a)||parNom(a,c))
-        .map(e=>({id:e.id,nom:e.nom,html:`${lien(e.url,esc(e.nom))}<small>${esc(e.parametres||'')}</small>`}))})),
+        .map(e=>({id:e.id,nom:e.nom,html:`${fiche('ocr',e.id,esc(e.nom))}<small>${esc(e.parametres||'')}</small>`}))})),
     cols:O.benchmarks.map(b=>({...b,unite:b.unite})),
     val:(l,b)=>{const x=cel[l.id+'|'+b.id];return x&&{score:x.score,ed:x.provenance==='editeur',titre:PROVL[x.provenance]};}});
 }
@@ -2125,7 +2171,7 @@ function dmModeles(){
   const L=DM.entries.filter(e=>!DFL||e.licence_classe===DFL).sort(parNom);
   $('#dtm').innerHTML='<thead><tr><th>Modèle</th><th>Éditeur</th><th>Tailles</th><th>Licence</th>'+
     '<th>Français</th><th>Entrées · décisions</th><th>Pour le faire tourner</th></tr></thead><tbody>'+
-    L.map(e=>`<tr><td><b>${lien(e.url,esc(e.nom))}</b><small>${esc(e.sortie||'')}${archi(e.url)}</small></td>
+    L.map(e=>`<tr><td><b>${fiche('dm',e.id,esc(e.nom))}</b><small>${esc(e.sortie||'')}${archi(e.url)}</small></td>
       <td>${esc(e.editeur)}</td><td>${esc(e.tailles||'—')}${e.base?`<small>base : ${esc(e.base)}</small>`:''}${struct(e)}</td>
       <td>${licCell(e)}${e.prix?`<small>${esc(e.prix)}</small>`:''}</td>
       <td>${e.francais?'oui':'non cité'}${e.langues?`<small>${esc(e.langues)}</small>`:''}</td>
@@ -2156,7 +2202,7 @@ $('#dm-cat').addEventListener('click',e=>{const b=e.target.closest('button');if(
   DM.entries.forEach(e=>(G[e.licence_classe]=G[e.licence_classe]||[]).push(e));
   couverture($('#dcov'),{cols,
     groupes:Object.entries(G).map(([c,L])=>({nom:'Licence : '+LCL[c],lignes:L.sort((a,c)=>nb(c)-nb(a)||parNom(a,c))
-      .map(e=>({id:e.id,nom:e.nom,html:`${lien(e.url,esc(e.nom))}<small>${esc(e.editeur.replace(/\s*\(.*$/,''))}</small>`}))})),
+      .map(e=>({id:e.id,nom:e.nom,html:`${fiche('dm',e.id,esc(e.nom))}<small>${esc(e.editeur.replace(/\s*\(.*$/,''))}</small>`}))})),
     val:(l,c)=>cel[l.id+'|'+c.id]});
 })();
 
@@ -2190,7 +2236,7 @@ function slmRank(){
       x.mode?'mode '+x.mode:'',x.effort?'effort '+x.effort:'',
       x.ed?`l’éditeur publie ${x.ed.score} (${x.ed.libelle}${x.ed.mode?', '+x.ed.mode:''})`:'',x.rank?'rang '+x.rank+' toutes catégories':'',
       x.ci?`IC 95 % : ${x.ci[0]} – ${x.ci[1]}`:''].filter(Boolean).join(' · ');
-    return `<div class="orow"><div class="nm">${lien(e.url,esc(e.nom))}<small>${sub}</small></div>
+    return `<div class="orow"><div class="nm">${fiche('slm',e.id,esc(e.nom))}<small>${sub}</small></div>
       <div class="tr" title="${esc(det)}"><i class="ob p-${x.prov}" style="width:${pos(x.score)}%"></i>${
       x.ci?`<i class="ci" style="left:${pos(x.ci[0])}%;width:${pos(x.ci[1])-pos(x.ci[0])}%"></i>`:''}</div>
       <div class="v">${x.source?`<a href="${esc(x.source)}" rel="noopener" title="${esc(det)}">${x.score.toLocaleString('fr-FR')}</a>`:x.score.toLocaleString('fr-FR')}</div></div>`;}).join('')||'<p class="empty">Aucun modèle pour ce filtre.</p>';
@@ -2244,7 +2290,7 @@ function slmCover(){
   const fam={};P.entries.filter(e=>(e.params_total_b??0)<=tmax&&nb(e)>=min).forEach(e=>(fam[e.famille]=fam[e.famille]||[]).push(e));
   couverture($('#pcov'),{
     groupes:Object.entries(fam).map(([f,L])=>({nom:f,lignes:L.sort((a,c)=>nb(c)-nb(a)||(c.params_total_b||0)-(a.params_total_b||0))
-      .map(e=>({id:e.id,html:`${lien(e.url,esc(e.nom))}<small>${md(e.params_total_b)}</small>`,nom:e.nom}))})),
+      .map(e=>({id:e.id,html:`${fiche('slm',e.id,esc(e.nom))}<small>${md(e.params_total_b)}</small>`,nom:e.nom}))})),
     cols:P.benchmarks.map(b=>({...b,court:COURT[b.id]})),
     val:(l,b)=>{const x=cel[l.id+'|'+b.id];return x&&{score:x.score,ed:x.prov==='editeur',
       titre:x.prov==='editeur'?`publié par l’éditeur (${x.libelle}${x.mode?', '+x.mode:''})`:PROVL[x.prov]};}});
@@ -2263,7 +2309,7 @@ function slmModeles(){
     .sort((a,c)=>a.famille.localeCompare(c.famille,'fr')||(c.params_total_b||0)-(a.params_total_b||0));
   $('#ptm').innerHTML='<thead><tr><th>Modèle</th><th>Paramètres</th><th>Architecture</th><th class="n">Contexte</th>'+
     '<th>Entrées</th><th>Raisonnement</th><th>Licence</th><th>Français</th><th>Sortie</th></tr></thead><tbody>'+
-    L.map(e=>`<tr><td><b>${lien(e.url,esc(e.nom))}</b><small>${esc(e.editeur)} · ${esc(e.pays||'')}${archi(e.url)}</small></td>
+    L.map(e=>`<tr><td><b>${fiche('slm',e.id,esc(e.nom))}</b><small>${esc(e.editeur)} · ${esc(e.pays||'')}${archi(e.url)}</small></td>
       <td>${md(e.params_total_b)}${e.params_actifs_b?`<small>${md(e.params_actifs_b)} actifs</small>`:''}</td>
       <td title="${esc(e.archi_note||'')}">${ARCH[e.architecture]||'—'}${struct(e)}</td>
       <td class="n">${e.contexte_k?e.contexte_k+' k':'—'}</td>
@@ -2319,8 +2365,164 @@ $('#foot').innerHTML=`Données de benchmark : <a href="https://epoch.ai/benchmar
  `<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC-BY 4.0</a>. `+
  `Page générée par <code>pipeline/build_site.py</code> le ${D.generated} — ne pas éditer à la main.`;
 
+// ── Fiche d'un modèle : une page de l'app, lisible hors ligne ─────────────────
+// Adresse : #fiche/<slm|ocr|dm|llm>/<id>. Tout vient du payload embarqué ; seuls les
+// liens de la rubrique « Ressources » sortent de la page (au clic, en ligne).
+const KINDS={slm:{E:PE,nom:'Petit modèle ouvert',onglet:'slm'},ocr:{E:OE,nom:'OCR',onglet:'ocr'},
+  dm:{E:DE,nom:'Modèle de décision',onglet:'dm'},llm:{nom:'Modèle généraliste',onglet:'mesures'}};
+const nf=v=>v.toLocaleString('fr-FR',{maximumFractionDigits:2});
+const LST=v=>Array.isArray(v)?v.join(', '):(v||'');
+const FRC=e=>`${e.francais?'oui':'non cité'}${e.francais_note?` — ${esc(e.francais_note)}`:''}`;
+const FACTS=[
+  ['Éditeur',e=>esc(e.editeur)+(e.pays?' · '+esc(e.pays):'')],
+  ['Sortie',e=>esc(e.sortie||'')],
+  ['Type',e=>FAML[e.famille]||''],
+  ['Famille',e=>FAML[e.famille]?'':esc(e.famille||'')],
+  ['Paramètres',e=>e.params_total_b!=null?taille(e):esc(e.parametres||e.tailles||'')],
+  ['Architecture',e=>e.architecture?(ARCH[e.architecture]||esc(e.architecture))+(e.archi_note?` — ${esc(e.archi_note)}`:''):''],
+  ['Base',e=>esc(e.base||'')],
+  ['Contexte',e=>e.contexte_k?`${nf(e.contexte_k)} k jetons`:''],
+  ['Entrées',e=>esc(LST(e.modalites||e.entrees))],
+  ['Décisions',e=>esc(LST(e.types_decision))],
+  ['Raisonnement',e=>e.raisonnement==null?'':e.raisonnement?'oui':'non'],
+  ['Langues',e=>esc(e.langues||'')],
+  ['Français',FRC],
+  ['Licence',e=>e.licence?`${lchip(e.licence_classe)} ${esc(e.licence)}${e.licence_note?`<br><small>${esc(e.licence_note)}</small>`:''}`:''],
+  ['Matériel',e=>esc(e.materiel_cite||(e.gpu_requis!=null?(e.gpu_requis?'GPU requis':'CPU possible')+(e.materiel_note?' — '+e.materiel_note:''):''))],
+  ['Quantifications officielles',e=>esc(LST(e.quantif_officielles))],
+  ['Pour le faire tourner',e=>esc(LST(e.inference))],
+  ['Format de sortie',e=>esc(e.sortie_format||'')],
+  ['Prix',e=>esc(e.prix||'')],
+  ['Remarque',e=>esc(e.remarque||'')]];
+const dl=rows=>{const r=rows.filter(([,v])=>v!==''&&v!=null);
+  return r.length?`<dl class="fg">${r.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>`:'';};
+const lienExt=(u,t)=>`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${t} ↗</a>`;
+const barre=(parts,legende)=>{const T=parts.reduce((a,p)=>a+p.n,0)||1;
+  return `<div class="bar" role="img" aria-label="${esc(legende)}">${parts.map(p=>
+    `<i style="width:${p.n/T*100}%;background:var(${p.c})" title="${esc(p.l)}"></i>`).join('')}</div>`+
+    `<div class="lg">${parts.map(p=>`<span><i style="background:var(${p.c})"></i>${esc(p.l)}</span>`).join('')}</div>`;};
+const COLS=['--s1','--s3','--s2','--s4','--s5','--s7'];
+function schema(e){const s=e.structure;if(!s||s.statut!=='lu')return '';
+  const out=[];
+  if(s.couches){const t=s.types_de_couches;
+    out.push(`<h4>Couches (${s.couches})</h4>`+(t?barre(Object.entries(t).map(([k,v],i)=>({n:v,c:COLS[i%6],l:`${v} ${TCOUCHE[k]||k}`})),
+      'Répartition des couches par type')
+      :barre([{n:s.couches,c:'--s1',l:`${s.couches} couches`}],'Nombre de couches'))
+      +(t?'<p class="fn">L’ordre des couches n’est pas conservé : seule leur répartition est lue dans le fichier.</p>':''));}
+  if(s.experts&&s.experts_actifs)out.push(`<h4>Experts : ${s.experts_actifs} actifs sur ${nf(s.experts)} par jeton</h4>`+
+    barre([{n:s.experts_actifs,c:'--s2',l:`${s.experts_actifs} actifs`},{n:s.experts-s.experts_actifs,c:'--grid',l:`${nf(s.experts-s.experts_actifs)} en veille`}],'Experts actifs'));
+  if(e.params_total_b&&e.params_actifs_b)out.push(`<h4>Paramètres : ${md(e.params_actifs_b)} actifs sur ${md(e.params_total_b)}</h4>`+
+    barre([{n:e.params_actifs_b,c:'--s2',l:`${md(e.params_actifs_b)} actifs`},{n:Math.max(e.params_total_b-e.params_actifs_b,0),c:'--grid',l:'le reste'}],'Paramètres actifs'));
+  return out.join('');}
+function structureBloc(e){const s=e.structure;if(!s)return '';
+  if(s.statut!=='lu')return `<p class="fn">Le fichier de configuration du dépôt ${esc(s.depot)} n’a pas pu être lu (HTTP ${s.http||'?'}).</p>`;
+  return dl([['Type de modèle',esc(s.type||'')],['Couches',s.couches??''],['Taille cachée',s.taille_cachee?nf(s.taille_cachee):''],
+    ['Têtes d’attention',s.tetes?`${s.tetes}`+(s.tetes_kv?` (${s.tetes_kv} clé-valeur)`:''):''],
+    ['Experts',s.experts?nf(s.experts)+(s.experts_actifs?` dont ${s.experts_actifs} actifs par jeton`:''):''],
+    ['Experts partagés',s.experts_partages?s.experts_partages:''],
+    ['Fenêtre glissante',s.fenetre_glissante?nf(s.fenetre_glissante):''],
+    ['Contexte maximal (config)',s.contexte_max?nf(s.contexte_max):''],
+    ['Vocabulaire',s.vocabulaire?nf(s.vocabulaire):''],
+    ['Sous-modèles',esc(LST(s.sous_modeles))],
+    ['Lu dans',lienExt(s.source,'config.json · '+esc(s.depot))]])+schema(e);}
+// Position d'un score parmi tous ceux du même classement (ticks gris = autres modèles).
+const strip=(vals,mine,fmt=nf)=>{const all=vals.concat(mine),lo=Math.min(...all),hi=Math.max(...all);
+  const pos=v=>hi>lo?(v-lo)/(hi-lo)*100:50;
+  return `<div class="strip"><u></u>${vals.map(v=>`<b style="left:${pos(v)}%"></b>`).join('')}${mine.map(v=>`<em style="left:${pos(v)}%"></em>`).join('')}</div>`+
+    `<div class="ends"><span>${fmt(lo)}</span><span>${vals.length?vals.length+' autres modèles':'aucun autre modèle'}</span><span>${fmt(hi)}</span></div>`;};
+const srow=(nom,court,val,sub,peers,mine,src,fmt)=>`<div class="sr"><div class="nm"><b>${nom}</b><small>${esc(court||'')}</small></div>`+
+  `<div>${peers.length||mine.length?strip(peers,mine,fmt):''}</div><div class="v">${val}<small>${sub}</small>${src?`<small>${lienExt(src,'source')}</small>`:''}</div></div>`;
+function scoresEntree(k,id){
+  if(k==='slm'){const B=Object.fromEntries(P.benchmarks.map(b=>[b.id,b]));
+    const mine=P.scores.filter(s=>s.entry===id);if(!mine.length)return '';
+    const PL={officiel:'classement officiel',tiers:'mesuré par un tiers',editeur:'publié par l’éditeur'};
+    return mine.map(s=>{const b=B[s.benchmark]||{nom:s.libelle||s.benchmark,court:''};
+      const peers=P.scores.filter(x=>x.benchmark===s.benchmark&&!(x.entry===id)).map(x=>x.score);
+      return srow(esc(s.libelle||b.nom),b.court,nf(s.score)+(s.ci?` <small>IC95 ${nf(s.ci[0])}–${nf(s.ci[1])}</small>`:''),
+        esc((PL[s.prov]||'')+(s.mode?' · '+s.mode:'')),peers,[s.score],s.source||b.classement);}).join('');}
+  if(k==='ocr'){const B=Object.fromEntries(O.benchmarks.map(b=>[b.id,b]));
+    const mine=O.scores.filter(s=>s.entry===id);if(!mine.length)return '';
+    return mine.map(s=>{const b=B[s.benchmark]||{nom:s.benchmark,court:''};
+      const peers=O.scores.filter(x=>x.benchmark===s.benchmark&&x.entry!==id).map(x=>x.score);
+      return srow(esc(b.nom+(s.type?' · '+s.type:'')),b.court,nf(s.score)+(b.unite&&b.unite!=='/100'?' '+esc(b.unite):''),
+        esc(PROVL[s.provenance]||s.provenance)+(s.date?' · '+esc(s.date):''),peers,[s.score],s.source_url);}).join('');}
+  if(k==='dm'){const B=Object.fromEntries(DM.benchmarks.map(b=>[b.id,b]));
+    const mine=DM.scores.filter(s=>s.e===id);if(!mine.length)return '';
+    return mine.map(s=>{const b=B[s.b]||{nom:s.b,court:''};
+      const peers=DM.scores.filter(x=>x.b===s.b&&x.e!==id).map(x=>x.s);
+      const dom=s.d?Object.entries(s.d).filter(([,v])=>v!=null).map(([a,v])=>`${esc(DM.domains[a]||a)} ${nf(v)}`).join(' · '):'';
+      return srow(esc(b.nom)+(s.n&&s.n!==(DE[id]||{}).nom?` <small>(ligne « ${esc(s.n)} »)</small>`:''),b.court,nf(s.s),
+        esc((s.k||'')+(dom?' · '+dom:'')),peers,[s.s],s.u||b.classement);}).join('');}
+  return '';}
+function scoresLLM(id){
+  const R=D.scores.filter(s=>(s.mb||s.m)===id);if(!R.length)return {html:'',n:0};
+  const bybench=new Map();R.forEach(s=>{(bybench.get(s.b)||bybench.set(s.b,[]).get(s.b)).push(s);});
+  const out=[];
+  [...bybench.entries()].sort((a,c)=>a[0].localeCompare(c[0],'fr')).forEach(([b,L])=>{
+    const best=L.reduce((a,c)=>c.s>a.s?c:a);const meta=D.benchmarks.find(x=>x.name===b)||{x:{}};
+    const top=new Map();D.scores.filter(x=>x.b===b&&(x.mb||x.m)!==id).forEach(x=>{const k=x.mb||x.m;if(!top.has(k)||x.s>top.get(k))top.set(k,x.s);});
+    const sub=`${PROV_LLM[best.p]||best.p||''}${best.h?' · harnais '+esc(best.h):''}${best.ef?' · effort '+esc(best.ef):''}`;
+    out.push(srow(esc(b),(meta.x||{}).court||meta.measures,pct(best.s)+(best.e?` <small>± ${(1.96*best.e*100).toFixed(1)} pts</small>`:''),
+      sub+(L.length>1?` · ${L.length} configurations mesurées`:''),[...top.values()],[best.s],best.u,v=>(v*100).toFixed(0)+'%'));});
+  const det=`<details class="det"><summary>Toutes les mesures (${R.length})</summary><div class="tw ot"><table><thead><tr><th>Classement</th><th>Version</th><th>Harnais</th><th>Effort</th><th class="n">Score</th><th class="n">Coût</th><th>Provenance</th><th>Preuve</th></tr></thead><tbody>`+
+    R.sort((a,c)=>a.b.localeCompare(c.b,'fr')||c.s-a.s).map(s=>`<tr><td>${esc(s.b)}</td><td>${esc(s.m)}</td><td>${esc(s.h||'—')}</td><td>${esc(s.ef||'—')}</td>`+
+      `<td class="n">${pct(s.s)}</td><td class="n">${s.c!=null?'$'+nf(s.c):'—'}</td><td>${esc(PROV_LLM[s.p]||s.p||'')}</td>`+
+      `<td>${s.v?lienExt(s.v,'journal'):''} ${s.u?lienExt(s.u,'source'):''}</td></tr>`).join('')+'</tbody></table></div></details>';
+  return {html:out.join('')+det,n:bybench.size};}
+function ficheHTML(k,id){
+  const KD=KINDS[k];let nom,ent,rub=[],liens=[],sous='';
+  if(k==='llm'){
+    const pm=D.priced_models.find(x=>x.id===id),R=D.scores.filter(s=>(s.mb||s.m)===id),lab=D.labs.find(l=>l.id===(pm&&pm.lab||(R[0]||{}).l));
+    if(!pm&&!R.length)return null;
+    nom=esc(pm?pm.name:((R.find(s=>s.d&&s.d!==s.m)||R[0]||{}).d||id));
+    const r0=R.map(s=>s.r).filter(Boolean).sort()[0],a=(R[0]||{}).a,pr=D.prices[id];
+    sous=[lab&&lab.name,(R[0]||{}).o&&!lab?R[0].o:'',r0?'sorti le '+r0:''].filter(Boolean).map(esc).join(' · ');
+    rub.push(['En bref',dl([['Laboratoire',esc(lab?lab.name:(R[0]||{}).o||'')],['Poids',a==='ouvert'?'ouverts':a==='ferme'?'fermés (accès par API)':''],
+      ['Rôle',esc(pm?pm.role||'':'')],['Identifiant API',pm&&pm.api_id?`<code>${esc(pm.api_id)}</code>`:''],
+      ['Fenêtre de contexte',pm&&pm.ctx?fenetre(pm.ctx):''],
+      ['Tarif API (par million de jetons)',pr?`entrée <b>$${pr.in}</b> · cache ${pr.cached!=null?'$'+pr.cached:'—'} · sortie <b>${pr.out!=null?'$'+pr.out:'—'}</b>`:'aucun tarif éditeur'],
+      ['Précisions de tarif',esc([pm&&pm.tier,pm&&pm.promo].filter(Boolean).join(' · '))],
+      ['Tarif relevé le',pr&&pr.on?esc(pr.on):'']])]);
+    const sc=scoresLLM(id);
+    rub.push(['Scores'+(sc.n?` (${sc.n} classements)`:''),sc.html||'<p class="fn">Aucune mesure indépendante rattachée à ce modèle.</p>']);
+    if(lab)liens.push(['Page tarifaire du laboratoire',lab.pricing_url]);
+    if(pr&&pr.src)liens.push(['Source du tarif',pr.src]);
+    if(pm&&pm.ctx_src)liens.push(['Source de la fenêtre de contexte',pm.ctx_src]);
+  }else{
+    ent=KD.E[id];if(!ent)return null;nom=esc(ent.nom);
+    sous=[ent.editeur,ent.sortie].filter(Boolean).map(esc).join(' · ');
+    rub.push(['En bref',dl(FACTS.map(([l,f])=>[l,f(ent)]))]);
+    const st=structureBloc(ent);if(st)rub.push(['Structure interne (lue dans le fichier de l’éditeur)',st]);
+    const sc=scoresEntree(k,id);
+    rub.push(['Scores',sc||'<p class="fn">Aucun score rattaché à ce modèle.</p>']);
+    const nv=[].concat(ent.nv||[]).filter(Boolean);
+    if(nv.length)rub.push(['Ce que nous n’avons pas pu vérifier',`<ul class="nv">${nv.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`
+      +(ent.vo?`<p class="fn">Fiche relevée le ${esc(ent.vo)}.</p>`:'')]);
+    [['Fiche de l’éditeur (modèle card)',ent.url],['Annonce',ent.url_annonce],['Code',ent.url_code]].forEach(([l,u])=>{if(u)liens.push([l,u]);});
+    const hv=hfv(ent.url);if(hv)liens.push(['Graphe d’architecture sur hfviewer.com (service tiers)',hv]);
+  }
+  const hl=liens.length?`<ul class="res">${liens.map(([l,u])=>`<li>${lienExt(u,esc(l))}</li>`).join('')}</ul>`
+    +'<p class="fn">Ces liens sortent de la page et demandent une connexion. La model card complète n’est pas recopiée ici : elle reste chez l’éditeur.</p>':'';
+  if(hl)rub.push(['Ressources',hl]);
+  return `<p class="back"><a href="#" id="fback">← Retour</a></p><header class="fh"><span class="kd">${KD.nom}</span><h2>${nom}</h2><p class="meta">${sous}</p></header>`+
+    rub.map(([t,h])=>`<div class="panel fp"><h3>${t}</h3>${h}</div>`).join('');}
+function route(){
+  const m=/^#fiche\/(slm|ocr|dm|llm)\/(.+)$/.exec(location.hash||'');
+  const el=$('#s-fiche');
+  if(!m){if(!el.hidden){showSection(FROM,false);window.scrollTo(0,SCR);document.title='Tandem';}return;}
+  const id=decodeURIComponent(m[2]),h=ficheHTML(m[1],id);
+  if(h===null){location.hash='';return;}
+  if(el.hidden){FROM=CUR==='fiche'?FROM:CUR;SCR=window.scrollY;}
+  el.innerHTML=h;showSection('fiche',false);window.scrollTo(0,0);
+  document.title=`${el.querySelector('h2').textContent} — Tandem`;}
+$('#s-fiche').addEventListener('click',e=>{if(e.target.id==='fback'){e.preventDefault();
+  location.hash='';}});
+window.addEventListener('hashchange',route);
+
+
 try{const m=localStorage.getItem('tandem.section');
-  showSection(SEC.includes(m)?m:'mesures',false);}catch(e){showSection('mesures',false);}
+  showSection(SEC.includes(m)&&m!=='fiche'?m:'mesures',false);}catch(e){showSection('mesures',false);}
+INIT=true;route();INIT=false;
 </script>
 """
 

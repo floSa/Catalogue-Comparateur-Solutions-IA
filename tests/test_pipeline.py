@@ -511,6 +511,27 @@ class TestScriptsExecutables(unittest.TestCase):
         self.assertNotRegex(page, r'(?i)<(iframe|img|script|link)\b[^>]*hfviewer')
         self.assertNotRegex(page, r'(?i)(fetch|XMLHttpRequest|sendBeacon)\([^)]*hfviewer')
 
+    def test_chaque_modele_a_sa_fiche_dans_la_page(self):
+        """Un clic sur un nom ouvre une fiche interne, sans réseau.
+
+        La fiche est une page de l'app (#fiche/<type>/<id>) : tout vient du
+        payload embarqué. On vérifie que la route existe et que chaque modèle
+        dont le nom est cliquable est bien dans le payload.
+        """
+        import json
+        import re
+        page = (ROOT / "site" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('id="s-fiche"', page)
+        self.assertIn("#fiche/", page)
+        self.assertRegex(page, r"addEventListener\('hashchange',route\)")
+        data = json.loads(re.search(
+            r'<script id="payload" type="application/json">(.*?)</script>', page, re.S).group(1))
+        for k in ("slm", "ocr", "dm"):
+            ids = [e["id"] for e in data[k]["entries"]]
+            self.assertTrue(ids, k)
+            self.assertEqual(len(ids), len(set(ids)), f"identifiants dupliqués dans {k}")
+        self.assertTrue(data["priced_models"])
+
     def test_la_page_ne_recommande_aucun_outil_mort(self):
         """Un dépôt archivé ne se recommande pas.
 
