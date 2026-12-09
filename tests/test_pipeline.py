@@ -501,6 +501,16 @@ class TestScriptsExecutables(unittest.TestCase):
         self.assertIn("<title>", page)
         self.assertGreater(len(page), 100_000)
 
+    def test_lien_architecture_ne_charge_rien_hors_clic(self):
+        """hfviewer.com est un service tiers : un lien, jamais une ressource chargée.
+
+        La page doit rester utilisable hors ligne et ne rien envoyer sans clic.
+        """
+        page = (ROOT / "site" / "index.html").read_text(encoding="utf-8")
+        self.assertIn("https://hfviewer.com/", page)
+        self.assertNotRegex(page, r'(?i)<(iframe|img|script|link)\b[^>]*hfviewer')
+        self.assertNotRegex(page, r'(?i)(fetch|XMLHttpRequest|sendBeacon)\([^)]*hfviewer')
+
     def test_la_page_ne_recommande_aucun_outil_mort(self):
         """Un dépôt archivé ne se recommande pas.
 

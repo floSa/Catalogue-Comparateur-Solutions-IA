@@ -1990,6 +1990,11 @@ $('#orlist').innerHTML=O.rejected.map(b=>`<div class="bc"><h3>${esc(b.benchmark)
 ocrRank();
 
 const lien=(u,t)=>u?`<a href="${esc(u)}" rel="noopener">${t}</a>`:'';
+// Service tiers (Embedl), en ligne seulement : rien n'est chargé, le lien ne s'ouvre qu'au clic.
+// Dépôts de modèles Hugging Face uniquement (https://huggingface.co/org/depot, ni datasets ni Space).
+const archi=u=>{const p=(u||'').split('/');
+  return p.length===5&&p[0]==='https:'&&p[2]==='huggingface.co'&&p[3]&&p[4]&&!/[?#]/.test(p[4])
+    ?` <span style="white-space:nowrap">· <a href="https://hfviewer.com/${esc(p[3])}/${esc(p[4])}" target="_blank" rel="noopener noreferrer" title="Graphe d’architecture sur hfviewer.com : service tiers, en ligne ; la première ouverture d’un modèle peut prendre quelques minutes">architecture ↗</a></span>`:'';};
 const licCell=e=>`${lchip(e.licence_classe)}<small>${esc(e.licence)}</small>${e.licence_note?`<small>${esc(e.licence_note)}</small>`:''}`;
 const frCell=e=>`${e.francais?'oui':'non cité'}${e.francais_note?`<small>${esc(e.francais_note)}</small>`:''}`;
 const parNom=(a,c)=>a.nom.localeCompare(c.nom,'fr');
@@ -1998,7 +2003,7 @@ function ocrModeles(){
   const L=O.entries.filter(e=>e.famille==='modele'&&(!OFL||e.licence_classe===OFL)).sort(parNom);
   $('#otm').innerHTML='<thead><tr><th>Modèle</th><th>Éditeur</th><th>Taille</th><th>Licence</th>'+
     '<th>Français</th><th>Pour le faire tourner</th><th>Sortie</th></tr></thead><tbody>'+
-    L.map(e=>`<tr><td><b>${lien(e.url,esc(e.nom))}</b><small>${esc(e.sortie||'')}</small></td>
+    L.map(e=>`<tr><td><b>${lien(e.url,esc(e.nom))}</b><small>${esc(e.sortie||'')}${archi(e.url)}</small></td>
       <td>${esc(e.editeur)}</td><td>${esc(e.parametres||'—')}</td><td>${licCell(e)}</td>
       <td>${frCell(e)}</td><td>${esc((e.inference||[]).join(', ')||'—')}</td>
       <td><small>${esc(e.sortie_format||'—')}</small></td></tr>`).join('')+'</tbody>';
@@ -2107,7 +2112,7 @@ function dmModeles(){
   const L=DM.entries.filter(e=>!DFL||e.licence_classe===DFL).sort(parNom);
   $('#dtm').innerHTML='<thead><tr><th>Modèle</th><th>Éditeur</th><th>Tailles</th><th>Licence</th>'+
     '<th>Français</th><th>Entrées · décisions</th><th>Pour le faire tourner</th></tr></thead><tbody>'+
-    L.map(e=>`<tr><td><b>${lien(e.url,esc(e.nom))}</b><small>${esc(e.sortie||'')}</small></td>
+    L.map(e=>`<tr><td><b>${lien(e.url,esc(e.nom))}</b><small>${esc(e.sortie||'')}${archi(e.url)}</small></td>
       <td>${esc(e.editeur)}</td><td>${esc(e.tailles||'—')}${e.base?`<small>base : ${esc(e.base)}</small>`:''}</td>
       <td>${licCell(e)}${e.prix?`<small>${esc(e.prix)}</small>`:''}</td>
       <td>${e.francais?'oui':'non cité'}${e.langues?`<small>${esc(e.langues)}</small>`:''}</td>
@@ -2245,7 +2250,7 @@ function slmModeles(){
     .sort((a,c)=>a.famille.localeCompare(c.famille,'fr')||(c.params_total_b||0)-(a.params_total_b||0));
   $('#ptm').innerHTML='<thead><tr><th>Modèle</th><th>Paramètres</th><th>Architecture</th><th class="n">Contexte</th>'+
     '<th>Entrées</th><th>Raisonnement</th><th>Licence</th><th>Français</th><th>Sortie</th></tr></thead><tbody>'+
-    L.map(e=>`<tr><td><b>${lien(e.url,esc(e.nom))}</b><small>${esc(e.editeur)} · ${esc(e.pays||'')}</small></td>
+    L.map(e=>`<tr><td><b>${lien(e.url,esc(e.nom))}</b><small>${esc(e.editeur)} · ${esc(e.pays||'')}${archi(e.url)}</small></td>
       <td>${md(e.params_total_b)}${e.params_actifs_b?`<small>${md(e.params_actifs_b)} actifs</small>`:''}</td>
       <td title="${esc(e.archi_note||'')}">${ARCH[e.architecture]||'—'}</td>
       <td class="n">${e.contexte_k?e.contexte_k+' k':'—'}</td>

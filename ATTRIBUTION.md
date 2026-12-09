@@ -108,3 +108,12 @@ Les données brutes téléchargées restent dans `sources/raw/` (non versionné)
 
 Les fiches des modèles (taille, architecture, licence) viennent de la fiche Hugging Face
 de l'éditeur, dans `catalog/slm.yaml`.
+
+## HF Viewer — hfviewer.com (service tiers, lien seul)
+
+Les fiches de modèles dont l'URL pointe vers un dépôt Hugging Face portent un lien
+« architecture » vers [hfviewer.com](https://hfviewer.com), service d'Embedl AB qui trace le
+graphe d'architecture d'un modèle. Le référentiel n'en copie aucune donnée, n'en charge aucune
+ressource et ne l'appelle jamais : le lien ne s'ouvre qu'au clic, en ligne. Le site pose des
+cookies de son côté ; ses conditions d'usage ne sont pas publiées (seule une politique de
+confidentialité l'est).
