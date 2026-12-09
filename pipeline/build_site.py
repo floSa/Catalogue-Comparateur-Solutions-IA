@@ -269,11 +269,23 @@ h2 .en-h{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink-3)
 .dg{max-width:620px;margin:6px auto}
 .ord{display:flex;gap:1px;height:22px}
 .ord i{flex:1;min-width:2px;border-radius:1px}
-.fp h3{margin:0 0 10px;font-size:15px}
 .fp h4{margin:16px 0 6px;font-size:13px}
-.fg{display:grid;grid-template-columns:minmax(150px,220px) 1fr;gap:6px 16px;margin:0;font-size:13.5px}
-.fg dt{color:var(--ink-3)}
-.fg dd{margin:0;overflow-wrap:anywhere}
+.fg{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px 22px;margin:0;font-size:13.5px}
+.fg>div{min-width:0}.fg>div.w{grid-column:1/-1}
+.fg dt{color:var(--ink-3);font-size:11px;text-transform:uppercase;letter-spacing:.05em}
+.fg dd{margin:2px 0 0;overflow-wrap:anywhere}
+.ft{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;flex-wrap:wrap}
+.lks{display:flex;gap:8px;flex-wrap:wrap}
+.lb{padding:6px 12px;border:1px solid var(--line);border-radius:99px;font-size:13px;text-decoration:none;background:var(--panel);white-space:nowrap}
+.lb:hover{border-color:var(--s1)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 2px}
+.chip{padding:2px 10px;border-radius:99px;background:var(--grid);font-size:12px;color:var(--ink-2)}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-top:14px;flex-wrap:wrap}
+.tb{background:none;border:0;border-bottom:2px solid transparent;padding:8px 14px;font:inherit;font-size:13.5px;color:var(--ink-3);cursor:pointer}
+.tb[aria-selected=true]{color:var(--ink);border-bottom-color:var(--s1);font-weight:600}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:start}
+@media(max-width:900px){.cols{grid-template-columns:1fr}}
+.fp{margin-top:0;border-top-left-radius:0;border-top-right-radius:0}
 .bar{display:flex;height:14px;border-radius:4px;overflow:hidden;background:var(--grid)}
 .bar i{display:block;height:100%}
 .lg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--ink-2);margin-top:5px}
@@ -2401,7 +2413,7 @@ const FACTS=[
   ['Prix',e=>esc(e.prix||'')],
   ['Remarque',e=>esc(e.remarque||'')]];
 const dl=rows=>{const r=rows.filter(([,v])=>v!==''&&v!=null);
-  return r.length?`<dl class="fg">${r.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>`:'';};
+  return r.length?`<dl class="fg">${r.map(([k,v])=>`<div${String(v).replace(/<[^>]*>/g,'').length>90?' class="w"':''}><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`:'';};
 const lienExt=(u,t)=>`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${t} ↗</a>`;
 const barre=(parts,legende)=>{const T=parts.reduce((a,p)=>a+p.n,0)||1;
   return `<div class="bar" role="img" aria-label="${esc(legende)}">${parts.map(p=>
@@ -2430,8 +2442,8 @@ function diagramme(e){const s=e.structure,W=560,bw=300,x0=(W-bw)/2;let y=8;const
   const att=[s.tetes?s.tetes+' têtes':'',s.tetes_kv?s.tetes_kv+' clé-valeur':'',s.fenetre_glissante?'fenêtre '+n(s.fenetre_glissante):''].filter(Boolean).join(' · ');
   box('Attention',att,44,'--s1');fl();
   let ff,fd;
-  if(s.experts){ff='Feed-forward · experts (MoE)';fd=n(s.experts)+' experts'+(s.experts_actifs?', '+s.experts_actifs+' actifs par jeton':'')
-      +(s.experts_partages?' + '+s.experts_partages+' partagé(s)':'')+(s.taille_ffn_expert?' · '+n(s.taille_ffn_expert)+' chacun':'');}
+  if(s.experts){ff='Feed-forward · experts (MoE)';fd=n(s.experts)+' experts'+(s.experts_actifs?' · '+s.experts_actifs+' actifs':'')
+      +(s.experts_partages?' · +'+s.experts_partages+' partagé(s)':'');}
   else{ff='Feed-forward dense';fd=s.taille_ffn?n(H||'?')+' → '+n(s.taille_ffn)+' → '+n(H||'?'):'';}
   box(ff,fd,44,s.experts?'--s2':'--s3');y=yb+hb+6;fl();
   box('Normalisation finale','',34,'--ink-3');fl();
@@ -2445,7 +2457,7 @@ function ordre(s){const o=s.ordre_couches;if(!o)return '';
 function schema(e){const s=e.structure;if(!s||s.statut!=='lu')return '';
   const out=[];
   if(s.couches)out.push(`<h4>Schéma</h4><div class="dg">${diagramme(e)}</div>`
-    +'<p class="fn">Dessiné ici à partir du seul fichier config.json : ce qu’il ne déclare pas n’est pas dessiné. Le graphe détaillé, bloc par bloc, est sur hfviewer.com (lien plus bas).</p>');
+    +'<p class="fn">Dessiné ici à partir du seul fichier config.json : ce qu’il ne déclare pas n’est pas dessiné. Le graphe détaillé, bloc par bloc, est sur hfviewer.com (bouton en haut de la page).</p>');
   if(s.couches&&!s.ordre_couches)out.push(barre([{n:s.couches,c:'--s1',l:`${s.couches} couches`}],'Nombre de couches'));
   out.push(ordre(s));
   if(s.experts&&s.experts_actifs)out.push(`<h4>Experts : ${s.experts_actifs} actifs sur ${nf(s.experts)} par jeton</h4>`+
@@ -2455,7 +2467,7 @@ function schema(e){const s=e.structure;if(!s||s.statut!=='lu')return '';
   return out.join('');}
 function structureBloc(e){const s=e.structure;if(!s)return '';
   if(s.statut!=='lu')return `<p class="fn">Le fichier de configuration du dépôt ${esc(s.depot)} n’a pas pu être lu (HTTP ${s.http||'?'}).</p>`;
-  return dl([['Type de modèle',esc(s.type||'')],['Couches',s.couches??''],['Taille cachée',s.taille_cachee?nf(s.taille_cachee):''],
+  return '<div class="cols"><div>'+dl([['Type de modèle',esc(s.type||'')],['Couches',s.couches??''],['Taille cachée',s.taille_cachee?nf(s.taille_cachee):''],
     ['Têtes d’attention',s.tetes?`${s.tetes}`+(s.tetes_kv?` (${s.tetes_kv} clé-valeur)`:''):''],
     ['Experts',s.experts?nf(s.experts)+(s.experts_actifs?` dont ${s.experts_actifs} actifs par jeton`:''):''],
     ['Experts partagés',s.experts_partages?s.experts_partages:''],
@@ -2463,7 +2475,7 @@ function structureBloc(e){const s=e.structure;if(!s)return '';
     ['Contexte maximal (config)',s.contexte_max?nf(s.contexte_max):''],
     ['Vocabulaire',s.vocabulaire?nf(s.vocabulaire):''],
     ['Sous-modèles',esc(LST(s.sous_modeles))],
-    ['Lu dans',lienExt(s.source,'config.json · '+esc(s.depot))]])+schema(e);}
+    ['Lu dans',lienExt(s.source,'config.json · '+esc(s.depot))]])+'</div><div>'+schema(e)+'</div></div>';}
 // Position d'un score parmi tous ceux du même classement (ticks gris = autres modèles).
 const strip=(vals,mine,fmt=nf)=>{const all=vals.concat(mine),lo=Math.min(...all),hi=Math.max(...all);
   const pos=v=>hi>lo?(v-lo)/(hi-lo)*100:50;
@@ -2509,7 +2521,7 @@ function scoresLLM(id){
       `<td>${s.v?lienExt(s.v,'journal'):''} ${s.u?lienExt(s.u,'source'):''}</td></tr>`).join('')+'</tbody></table></div></details>';
   return {html:out.join('')+det,n:bybench.size};}
 function ficheHTML(k,id){
-  const KD=KINDS[k];let nom,ent,rub=[],liens=[],sous='';
+  const KD=KINDS[k];let nom,ent,rub=[],liens=[],sous='',main='',third='',chips=[];
   if(k==='llm'){
     const pm=D.priced_models.find(x=>x.id===id),R=D.scores.filter(s=>(s.mb||s.m)===id),lab=D.labs.find(l=>l.id===(pm&&pm.lab||(R[0]||{}).l));
     if(!pm&&!R.length)return null;
@@ -2523,33 +2535,37 @@ function ficheHTML(k,id){
       ['Précisions de tarif',esc([pm&&pm.tier,pm&&pm.promo].filter(Boolean).join(' · '))],
       ['Tarif relevé le',pr&&pr.on?esc(pr.on):'']])]);
     const sc=scoresLLM(id);
-    rub.push(['Scores'+(sc.n?` (${sc.n} classements)`:''),sc.html||'<p class="fn">Aucune mesure indépendante rattachée à ce modèle.</p>']);
+    rub.push(['Scores'+(sc.n?` (${sc.n})`:''),sc.html||'<p class="fn">Aucune mesure indépendante rattachée à ce modèle.</p>']);
     const hf=D.hf[id];
     if(hf){const e2={structure:hf.structure,url:hf.url},st=structureBloc(e2);
-      if(st)rub.push(['Structure interne (lue dans le fichier de l’éditeur)',st]);
-      liens.push(['Fiche de l’éditeur (modèle card) — Hugging Face',hf.url]);
-      const hv=hfv(hf.url);if(hv)liens.push(['Graphe d’architecture sur hfviewer.com (service tiers)',hv]);}
-    if(lab)liens.push(['Page tarifaire du laboratoire',lab.pricing_url]);
+      if(st)rub.push(['Structure',st]);
+      main=hf.url;}
+    third=lab?lab.pricing_url:'';
+    chips=[lab?esc(lab.name):'',a==='ouvert'?'poids ouverts':a==='ferme'?'poids fermés':'',pr?`$${pr.in} / $${pr.out??'—'} par million`:'',pm&&pm.ctx?'contexte '+fenetre(pm.ctx):'',r0?'sorti le '+esc(r0):''].filter(Boolean);
     if(pr&&pr.src)liens.push(['Source du tarif',pr.src]);
     if(pm&&pm.ctx_src)liens.push(['Source de la fenêtre de contexte',pm.ctx_src]);
   }else{
     ent=KD.E[id];if(!ent)return null;nom=esc(ent.nom);
     sous=[ent.editeur,ent.sortie].filter(Boolean).map(esc).join(' · ');
     rub.push(['En bref',dl(FACTS.map(([l,f])=>[l,f(ent)]))]);
-    const st=structureBloc(ent);if(st)rub.push(['Structure interne (lue dans le fichier de l’éditeur)',st]);
+    const st=structureBloc(ent);if(st)rub.push(['Structure',st]);
     const sc=scoresEntree(k,id);
-    rub.push(['Scores',sc||'<p class="fn">Aucun score rattaché à ce modèle.</p>']);
+    rub.push(['Scores'+(sc?` (${(sc.match(/class="sr"/g)||[]).length})`:''),sc||'<p class="fn">Aucun score rattaché à ce modèle.</p>']);
     const nv=[].concat(ent.nv||[]).filter(Boolean);
-    if(nv.length)rub.push(['Ce que nous n’avons pas pu vérifier',`<ul class="nv">${nv.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`
+    if(nv.length)rub.push(['Réserves ('+nv.length+')',`<ul class="nv">${nv.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`
       +(ent.vo?`<p class="fn">Fiche relevée le ${esc(ent.vo)}.</p>`:'')]);
-    [['Fiche de l’éditeur (modèle card)',ent.url],['Annonce',ent.url_annonce],['Code',ent.url_code]].forEach(([l,u])=>{if(u)liens.push([l,u]);});
-    const hv=hfv(ent.url);if(hv)liens.push(['Graphe d’architecture sur hfviewer.com (service tiers)',hv]);
+    main=ent.url;third=ent.url_annonce;if(ent.url_code)liens.push(['Code',ent.url_code]);
+    chips=[ent.editeur?esc(ent.editeur.replace(/\s*\(.*$/,'')):'',ent.params_total_b!=null?taille(ent):esc(ent.parametres||ent.tailles||''),ent.licence_classe?lchip(ent.licence_classe):'',ent.sortie?esc(ent.sortie):''].filter(Boolean);
   }
-  const hl=liens.length?`<ul class="res">${liens.map(([l,u])=>`<li>${lienExt(u,esc(l))}</li>`).join('')}</ul>`
-    +'<p class="fn">Ces liens sortent de la page et demandent une connexion. La model card complète n’est pas recopiée ici : elle reste chez l’éditeur.</p>':'';
-  if(hl)rub.push(['Ressources',hl]);
-  return `<p class="back"><a href="#" id="fback">← Retour</a></p><header class="fh"><span class="kd">${KD.nom}</span><h2>${nom}</h2><p class="meta">${sous}</p></header>`+
-    rub.map(([t,h])=>`<div class="panel fp"><h3>${t}</h3>${h}</div>`).join('');}
+  // Entête : nom, mots-clés, trois liens pour sortir. Le reste est rangé en onglets.
+  const btn=(l,u)=>u?`<a class="lb" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${l} ↗</a>`:'';
+  const lk=[btn('Model card',main),btn(k==='llm'?'Tarifs':'Annonce',third),btn('Graphe d’architecture',hfv(main))].join('');
+  const autres=liens.length?`<p class="fn">Autres liens : ${liens.map(([l,u])=>lienExt(u,esc(l))).join(' · ')}</p>`:'';
+  rub[0][1]+=autres;
+  const tabs=rub.map(([t],i)=>`<button class="tb" role="tab" data-i="${i}" aria-selected="${i===0}">${t}</button>`).join('');
+  return `<p class="back"><a href="#" id="fback">← Retour</a></p><header class="fh"><div class="ft"><div><span class="kd">${KD.nom}</span><h2>${nom}</h2></div>`+
+    `<div class="lks">${lk}</div></div><div class="chips">${chips.map(c=>`<span class="chip">${c}</span>`).join('')}</div></header>`+
+    `<div class="tabs" role="tablist">${tabs}</div>`+rub.map(([,h],i)=>`<div class="panel fp" role="tabpanel"${i?' hidden':''}>${h}</div>`).join('');}
 function route(){
   const m=/^#fiche\/(slm|ocr|dm|llm)\/(.+)$/.exec(location.hash||'');
   const el=$('#s-fiche');
@@ -2559,8 +2575,10 @@ function route(){
   if(el.hidden){FROM=CUR==='fiche'?FROM:CUR;SCR=window.scrollY;}
   el.innerHTML=h;showSection('fiche',false);window.scrollTo(0,0);
   document.title=`${el.querySelector('h2').textContent} — Tandem`;}
-$('#s-fiche').addEventListener('click',e=>{if(e.target.id==='fback'){e.preventDefault();
-  location.hash='';}});
+$('#s-fiche').addEventListener('click',e=>{if(e.target.id==='fback'){e.preventDefault();location.hash='';return;}
+  const b=e.target.closest('.tb');if(!b)return;const el=$('#s-fiche');
+  el.querySelectorAll('.tb').forEach(x=>x.setAttribute('aria-selected',String(x===b)));
+  el.querySelectorAll('.fp').forEach((x,i)=>x.hidden=(i!==+b.dataset.i));});
 window.addEventListener('hashchange',route);
 
 
