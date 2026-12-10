@@ -3,7 +3,7 @@
 
 # Fournisseurs de modèles
 
-12 laboratoires suivis. Généré le 2026-12-09 depuis `catalog/`.
+12 laboratoires suivis. Généré le 2026-12-10 depuis `catalog/`.
 
 ## Anthropic
 

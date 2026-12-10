@@ -2923,6 +2923,42 @@ tools:
   caps_checked_on: '2026-10-28'
   caps_note: 'Local : seul le billet officiel du dépôt cite un routage vers Ollama local (la doc actuelle
     ne parle que de « custom API endpoint») ; site officiel ccrdesk.top.'
+- id: magpie
+  name: Magpie
+  vendor: yetone (open-source)
+  category: gateway
+  layer: 2
+  status: active
+  url: https://usemagpie.ai
+  docs_url: https://usemagpie.ai/docs/start
+  repo_url: https://github.com/yetone/magpie
+  install: curl -fsSL https://usemagpie.ai/install.sh | sh
+  byok: true
+  local_models: true
+  mcp: null
+  free: true
+  note: 'Passerelle locale qui réunit en un seul pool tous les forfaits et clés que l''on paie (Claude,
+    ChatGPT, Copilot, GLM Coding Plan, Kimi Code…) : n''importe quel agent (Claude Code, Codex, Claude
+    Desktop…) peut utiliser n''importe lequel. Quand un quota est épuisé, le compte ou le fournisseur
+    suivant prend le relais. Masquage optionnel des clés et courriels avant l''envoi. Licence MIT, écrit
+    en Go, créé le 23/09/2026, 47 596 étoiles GitHub au 10/12/2026.'
+  verification:
+    status: official_docs
+    verified_on: '2026-12-10'
+    finding: 'Ajouté le 10/12/2026 d''après le README du dépôt (licence MIT, 47 596 étoiles, dernier commit
+      le jour même). Réutiliser des forfaits grand public via une passerelle peut contredire les conditions
+      des fournisseurs : non vérifié.'
+  compliance:
+    status: unverified
+    verified_on: null
+    note: Conformité non relevée à cette édition.
+  caps_sources:
+    byok: https://github.com/yetone/magpie#is-magpie-for-you
+    local_models: https://github.com/yetone/magpie#is-magpie-for-you
+    free: https://github.com/yetone/magpie/blob/main/LICENSE
+  caps_checked_on: '2026-12-10'
+  caps_note: 'README : clés au format « coding plan » et clés à l''usage, modèles locaux ; MCP non
+    documenté dans le README lu.'
 - id: eden-ai
   name: Eden AI
   vendor: Eden AI

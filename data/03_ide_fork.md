@@ -3,7 +3,7 @@
 
 # IDE dérivés
 
-8 outils au catalogue. Généré le 2026-12-09 depuis `catalog/tools.yaml`.
+8 outils au catalogue. Généré le 2026-12-10 depuis `catalog/tools.yaml`.
 
 ## CodeBuddy
 

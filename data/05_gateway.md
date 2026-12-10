@@ -3,7 +3,7 @@
 
 # Agrégateurs cloud
 
-10 outils au catalogue. Généré le 2026-12-09 depuis `catalog/tools.yaml`.
+11 outils au catalogue. Généré le 2026-12-10 depuis `catalog/tools.yaml`.
 
 ## Bifrost
 
@@ -76,6 +76,17 @@ Passerelle de Kilo, utilisable hors de Kilo Code : plus de 500 modèles au tarif
 - **Capacités :** BYOK, modèles locaux, MCP, gratuit
 
 Passerelle à héberger soi-même : une API au format OpenAI devant plus de 100 fournisseurs, avec ses propres clés. Open-source sous MIT (hors module entreprise, sous licence propre). Offre Enterprise sur devis.
+
+## Magpie
+
+- **Éditeur :** yetone (open-source)
+- **Site :** [https://usemagpie.ai](https://usemagpie.ai)
+- **Documentation :** [https://usemagpie.ai/docs/start](https://usemagpie.ai/docs/start)
+- **Dépôt :** [https://github.com/yetone/magpie](https://github.com/yetone/magpie)
+- **Statut :** active
+- **Capacités :** BYOK, modèles locaux, gratuit
+
+Passerelle locale qui réunit en un seul pool tous les forfaits et clés que l'on paie (Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code…) : n'importe quel agent (Claude Code, Codex, Claude Desktop…) peut utiliser n'importe lequel. Quand un quota est épuisé, le compte ou le fournisseur suivant prend le relais. Masquage optionnel des clés et courriels avant l'envoi. Licence MIT, écrit en Go, créé le 23/09/2026, 47 596 étoiles GitHub au 10/12/2026.
 
 ## OpenCode Zen
 

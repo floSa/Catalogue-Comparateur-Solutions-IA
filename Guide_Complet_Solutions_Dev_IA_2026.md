@@ -1,6 +1,6 @@
 # Tandem — guide de référence
 
-**Édition Novembre 2026** · document généré le 2026-12-09 depuis `catalog/` · prochaine révision prévue le 2027-03-15
+**Édition Novembre 2026** · document généré le 2026-12-10 depuis `catalog/` · prochaine révision prévue le 2027-03-15
 
 > [!NOTE]
 > Ce document est **généré**. Toute correction se fait dans `catalog/`, puis `python3 pipeline/build_guide.py`.
@@ -14,7 +14,7 @@
 | Modèles au catalogue | 171 |
 | Tarifs API relevés sur page officielle | 131 / 171 |
 | Forfaits d'abonnement relevés | 49 |
-| Harnais re-vérifiés | 99 / 99 |
+| Harnais re-vérifiés | 100 / 100 |
 | Taux de change USD→EUR | 0.8666 — vérifié |
 
 ---
@@ -200,6 +200,7 @@ Une passerelle n'écrit pas de code : elle donne accès aux modèles. Elle se pl
 | [Hugging Face Inference Providers](https://huggingface.co/docs/inference-providers) | Hugging Face | BYOK, MCP | PRO, Team, Enterprise |
 | [Kilo Gateway](https://kilo.ai/gateway) | Kilo-Org | BYOK, gratuit | — |
 | [LiteLLM (proxy)](https://docs.litellm.ai/docs/) | BerriAI | BYOK, modèles locaux, MCP, gratuit | — |
+| [Magpie](https://usemagpie.ai) | yetone (open-source) | BYOK, modèles locaux, gratuit | — |
 | [OpenCode Zen](https://opencode.ai/zen) | Anomaly | — | — |
 | [OpenRouter](https://openrouter.ai) | OpenRouter, Inc. | BYOK, MCP, gratuit | — |
 | [Vercel AI Gateway](https://vercel.com/docs/ai-gateway) | Vercel | BYOK, gratuit | — |
