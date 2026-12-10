@@ -705,6 +705,23 @@ tools:
   name: OpenRouter
   vendor: OpenRouter, Inc.
   category: gateway
+  gw:
+    hebergement: heberge
+    licence: null
+    marge: 0 % sur les jetons ; 5,5 % de frais à l'achat de crédits par carte
+    cache: true
+    limites_debit: true
+    journaux: true
+    failover: true
+    mcp_passerelle: null
+    sources:
+      hebergement: https://openrouter.ai/docs/quickstart
+      marge: https://openrouter.ai/docs/faq
+      cache: https://openrouter.ai/docs/guides/best-practices/prompt-caching
+      limites_debit: https://openrouter.ai/docs/api-reference/limits
+      journaux: https://openrouter.ai/docs/guides/guides/usage-accounting
+      failover: https://openrouter.ai/docs/guides/routing/model-fallbacks
+    verified_on: '2026-12-10'
   status: active
   url: https://openrouter.ai
   docs_url: https://openrouter.ai/docs
@@ -1699,6 +1716,24 @@ tools:
   name: LiteLLM (proxy)
   vendor: BerriAI
   category: gateway
+  gw:
+    hebergement: auto
+    licence: MIT
+    marge: null
+    cache: true
+    limites_debit: true
+    journaux: true
+    failover: true
+    mcp_passerelle: true
+    sources:
+      hebergement: https://docs.litellm.ai/docs/proxy/deploy
+      licence: https://raw.githubusercontent.com/BerriAI/litellm/main/LICENSE
+      cache: https://docs.litellm.ai/docs/proxy/caching
+      limites_debit: https://docs.litellm.ai/docs/proxy/users
+      journaux: https://docs.litellm.ai/docs/proxy/logging
+      failover: https://docs.litellm.ai/docs/proxy/reliability
+      mcp_passerelle: https://docs.litellm.ai/docs/mcp
+    verified_on: '2026-12-10'
   layer: 2
   status: active
   url: https://docs.litellm.ai/docs/
@@ -1729,6 +1764,23 @@ tools:
   name: Vercel AI Gateway
   vendor: Vercel
   category: gateway
+  gw:
+    hebergement: heberge
+    licence: null
+    marge: 0 % sur les jetons, y compris en BYOK
+    cache: true
+    limites_debit: true
+    journaux: true
+    failover: true
+    mcp_passerelle: null
+    sources:
+      hebergement: https://vercel.com/docs/ai-gateway
+      marge: https://vercel.com/docs/ai-gateway/pricing
+      cache: https://vercel.com/docs/ai-gateway
+      limites_debit: https://vercel.com/docs/ai-gateway
+      journaux: https://vercel.com/docs/ai-gateway/observability-and-spend/observability
+      failover: https://vercel.com/docs/ai-gateway/models-and-providers/provider-options
+    verified_on: '2026-12-10'
   layer: 2
   status: active
   url: https://vercel.com/docs/ai-gateway
@@ -1760,6 +1812,23 @@ tools:
   name: Cloudflare AI Gateway
   vendor: Cloudflare
   category: gateway
+  gw:
+    hebergement: heberge
+    licence: null
+    marge: 0 % sur les jetons ; 5 % sur les crédits Unified Billing
+    cache: true
+    limites_debit: true
+    journaux: true
+    failover: true
+    mcp_passerelle: null
+    sources:
+      hebergement: https://developers.cloudflare.com/ai-gateway/
+      marge: https://developers.cloudflare.com/ai-gateway/reference/pricing/
+      cache: https://developers.cloudflare.com/ai-gateway/features/caching/
+      limites_debit: https://developers.cloudflare.com/ai-gateway/features/rate-limiting/
+      journaux: https://developers.cloudflare.com/ai-gateway/observability/logging/
+      failover: https://developers.cloudflare.com/ai-gateway/configuration/fallbacks/
+    verified_on: '2026-12-10'
   layer: 2
   status: active
   url: https://developers.cloudflare.com/ai-gateway/
@@ -1789,6 +1858,22 @@ tools:
   name: Hugging Face Inference Providers
   vendor: Hugging Face
   category: gateway
+  gw:
+    hebergement: heberge
+    licence: null
+    marge: '0 % : tarif du fournisseur, sans frais supplémentaires'
+    cache: null
+    limites_debit: true
+    journaux: true
+    failover: true
+    mcp_passerelle: null
+    sources:
+      hebergement: https://huggingface.co/docs/inference-providers/index
+      marge: https://huggingface.co/docs/inference-providers/pricing
+      limites_debit: https://huggingface.co/docs/inference-providers/pricing
+      journaux: https://huggingface.co/docs/inference-providers/pricing
+      failover: https://huggingface.co/docs/inference-providers/index
+    verified_on: '2026-12-10'
   layer: 2
   status: active
   url: https://huggingface.co/docs/inference-providers
@@ -2819,6 +2904,21 @@ tools:
   name: Kilo Gateway
   vendor: Kilo-Org
   category: gateway
+  gw:
+    hebergement: heberge
+    licence: null
+    marge: 0 % sur les jetons (tarif du fournisseur)
+    cache: null
+    limites_debit: true
+    journaux: true
+    failover: null
+    mcp_passerelle: null
+    sources:
+      hebergement: https://kilo.ai/gateway
+      marge: https://kilo.ai/docs/gateway/usage-and-billing
+      limites_debit: https://kilo.ai/docs/gateway/usage-and-billing
+      journaux: https://kilo.ai/docs/gateway/usage-and-billing
+    verified_on: '2026-12-10'
   layer: 2
   status: active
   url: https://kilo.ai/gateway
@@ -2845,6 +2945,21 @@ tools:
   name: OpenCode Zen
   vendor: Anomaly
   category: gateway
+  gw:
+    hebergement: heberge
+    licence: null
+    marge: tarif du fournisseur ; 4,6 % + 0,31 $ à l'achat de crédits
+    cache: null
+    limites_debit: true
+    journaux: true
+    failover: null
+    mcp_passerelle: null
+    sources:
+      hebergement: https://opencode.ai/docs/zen
+      marge: https://opencode.ai/docs/zen
+      limites_debit: https://opencode.ai/docs/zen
+      journaux: https://opencode.ai/models
+    verified_on: '2026-12-10'
   layer: 2
   status: active
   url: https://opencode.ai/zen
@@ -2870,6 +2985,24 @@ tools:
   name: Bifrost
   vendor: Maxim AI
   category: gateway
+  gw:
+    hebergement: auto
+    licence: Apache-2.0
+    marge: null
+    cache: true
+    limites_debit: true
+    journaux: true
+    failover: true
+    mcp_passerelle: true
+    sources:
+      hebergement: https://github.com/maximhq/bifrost
+      licence: https://raw.githubusercontent.com/maximhq/bifrost/main/LICENSE
+      cache: https://docs.getbifrost.ai/features/semantic-caching.md
+      limites_debit: https://docs.getbifrost.ai/features/governance/budget-and-limits.md
+      journaux: https://docs.getbifrost.ai/features/observability/default.md
+      failover: https://docs.getbifrost.ai/features/fallbacks.md
+      mcp_passerelle: https://docs.getbifrost.ai/mcp/overview.md
+    verified_on: '2026-12-10'
   layer: 2
   status: active
   url: https://www.getmaxim.ai/bifrost
@@ -2899,6 +3032,22 @@ tools:
   name: Claude Code Router
   vendor: musistudio (open-source)
   category: gateway
+  gw:
+    hebergement: auto
+    licence: MIT
+    marge: null
+    cache: null
+    limites_debit: true
+    journaux: true
+    failover: true
+    mcp_passerelle: null
+    sources:
+      hebergement: https://github.com/musistudio/claude-code-router
+      licence: https://raw.githubusercontent.com/musistudio/claude-code-router/main/LICENSE
+      limites_debit: https://github.com/musistudio/claude-code-router
+      journaux: https://github.com/musistudio/claude-code-router
+      failover: https://github.com/musistudio/claude-code-router
+    verified_on: '2026-12-10'
   layer: 2
   status: active
   repo_url: https://github.com/musistudio/claude-code-router
@@ -2927,6 +3076,22 @@ tools:
   name: Magpie
   vendor: yetone (open-source)
   category: gateway
+  gw:
+    hebergement: auto
+    licence: MIT
+    marge: null
+    cache: null
+    limites_debit: true
+    journaux: true
+    failover: true
+    mcp_passerelle: null
+    sources:
+      hebergement: https://usemagpie.ai/docs/start
+      licence: https://raw.githubusercontent.com/yetone/magpie/main/LICENSE
+      limites_debit: https://github.com/yetone/magpie
+      journaux: https://usemagpie.ai/docs/start
+      failover: https://usemagpie.ai/docs/start
+    verified_on: '2026-12-10'
   layer: 2
   status: active
   url: https://usemagpie.ai
@@ -2963,6 +3128,23 @@ tools:
   name: Eden AI
   vendor: Eden AI
   category: gateway
+  gw:
+    hebergement: heberge
+    licence: null
+    marge: 0 % sur les jetons ; 5,5 % de frais à l'achat de crédits
+    cache: true
+    limites_debit: true
+    journaux: true
+    failover: true
+    mcp_passerelle: null
+    sources:
+      hebergement: https://www.edenai.co
+      marge: https://www.edenai.co/pricing
+      cache: https://www.edenai.co
+      limites_debit: https://www.edenai.co
+      journaux: https://www.edenai.co
+      failover: https://www.edenai.co
+    verified_on: '2026-12-10'
   layer: 2
   status: active
   url: https://www.edenai.co

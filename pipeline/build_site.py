@@ -262,6 +262,17 @@ h2 .en-h{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink-3)
 .note b{color:var(--ink)}
 .note.bad{border-left-color:var(--bad)}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:18px;margin:14px 0}
+
+.cmp{width:100%;border-collapse:collapse;font-size:13px}
+.cmp td:first-child{min-width:150px}
+.cmp th,.cmp td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.cmp th{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-3);position:sticky;top:0;background:var(--panel)}
+.cmp .c{text-align:center;white-space:nowrap}
+.cmp small{display:block;color:var(--ink-3);font-size:11px}
+.cmp .mg{font-size:12px;min-width:170px}
+.cmp .oui{color:var(--s1);font-size:15px}.cmp .non{color:var(--ink-3)}.cmp .nd{color:var(--ink-3);opacity:.6}
+.cmp a.gl{text-decoration:none;color:inherit}
+#pas-cf{margin:8px 0}
 /* fiche d'un modèle */
 .fh .kd{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--s1)}
 .fh h2{margin:2px 0 4px}
@@ -637,12 +648,16 @@ section[role="tabpanel"]{min-height:calc(100vh - 200px)}
   <i>(agrégateur)</i>, soit vers un modèle tournant sur votre propre machine
   <i>(serveur local)</i>. Changer de passerelle ne change pas la qualité du code produit :
   cela change le prix, la latence et qui voit vos données.</p>
-  <div class="frow"><div class="seg" id="pas-cat" role="group" aria-label="Catégories de passerelles"></div>
+  <div class="seg" id="pas-vue" role="group" aria-label="Vue">
+    <button data-v="cmp" aria-pressed="true">Comparatif</button>
+    <button data-v="cartes" aria-pressed="false">Fiches</button></div>
+  <div id="pas-cmp"></div>
+  <div class="frow" id="pas-filtres" hidden><div class="seg" id="pas-cat" role="group" aria-label="Catégories de passerelles"></div>
   <span class="fsep" aria-hidden="true"></span>
   <div class="seg props" id="pas-prop" role="group" aria-label="Filtrer par propriété"></div></div>
   <p class="glo"><b>BYOK</b> = votre propre clé d'API · <b>MCP</b> = outils externes branchables ·
   <b>Modèles locaux</b> = modèle sur votre machine</p>
-  <div id="pas"></div>
+  <div id="pas" hidden></div>
   <details><summary id="pas-ej">Outils écartés</summary><div class="bl" id="pas-el"></div></details>
 </section>
 
@@ -1911,6 +1926,36 @@ function brancherCategories(idBoutons,cible,couche,ordre){
     const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',String(on));
     ETAT[cible].props[on?'add':'delete'](b.dataset.p);rendreCouche(cible,couche,ordre);});
 }
+
+// ── Passerelles : comparatif par critère ──────────────────────────────────
+const GWC=[['cache','Cache'],['limites_debit','Limites de débit'],['journaux','Journaux et coûts'],
+  ['failover','Bascule auto'],['mcp_passerelle','Passerelle MCP'],['byok','BYOK'],['local_models','Modèles locaux']];
+const HEB={auto:'à héberger',heberge:'en ligne',les_deux:'les deux'};
+const gwv=(t,k)=>k==='byok'||k==='local_models'?t[k]:(t.gw||{})[k];
+const ico=(v,src)=>{const m=v===true?'<b class="oui">✓</b>':v===false?'<span class="non">✗</span>':'<span class="nd" title="non documenté">—</span>';
+  return src?`<a href="${esc(src)}" target="_blank" rel="noopener noreferrer" class="gl">${m}</a>`:m;};
+const PGF={libre:false,auto:false};
+function cmpPas(){
+  let L=D.tools.filter(t=>t.layer===2&&t.category==='gateway'&&t.gw);
+  if(PGF.libre)L=L.filter(t=>t.gw.licence&&t.gw.licence!=='proprietaire');
+  if(PGF.auto)L=L.filter(t=>t.gw.hebergement&&t.gw.hebergement!=='heberge');
+  L.sort((a,b)=>a.name.localeCompare(b.name,'fr'));
+  $('#pas-cmp').innerHTML=`<div class="seg props" id="pas-cf"><button data-f="libre" aria-pressed="${PGF.libre}">Code libre</button>`+
+    `<button data-f="auto" aria-pressed="${PGF.auto}">Auto-hébergeable</button></div>`+
+    `<div class="tw ot"><table class="cmp"><thead><tr><th>Passerelle</th><th>Hébergement</th><th>Licence</th><th>Marge sur les jetons</th>`+
+    GWC.map(([,l])=>`<th class="c">${l}</th>`).join('')+`</tr></thead><tbody>`+
+    L.map(t=>{const g=t.gw,sr=g.sources||{};
+      return `<tr><td><b>${lien(t.url||t.repo_url,esc(t.name))}</b><small>${esc((t.vendor||'').replace(/\s*\(open-source\)/,''))}</small></td>`+
+        `<td>${esc(HEB[g.hebergement]||'—')}</td><td>${g.licence?esc(g.licence):'—'}</td>`+
+        `<td class="mg">${g.marge?(sr.marge?`<a href="${esc(sr.marge)}" target="_blank" rel="noopener noreferrer" class="gl">${esc(g.marge)}</a>`:esc(g.marge)):'—'}</td>`+
+        GWC.map(([k])=>`<td class="c">${ico(gwv(t,k),sr[k])}</td>`).join('')+'</tr>';}).join('')+
+    `</tbody></table></div><p class="fn">${L.length} passerelles. Une case « — » veut dire que la documentation de l’éditeur ne le dit pas : ce n’est pas un « non ». Cliquer une coche ouvre la page qui l’établit.</p>`;
+  $('#pas-cf').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+    PGF[b.dataset.f]=!PGF[b.dataset.f];cmpPas();});}
+$('#pas-vue').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  [...$('#pas-vue').children].forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  const c=b.dataset.v==='cmp';$('#pas-cmp').hidden=!c;$('#pas').hidden=c;$('#pas-filtres').hidden=c;
+});
 const ORD_H=['desktop_app','vscode_extension','ide_fork','cli_agent'];
 const ORD_P=['gateway','local_server'];
 rendreCouche('#har',1,ORD_H,null);
@@ -2602,6 +2647,7 @@ $('#s-fiche').addEventListener('click',e=>{if(e.target.id==='fback'){e.preventDe
 window.addEventListener('hashchange',route);
 
 
+cmpPas();
 try{const m=localStorage.getItem('tandem.section');
   showSection(SEC.includes(m)&&m!=='fiche'?m:'mesures',false);}catch(e){showSection('mesures',false);}
 INIT=true;route();INIT=false;

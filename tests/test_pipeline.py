@@ -532,6 +532,25 @@ class TestScriptsExecutables(unittest.TestCase):
             self.assertEqual(len(ids), len(set(ids)), f"identifiants dupliqués dans {k}")
         self.assertTrue(data["priced_models"])
 
+    def test_comparatif_passerelles_chaque_critere_est_source(self):
+        """Une case vraie ou fausse du comparatif doit pouvoir s'appuyer sur une page lue.
+
+        Sinon on affiche « — » (non documenté), jamais une valeur plausible.
+        """
+        import yaml
+        tools = yaml.safe_load((ROOT / "catalog" / "tools.yaml").read_text(encoding="utf-8"))["tools"]
+        gw = [t for t in tools if t.get("category") == "gateway"]
+        self.assertTrue(all(t.get("gw") for t in gw), "passerelle sans critères")
+        for t in gw:
+            g = t["gw"]
+            self.assertTrue(g.get("verified_on"), t["id"])
+            self.assertIn(g.get("hebergement"), ("auto", "heberge", "les_deux"), t["id"])
+            for k in ("cache", "limites_debit", "journaux", "failover", "mcp_passerelle"):
+                if g.get(k) is not None:
+                    self.assertIn(k, g.get("sources") or {}, f"{t['id']} : {k} sans source")
+            if g.get("licence"):
+                self.assertIn("licence", g.get("sources") or {}, t["id"])
+
     def test_la_page_ne_recommande_aucun_outil_mort(self):
         """Un dépôt archivé ne se recommande pas.
 
