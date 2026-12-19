@@ -365,6 +365,9 @@ section[role="tabpanel"]{min-height:calc(100vh - 200px)}
       <label class="f">Licence<select id="llic">
         <option value="">Toutes</option><option value="ouvert">Poids ouverts</option>
         <option value="ferme">Poids fermés</option></select></label>
+      <label class="f">Génération<select id="gen">
+        <option value="r">Récente (≤ 120 j. du dernier du fournisseur)</option>
+        <option value="">Tout l'historique</option></select></label>
       <label class="f">Effort / reasoning<select id="eff">
         <option value="">Tous</option><option value="low">low</option>
         <option value="medium">medium</option><option value="high">high</option>
@@ -827,8 +830,16 @@ const lsel=$('#lab');
 
 // ── utilitaires ────────────────────────────────────────────────────────────
 const cur=()=>D.benchmarks.find(b=>b.name===bsel.value)||{};
+// Dernière date de sortie connue par fournisseur : sert à écarter les générations
+// anciennes (Opus 4.6…) sans les supprimer — « Tout l'historique » les ramène.
+const LAST={};D.scores.forEach(s=>{if(s.r&&(!LAST[s.l]||s.r>LAST[s.l]))LAST[s.l]=s.r;});
+function recent(s){
+  if(!s.r||!LAST[s.l])return true;
+  return (new Date(LAST[s.l])-new Date(s.r))/864e5<=120;
+}
 function rows(){
   let r=D.scores.filter(s=>s.b===bsel.value);
+  if($('#gen').value)r=r.filter(recent);
   if(lsel.value)r=r.filter(s=>s.o===lsel.value);
   if($('#llic').value)r=r.filter(s=>s.a===$('#llic').value);
   const e=$('#eff').value;
@@ -1604,7 +1615,7 @@ function allerBench(nom,vue){
   bsel.value=nom;bsel.dispatchEvent(new Event('change'));
   AK=vue;draw();markB();
 }
-[bsel,lsel,$('#llic'),$('#top'),$('#eff'),$('#bud')].forEach(el=>el.addEventListener('change',draw));
+[bsel,lsel,$('#llic'),$('#gen'),$('#top'),$('#eff'),$('#bud')].forEach(el=>el.addEventListener('change',draw));
 
 // ── navigation par onglets ────────────────────────────────────────────────
 const SEC=['mesures','harnais','passerelles','ocr','dm','slm','methode','fiche'];
