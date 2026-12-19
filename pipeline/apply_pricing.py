@@ -229,6 +229,12 @@ def main() -> int:
                 if v.get(k) is not None:
                     m[k] = v[k]
             updated += 1
+            # Génération remplacée par une plus récente du même fournisseur : conservée
+            # au catalogue (traçabilité), absente de la page publiée.
+            if v.get("superseded"):
+                m["superseded"] = v["superseded"]
+            else:
+                m.pop("superseded", None)
         else:
             models.append({
                 "id": v["id"], "lab": lab,
@@ -241,6 +247,7 @@ def main() -> int:
                 "context_source": v.get("context_source"),
                 "role": v.get("role"),
                 "pricing": p,
+                **({"superseded": v["superseded"]} if v.get("superseded") else {}),
             })
             added += 1
 

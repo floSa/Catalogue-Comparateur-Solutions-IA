@@ -19,16 +19,40 @@ def load(n):
     return yaml.safe_load((CATALOG / n).read_text(encoding="utf-8")) or {}
 
 
+FRAICHEUR_JOURS = 120
+
+
 def build_payload() -> dict:
     meta, bench = load("_meta.yaml"), load("benchmarks.yaml")
     labs = {l["id"]: l for l in load("labs.yaml").get("labs", [])}
     models = load("models.yaml").get("models", [])
     scores = load("scores.yaml").get("scores", [])
 
-    org2lab = {"Anthropic": "anthropic", "OpenAI": "openai", "Google DeepMind": "google",
+    org2lab = {"Google": "google", "Anthropic": "anthropic", "OpenAI": "openai", "Google DeepMind": "google",
                "DeepSeek": "deepseek", "Alibaba": "alibaba", "Mistral AI": "mistral",
                "Moonshot": "moonshot", "Z.ai (Zhipu AI)": "zhipu", "xAI": "xai",
                "Meta AI": "meta", "MiniMax": "minimax"}
+    # Seule la génération en cours est publiée : un modèle sorti plus de FRAICHEUR_JOURS
+    # avant le dernier de son fournisseur (Opus 4.6 face à Opus 5.5) n'a plus de sens
+    # pour un lecteur d'aujourd'hui. Il reste dans catalog/ (traçabilité, historique git)
+    # mais n'entre pas dans la page. Date inconnue : on garde.
+    def _cle(org):
+        return org2lab.get(org, org)
+    dernier = {}
+    for k, d in [(m.get("lab"), m.get("released_on")) for m in models] + \
+                [(_cle(s.get("organization")), s.get("model_released_on")) for s in scores]:
+        if k and d and d > dernier.get(k, ""):
+            dernier[k] = str(d)
+
+    def a_jour(k, d):
+        if not (k and d and k in dernier):
+            return True
+        return (date.fromisoformat(dernier[k]) - date.fromisoformat(str(d))).days <= FRAICHEUR_JOURS
+
+    models = [m for m in models
+              if not m.get("superseded") and a_jour(m.get("lab"), m.get("released_on"))]
+    scores = [s for s in scores
+              if a_jour(_cle(s.get("organization")), s.get("model_released_on"))]
     # Les scores sont indexés par version Epoch, les tarifs par identifiant de
     # modèle : on projette les tarifs sur toutes les versions connues du modèle
     # pour que le croisement prix × performance puisse se faire.
@@ -569,9 +593,6 @@ section[role="tabpanel"]{min-height:calc(100vh - 200px)}
       <label class="f">Licence<select id="llic">
         <option value="">Toutes</option><option value="ouvert">Poids ouverts</option>
         <option value="ferme">Poids fermés</option></select></label>
-      <label class="f">Génération<select id="gen">
-        <option value="r">Récente (≤ 120 j. du dernier du fournisseur)</option>
-        <option value="">Tout l'historique</option></select></label>
       <label class="f">Effort / reasoning<select id="eff">
         <option value="">Tous</option><option value="low">low</option>
         <option value="medium">medium</option><option value="high">high</option>
@@ -1034,16 +1055,8 @@ const lsel=$('#lab');
 
 // ── utilitaires ────────────────────────────────────────────────────────────
 const cur=()=>D.benchmarks.find(b=>b.name===bsel.value)||{};
-// Dernière date de sortie connue par fournisseur : sert à écarter les générations
-// anciennes (Opus 4.6…) sans les supprimer — « Tout l'historique » les ramène.
-const LAST={};D.scores.forEach(s=>{if(s.r&&(!LAST[s.l]||s.r>LAST[s.l]))LAST[s.l]=s.r;});
-function recent(s){
-  if(!s.r||!LAST[s.l])return true;
-  return (new Date(LAST[s.l])-new Date(s.r))/864e5<=120;
-}
 function rows(){
   let r=D.scores.filter(s=>s.b===bsel.value);
-  if($('#gen').value)r=r.filter(recent);
   if(lsel.value)r=r.filter(s=>s.o===lsel.value);
   if($('#llic').value)r=r.filter(s=>s.a===$('#llic').value);
   const e=$('#eff').value;
@@ -1819,7 +1832,7 @@ function allerBench(nom,vue){
   bsel.value=nom;bsel.dispatchEvent(new Event('change'));
   AK=vue;draw();markB();
 }
-[bsel,lsel,$('#llic'),$('#gen'),$('#top'),$('#eff'),$('#bud')].forEach(el=>el.addEventListener('change',draw));
+[bsel,lsel,$('#llic'),$('#top'),$('#eff'),$('#bud')].forEach(el=>el.addEventListener('change',draw));
 
 // ── navigation par onglets ────────────────────────────────────────────────
 const SEC=['mesures','harnais','passerelles','ocr','dm','slm','methode','fiche'];

@@ -62,6 +62,7 @@ models:
   context_source: https://platform.claude.com/docs/en/models/sonnet-5/overview
   verified_on: '2026-11-12'
 - id: claude-haiku-4-5
+  superseded: Génération remplacée par une plus récente du même fournisseur (19/12/2026)
   lab: anthropic
   display_name: Claude Haiku 4.5
   api_model_id: claude-haiku-4-5-20251001
@@ -127,6 +128,7 @@ models:
     output_per_1m: 15.0
   verified_on: '2026-11-12'
 - id: claude-sonnet-4-5
+  superseded: Génération remplacée par une plus récente du même fournisseur (19/12/2026)
   lab: anthropic
   display_name: Claude Sonnet 4.5
   api_model_id: claude-sonnet-4-5-20250929
@@ -328,6 +330,7 @@ models:
   context_source: https://platform.kimi.ai/docs/pricing
   verified_on: '2026-11-12'
 - id: kimi-k2.7-code-highspeed
+  superseded: Génération remplacée par une plus récente du même fournisseur (19/12/2026)
   lab: moonshot
   display_name: Kimi K2.7 Code Highspeed
   api_model_id: kimi-k2.7-code-highspeed
@@ -409,6 +412,7 @@ models:
     output_per_1m: 7.8
   tier_note: 'Tarif 0-128k tokens. 128k-256k : 2,00 / 12,00.'
 - id: qwen3-max
+  superseded: Génération remplacée par une plus récente du même fournisseur (19/12/2026)
   lab: alibaba
   display_name: Qwen3-Max
   api_model_id: qwen3-max
@@ -630,6 +634,7 @@ models:
   context_source: https://docs.z.ai/guides/llm/glm-5.3-flash
   verified_on: '2026-11-12'
 - id: glm-4.7-flash
+  superseded: Génération remplacée par une plus récente du même fournisseur (19/12/2026)
   lab: zhipu
   display_name: GLM-4.7-Flash
   api_model_id: glm-4.7-flash
@@ -854,6 +859,7 @@ models:
     output_per_1m: 180.0
   verified_on: '2026-11-12'
 - id: gpt-5.4
+  superseded: Génération remplacée par une plus récente du même fournisseur (19/12/2026)
   lab: openai
   display_name: GPT-5.4
   api_model_id: gpt-5.4
@@ -866,6 +872,7 @@ models:
   - gpt-5.4-2026-03-05_none
   verified_on: '2026-11-12'
 - id: gpt-5.4-mini
+  superseded: Génération remplacée par une plus récente du même fournisseur (19/12/2026)
   lab: openai
   display_name: GPT-5.4 mini
   api_model_id: gpt-5.4-mini
@@ -878,6 +885,7 @@ models:
   - gpt-5.4-mini-2026-03-17_none
   verified_on: '2026-11-12'
 - id: gpt-5.4-nano
+  superseded: Génération remplacée par une plus récente du même fournisseur (19/12/2026)
   lab: openai
   display_name: GPT-5.4 nano
   api_model_id: gpt-5.4-nano
@@ -890,6 +898,7 @@ models:
   - gpt-5.4-nano-2026-03-17_none
   verified_on: '2026-11-12'
 - id: gpt-5.4-pro
+  superseded: Génération remplacée par une plus récente du même fournisseur (19/12/2026)
   lab: openai
   display_name: GPT-5.4 Pro
   api_model_id: gpt-5.4-pro
@@ -900,6 +909,7 @@ models:
   - gpt-5.4-pro-2026-03-05
   verified_on: '2026-11-12'
 - id: gpt-5.2
+  superseded: Génération remplacée par une plus récente du même fournisseur (19/12/2026)
   lab: openai
   display_name: GPT-5.2
   api_model_id: gpt-5.2
@@ -909,6 +919,7 @@ models:
     input_cached_per_1m: 0.175
   verified_on: '2026-11-12'
 - id: gpt-5.2-pro
+  superseded: Génération remplacée par une plus récente du même fournisseur (19/12/2026)
   lab: openai
   display_name: GPT-5.2 Pro
   api_model_id: gpt-5.2-pro
@@ -917,6 +928,7 @@ models:
     output_per_1m: 168.0
   verified_on: '2026-11-12'
 - id: gpt-5.1
+  superseded: Génération remplacée par une plus récente du même fournisseur (19/12/2026)
   lab: openai
   display_name: GPT-5.1
   api_model_id: gpt-5.1
@@ -926,6 +938,7 @@ models:
     input_cached_per_1m: 0.125
   verified_on: '2026-11-12'
 - id: gpt-5-pro
+  superseded: Génération remplacée par une plus récente du même fournisseur (19/12/2026)
   lab: openai
   display_name: GPT-5 Pro
   api_model_id: gpt-5-pro
@@ -1101,6 +1114,7 @@ models:
     output_per_1m: 0.6
   verified_on: '2026-11-12'
 - id: codestral-2508
+  superseded: Génération remplacée par une plus récente du même fournisseur (19/12/2026)
   lab: mistral
   display_name: Codestral
   api_model_id: codestral-2508
