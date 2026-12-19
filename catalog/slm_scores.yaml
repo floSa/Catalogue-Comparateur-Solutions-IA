@@ -1,47 +1,77 @@
 _generated:
   by: pipeline/slm_ingest.py
-  'on': '2026-12-07'
+  'on': '2026-12-19'
   epoch: https://epoch.ai/data/benchmark_data.zip
   lmarena: https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
-  lmarena_published: '2026-11-22'
+  lmarena_published: '2026-12-18'
   vectara: https://github.com/vectara/hallucination-leaderboard
   warning: Fichier généré. Relancer pipeline/slm_ingest.py, ne pas éditer.
 scores:
 - benchmark: epoch-eci
   entry: inkling-2-mini
   name: Inkling 2 Mini
-  score: 151.7
+  score: 151.5
   ci:
   - 149.8
-  - 153.6
+  - 153.3
+- benchmark: epoch-eci
+  entry: qwen4-35b-a3b
+  name: Qwen4-35B-A3B
+  score: 151.3
+  ci:
+  - 149.3
+  - 153.3
 - benchmark: epoch-eci
   entry: gemma-4-31b
   name: Gemma 4 31B IT
-  score: 144.1
+  score: 146.5
   ci:
-  - 141.7
-  - 146.6
+  - 144.7
+  - 148.3
+- benchmark: epoch-eci
+  entry: gemma-4-31b
+  name: Gemma 4 31B IT QAT
+  score: 146.4
+  ci:
+  - 144.2
+  - 148.5
 - benchmark: epoch-eci
   entry: gemma-4-26b-a4b
   name: Gemma 4 26B A4B
-  score: 141.6
+  score: 141.8
   ci:
-  - 139.2
-  - 143.9
+  - 139.6
+  - 144.1
 - benchmark: epoch-eci
   entry: qwen3-5-9b
   name: Qwen3.5-9B
-  score: 139.5
+  score: 139.7
   ci:
-  - 137.3
-  - 141.7
+  - 137.4
+  - 141.8
 - benchmark: epoch-eci
   entry: gpt-oss-20b
   name: gpt-oss-20b
-  score: 135.0
+  score: 135.2
   ci:
-  - 132.5
-  - 137.3
+  - 132.6
+  - 137.5
+- benchmark: gpqa-diamond
+  entry: gemma-4-31b
+  name: gemma-4-31B-it-self-hosted
+  effort: null
+  score: 86.6
+  ci:
+  - 82.8
+  - 90.3
+- benchmark: gpqa-diamond
+  entry: qwen4-35b-a3b
+  name: Qwen4-35B-A3B
+  effort: xhigh
+  score: 88.0
+  ci:
+  - 84.2
+  - 91.8
 - benchmark: gpqa-diamond
   entry: qwen3-8-27b
   name: qwen3.8-27b
@@ -54,10 +84,10 @@ scores:
   entry: inkling-2-mini
   name: inkling-2-mini
   effort: xhigh
-  score: 86.8
+  score: 86.9
   ci:
-  - 82.9
-  - 90.7
+  - 83.1
+  - 90.8
 - benchmark: gpqa-diamond
   entry: glm-4-7-flash
   name: glm-4.7-flash
@@ -91,14 +121,6 @@ scores:
   - 79.8
   - 89.9
 - benchmark: gpqa-diamond
-  entry: gemma-4-31b
-  name: gemma-4-31b-it
-  effort: minimal
-  score: 75.8
-  ci:
-  - 69.8
-  - 81.7
-- benchmark: gpqa-diamond
   entry: gemma-4-26b-a4b
   name: gemma-4-26b-a4b-it
   effort: minimal
@@ -107,6 +129,30 @@ scores:
   - 67.0
   - 79.4
 - benchmark: otis-aime
+  entry: gemma-4-31b
+  name: gemma-4-31B-it-self-hosted
+  effort: null
+  score: 84.4
+  ci:
+  - 74.9
+  - 94.0
+- benchmark: otis-aime
+  entry: qwen4-35b-a3b
+  name: Qwen4-35B-A3B
+  effort: xhigh
+  score: 96.7
+  ci:
+  - 93.6
+  - 99.7
+- benchmark: otis-aime
+  entry: inkling-2-mini
+  name: inkling-2-mini
+  effort: xhigh
+  score: 92.5
+  ci:
+  - 85.8
+  - 99.2
+- benchmark: otis-aime
   entry: qwen3-8-27b
   name: qwen3.8-27b
   effort: xhigh
@@ -114,14 +160,6 @@ scores:
   ci:
   - 80.3
   - 96.3
-- benchmark: otis-aime
-  entry: inkling-2-mini
-  name: inkling-2-mini
-  effort: xhigh
-  score: 92.5
-  ci:
-  - 85.9
-  - 99.1
 - benchmark: otis-aime
   entry: glm-4-7-flash
   name: glm-4.7-flash
@@ -170,41 +208,42 @@ scores:
   ci:
   - 76.6
   - 96.7
-- benchmark: otis-aime
-  entry: gemma-4-31b
-  name: gemma-4-31b-it
-  effort: minimal
-  score: 73.3
-  ci:
-  - 60.3
-  - 86.4
 - benchmark: lmarena-text
   entry: gemma-4-31b
   name: Gemma 4 31B
   score: 1443
   ci:
-  - 1435
-  - 1450
-  rank: 74
-  votes: 6118
+  - 1436
+  - 1451
+  rank: 76
+  votes: 6094
+- benchmark: lmarena-text
+  entry: qwen3-8-27b
+  name: Qwen3.8-27B
+  score: 1442
+  ci:
+  - 1417
+  - 1466
+  rank: 83
+  votes: 563
 - benchmark: lmarena-text
   entry: qwen3-8-27b
   name: Qwen3.8-27B
   score: 1438
   ci:
-  - 1433
+  - 1434
   - 1442
-  rank: 85
-  votes: 37444
+  rank: 89
+  votes: 41080
 - benchmark: lmarena-text
   entry: gemma-4-26b-a4b
   name: Gemma 4 26B A4B
-  score: 1434
+  score: 1435
   ci:
   - 1427
   - 1442
-  rank: 94
-  votes: 6060
+  rank: 97
+  votes: 6047
 - benchmark: lmarena-text
   entry: granite-4-2-30b
   name: Granite 4.2 30B
@@ -212,44 +251,44 @@ scores:
   ci:
   - 1350
   - 1371
-  rank: 207
-  votes: 3304
+  rank: 211
+  votes: 3288
 - benchmark: lmarena-text
   entry: glm-4-7-flash
   name: GLM-4.7-Flash
   score: 1351
   ci:
   - 1345
-  - 1356
-  rank: 217
-  votes: 11916
+  - 1357
+  rank: 221
+  votes: 11901
 - benchmark: lmarena-text
   entry: inkling-2-mini
   name: Inkling 2 Mini
-  score: 1344
+  score: 1347
   ci:
-  - 1329
-  - 1358
-  rank: 220
-  votes: 1793
+  - 1339
+  - 1354
+  rank: 224
+  votes: 10023
 - benchmark: lmarena-text
   entry: nemotron-3-5-lightning-30b-a3b
   name: NVIDIA-Nemotron-3.5-Lightning-30B-A3B (NVFP4)
-  score: 1330
+  score: 1329
   ci:
   - 1324
-  - 1335
-  rank: 238
-  votes: 25011
+  - 1334
+  rank: 243
+  votes: 24877
 - benchmark: lmarena-text
   entry: granite-4-2-8b
   name: Granite 4.2 8B
   score: 1319
   ci:
-  - 1307
+  - 1308
   - 1330
-  rank: 248
-  votes: 3174
+  rank: 251
+  votes: 3163
 - benchmark: lmarena-text
   entry: olmo-3-1-32b-instruct
   name: Olmo 3.1 32B Instruct
@@ -257,25 +296,25 @@ scores:
   ci:
   - 1305
   - 1317
-  rank: 253
-  votes: 11723
+  rank: 257
+  votes: 11721
 - benchmark: lmarena-text
   entry: granite-4-2-3b
   name: Granite 4.2 3B
   score: 1293
   ci:
-  - 1281
-  - 1304
-  rank: 264
-  votes: 3169
+  - 1282
+  - 1305
+  rank: 268
+  votes: 3154
 - benchmark: lmarena-text
   entry: gpt-oss-20b
   name: gpt-oss-20b
-  score: 1288
+  score: 1287
   ci:
   - 1281
   - 1294
-  rank: 270
+  rank: 274
   votes: 10393
 - benchmark: lmarena-text
   entry: olmo-3-1-32b-think
@@ -284,8 +323,8 @@ scores:
   ci:
   - 1264
   - 1278
-  rank: 292
-  votes: 8241
+  rank: 296
+  votes: 8233
 - benchmark: vectara-hhem
   entry: gemma-4-26b-a4b
   name: google/gemma-4-26b-a4b-it

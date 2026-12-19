@@ -3,7 +3,7 @@
 
 # Extensions VS Code
 
-10 outils au catalogue. Généré le 2026-12-10 depuis `catalog/tools.yaml`.
+10 outils au catalogue. Généré le 2026-12-19 depuis `catalog/tools.yaml`.
 
 ## CodeGPT
 
@@ -41,9 +41,9 @@ VS Code et JetBrains. Sépare le modèle d'autocomplétion du modèle de chat.
 - **Statut :** active
 - **Capacités :** BYOK, modèles locaux, MCP, gratuit
 - **Forfait Free :** gratuit — 0,00 € HT · 0,00 € TTC
-- **Forfait Pro :** $10 — 8,67 € HT · 10,40 € TTC
-- **Forfait Pro+ :** $39 — 33,80 € HT · 40,56 € TTC
-- **Forfait Max :** $100 — 86,66 € HT · 103,99 € TTC
+- **Forfait Pro :** $10 — 9,34 € HT · 11,21 € TTC
+- **Forfait Pro+ :** $39 — 36,43 € HT · 43,72 € TTC
+- **Forfait Max :** $100 — 93,42 € HT · 112,10 € TTC
 
 Extensions pour VS Code, Visual Studio, JetBrains, Neovim, Eclipse et Xcode. Crédits mensuels libellés en dollars. GitHub propose aussi une application de bureau et une CLI, catalogués séparément.
 

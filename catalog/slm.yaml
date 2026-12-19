@@ -10,6 +10,35 @@ _meta:
     relevés à la main sur la fiche Hugging Face dans `editeur_scores`. `motif` : expression rationnelle
     appliquée au nom normalisé (minuscules, tirets) des lignes de classement.'
 entries:
+- id: muse-glimmer-1-5-30b
+  nom: Muse Glimmer 1.5 30B
+  famille: Muse
+  editeur: Meta
+  pays: US
+  sortie: '2026-12-18'
+  params_total_b: 30.0
+  params_actifs_b: null
+  architecture: dense
+  archi_note: 'Dense, multimodal (image). Détail des couches dans le config.json du dépôt.'
+  contexte_k: null
+  modalites:
+  - texte
+  - image
+  raisonnement: null
+  licence: Apache-2.0
+  licence_url: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B
+  licence_classe: libre
+  licence_note: null
+  langues: null
+  francais: false
+  materiel_cite: null
+  quantif_officielles: []
+  url: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B
+  url_annonce: https://research.meta.ai/blog/muse-glimmer-1-5
+  non_verifie: 'Relevé par recherche le 19/12/2026 (annonce Meta, dépôt Hugging Face) : contexte annoncé « 1 M+ »
+    non confirmé dans le dépôt, langues, mode de raisonnement, matériel et scores non relevés. Aucun score repris.'
+  motif: (^|-)muse\-glimmer\-1\.?5(-|$)
+  verified_on: '2026-12-19'
 - id: gemma-4-e2b
   nom: Gemma 4 E2B
   famille: Gemma

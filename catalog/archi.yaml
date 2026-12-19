@@ -1,6 +1,6 @@
 _generated:
   by: pipeline/hf_config_ingest.py
-  'on': '2026-12-09'
+  'on': '2026-12-19'
   basis: config.json du dépôt Hugging Face de l'éditeur ; valeurs recopiées, jamais calculées.
   warning: GÉNÉRÉ — ne pas éditer à la main.
 llm:
@@ -1219,7 +1219,136 @@ llm:
       - 1
     sous_modeles:
     - vision
+  deepseek-flash:
+    statut: lu
+    depot: deepseek-ai/DeepSeek-V4.1-Flash-1214
+    source: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/main/config.json
+    type: deepseek_v41
+    couches: 40
+    taille_cachee: 5120
+    tetes: 64
+    tetes_kv: 1
+    vocabulaire: 129280
+    contexte_max: 1048576
+    experts: 384
+    experts_actifs: 6
+    experts_partages: 1
+    fenetre_glissante: 128
+    taille_ffn: null
+    taille_ffn_expert: 2304
+    types_de_couches: null
+    ordre_couches: null
+    sous_modeles:
+    - quantization
+    - vision
+  deepseek-v4.1-flash-1214:
+    statut: lu
+    depot: deepseek-ai/DeepSeek-V4.1-Flash-1214
+    source: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/main/config.json
+    type: deepseek_v41
+    couches: 40
+    taille_cachee: 5120
+    tetes: 64
+    tetes_kv: 1
+    vocabulaire: 129280
+    contexte_max: 1048576
+    experts: 384
+    experts_actifs: 6
+    experts_partages: 1
+    fenetre_glissante: 128
+    taille_ffn: null
+    taille_ffn_expert: 2304
+    types_de_couches: null
+    ordre_couches: null
+    sous_modeles:
+    - quantization
+    - vision
+  mistral-5-flash:
+    statut: indisponible
+    http: 404
+    depot: mistralai/NemoChonk-Flash-422B-A24B-Preview
+    source: https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/blob/main/config.json
+  mistral-5-nano:
+    statut: indisponible
+    http: 404
+    depot: mistralai/NemoChonk-Nano-95B-A7B-Preview
+    source: https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/main/config.json
 slm:
+  muse-glimmer-1-5-30b:
+    statut: lu
+    depot: meta-models/Muse-Glimmer-1.5-30B
+    source: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/main/config.json
+    type: muse_glimmer
+    couches: 52
+    taille_cachee: 6656
+    tetes: 32
+    tetes_kv: 2
+    vocabulaire: 202048
+    contexte_max: 1048576
+    experts: null
+    experts_actifs: null
+    experts_partages: null
+    fenetre_glissante: 2048
+    taille_ffn: 19968
+    taille_ffn_expert: null
+    types_de_couches:
+      sliding_attention: 39
+      full_attention: 13
+    ordre_couches:
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    - - sliding_attention
+      - 3
+    - - full_attention
+      - 1
+    sous_modeles:
+    - vision
   gemma-4-e2b:
     statut: lu
     depot: google/gemma-4-E2B-it
@@ -5341,7 +5470,7 @@ dm:
     taille_cachee: 4096
     tetes: 32
     tetes_kv: 8
-    vocabulaire: 100355
+    vocabulaire: 100360
     contexte_max: 131072
     experts: 0
     experts_actifs: 2

@@ -63,9 +63,6 @@ CURATION = {
         track=True, domain="code_generation", tier="secondary",
         measures="Modifications de code sur de vrais dépôts, notées sur leur acceptabilité par un mainteneur.",
         caveat="Publié par Cognition (Devin, Windsurf). Notation par grille, en partie subjective."),
-    "DeepSWE": dict(
-        track=True, domain="software_engineering", tier="secondary",
-        measures="Ingénierie logicielle sur tâches longues.", caveat=""),
     "MirrorCode": dict(
         track=True, domain="code_generation", tier="secondary",
         measures="Réécrire de zéro un programme entier à partir de son seul comportement.", caveat=""),
@@ -98,6 +95,9 @@ CURATION = {
 # Benchmarks explicitement écartés, avec la raison. Documenter un rejet vaut
 # autant que documenter une sélection : cela évite de reposer la question.
 REJECTED = {
+    "DeepSWE": "En sommeil : son modèle mesuré le plus récent date du 03/09/2026, soit 105 jours de "
+               "retard sur le catalogue au 19/12/2026. Il ne mesure plus l'offre actuelle. Retiré le "
+               "19/12/2026 ; à réintégrer si de nouveaux résultats sont publiés.",
     "GSO-Bench": "En sommeil : son modèle mesuré le plus récent date du 30/06/2026, "
                  "soit 91 jours de retard sur le catalogue au 02/10/2026, et le "
                  "classement officiel (gso-bench.github.io) n'a pas bougé depuis le "

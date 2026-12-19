@@ -3,7 +3,7 @@
 
 # IDE dérivés
 
-8 outils au catalogue. Généré le 2026-12-10 depuis `catalog/tools.yaml`.
+8 outils au catalogue. Généré le 2026-12-19 depuis `catalog/tools.yaml`.
 
 ## CodeBuddy
 
@@ -22,15 +22,15 @@ Environnement de développement IA de Tencent, décliné en IDE, en extension et
 - **Tarifs :** [https://grok.com/pricing](https://grok.com/pricing)
 - **Statut :** active
 - **Capacités :** BYOK, MCP, gratuit
-- **Forfait Plus :** $8 — 6,93 € HT · 8,32 € TTC
-- **Forfait Premium :** $30 — 26,00 € HT · 31,20 € TTC
-- **Forfait Super :** $100 — 86,66 € HT · 103,99 € TTC
-- **Forfait Ultra :** $200 — 173,32 € HT · 207,98 € TTC
+- **Forfait Plus :** $8 — 7,47 € HT · 8,97 € TTC
+- **Forfait Premium :** $30 — 28,03 € HT · 33,63 € TTC
+- **Forfait Super :** $100 — 93,42 € HT · 112,10 € TTC
+- **Forfait Ultra :** $200 — 186,84 € HT · 224,21 € TTC
 - **Forfait Hobby (hérité) :** gratuit — 0,00 € HT · 0,00 € TTC
-- **Forfait Pro (hérité) :** $20 — 17,33 € HT · 20,80 € TTC
-- **Forfait Pro+ (hérité) :** $60 — 52,00 € HT · 62,40 € TTC
-- **Forfait Ultra (hérité) :** $200 — 173,32 € HT · 207,98 € TTC
-- **Forfait Teams Standard (hérité) :** $40/u — 34,66 € HT · 41,60 € TTC
+- **Forfait Pro (hérité) :** $20 — 18,68 € HT · 22,42 € TTC
+- **Forfait Pro+ (hérité) :** $60 — 56,05 € HT · 67,26 € TTC
+- **Forfait Ultra (hérité) :** $200 — 186,84 € HT · 224,21 € TTC
+- **Forfait Teams Standard (hérité) :** $40/u — 37,37 € HT · 44,84 € TTC
 
 Éditeur dérivé de VS Code. Agent intégré, modèle maison Composer, recherche dans le dépôt par « Instant Grep ». Clés personnelles OpenAI, Anthropic, Google, Azure ou Bedrock, routées par les serveurs de Cursor.
 
@@ -51,9 +51,9 @@ Ancien Windsurf, renommé Devin Desktop le 02/06/2026 par Cognition. Éditeur d�
 - **Tarifs :** [https://www.ibm.com/products/ai-coding-agent/pricing](https://www.ibm.com/products/ai-coding-agent/pricing)
 - **Statut :** active
 - **Capacités :** MCP
-- **Forfait Pro :** $20 — 17,33 € HT · 20,80 € TTC
-- **Forfait Pro+ :** $60 — 52,00 € HT · 62,40 € TTC
-- **Forfait Ultra :** $200 — 173,32 € HT · 207,98 € TTC
+- **Forfait Pro :** $20 — 18,68 € HT · 22,42 € TTC
+- **Forfait Pro+ :** $60 — 56,05 € HT · 67,26 € TTC
+- **Forfait Ultra :** $200 — 186,84 € HT · 224,21 € TTC
 
 Agent de développement d'IBM pour les entreprises : IDE et CLI (Bob Shell), orienté modernisation d'applications. Pro à partir de 20 $, Pro+ 60 $, Ultra 200 $ ; crédits « Bobcoins ». Code fermé.
 
@@ -76,10 +76,10 @@ IDE d'AWS bâti sur la base de VS Code, avec un mode « spécifications » (exig
 - **Statut :** active
 - **Capacités :** BYOK, MCP, gratuit
 - **Forfait Free :** gratuit — 0,00 € HT · 0,00 € TTC
-- **Forfait Lite :** $3 — 2,60 € HT · 3,12 € TTC
-- **Forfait Pro :** $10 — 8,67 € HT · 10,40 € TTC
-- **Forfait Pro+ :** $30 — 26,00 € HT · 31,20 € TTC
-- **Forfait Ultra :** $100 — 86,66 € HT · 103,99 € TTC
+- **Forfait Lite :** $3 — 2,80 € HT · 3,36 € TTC
+- **Forfait Pro :** $10 — 9,34 € HT · 11,21 € TTC
+- **Forfait Pro+ :** $30 — 28,03 € HT · 33,63 € TTC
+- **Forfait Ultra :** $100 — 93,42 € HT · 112,10 € TTC
 
 Éditeur de ByteDance renommé TraeCode, avec un mode IDE classique (compatible avec les extensions VS Code) et un mode SOLO où l'IA pilote. macOS, Windows, Linux.
 
@@ -101,8 +101,8 @@ Fork open-source de VS Code. Développement principal ralenti.
 - **Statut :** active
 - **Capacités :** BYOK, modèles locaux, MCP, gratuit
 - **Forfait Personal :** gratuit — 0,00 € HT · 0,00 € TTC
-- **Forfait Pro :** $10 — 8,67 € HT · 10,40 € TTC
-- **Forfait Business :** $30/u — 26,00 € HT · 31,20 € TTC
+- **Forfait Pro :** $10 — 9,34 € HT · 11,21 € TTC
+- **Forfait Business :** $30/u — 28,03 € HT · 33,63 € TTC
 
 Éditeur natif en Rust, non dérivé de VS Code. Edit Predictions.
 

@@ -3,7 +3,7 @@
 
 # Agrégateurs cloud
 
-11 outils au catalogue. Généré le 2026-12-10 depuis `catalog/tools.yaml`.
+11 outils au catalogue. Généré le 2026-12-19 depuis `catalog/tools.yaml`.
 
 ## Bifrost
 
@@ -51,9 +51,9 @@ Passerelle hébergée vers environ 1 000 modèles de 50 fournisseurs : aucune ma
 - **Tarifs :** [https://huggingface.co/docs/inference-providers/pricing](https://huggingface.co/docs/inference-providers/pricing)
 - **Statut :** active
 - **Capacités :** BYOK, MCP
-- **Forfait PRO :** $9 — 7,80 € HT · 9,36 € TTC
-- **Forfait Team :** $20/u — 17,33 € HT · 20,80 € TTC
-- **Forfait Enterprise :** $500/u — 433,30 € HT · 519,96 € TTC
+- **Forfait PRO :** $9 — 8,41 € HT · 10,09 € TTC
+- **Forfait Team :** $20/u — 18,68 € HT · 22,42 € TTC
+- **Forfait Enterprise :** $500/u — 467,10 € HT · 560,52 € TTC
 
 Accès unifié à plusieurs fournisseurs d'inférence via un compte Hugging Face : tarif du fournisseur répercuté sans marge ; avec sa propre clé fournisseur, Hugging Face ne facture pas l'appel. Crédits inclus : aucun en Free, 2 $/mois en PRO.
 

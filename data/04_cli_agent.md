@@ -3,7 +3,7 @@
 
 # Agents CLI
 
-31 outils au catalogue. Généré le 2026-12-10 depuis `catalog/tools.yaml`.
+31 outils au catalogue. Généré le 2026-12-19 depuis `catalog/tools.yaml`.
 
 ## Aider
 
@@ -42,8 +42,8 @@ Agent de terminal écrit en Go, orchestrant plusieurs agents en arrière-plan. R
 - **Site :** [https://code.claude.com/docs](https://code.claude.com/docs)
 - **Statut :** active
 - **Capacités :** BYOK, MCP, gratuit
-- **Forfait Pro :** $20 — 17,33 € HT · 20,80 € TTC
-- **Forfait Max :** $100 — 86,66 € HT · 103,99 € TTC
+- **Forfait Pro :** $20 — 18,68 € HT · 22,42 € TTC
+- **Forfait Max :** $100 — 93,42 € HT · 112,10 € TTC
 
 Agent en terminal d'abord, aussi dans VS Code, Cursor, JetBrains, l'application Claude, le web et Slack. Inclus dans Claude Pro, Max, Team et Enterprise, ou facturé à l'usage via clé API.
 
@@ -105,10 +105,10 @@ Agent de terminal de Charm. Code source public sous licence FSL-1.1-MIT : il ne 
 - **Tarifs :** [https://grok.com/pricing](https://grok.com/pricing)
 - **Statut :** active
 - **Capacités :** MCP
-- **Forfait Plus :** $8 — 6,93 € HT · 8,32 € TTC
-- **Forfait Premium :** $30 — 26,00 € HT · 31,20 € TTC
-- **Forfait Super :** $100 — 86,66 € HT · 103,99 € TTC
-- **Forfait Ultra :** $200 — 173,32 € HT · 207,98 € TTC
+- **Forfait Plus :** $8 — 7,47 € HT · 8,97 € TTC
+- **Forfait Premium :** $30 — 28,03 € HT · 33,63 € TTC
+- **Forfait Super :** $100 — 93,42 € HT · 112,10 € TTC
+- **Forfait Ultra :** $200 — 186,84 € HT · 224,21 € TTC
 
 Agent de terminal de Cursor (commande `agent`), rattaché au compte et aux forfaits Cursor. Code fermé.
 
@@ -172,10 +172,10 @@ Chat agentique de GitLab Duo dans le terminal, disponible pour tous depuis le 16
 - **Tarifs :** [https://grok.com/pricing](https://grok.com/pricing)
 - **Statut :** active
 - **Capacités :** BYOK, modèles locaux, MCP, gratuit
-- **Forfait Plus :** $8 — 6,93 € HT · 8,32 € TTC
-- **Forfait Premium :** $30 — 26,00 € HT · 31,20 € TTC
-- **Forfait Super :** $100 — 86,66 € HT · 103,99 € TTC
-- **Forfait Ultra :** $200 — 173,32 € HT · 207,98 € TTC
+- **Forfait Plus :** $8 — 7,47 € HT · 8,97 € TTC
+- **Forfait Premium :** $30 — 28,03 € HT · 33,63 € TTC
+- **Forfait Super :** $100 — 93,42 € HT · 112,10 € TTC
+- **Forfait Ultra :** $200 — 186,84 € HT · 224,21 € TTC
 
 Agent de codage et TUI plein écran de xAI, écrit en Rust. Sessions interactives ou headless, connexion par Agent Client Protocol, modèles personnalisés via fichier de configuration. Code de première partie sous Apache-2.0. Authentification par navigateur au premier lancement, ou clé XAI_API_KEY. macOS, Linux, Windows.
 
@@ -239,8 +239,8 @@ Agent de code en terminal de MiniMax (commande `mcode`), open-source sous MIT. F
 - **Statut :** active
 - **Capacités :** BYOK, modèles locaux, MCP, gratuit
 - **Forfait Free :** gratuit — 0,00 € HT · 0,00 € TTC
-- **Forfait Pro :** $14.99 — 12,99 € HT · 15,59 € TTC
-- **Forfait Team :** $24.99/u — 21,66 € HT · 25,99 € TTC
+- **Forfait Pro :** $14.99 — 14,00 € HT · 16,80 € TTC
+- **Forfait Team :** $24.99/u — 23,35 € HT · 28,01 € TTC
 - **Forfait Enterprise :** — — — HT · — TTC
 
 Volet code de Vibe, l'assistant de Mistral (ex-Le Chat, renommé le 28/05/2026). CLI open-source (Apache-2.0), extension VS Code, JetBrains et Zed via le protocole ACP (sans extension dédiée), et agents distants exécutés dans le cloud. Clé personnelle acceptée en offre Pro.
@@ -252,10 +252,10 @@ Volet code de Vibe, l'assistant de Mistral (ex-Le Chat, renommé le 28/05/2026).
 - **Tarifs :** [https://dev.meta.ai/products/muse-code](https://dev.meta.ai/products/muse-code)
 - **Statut :** active
 - **Capacités :** MCP
-- **Forfait Everyday Usage :** $5 — 4,33 € HT · 5,20 € TTC
-- **Forfait High Usage :** $15 — 13,00 € HT · 15,60 € TTC
-- **Forfait Power Usage :** $50 — 43,33 € HT · 52,00 € TTC
-- **Forfait Maximum Usage :** $200 — 173,32 € HT · 207,98 € TTC
+- **Forfait Everyday Usage :** $5 — 4,67 € HT · 5,61 € TTC
+- **Forfait High Usage :** $15 — 14,01 € HT · 16,82 € TTC
+- **Forfait Power Usage :** $50 — 46,71 € HT · 56,05 € TTC
+- **Forfait Maximum Usage :** $200 — 186,84 € HT · 224,21 € TTC
 
 Agent de codage en terminal de Meta, pour macOS et Windows, avec un SDK TypeScript et Python en préversion. Plusieurs agents se coordonnent sur une même tâche, avec traçabilité complète du code produit. Tourne sur Muse Spark et, depuis le 12/10/2026, sur Muse Wonder ; la version « Wonder Full » est réservée aux forfaits Power et Maximum. Mode Contributor activé par défaut pour les abonnés.
 

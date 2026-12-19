@@ -3,7 +3,7 @@
 
 # Applications desktop
 
-28 outils au catalogue. Généré le 2026-12-10 depuis `catalog/tools.yaml`.
+28 outils au catalogue. Généré le 2026-12-19 depuis `catalog/tools.yaml`.
 
 ## ChatGPT Desktop
 
@@ -21,8 +21,8 @@ Application unique regroupant trois espaces : Chat, Work et Codex. macOS et Wind
 - **Statut :** active
 - **Capacités :** BYOK, MCP, gratuit
 - **Forfait Free :** gratuit — 0,00 € HT · 0,00 € TTC
-- **Forfait Pro :** $20 — 17,33 € HT · 20,80 € TTC
-- **Forfait Max :** $100 — 86,66 € HT · 103,99 € TTC
+- **Forfait Pro :** $20 — 18,68 € HT · 22,42 € TTC
+- **Forfait Max :** $100 — 93,42 € HT · 112,10 € TTC
 
 macOS et Windows ; Linux en bêta (Ubuntu, Debian). Serveurs MCP, accès aux fichiers et outils locaux.
 
@@ -65,10 +65,10 @@ Harnais officiel de DeepSeek, open-source sous MIT, en préversion développeur 
 - **Tarifs :** [https://factory.com/pricing](https://factory.com/pricing)
 - **Statut :** active
 - **Capacités :** BYOK, modèles locaux, MCP
-- **Forfait Pro :** $20 — 17,33 € HT · 20,80 € TTC
-- **Forfait Plus :** $100 — 86,66 € HT · 103,99 € TTC
-- **Forfait Max :** $200 — 173,32 € HT · 207,98 € TTC
-- **Forfait Teams :** $40/u — 34,66 € HT · 41,60 € TTC
+- **Forfait Pro :** $20 — 18,68 € HT · 22,42 € TTC
+- **Forfait Plus :** $100 — 93,42 € HT · 112,10 € TTC
+- **Forfait Max :** $200 — 186,84 € HT · 224,21 € TTC
+- **Forfait Teams :** $40/u — 37,37 € HT · 44,84 € TTC
 
 Agent de développement de Factory, proposé d'abord en application de bureau (Factory App, macOS et Windows), et aussi en CLI (commande `droid`, mode non interactif `droid exec`) et en SDK. Code fermé. Clés personnelles (OpenAI, Anthropic, fournisseurs open-source) et modèles locaux acceptés en BYOK. Forfaits Pro 20 $/mois, Plus 100 $/mois, Max 200 $/mois ; Teams 60 $/mois + 40 $ par siège.
 
@@ -254,8 +254,8 @@ Agent de code open-source (MIT) disponible en application de bureau (Studio, con
 - **Statut :** active
 - **Capacités :** —
 - **Forfait Free :** gratuit — 0,00 € HT · 0,00 € TTC
-- **Forfait Pro :** $14.99 — 12,99 € HT · 15,59 € TTC
-- **Forfait Team :** $24.99/u — 21,66 € HT · 25,99 € TTC
+- **Forfait Pro :** $14.99 — 14,00 € HT · 16,80 € TTC
+- **Forfait Team :** $24.99/u — 23,35 € HT · 28,01 € TTC
 - **Forfait Enterprise :** — — — HT · — TTC
 
 Application desktop de Vibe (ex-Le Chat) pour macOS et Windows, Linux annoncé « bientôt ». Sessions de code locales (fichiers, shell et environnement de la machine) ou dans un bac à sable cloud sur des dépôts connectés, tâches parallèles via des worktrees Git. Les sessions locales partagent le moteur d'agent et les journaux de la CLI, sans l'embarquer. Sortie à la mi-novembre 2026 selon la presse (17 ou 18/11) ; la documentation Mistral ne date pas le lancement.
@@ -279,9 +279,9 @@ Terminal doté d'agents de code intégrés, dont le code est devenu public sous 
 - **Documentation :** [https://zcode.z.ai/en/docs/welcome](https://zcode.z.ai/en/docs/welcome)
 - **Statut :** active
 - **Capacités :** BYOK, MCP, gratuit
-- **Forfait Lite :** $12.6 — 10,92 € HT · 13,10 € TTC
-- **Forfait Pro :** $56 — 48,53 € HT · 58,24 € TTC
-- **Forfait Max :** $117.6 — 101,91 € HT · 122,29 € TTC
+- **Forfait Lite :** $12.6 — 11,77 € HT · 14,13 € TTC
+- **Forfait Pro :** $56 — 52,32 € HT · 62,78 € TTC
+- **Forfait Max :** $117.6 — 109,86 € HT · 131,83 € TTC
 
 Environnement de développement agentique (ADE) livré en application de bureau, présenté par l'éditeur comme le harnais officiel de GLM-5.3 — pas un éditeur dérivé de VS Code. macOS (Apple Silicon et Intel), Windows (x64 et ARM64), Linux x64 et ARM64 en bêta. Gestion de tâches longues par « Goals », pilotage à distance depuis WeChat, Feishu ou Telegram, collaboration multi-agents.
 
@@ -292,9 +292,9 @@ Environnement de développement agentique (ADE) livré en application de bureau,
 - **Tarifs :** [https://zencoder.ai/pricing](https://zencoder.ai/pricing)
 - **Statut :** active
 - **Capacités :** BYOK, MCP
-- **Forfait Pro :** $45/u — 39,00 € HT · 46,80 € TTC
-- **Forfait Pro Plus :** $95/u — 82,33 € HT · 98,79 € TTC
-- **Forfait Pro Max :** $195/u — 168,99 € HT · 202,78 € TTC
+- **Forfait Pro :** $45/u — 42,04 € HT · 50,45 € TTC
+- **Forfait Pro Plus :** $95/u — 88,75 € HT · 106,50 € TTC
+- **Forfait Pro Max :** $195/u — 182,17 € HT · 218,60 € TTC
 
 Application de bureau d'orchestration d'agents de code, mise en avant par Zencoder, qui propose aussi des agents pour VS Code et JetBrains. Pro 45 $, Pro Plus 95 $, Pro Max 195 $/utilisateur/mois. Code fermé.
 

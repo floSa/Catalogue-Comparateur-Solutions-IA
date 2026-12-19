@@ -5,6 +5,67 @@ _meta:
     dm_scores.yaml (généré par pipeline/dm_ingest.py). `motif` : expression rationnelle qui rapproche
     les lignes des classements de la fiche.'
 entries:
+- id: gemini-decision-2
+  nom: Gemini Decision 2
+  editeur: Google
+  sortie: '2026-12-15'
+  ouvert: false
+  tailles: gemini-decision-2 (Decisions API)
+  base: null
+  licence: propriétaire
+  licence_classe: proprietaire
+  licence_note: Accès par API Google uniquement (poids non publiés) ; licence non publiée.
+  prix: 0,10 $ par million de tokens d'entrée ; tokens de sortie non facturés (comme Decision 1) — annonce de Google, pas de page tarifaire dédiée.
+  url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
+  url_code: null
+  entrees:
+  - texte
+  - image
+  - audio
+  - vidéo
+  - PDF
+  types_decision:
+  - score de probabilité sur des questions fixes
+  inference:
+  - Decisions API (Google AI Studio)
+  - Gemini for business (Google Cloud, préversion publique)
+  francais: false
+  langues: null
+  remarque: Renvoie des probabilités sans générer de texte. Contexte de 256 K jetons par requête ; latence de bout en bout annoncée de 120 à 170 ms.
+  motif: gemini\-decision\-2
+  poids: []
+  non_verifie:
+  - 'Score : Google annonce 79 sur l''Artificial Analysis Decision Index, à égalité pour la première place, soit 13 points de plus que Decision 1. Chiffre de l''éditeur, non relu sur Artificial Analysis : il n''est pas dans aa_scores.'
+  - 'Taille, architecture, langues : non publiées.'
+  - 'Prix lu dans l''annonce (résumé d''un billet tiers pour le montant) ; absent de la page tarifaire AI Studio.'
+  verified_on: '2026-12-19'
+- id: gemini-decision-1
+  nom: Gemini Decision 1
+  editeur: Google
+  sortie: '2026-11-11'
+  ouvert: false
+  tailles: gemini-decision-1 (Decisions API)
+  base: null
+  licence: propriétaire
+  licence_classe: proprietaire
+  licence_note: Accès par API Google uniquement (poids non publiés).
+  prix: 0,10 $ par million de tokens d'entrée ; tokens de sortie non facturés (d'après l'annonce de Decision 2).
+  url: https://aistudio.google.com/docs/changelog
+  url_code: null
+  entrees:
+  - texte
+  types_decision:
+  - score de probabilité sur des questions fixes
+  inference:
+  - Decisions API (Google AI Studio)
+  francais: false
+  langues: null
+  remarque: Première génération, remplacée par Decision 2 le 15/12/2026.
+  motif: gemini\-decision\-1
+  poids: []
+  non_verifie:
+  - 'Fiche réduite : date lue dans le journal des versions d''AI Studio ; entrées, taille et licence non relevées.'
+  verified_on: '2026-12-19'
 - id: jev
   nom: Jev
   editeur: TypeSafe AI

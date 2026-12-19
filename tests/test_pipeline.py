@@ -111,12 +111,12 @@ class TestEffortEtCout(unittest.TestCase):
         for s in c:
             self.assertGreater(s["cost_usd"], 0, f"coût nul ou négatif sur {s['model_version']}")
 
-    def test_deepswe_porte_bien_ses_courbes_d_effort(self):
-        """DeepSWE alimente la vue coût × performance : sans effort, elle est vide."""
-        d = [s for s in self.scores if s["benchmark"] == "DeepSWE"]
-        self.assertTrue(d, "DeepSWE absent du catalogue")
+    def test_cursorbench_porte_bien_ses_courbes_d_effort(self):
+        """CursorBench alimente la vue coût × performance (DeepSWE, retiré le 19/12/2026, la nourrissait avant)."""
+        d = [s for s in self.scores if s["benchmark"] == "CursorBench"]
+        self.assertTrue(d, "CursorBench absent du catalogue")
         avec = [s for s in d if s.get("effort") and s.get("cost_usd")]
-        self.assertGreater(len(avec), 50, "DeepSWE a perdu effort ou coût")
+        self.assertGreater(len(avec), 40, "CursorBench a perdu effort ou coût")
         familles = {s["model_base"] for s in avec}
         multi = [m for m in familles
                  if len({s["effort"] for s in avec if s["model_base"] == m}) > 1]

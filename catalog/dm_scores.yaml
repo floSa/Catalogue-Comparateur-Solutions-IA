@@ -1,10 +1,10 @@
 _generated:
   by: pipeline/dm_ingest.py
-  'on': '2026-12-07'
+  'on': '2026-12-19'
   upstream: Jev Decision Index — Decision Index 0.4.1
   upstream_url: https://huggingface.co/spaces/multimodalart/jev-decision-index
   data_url: https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json
-  upstream_generated_utc: '2026-12-06T14:10:12Z'
+  upstream_generated_utc: '2026-12-12T11:17:10Z'
   hardware: 1 x NVIDIA RTX PRO 6000
   domains:
     knowledge: Knowledge & Reasoning
@@ -16,7 +16,7 @@ _generated:
   jevbench:
     url: https://benchmarkheaven.com/jev-models
     api: https://benchmarkheaven.com/api/jevbench/latest
-    revision: v1.8.28
+    revision: v1.8.47
     headline: capability = moyenne exactitude + calibration, systèmes sous les plafonds de coût et de
       latence
   warning: Fichier généré. Relancer pipeline/dm_ingest.py, ne pas éditer.
@@ -220,6 +220,24 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
+  name: Solon 1.0 (31B)
+  engine: sciforium-solon-1.0
+  kind: full fine-tune
+  base_model: google/gemma-4-31B-it
+  params_b: 31.3
+  weights_url: https://huggingface.co/Sciforium/Solon-1.0
+  code_url: null
+  score: 72.11
+  public: 74.58
+  tie_band: 3
+  coverage: 1
+  domains:
+    knowledge: 65.0
+    language: 77.6
+    retrieval: 75.8
+    tools: 88.8
+    arts: 63.0
+- benchmark: jev-decision-index
   name: Copernicus-57B
   engine: copernicus-57b-fla
   kind: inference technique
@@ -300,6 +318,24 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
+  name: Kestrel 27B v1
+  engine: kestrel-27b-v1
+  kind: full fine-tune
+  base_model: Qwen/Qwen3.8-27B
+  params_b: 26.1
+  weights_url: https://huggingface.co/xiaodu24/Kestrel-27B-v1
+  code_url: null
+  score: 71.4
+  public: 72.77
+  tie_band: 3
+  coverage: 1
+  domains:
+    knowledge: 62.1
+    language: 76.3
+    retrieval: 73.4
+    tools: 86.8
+    arts: 64.2
+- benchmark: jev-decision-index
   name: Cerno 31B v1
   engine: cerno-31b-v1
   kind: full fine-tune
@@ -379,6 +415,26 @@ scores:
     arts: 51.3
   licence: apache-2.0
   licence_classe: libre
+- benchmark: jev-decision-index
+  name: PKU-KCL-Meteor-27B v1.5
+  engine: pku-kcl-meteor-27b-v1.5
+  kind: full fine-tune
+  base_model: Qwen/Qwen3.8-27B
+  params_b: 26.1
+  weights_url: https://huggingface.co/chiranko/PKU-KCL-Meteor-v1.5-27B
+  code_url: null
+  score: 70.41
+  public: 70.86
+  tie_band: 5
+  coverage: 1
+  domains:
+    knowledge: 62.8
+    language: 71.5
+    retrieval: 71.3
+    tools: 89.1
+    arts: 55.8
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
 - benchmark: jev-decision-index
   name: eshbar-lulilla (Gemma 4 31B)
   engine: eshbar-lulilla
@@ -529,7 +585,7 @@ scores:
   code_url: null
   score: 69.47
   public: 67.1
-  tie_band: 5
+  tie_band: 6
   coverage: 1
   domains:
     knowledge: 55.2
@@ -775,6 +831,8 @@ scores:
     retrieval: 67.0
     tools: 85.2
     arts: 51.0
+  licence: apache-2.0
+  licence_classe: libre
 - benchmark: jev-decision-index
   name: StartLux-Decision v1.1 27B
   engine: startlux-decision-v1.1-27b-instant
@@ -1202,6 +1260,24 @@ scores:
     tools: 81.9
     arts: 54.2
 - benchmark: jev-decision-index
+  name: Celia 27B v1
+  engine: celia-27b-v1
+  kind: full fine-tune
+  base_model: Qwen/Qwen3.8-27B
+  params_b: 27.4
+  weights_url: https://huggingface.co/jun-axi-2024/Celia-27B-v1
+  code_url: null
+  score: 65.44
+  public: 70.24
+  tie_band: 10
+  coverage: 1
+  domains:
+    knowledge: 55.0
+    language: 73.3
+    retrieval: 76.1
+    tools: 84.6
+    arts: 63.7
+- benchmark: jev-decision-index
   name: Valen-Decision 1.5 27B
   engine: valen-1.5-27b
   kind: full fine-tune
@@ -1221,6 +1297,26 @@ scores:
     arts: 67.7
   licence: apache-2.0
   licence_classe: libre
+- benchmark: jev-decision-index
+  name: SearchJev-27B
+  engine: searchjev-27b
+  kind: LoRA
+  base_model: Qwen/Qwen3.8-27B
+  params_b: 27.8
+  weights_url: https://huggingface.co/SearchJev/SearchJev-27B
+  code_url: null
+  score: 65.03
+  public: 73.52
+  tie_band: 10
+  coverage: 1
+  domains:
+    knowledge: 61.1
+    language: 74.9
+    retrieval: 76.6
+    tools: 89.7
+    arts: 66.3
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
 - benchmark: jev-decision-index
   name: Bobcat 1.3 (31B)
   engine: bobcat-1.3
@@ -1329,7 +1425,7 @@ scores:
   code_url: null
   score: 64.4
   public: 60.46
-  tie_band: 10
+  tie_band: 11
   coverage: 1
   domains:
     knowledge: 48.2
@@ -1417,6 +1513,26 @@ scores:
     retrieval: 63.5
     tools: 76.4
     arts: 48.0
+- benchmark: jev-decision-index
+  name: Kai Decider 31B (Gemma 4)
+  engine: kai-decider-31b-gemma4
+  kind: LoRA
+  base_model: google/gemma-4-31B-it
+  params_b: 31.3
+  weights_url: https://huggingface.co/kroonen-ai/kai-decider-31b-gemma4
+  code_url: null
+  score: 63.56
+  public: 59.7
+  tie_band: 11
+  coverage: 1
+  domains:
+    knowledge: 49.3
+    language: 63.0
+    retrieval: 61.2
+    tools: 76.1
+    arts: 45.2
+  licence: other
+  licence_classe: null
 - benchmark: jev-decision-index
   name: PKU-KCL-Meteor-9B v1.5
   engine: pku-kcl-meteor-9b-v1.5
@@ -1554,6 +1670,26 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
+  name: clef-2
+  engine: clef-2
+  kind: full fine-tune
+  base_model: Qwen/Qwen4-35B-A3B
+  params_b: 56.9
+  weights_url: https://huggingface.co/Cloudflare/clef-2
+  code_url: null
+  score: 61.73
+  public: 76.8
+  tie_band: 13
+  coverage: 1
+  domains:
+    knowledge: 73.5
+    language: 69.6
+    retrieval: 80.3
+    tools: 88.5
+    arts: 75.6
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
   name: Starlord 9B v2.1 Preview
   engine: starlord-9b-v2.1-preview
   kind: full fine-tune
@@ -1652,6 +1788,26 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
+  name: Saif 9B r2
+  engine: saif-9b-r2
+  kind: full fine-tune
+  base_model: Qwen/Qwen3.5-9B
+  params_b: 9.0
+  weights_url: https://huggingface.co/GyrTech/saif-9b-r2
+  code_url: null
+  score: 61.29
+  public: 69.48
+  tie_band: 13
+  coverage: 1
+  domains:
+    knowledge: 52.2
+    language: 73.4
+    retrieval: 73.7
+    tools: 87.7
+    arts: 62.1
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
   name: Qwen Decision 27B noncausal LoRA
   engine: qwen-decision-27b-noncausal
   kind: LoRA + head
@@ -1671,6 +1827,26 @@ scores:
     arts: 43.1
   licence: apache-2.0
   licence_classe: libre
+- benchmark: jev-decision-index
+  name: LP-Decision-4B
+  engine: lp-decision-4b
+  kind: inference technique
+  base_model: chiranko/PKU-KCL-Meteor-v1.5-4B
+  params_b: 4.5
+  weights_url: https://huggingface.co/listeningpost/LP-Decision-4B
+  code_url: null
+  score: 60.49
+  public: 71.25
+  tie_band: 14
+  coverage: 1
+  domains:
+    knowledge: 55.5
+    language: 73.1
+    retrieval: 77.0
+    tools: 88.8
+    arts: 63.6
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
 - benchmark: jev-decision-index
   name: garum (Gemma 4 31B)
   engine: garum
@@ -1879,7 +2055,7 @@ scores:
   code_url: null
   score: 59.56
   public: 56.69
-  tie_band: 14
+  tie_band: 15
   coverage: 1
   domains:
     knowledge: 45.7
@@ -1899,7 +2075,7 @@ scores:
   code_url: null
   score: 59.44
   public: 59.46
-  tie_band: 14
+  tie_band: 15
   coverage: 1
   domains:
     knowledge: 45.5
@@ -2113,7 +2289,7 @@ scores:
   code_url: null
   score: 58.6
   public: 65.64
-  tie_band: 15
+  tie_band: 16
   coverage: 1
   domains:
     knowledge: 51.7
@@ -2224,6 +2400,26 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
+  name: T-Decision-1 4B
+  engine: t-decision-1-4b
+  kind: full fine-tune
+  base_model: Qwen/Qwen3.5-4B
+  params_b: 5.2
+  weights_url: https://huggingface.co/t-tech/T-Decision-1-4B
+  code_url: null
+  score: 58
+  public: 68.48
+  tie_band: 16
+  coverage: 1
+  domains:
+    knowledge: 51.9
+    language: 71.7
+    retrieval: 74.5
+    tools: 85.9
+    arts: 59.1
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
   name: JEV-35B
   engine: jev-35b
   kind: LoRA + head
@@ -2233,7 +2429,7 @@ scores:
   code_url: null
   score: 57.61
   public: 59.73
-  tie_band: 16
+  tie_band: 17
   coverage: 1
   domains:
     knowledge: 42.6
@@ -2261,6 +2457,8 @@ scores:
     retrieval: 53.7
     tools: 73.5
     arts: 41.6
+  licence: apache-2.0
+  licence_classe: libre
 - benchmark: jev-decision-index
   name: Piccolo 9B
   engine: piccolo-9b
@@ -2369,7 +2567,7 @@ scores:
   code_url: null
   score: 56.62
   public: 59.01
-  tie_band: 17
+  tie_band: 18
   coverage: 0.9997
   domains:
     knowledge: 43.2
@@ -2379,6 +2577,26 @@ scores:
     arts: 43.0
   licence: apache-2.0
   licence_classe: libre
+- benchmark: jev-decision-index
+  name: Nemotron-3.5-Decision-8B
+  engine: lemon-onion
+  kind: full fine-tune
+  base_model: null
+  params_b: 8.5
+  weights_url: https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4
+  code_url: null
+  score: 56.53
+  public: 70.61
+  tie_band: 18
+  coverage: 1
+  domains:
+    knowledge: 59.8
+    language: 70.6
+    retrieval: 73.8
+    tools: 89.1
+    arts: 58.3
+  licence: openmdw-1.1
+  licence_classe: null
 - benchmark: jev-decision-index
   name: Surogate Rune 26B-A4B v3
   engine: rune-26b-a4b-v3
@@ -2529,7 +2747,7 @@ scores:
   code_url: null
   score: 55.57
   public: 53.42
-  tie_band: 18
+  tie_band: 19
   coverage: 0.9993
   domains:
     knowledge: 41.2
@@ -2549,7 +2767,7 @@ scores:
   code_url: null
   score: 55.57
   public: 63.23
-  tie_band: 18
+  tie_band: 19
   coverage: 1
   domains:
     knowledge: 44.8
@@ -2813,6 +3031,26 @@ scores:
     retrieval: 70.5
     tools: 87.9
     arts: 49.6
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
+  name: Evo Decision Text 4B v1
+  engine: evo-decision-text-4b-v1
+  kind: LoRA
+  base_model: PelaAI/KnowLine-4B-Gen5.5
+  params_b: 4.5
+  weights_url: https://huggingface.co/yujie11112222/evo-decision-text-4b-v1
+  code_url: null
+  score: 53.68
+  public: 64.78
+  tie_band: 20
+  coverage: 0.9999
+  domains:
+    knowledge: 45.4
+    language: 67.4
+    retrieval: 70.7
+    tools: 84.4
+    arts: 60.3
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
@@ -3624,6 +3862,26 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
+  name: LP-Decision-2B
+  engine: lp-decision-2b
+  kind: inference technique
+  base_model: chiranko/PKU-KCL-Meteor-v1.5-2B
+  params_b: 2.2
+  weights_url: https://huggingface.co/listeningpost/LP-Decision-2B
+  code_url: null
+  score: 46.58
+  public: 66.13
+  tie_band: 27
+  coverage: 1
+  domains:
+    knowledge: 46.8
+    language: 66.0
+    retrieval: 76.6
+    tools: 86.7
+    arts: 58.0
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
+- benchmark: jev-decision-index
   name: Winnow-12B
   engine: winnow-12b-q8
   kind: LoRA
@@ -3661,6 +3919,26 @@ scores:
     retrieval: 68.4
     tools: 78.9
     arts: 41.7
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
+  name: Cerno 2B v1.0
+  engine: cerno-2b-v1.0
+  kind: full fine-tune
+  base_model: Qwen/Qwen3.5-2B
+  params_b: 1.9
+  weights_url: https://huggingface.co/apertixai/cerno-2b-v1.0
+  code_url: null
+  score: 46.29
+  public: 62.94
+  tie_band: 27
+  coverage: 1
+  domains:
+    knowledge: 42.2
+    language: 64.6
+    retrieval: 72.2
+    tools: 84.5
+    arts: 54.4
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
@@ -3883,6 +4161,26 @@ scores:
     arts: 35.7
   licence: apache-2.0
   licence_classe: libre
+- benchmark: jev-decision-index
+  name: VLX-Decide 1.0 (2B)
+  engine: vlx-decide-1.0-2b
+  kind: full fine-tune
+  base_model: Qwen/Qwen3.5-2B
+  params_b: 2.2
+  weights_url: https://huggingface.co/omlab/VLX-Decide-1.0-2B
+  code_url: null
+  score: 44.73
+  public: 64.48
+  tie_band: 29
+  coverage: 1
+  domains:
+    knowledge: 41.3
+    language: 66.1
+    retrieval: 74.2
+    tools: 86.7
+    arts: 60.1
+  licence: other
+  licence_classe: null
 - benchmark: jev-decision-index
   name: Cloudflare clef-flash
   engine: clef-flash
@@ -5844,6 +6142,26 @@ scores:
   licence: mit
   licence_classe: libre
 - benchmark: jev-decision-index
+  name: Herb 150M
+  engine: herb-150m
+  kind: full fine-tune
+  base_model: dmis-lab/UltraBERT-150M
+  params_b: 0.2
+  weights_url: https://huggingface.co/ericlewis/herb-150m
+  code_url: null
+  score: 24.8
+  public: 42.94
+  tie_band: 48
+  coverage: 1
+  domains:
+    knowledge: 14.2
+    language: 45.4
+    retrieval: 65.5
+    tools: 61.7
+    arts: 31.3
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
   name: Amber 150M
   engine: amber-150m
   kind: full fine-tune
@@ -6001,6 +6319,26 @@ scores:
     retrieval: 8.7
     tools: 28.4
     arts: 25.3
+- benchmark: jev-decision-index
+  name: Nexus TinyDecision-L 1.7B v2.0
+  engine: nexus-tinydecision-l-1.7b-v2.0
+  kind: LoRA
+  base_model: LiquidAI/LFM3-1.7B
+  params_b: 1.7
+  weights_url: https://huggingface.co/nexus-syntegra/Nexus-TinyDecision-L-1.7B-v2.0-SystemOne-Jev
+  code_url: null
+  score: 22.25
+  public: 24.89
+  tie_band: 50
+  coverage: 1
+  domains:
+    knowledge: 13.5
+    language: 22.6
+    retrieval: 31.8
+    tools: 44.4
+    arts: 10.7
+  licence: other
+  licence_classe: null
 - benchmark: jev-decision-index
   name: vLLM-SR vela3-fast-vision (Vela 3.0, 0.25B)
   engine: vela3-fast-vision-text
@@ -6222,6 +6560,24 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
+  name: LP-Decision-150M
+  engine: lp-decision-150m
+  kind: inference technique
+  base_model: Elfsong/jev-ettin-150m-v16
+  params_b: 0.1
+  weights_url: https://huggingface.co/listeningpost/LP-Decision-150M
+  code_url: null
+  score: 18.91
+  public: 37.53
+  tie_band: 54
+  coverage: 1
+  domains:
+    knowledge: 14.4
+    language: 42.9
+    retrieval: 52.5
+    tools: 61.6
+    arts: 9.5
+- benchmark: jev-decision-index
   name: JEV Ettin 150M
   engine: jev-ettin-150m
   kind: full fine-tune
@@ -6291,7 +6647,7 @@ scores:
   code_url: null
   score: 17.98
   public: 22.45
-  tie_band: 54
+  tie_band: 55
   coverage: 0.9992
   domains:
     knowledge: 11.6
@@ -6309,7 +6665,7 @@ scores:
   code_url: null
   score: 17.84
   public: 31.34
-  tie_band: 54
+  tie_band: 55
   coverage: 0.9995
   domains:
     knowledge: 12.0
@@ -6329,7 +6685,7 @@ scores:
   code_url: null
   score: 17.69
   public: 28.82
-  tie_band: 54
+  tie_band: 55
   coverage: 1
   domains:
     knowledge: 11.1
@@ -6407,7 +6763,7 @@ scores:
   code_url: null
   score: 16.8
   public: 25.94
-  tie_band: 55
+  tie_band: 56
   coverage: 1
   domains:
     knowledge: 3.8
@@ -7710,6 +8066,8 @@ scores:
   price_estimated: true
   p50_s: 0.273
   measured_on: '2026-10-22'
+  licence: apache-2.0
+  licence_classe: libre
 - benchmark: jevbench
   name: Quyet-1.2-Large
   engine: quyet-1-2-large
@@ -8578,6 +8936,8 @@ scores:
   price_estimated: true
   p50_s: 0.376
   measured_on: null
+  licence: apache-2.0
+  licence_classe: libre
 - benchmark: jevbench
   name: Nagi-ENORMOUS 27B (nagisanzenin, Qwen3.8-27B LoRA)
   engine: nagi-enormous
@@ -8801,8 +9161,6 @@ scores:
   price_estimated: true
   p50_s: 0.202
   measured_on: '2026-10-31'
-  licence: apache-2.0
-  licence_classe: libre
 - benchmark: jevbench
   name: torchcast-decision-12b (Torchcast AI, Gemma-4-12B fine-tune, option-letter logprob readout)
   engine: torchcast-decision-12b
@@ -11228,8 +11586,6 @@ scores:
   price_estimated: true
   p50_s: 0.519
   measured_on: null
-  licence: apache-2.0
-  licence_classe: libre
 - benchmark: jevbench
   name: JADE (Qwen3.8-27B LoRA)
   engine: jade
@@ -11736,8 +12092,6 @@ scores:
   price_estimated: false
   p50_s: 1.131
   measured_on: null
-  licence: apache-2.0
-  licence_classe: libre
 - benchmark: jevbench
   name: Decision Fast (FlyMy.AI, v53a)
   engine: decision-fast

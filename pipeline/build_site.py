@@ -1451,7 +1451,7 @@ function frontier(){
   let r=rows().filter(s=>s.c!=null&&s.c>0);
   if(!r.length)return empty(
     "Ce benchmark ne publie pas de coût mesuré. Les benchmarks qui le font : "+AVEC_COUT+
-    ". DeepSWE est le plus complet — 5 niveaux d'effort par modèle, harnais unique.");
+    ". CursorBench est le plus complet — plusieurs niveaux d'effort par modèle, harnais unique.");
   const by=new Map();
   r.forEach(s=>{const k=s.mb||s.m;if(!by.has(k))by.set(k,[]);by.get(k).push(s);});
   let g=[...by.entries()].map(([k,v])=>({k,d:v[0].d,o:v[0].o,l:v[0].l,

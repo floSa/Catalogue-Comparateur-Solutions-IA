@@ -154,13 +154,15 @@ def main() -> int:
 
     # ── 3. Forfaits d'abonnement ──────────────────────────────────────────
     vendors = collections.defaultdict(list)
+    urls: dict[str, str | None] = {}
     for p in plans:
         d = age((p.get("source") or {}).get("verified_on"))
         if d is None or d > warn:
             vendors[p["vendor"]].append((p.get("product"), p.get("name"), d))
+            urls.setdefault(p["vendor"], (p.get("source") or {}).get("url"))
     for v, items in sorted(vendors.items()):
         tasks.append((1, "FORFAITS", f"{v} — {len(items)} forfaits à re-vérifier",
-                      (p.get("source") or {}).get("url"),
+                      urls.get(v),
                       ", ".join(f"{a_} {b}" for a_, b, _ in items)))
     known = {p["vendor"] for p in plans}
     for t in tools:

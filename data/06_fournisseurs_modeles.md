@@ -3,7 +3,7 @@
 
 # Fournisseurs de modèles
 
-12 laboratoires suivis. Généré le 2026-12-10 depuis `catalog/`.
+12 laboratoires suivis. Généré le 2026-12-19 depuis `catalog/`.
 
 ## Anthropic
 
@@ -38,17 +38,17 @@
 
 - `claude-opus-5-5` — MirrorCode 95.6% · ARC-AGI-2 93.3% · GPQA diamond 90.6%
 - `claude-sonnet-5-5` — MirrorCode 97.8% · GPQA diamond 95.6% · ARC-AGI-2 83.9%
-- `claude-fable-5` — ARC-AGI-2 89.2% · GPQA diamond 85.9% · MirrorCode 70.0%
 - `claude-fable-5-1` — MirrorCode 93.3% · ARC-AGI-2 90.0% · APEX-Agents 68.6%
+- `claude-fable-5-2` — MirrorCode 98.9% · GPQA diamond 93.9% · ARC-AGI-2 93.8%
 - `claude-haiku-5-5` — GPQA diamond 89.6% · MirrorCode 78.9% · ARC-AGI-2 61.3%
-- `claude-fable-5-2` — GPQA diamond 93.9% · ARC-AGI-2 93.8% · APEX-Agents 80.1%
+- `claude-fable-5` — ARC-AGI-2 89.2% · GPQA diamond 85.9% · MirrorCode 70.0%
 
 ## OpenAI
 
 - **Pays :** US
 - **Tarifs :** [https://developers.openai.com/api/docs/pricing](https://developers.openai.com/api/docs/pricing)
 - **Documentation :** [https://platform.openai.com/docs/models](https://platform.openai.com/docs/models)
-- **Modèles au catalogue :** 42 · **tarifés :** 39
+- **Modèles au catalogue :** 40 · **tarifés :** 37
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
@@ -66,8 +66,6 @@
 | GPT-6.1 Terra (none) | $1 | $0.05 | $5 | 1050k | 2026-11-12 |
 | GPT-5.1 | $1.25 | $0.125 | $10 | — | 2026-11-12 |
 | GPT-5.2 | $1.75 | $0.175 | $14 | — | 2026-11-12 |
-| GPT-5.2 (high) | $1.75 | $0.175 | $14 | — | 2026-11-12 |
-| GPT-5.2 (none) | $1.75 | $0.175 | $14 | — | 2026-11-12 |
 | GPT-5.6 Terra | $2 | $0.2 | $12 | 1050k | 2026-11-12 |
 | GPT-5.6 Terra (none) | $2 | $0.2 | $12 | 1050k | 2026-11-12 |
 | GPT-6 Sol | $2 | $0.2 | $10 | 1050k | 2026-11-12 |
@@ -83,10 +81,10 @@
 | GPT-5.5 | $5 | $0.5 | $30 | — | 2026-11-12 |
 | GPT-5.5 (no thinking) | $5 | $0.5 | $30 | — | 2026-11-12 |
 | GPT-6.2 Astra | $8 | $0.4 | $40 | 1050k | 2026-11-18 |
+| GPT-6.3 Astra | $8 | $0.4 | $40 | — | 2026-12-19 |
 | GPT-6 Astra | $10 | $1 | $50 | 1050k | 2026-11-12 |
 | GPT-6 Astra (none) | $10 | $1 | $50 | 1050k | 2026-11-12 |
 | GPT-5 Pro | $15 | — | $120 | — | 2026-11-12 |
-| GPT-5.2 Pro | $21 | — | $168 | — | 2026-11-12 |
 | GPT-5.2 Pro | $21 | — | $168 | — | 2026-11-12 |
 | GPT-5.4 Pro | $30 | — | $180 | — | 2026-11-12 |
 | GPT-5.4 Pro | $30 | — | $180 | — | 2026-11-12 |
@@ -94,19 +92,19 @@
 
 **Meilleurs scores mesurés**
 
-- `gpt-6-astra` — GPQA diamond 95.8% · ARC-AGI-2 95.0% · DeepSWE 74.1%
-- `gpt-5.6-sol` — GPQA diamond 93.5% · ARC-AGI-2 92.5% · DeepSWE 72.7%
-- `gpt-5.6-luna` — GPQA diamond 91.6% · DeepSWE 67.2% · ARC-AGI-2 59.5%
+- `gpt-6-astra` — GPQA diamond 95.8% · ARC-AGI-2 95.0% · FrontierSWE 65.5%
+- `gpt-5.6-sol` — GPQA diamond 93.5% · ARC-AGI-2 92.5% · SciCode 57.8%
 - `gpt-6.1-sol` — GPQA diamond 95.4% · ARC-AGI-2 94.2% · MirrorCode 61.1%
-- `gpt-5.5` — GPQA diamond 90.7% · ARC-AGI-2 85.0% · DeepSWE 67.0%
-- `gpt-5.6-terra` — GPQA diamond 93.3% · ARC-AGI-2 82.5% · DeepSWE 69.6%
+- `gpt-5.6-luna` — GPQA diamond 91.6% · ARC-AGI-2 59.5% · SciCode 53.6%
+- `gpt-6-luna` — GPQA diamond 90.5% · ARC-AGI-2 59.3% · SciCode 54.6%
+- `gpt-6-sol` — GPQA diamond 94.3% · ARC-AGI-2 89.6% · SciCode 57.6%
 
 ## Google DeepMind
 
 - **Pays :** US
 - **Tarifs :** [https://aistudio.google.com/docs/pricing](https://aistudio.google.com/docs/pricing)
 - **Documentation :** [https://ai.google.dev/gemini-api/docs/models](https://ai.google.dev/gemini-api/docs/models)
-- **Modèles au catalogue :** 15 · **tarifés :** 8
+- **Modèles au catalogue :** 17 · **tarifés :** 9
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
@@ -114,6 +112,7 @@
 | Gemini 3.6 Flash | $0.75 | $0.075 | $3.75 | — | 2026-11-12 |
 | Gemini 3.8 Flash | $0.75 | $0.075 | $3.75 | 1000k | 2026-11-12 |
 | Gemini 4 Hydrogen | $1.5 | $0.075 | $7.5 | 1048k | 2026-11-12 |
+| Gemini Helium | $1.5 | — | $7.5 | 1048k | 2026-12-19 |
 | Gemini 3.1 Pro | $2 | $0.2 | $12 | 1000k | 2026-11-12 |
 | Gemini 4 Argon | $2 | $0.1 | $10 | 1048k | 2026-11-12 |
 | Gemini 4 Carbon | $2 | $0.1 | $10 | 1048k | 2026-11-12 |
@@ -121,12 +120,12 @@
 
 **Meilleurs scores mesurés**
 
-- `gemini-3.8-flash` — GPQA diamond 95.4% · ARC-AGI-2 89.2% · DeepSWE 73.8%
+- `gemini-3.8-flash` — GPQA diamond 95.4% · ARC-AGI-2 89.2% · APEX-Agents 64.3%
 - `gemini-4-argon` — GPQA diamond 96.4% · ARC-AGI-2 91.2% · APEX-Agents 82.4%
 - `gemini-3.7-flash` — GPQA diamond 94.8% · ARC-AGI-2 84.6% · APEX-Agents 67.8%
 - `gemini-4-carbon` — GPQA diamond 96.5% · ARC-AGI-2 94.2% · APEX-Agents 84.2%
-- `gemini-3.1-pro-preview` — GPQA diamond 94.4% · ARC-AGI-2 77.1% · SciCode 58.7%
 - `gemini-4-neon` — GPQA diamond 96.3% · ARC-AGI-2 93.8% · APEX-Agents 82.9%
+- `gemini-4-hydrogen` — GPQA diamond 96.8% · ARC-AGI-2 92.5% · APEX-Agents 78.0%
 
 ## DeepSeek
 
@@ -137,11 +136,11 @@
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
-| DeepSeek Flash | $0.3 | $0.006 | $1.2 | 1000k | 2026-11-12 |
-| DeepSeek V4.1 Flash (high) | $0.3 | $0.006 | $1.2 | 1000k | 2026-11-12 |
-| DeepSeek V4.1 Flash 1017 (high) | $0.3 | $0.006 | $1.2 | 1000k | 2026-11-12 |
-| DeepSeek V4.1 Flash 1017 (none) | $0.3 | $0.006 | $1.2 | 1000k | 2026-11-12 |
-| DeepSeek V4.1 Flash (none) | $0.3 | $0.006 | $1.2 | 1000k | 2026-11-12 |
+| DeepSeek Flash | $0.3 | $0.006 | $1.2 | 1000k | 2026-12-19 |
+| DeepSeek V4.1 Flash (high) | $0.3 | $0.006 | $1.2 | 1000k | 2026-12-19 |
+| DeepSeek V4.1 Flash 1017 (high) | $0.3 | $0.006 | $1.2 | 1000k | 2026-12-19 |
+| DeepSeek V4.1 Flash 1017 (none) | $0.3 | $0.006 | $1.2 | 1000k | 2026-12-19 |
+| DeepSeek V4.1 Flash (none) | $0.3 | $0.006 | $1.2 | 1000k | 2026-12-19 |
 | DeepSeek V4-Pro | $1.32 | $0.044 | $3.96 | 1000k | 2026-11-12 |
 | DeepSeek V4 Pro 0813 (high) | $1.32 | $0.044 | $3.96 | 1000k | 2026-11-12 |
 | DeepSeek V4 Pro 0813 (none) | $1.32 | $0.044 | $3.96 | 1000k | 2026-11-12 |
@@ -161,7 +160,7 @@
 - **Pays :** CN
 - **Tarifs :** [https://www.alibabacloud.com/help/en/model-studio/model-pricing](https://www.alibabacloud.com/help/en/model-studio/model-pricing)
 - **Documentation :** [https://www.alibabacloud.com/help/en/model-studio](https://www.alibabacloud.com/help/en/model-studio)
-- **Modèles au catalogue :** 29 · **tarifés :** 16
+- **Modèles au catalogue :** 30 · **tarifés :** 16
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
@@ -184,7 +183,7 @@
 
 **Meilleurs scores mesurés**
 
-- `qwen3.8-max` — GPQA diamond 92.7% · APEX-Agents 63.3% · DeepSWE 57.5%
+- `qwen3.8-max` — GPQA diamond 92.7% · APEX-Agents 63.3% · SciCode 53.2%
 - `qwen3.8-max-0902` — GPQA diamond 92.3% · SciCode 52.1% · MirrorCode 47.8%
 - `qwen3.8-27b` — GPQA diamond 89.2% · APEX-Agents 47.5% · SciCode 46.6%
 - `qwen4-max` — GPQA diamond 94.0% · APEX-Agents 67.4% · MirrorCode 47.8%
@@ -196,14 +195,16 @@
 - **Pays :** FR
 - **Tarifs :** [https://docs.mistral.ai/inference/pricing](https://docs.mistral.ai/inference/pricing)
 - **Documentation :** [https://docs.mistral.ai/getting-started/models/models_overview/](https://docs.mistral.ai/getting-started/models/models_overview/)
-- **Modèles au catalogue :** 10 · **tarifés :** 7
+- **Modèles au catalogue :** 11 · **tarifés :** 9
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
 | Ministral 3 3B | $0.1 | — | $0.1 | — | 2026-11-12 |
+| Mistral 5 Nano | $0.105 | $0.0125 | $0.3 | — | 2026-12-19 |
 | Ministral 3 8B | $0.15 | — | $0.15 | — | 2026-11-12 |
 | Mistral Small 4 | $0.15 | — | $0.6 | 256k | 2026-11-12 |
 | Ministral 3 14B | $0.2 | — | $0.2 | — | 2026-11-12 |
+| Mistral 5 Flash | $0.21 | $0.025 | $0.6 | — | 2026-12-19 |
 | Codestral | $0.3 | — | $0.9 | — | 2026-11-12 |
 | Mistral Large 4 | $0.7 | $0.07 | $2.1 | 1000k | 2026-11-12 |
 | Mistral Large 4 Preview (high) | $0.7 | $0.07 | $2.1 | 1000k | 2026-11-12 |
@@ -213,7 +214,6 @@
 - `mistral-large-4-0` — GPQA diamond 88.1% · SciCode 54.2% · APEX-Agents 51.6%
 - `mistral-large-4-0-oss` — GPQA diamond 90.1% · Terminal-Bench 4.1 27.6%
 - `mistral-medium-2604` — SciCode 40.2% · FrontierCode 8.0%
-- `devstral-small-2512` — SciCode 28.8%
 
 ## Moonshot
 
@@ -233,9 +233,9 @@
 
 **Meilleurs scores mesurés**
 
-- `kimi-k3` — GPQA diamond 93.1% · DeepSWE 68.5% · ARC-AGI-2 60.4%
-- `kimi-k2.7-code` — GPQA diamond 87.9% · SciCode 47.8% · APEX-Agents 37.6%
+- `kimi-k3` — GPQA diamond 93.1% · ARC-AGI-2 60.4% · SciCode 59.5%
 - `kimi-k3.1-pro` — APEX-Agents 65.5% · SciCode 60.8% · Terminal-Bench 4.1 59.7%
+- `kimi-k2.7-code` — GPQA diamond 87.9% · SciCode 47.8% · APEX-Agents 37.6%
 - `kimi-k2.5` — SciCode 49.0% · HLE 24.4% · ARC-AGI-2 11.8%
 - `kimi-k2.6` — GPQA diamond 90.8% · SciCode 53.5%
 - `kimi-k3.1-pro-together` — GPQA diamond 94.2% · MirrorCode 43.3%
@@ -262,12 +262,12 @@
 
 **Meilleurs scores mesurés**
 
-- `glm-5.3` — GPQA diamond 90.9% · DeepSWE 69.0% · SciCode 59.0%
-- `glm-5.3-flash` — GPQA diamond 90.1% · ARC-AGI-2 65.8% · DeepSWE 63.4%
+- `glm-5.3` — GPQA diamond 90.9% · SciCode 59.0% · APEX-Agents 56.6%
+- `glm-5.3-flash` — GPQA diamond 90.1% · ARC-AGI-2 65.8% · APEX-Agents 52.8%
 - `glm-5.2` — GPQA diamond 91.9% · SciCode 51.2% · APEX-Agents 45.2%
 - `glm-5.1` — GPQA diamond 89.9% · SciCode 44.8% · APEX-Agents 40.9%
+- `glm-5.4` — GPQA diamond 90.5% · APEX-Agents 62.0% · Terminal-Bench 4.1 44.2%
 - `glm-4.7` — GPQA diamond 83.3% · SciCode 45.1%
-- `glm-5` — GPQA diamond 87.8% · ARC-AGI-2 4.9%
 
 ## xAI
 
@@ -288,7 +288,7 @@
 **Meilleurs scores mesurés**
 
 - `grok-4.7` — GPQA diamond 92.7% · APEX-Agents 70.0% · ARC-AGI-2 61.4%
-- `grok-4.6` — GPQA diamond 94.0% · DeepSWE 67.5% · ARC-AGI-2 67.1%
+- `grok-4.6` — GPQA diamond 94.0% · ARC-AGI-2 67.1% · APEX-Agents 65.3%
 - `grok-4.5` — GPQA diamond 93.4% · APEX-Agents 56.2% · SciCode 55.0%
 - `grok-4.3` — GPQA diamond 88.8% · SciCode 48.3%
 - `grok-4-20` — ARC-AGI-2 65.1%
@@ -299,10 +299,11 @@
 - **Pays :** US
 - **Tarifs :** [https://developer.meta.com/ai/models/muse-spark/](https://developer.meta.com/ai/models/muse-spark/)
 - **Documentation :** [https://llama.developer.meta.com/docs](https://llama.developer.meta.com/docs)
-- **Modèles au catalogue :** 8 · **tarifés :** 5
+- **Modèles au catalogue :** 9 · **tarifés :** 6
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
+| Muse Ember 1.1 | $0.07 | $0.002 | $0.35 | 1000k | 2026-12-19 |
 | Muse Ember 1.0 | $0.1 | $0.004 | $0.5 | 1000k | 2026-11-12 |
 | Muse Spark 1.1 | $1.25 | $0.15 | $4.25 | 1000k | 2026-10-23 |
 | Muse Spark 1.2 | $1.25 | $0.15 | $4.25 | 1000k | 2026-10-23 |
@@ -315,8 +316,8 @@
 - `muse-wonder-1.0` — APEX-Agents 66.1% · SciCode 60.3% · GDP.pdf 54.8%
 - `Muse-Spark-Open-816B-A42B` — GPQA diamond 88.6% · SciCode 58.5% · ARC-AGI-2 57.5%
 - `muse-ember-1.0` — APEX-Agents 64.3% · GDP.pdf 49.2% · MirrorCode 40.0%
-- `muse-spark-1.2` — SciCode 57.4% · DeepSWE 54.9% · APEX-Agents 45.4%
 - `muse-spark` — GPQA diamond 89.8% · SciCode 51.5% · HLE 40.6%
+- `muse-spark-1.2` — SciCode 57.4% · APEX-Agents 45.4% · FrontierSWE 12.0%
 
 ## Amazon
 
@@ -331,7 +332,7 @@
 
 **Meilleurs scores mesurés**
 
-- `Ergo` — GPQA diamond 91.5% · Terminal-Bench 4.1 33.9%
+- `Ergo` — GPQA diamond 91.5% · APEX-Agents 57.2% · ARC-AGI-2 55.4%
 
 ## MiniMax
 

@@ -1,12 +1,183 @@
 _generated:
   by: pipeline/epoch_ingest.py --scores
-  'on': '2026-12-07'
+  'on': '2026-12-19'
   upstream: Epoch AI — Capabilities & Benchmarking (CC-BY 4.0)
   upstream_url: https://epoch.ai/benchmarks
-  filter: modèles publiés à partir du 2025-12-07
-  since: '2025-12-07'
+  filter: modèles publiés à partir du 2025-12-19
+  since: '2025-12-19'
   warning: Fichier généré. Ne pas éditer à la main.
 scores:
+- benchmark: GPQA diamond
+  model_version: mistral-5-0-flash_max
+  model_base: mistral-5-0-flash
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: Mistral AI,Nvidia
+  harness: null
+  harness_org: null
+  score: 0.9362
+  unit: fraction
+  raw_score: null
+  stderr: 0.014
+  protocol: null
+  model_released_on: '2026-12-17'
+  run_date: '2026-12-18'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FLuM8jKSdPbQpk65q9Bc6TM.eval
+- benchmark: GPQA diamond
+  model_version: gpt-6.3-astra_max
+  model_base: gpt-6.3-astra
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.9653
+  unit: fraction
+  raw_score: null
+  stderr: 0.0125
+  protocol: null
+  model_released_on: '2026-12-11'
+  run_date: '2026-12-11'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: GPQA diamond
+  model_version: gemma-4-31B-it-self-hosted
+  model_base: gemma-4-31B-it-self-hosted
+  effort: null
+  cost_usd: null
+  model_display: null
+  organization: Google DeepMind
+  harness: null
+  harness_org: null
+  score: 0.8655
+  unit: fraction
+  raw_score: null
+  stderr: 0.0193
+  protocol: null
+  model_released_on: '2026-04-02'
+  run_date: '2026-12-11'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbpWovGLzH5MRm4E9A4X3ds.eval
+- benchmark: GPQA diamond
+  model_version: gemma-4-31B-it-qat-w4a16-ct
+  model_base: gemma-4-31B-it-qat-w4a16-ct
+  effort: null
+  cost_usd: null
+  model_display: null
+  organization: Google DeepMind
+  harness: null
+  harness_org: null
+  score: 0.8516
+  unit: fraction
+  raw_score: null
+  stderr: 0.0219
+  protocol: null
+  model_released_on: '2026-06-05'
+  run_date: '2026-12-10'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FSFCvRbXTLT7TN7qMRc2mFM.eval
+- benchmark: GPQA diamond
+  model_version: muse-ember-1.1_max
+  model_base: muse-ember-1.1
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: Meta AI
+  harness: null
+  harness_org: null
+  score: 0.923
+  unit: fraction
+  raw_score: null
+  stderr: 0.0161
+  protocol: null
+  model_released_on: '2026-12-08'
+  run_date: '2026-12-10'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FeWS7GkVRBou456gV4bfgt6.eval
+- benchmark: GPQA diamond
+  model_version: hy4-fp8-modal_high
+  model_base: hy4-fp8-modal
+  effort: high
+  cost_usd: null
+  model_display: null
+  organization: Tencent
+  harness: null
+  harness_org: null
+  score: 0.9129
+  unit: fraction
+  raw_score: null
+  stderr: 0.0173
+  protocol: null
+  model_released_on: '2026-11-04'
+  run_date: '2026-12-09'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTV5h6e6k4dFoqjD5Rs3NE3.eval
+- benchmark: GPQA diamond
+  model_version: Qwen4-35B-A3B_xhigh
+  model_base: Qwen4-35B-A3B
+  effort: xhigh
+  cost_usd: null
+  model_display: null
+  organization: Alibaba
+  harness: null
+  harness_org: null
+  score: 0.8801
+  unit: fraction
+  raw_score: null
+  stderr: 0.0196
+  protocol: null
+  model_released_on: '2026-12-04'
+  run_date: '2026-12-08'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FSZGDApfMM5CeyBWBD56CvT.eval
+- benchmark: GPQA diamond
+  model_version: flint
+  model_base: flint
+  effort: null
+  cost_usd: null
+  model_display: null
+  organization: Recursive
+  harness: null
+  harness_org: null
+  score: 0.7399
+  unit: fraction
+  raw_score: null
+  stderr: 0.0265
+  protocol: null
+  model_released_on: '2026-10-21'
+  run_date: '2026-12-03'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F3D3yEPVWsJ6NW6BChRHTbx.eval
+- benchmark: GPQA diamond
+  model_version: flint-int4-gguf
+  model_base: flint-int4-gguf
+  effort: null
+  cost_usd: null
+  model_display: null
+  organization: Recursive
+  harness: null
+  harness_org: null
+  score: 0.709
+  unit: fraction
+  raw_score: null
+  stderr: 0.0275
+  protocol: null
+  model_released_on: '2026-10-21'
+  run_date: '2026-12-03'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F3fW8YxrH2qQ3ffEE3usEtA.eval
 - benchmark: GPQA diamond
   model_version: glm-5.4_max
   model_base: glm-5.4
@@ -92,16 +263,16 @@ scores:
   organization: Thinking Machines
   harness: null
   harness_org: null
-  score: 0.8681
+  score: 0.8693
   unit: fraction
   raw_score: null
-  stderr: 0.02
+  stderr: 0.0197
   protocol: null
   model_released_on: '2026-11-20'
   run_date: '2026-11-25'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
-  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FBprTp4gfi2vmANoqed5g9C.eval
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbFSuJiUU6rwsG37vAHDJrj.eval
 - benchmark: GPQA diamond
   model_version: qwen4-max_xhigh
   model_base: qwen4-max
@@ -159,25 +330,6 @@ scores:
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
   evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FXRQWGQeJDNvVcvSYCn247P.eval
-- benchmark: GPQA diamond
-  model_version: seed-1.8_high
-  model_base: seed-1.8
-  effort: high
-  cost_usd: null
-  model_display: null
-  organization: ByteDance
-  harness: null
-  harness_org: null
-  score: 0.8106
-  unit: fraction
-  raw_score: null
-  stderr: 0.0237
-  protocol: null
-  model_released_on: '2025-12-18'
-  run_date: '2026-11-09'
-  provenance: independent_run
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FacJVeUGikwfGFdzMug4gmd.eval
 - benchmark: GPQA diamond
   model_version: claude-fable-5-2_max
   model_base: claude-fable-5-2
@@ -1927,25 +2079,6 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F99ys2jgQiPQ5UwrqnazfqA.eval
 - benchmark: GPQA diamond
-  model_version: gemini-3-flash-preview_high
-  model_base: gemini-3-flash-preview
-  effort: high
-  cost_usd: null
-  model_display: null
-  organization: Google DeepMind
-  harness: null
-  harness_org: null
-  score: 0.8939
-  unit: fraction
-  raw_score: null
-  stderr: 0.0219
-  protocol: null
-  model_released_on: '2025-12-17'
-  run_date: '2026-08-06'
-  provenance: independent_run
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FgVdraDT3pXmaExP9VbqME4.eval
-- benchmark: GPQA diamond
   model_version: claude-sonnet-5_max
   model_base: claude-sonnet-5
   effort: max
@@ -2401,25 +2534,6 @@ scores:
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
   evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FDmdKPD9Z9RXwYyATAoG4Uw.eval
-- benchmark: GPQA diamond
-  model_version: gpt-5.2-2025-12-11_none
-  model_base: gpt-5.2-2025-12-11
-  effort: null
-  cost_usd: null
-  model_display: null
-  organization: OpenAI
-  harness: null
-  harness_org: null
-  score: 0.7323
-  unit: fraction
-  raw_score: null
-  stderr: 0.0315
-  protocol: null
-  model_released_on: '2025-12-11'
-  run_date: '2026-07-13'
-  provenance: independent_run
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F4sPs53wmM9bvN8JXzsiNCk.eval
 - benchmark: GPQA diamond
   model_version: claude-sonnet-4-6_medium
   model_base: claude-sonnet-4-6
@@ -2974,101 +3088,6 @@ scores:
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
   evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F6phXzd4aCbnBUSQmBsaywa.eval
-- benchmark: GPQA diamond
-  model_version: gemini-3-flash-preview
-  model_base: gemini-3-flash-preview
-  effort: null
-  cost_usd: null
-  model_display: null
-  organization: Google DeepMind
-  harness: null
-  harness_org: null
-  score: 0.8321
-  unit: fraction
-  raw_score: null
-  stderr: 0.019
-  protocol: null
-  model_released_on: '2025-12-17'
-  run_date: '2025-12-17'
-  provenance: independent_run
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FoAu9CZSNPZgwiwKnoNpM8Q.eval
-- benchmark: GPQA diamond
-  model_version: gpt-5.2-2025-12-11_xhigh
-  model_base: gpt-5.2-2025-12-11
-  effort: xhigh
-  cost_usd: null
-  model_display: null
-  organization: OpenAI
-  harness: null
-  harness_org: null
-  score: 0.914
-  unit: fraction
-  raw_score: null
-  stderr: 0.018
-  protocol: null
-  model_released_on: '2025-12-11'
-  run_date: '2025-12-13'
-  provenance: independent_run
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FEjo6Fy7XYxUDcCwbejfcYX.eval
-- benchmark: GPQA diamond
-  model_version: gpt-5.2-2025-12-11_high
-  model_base: gpt-5.2-2025-12-11
-  effort: high
-  cost_usd: null
-  model_display: null
-  organization: OpenAI
-  harness: null
-  harness_org: null
-  score: 0.8819
-  unit: fraction
-  raw_score: null
-  stderr: 0.0191
-  protocol: null
-  model_released_on: '2025-12-11'
-  run_date: '2025-12-11'
-  provenance: independent_run
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F3Q6osT8EYezayG7yfxkSpr.eval
-- benchmark: GPQA diamond
-  model_version: gpt-5.2-2025-12-11_medium
-  model_base: gpt-5.2-2025-12-11
-  effort: medium
-  cost_usd: null
-  model_display: null
-  organization: OpenAI
-  harness: null
-  harness_org: null
-  score: 0.8788
-  unit: fraction
-  raw_score: null
-  stderr: 0.0191
-  protocol: null
-  model_released_on: '2025-12-11'
-  run_date: '2025-12-11'
-  provenance: independent_run
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FMuhtxxvALeZZ37cSG5CVcc.eval
-- benchmark: GPQA diamond
-  model_version: gpt-5.2-2025-12-11_low
-  model_base: gpt-5.2-2025-12-11
-  effort: low
-  cost_usd: null
-  model_display: null
-  organization: OpenAI
-  harness: null
-  harness_org: null
-  score: 0.827
-  unit: fraction
-  raw_score: null
-  stderr: 0.0227
-  protocol: null
-  model_released_on: '2025-12-11'
-  run_date: '2025-12-11'
-  provenance: independent_run
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FoD4Jpoi75KWChqTPDaN9aB.eval
 - benchmark: HLE
   model_version: gpt-6-astra_unknown
   model_base: gpt-6-astra
@@ -3274,25 +3293,6 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-10-07'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: HLE
-  model_version: gpt-5.2-2025-12-11_unknown
-  model_base: gpt-5.2-2025-12-11
-  effort: null
-  cost_usd: null
-  model_display: gpt-5.2-2025-12-11
-  organization: OpenAI
-  harness: null
-  harness_org: null
-  score: 0.278
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-12-11'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -4467,6 +4467,111 @@ scores:
   provenance: independent_leaderboard
   source_url: https://cursor.com/cursorbench
   evidence_url: null
+- benchmark: CursorBench
+  model_version: gpt-6.3-astra_max
+  model_base: gpt-6.3-astra
+  effort: max
+  cost_usd: 11.36
+  model_display: GPT-6.3 Astra Max
+  organization: OpenAI
+  harness: Cursor
+  harness_org: null
+  score: 0.677
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '57249'
+    Steps per task: '86'
+  model_released_on: '2026-12-11'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: gpt-6.3-astra_xhigh
+  model_base: gpt-6.3-astra
+  effort: xhigh
+  cost_usd: 6.49
+  model_display: GPT-6.3 Astra Extra High
+  organization: OpenAI
+  harness: Cursor
+  harness_org: null
+  score: 0.644
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '22159'
+    Steps per task: '60'
+  model_released_on: '2026-12-11'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: gpt-6.3-astra_high
+  model_base: gpt-6.3-astra
+  effort: high
+  cost_usd: 4.27
+  model_display: GPT-6.3 Astra High
+  organization: OpenAI
+  harness: Cursor
+  harness_org: null
+  score: 0.621
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '15757'
+    Steps per task: '50'
+  model_released_on: '2026-12-11'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: gpt-6.3-astra_medium
+  model_base: gpt-6.3-astra
+  effort: medium
+  cost_usd: 1.86
+  model_display: GPT-6.3 Astra Medium
+  organization: OpenAI
+  harness: Cursor
+  harness_org: null
+  score: 0.565
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '7355'
+    Steps per task: '37'
+  model_released_on: '2026-12-11'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
+- benchmark: CursorBench
+  model_version: gpt-6.3-astra_low
+  model_base: gpt-6.3-astra
+  effort: low
+  cost_usd: 0.71
+  model_display: GPT-6.3 Astra Low
+  organization: OpenAI
+  harness: Cursor
+  harness_org: null
+  score: 0.445
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol:
+    Tokens per task: '2948'
+    Steps per task: '33'
+  model_released_on: '2026-12-11'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://cursor.com/cursorbench
+  evidence_url: null
 - benchmark: APEX-Agents
   model_version: gemini-4-carbon_unknown
   model_base: gemini-4-carbon
@@ -4558,6 +4663,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-11-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: APEX-Agents
+  model_version: gpt-6.3-astra_unknown
+  model_base: gpt-6.3-astra
+  effort: null
+  cost_usd: null
+  model_display: GPT-6.3 Astra
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.799
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-12-11'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -4943,6 +5067,25 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: APEX-Agents
+  model_version: glm-5.4_unknown
+  model_base: glm-5.4
+  effort: null
+  cost_usd: null
+  model_display: GLM-5.4
+  organization: Z.ai (Zhipu AI)
+  harness: null
+  harness_org: null
+  score: 0.62
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-23'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: APEX-Agents
   model_version: gpt-6.1-sol_max
   model_base: gpt-6.1-sol
   effort: max
@@ -5014,6 +5157,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-07-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: APEX-Agents
+  model_version: Ergo
+  model_base: Ergo
+  effort: null
+  cost_usd: null
+  model_display: Ergo 1.0
+  organization: Amazon
+  harness: null
+  harness_org: null
+  score: 0.572
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-12-01'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -6818,6 +6980,25 @@ scores:
   source_url: https://cognition.com/frontiercode
   evidence_url: null
 - benchmark: MirrorCode
+  model_version: hy4-fp8-modal_high
+  model_base: hy4-fp8-modal
+  effort: high
+  cost_usd: null
+  model_display: null
+  organization: Tencent
+  harness: null
+  harness_org: null
+  score: 0.4667
+  unit: fraction
+  raw_score: null
+  stderr: 0.1044
+  protocol: null
+  model_released_on: '2026-11-04'
+  run_date: '2026-12-12'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fa7Wi8gJqvpVJzRZUfUat9i.eval
+- benchmark: MirrorCode
   model_version: gpt-6.2-sol_max
   model_base: gpt-6.2-sol
   effort: max
@@ -6912,6 +7093,25 @@ scores:
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
   evidence_url: https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FS2mVtBattZSe5WZPkXNicA.eval
+- benchmark: MirrorCode
+  model_version: claude-fable-5-2_max
+  model_base: claude-fable-5-2
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: Anthropic
+  harness: null
+  harness_org: null
+  score: 0.9889
+  unit: fraction
+  raw_score: null
+  stderr: 0.0111
+  protocol: null
+  model_released_on: '2026-11-09'
+  run_date: '2026-11-06'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
 - benchmark: MirrorCode
   model_version: mistral-large-4-0_high
   model_base: mistral-large-4-0
@@ -7046,6 +7246,25 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: MirrorCode
+  model_version: gpt-5.6-sol_max
+  model_base: gpt-5.6-sol
+  effort: max
+  cost_usd: null
+  model_display: null
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.5556
+  unit: fraction
+  raw_score: null
+  stderr: 0.1099
+  protocol: null
+  model_released_on: '2026-07-09'
+  run_date: '2026-10-29'
+  provenance: independent_run
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: MirrorCode
   model_version: grok-4.7_xhigh
   model_base: grok-4.7
   effort: xhigh
@@ -7137,25 +7356,6 @@ scores:
   protocol: null
   model_released_on: '2026-11-17'
   run_date: '2026-10-27'
-  provenance: independent_run
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: MirrorCode
-  model_version: gpt-5.2-2025-12-11_xhigh
-  model_base: gpt-5.2-2025-12-11
-  effort: xhigh
-  cost_usd: null
-  model_display: null
-  organization: OpenAI
-  harness: null
-  harness_org: null
-  score: 0.3222
-  unit: fraction
-  raw_score: null
-  stderr: 0.0996
-  protocol: null
-  model_released_on: '2025-12-11'
-  run_date: '2026-10-21'
   provenance: independent_run
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
@@ -8242,6 +8442,25 @@ scores:
   provenance: independent_leaderboard
   source_url: https://surgehq.ai/benchmarks/gdp-pdf
   evidence_url: null
+- benchmark: GDP.pdf
+  model_version: gpt-6.3-astra_max
+  model_base: gpt-6.3-astra
+  effort: max
+  cost_usd: null
+  model_display: GPT 6.3 Astra (Max reasoning)
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.553
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-12-11'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://surgehq.ai/benchmarks/gdp-pdf
+  evidence_url: null
 - benchmark: Remote Labor Index
   model_version: claude-fable-5-2_unknown
   model_base: claude-fable-5-2
@@ -8257,6 +8476,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-11-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: Remote Labor Index
+  model_version: gemini-4-neon_unknown
+  model_base: gemini-4-neon
+  effort: null
+  cost_usd: null
+  model_display: Gemini 4 Neon
+  organization: Google DeepMind
+  harness: null
+  harness_org: null
+  score: 0.2333
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-18'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -8357,25 +8595,6 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: Remote Labor Index
-  model_version: claude-fable-5
-  model_base: claude-fable-5
-  effort: null
-  cost_usd: null
-  model_display: Fable-5
-  organization: Anthropic
-  harness: null
-  harness_org: null
-  score: 0.161
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2026-06-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: Remote Labor Index
   model_version: claude-fable-5_unknown
   model_base: claude-fable-5
   effort: null
@@ -8390,6 +8609,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-06-09'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: Remote Labor Index
+  model_version: gemini-4-hydrogen_unknown
+  model_base: gemini-4-hydrogen
+  effort: null
+  cost_usd: null
+  model_display: Gemini 4 Hydrogen
+  organization: Google DeepMind
+  harness: null
+  harness_org: null
+  score: 0.15
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-12'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -8504,44 +8742,6 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-02-05'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: Remote Labor Index
-  model_version: gpt-5.2-2025-12-11_medium
-  model_base: gpt-5.2-2025-12-11
-  effort: medium
-  cost_usd: null
-  model_display: gpt-5.2-2025-12-11 (medium)
-  organization: OpenAI
-  harness: null
-  harness_org: null
-  score: 0.025
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-12-11'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: Remote Labor Index
-  model_version: gpt-5.2-2025-12-11_unknown
-  model_base: gpt-5.2-2025-12-11
-  effort: null
-  cost_usd: null
-  model_display: gpt-5.2-2025-12-11 (default)
-  organization: OpenAI
-  harness: null
-  harness_org: null
-  score: 0.0208
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-12-11'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -8965,28 +9165,6 @@ scores:
   source_url: https://htihle.github.io/weirdml.html
   evidence_url: null
 - benchmark: WeirdML v3
-  model_version: gpt-5.2-2025-12-11_xhigh
-  model_base: gpt-5.2-2025-12-11
-  effort: xhigh
-  cost_usd: 9.2902
-  model_display: GPT-5.2 (xhigh)
-  organization: OpenAI
-  harness: Codex CLI
-  harness_org: null
-  score: 0.0501
-  unit: fraction
-  raw_score: null
-  stderr: 0.0051
-  protocol:
-    Harness version: codex_cli:0.156.0
-    Runs: '86'
-    Max performance: '0.09720329675324677'
-  model_released_on: '2025-12-11'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://htihle.github.io/weirdml.html
-  evidence_url: null
-- benchmark: WeirdML v3
   model_version: mistral-large-4-0_high
   model_base: mistral-large-4-0
   effort: high
@@ -9157,6 +9335,25 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
+  model_version: gpt-6.3-astra_max
+  model_base: gpt-6.3-astra
+  effort: max
+  cost_usd: null
+  model_display: GPT-6.3 Astra (Max)
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.9583
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-12-11'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
   model_version: gpt-6-astra_max
   model_base: gpt-6-astra
   effort: max
@@ -9233,6 +9430,25 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
+  model_version: gpt-6.3-astra_xhigh
+  model_base: gpt-6.3-astra
+  effort: xhigh
+  cost_usd: null
+  model_display: GPT-6.3 Astra (XHigh)
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.9417
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-12-11'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
   model_version: claude-fable-5-2_xhigh
   model_base: claude-fable-5-2
   effort: xhigh
@@ -9276,6 +9492,25 @@ scores:
   effort: low
   cost_usd: null
   model_display: Gemini 4 Neon (Low)
+  organization: Google DeepMind
+  harness: null
+  harness_org: null
+  score: 0.9375
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-11-18'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
+  model_version: gemini-4-neon_xhigh
+  model_base: gemini-4-neon
+  effort: xhigh
+  cost_usd: null
+  model_display: Gemini 4 Neon (XHigh)
   organization: Google DeepMind
   harness: null
   harness_org: null
@@ -9342,6 +9577,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-11-17'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
+  model_version: gpt-6.3-astra_high
+  model_base: gpt-6.3-astra
+  effort: high
+  cost_usd: null
+  model_display: GPT-6.3 Astra (High)
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.9333
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-12-11'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -9765,6 +10019,25 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
+  model_version: gpt-6.3-astra_medium
+  model_base: gpt-6.3-astra
+  effort: medium
+  cost_usd: null
+  model_display: GPT-6.3 Astra (Medium)
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.8958
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-12-11'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
   model_version: claude-fable-5_max
   model_base: claude-fable-5
   effort: max
@@ -10007,6 +10280,25 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-09-01'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
+  model_version: gpt-6.3-astra_low
+  model_base: gpt-6.3-astra
+  effort: low
+  cost_usd: null
+  model_display: GPT-6.3 Astra (Low)
+  organization: OpenAI
+  harness: null
+  harness_org: null
+  score: 0.8625
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-12-11'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -10482,25 +10774,6 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-09-02'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: ARC-AGI-2
-  model_version: gemini-3.1-pro-preview
-  model_base: gemini-3.1-pro-preview
-  effort: null
-  cost_usd: 0.9622
-  model_display: Gemini 3.1 Pro (Preview
-  organization: Google DeepMind
-  harness: null
-  harness_org: null
-  score: 0.771
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2026-02-19'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -11650,6 +11923,25 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
+  model_version: Ergo
+  model_base: Ergo
+  effort: null
+  cost_usd: null
+  model_display: Amazon Ergo 1.0
+  organization: Amazon
+  harness: null
+  harness_org: null
+  score: 0.5542
+  unit: fraction
+  raw_score: null
+  stderr: null
+  protocol: null
+  model_released_on: '2026-12-01'
+  run_date: null
+  provenance: independent_leaderboard
+  source_url: https://epoch.ai/benchmarks
+  evidence_url: null
+- benchmark: ARC-AGI-2
   model_version: kimi-k3_high
   model_base: kimi-k3
   effort: high
@@ -11669,25 +11961,6 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
-  model_version: gpt-5.2-pro-2025-12-11_high
-  model_base: gpt-5.2-pro-2025-12-11
-  effort: high
-  cost_usd: 15.721
-  model_display: GPT-5.2 Pro (High)
-  organization: OpenAI
-  harness: null
-  harness_org: null
-  score: 0.5416
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-12-11'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: ARC-AGI-2
   model_version: gemini-3.7-flash_low
   model_base: gemini-3.7-flash
   effort: low
@@ -11702,63 +11975,6 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-08-13'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: ARC-AGI-2
-  model_version: gpt-5.2-2025-12-11_xhigh
-  model_base: gpt-5.2-2025-12-11
-  effort: xhigh
-  cost_usd: 1.8982
-  model_display: GPT-5.2 (X-High)
-  organization: OpenAI
-  harness: null
-  harness_org: null
-  score: 0.5291
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-12-11'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: ARC-AGI-2
-  model_version: gpt-5.2-2025-12-11_xhigh
-  model_base: gpt-5.2-2025-12-11
-  effort: xhigh
-  cost_usd: null
-  model_display: GPT-5.2 (xHigh)
-  organization: OpenAI
-  harness: null
-  harness_org: null
-  score: 0.5291
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-12-11'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: ARC-AGI-2
-  model_version: gpt-5.2-2025-12-11_xhigh
-  model_base: gpt-5.2-2025-12-11
-  effort: xhigh
-  cost_usd: null
-  model_display: GPT-5.2 (XHigh)
-  organization: OpenAI
-  harness: null
-  harness_org: null
-  score: 0.5291
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-12-11'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -11973,25 +12189,6 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
-  model_version: gpt-5.2-2025-12-11_high
-  model_base: gpt-5.2-2025-12-11
-  effort: high
-  cost_usd: 1.393
-  model_display: GPT-5.2 (High)
-  organization: OpenAI
-  harness: null
-  harness_org: null
-  score: 0.4333
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-12-11'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: ARC-AGI-2
   model_version: gpt-5.6-sol_low
   model_base: gpt-5.6-sol
   effort: low
@@ -12087,25 +12284,6 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
-  model_version: gpt-5.2-pro-2025-12-11_medium
-  model_base: gpt-5.2-pro-2025-12-11
-  effort: medium
-  cost_usd: 8.9928
-  model_display: GPT-5.2 Pro (Medium)
-  organization: OpenAI
-  harness: null
-  harness_org: null
-  score: 0.3847
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-12-11'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: ARC-AGI-2
   model_version: gpt-5.6-terra_medium
   model_base: gpt-5.6-terra
   effort: medium
@@ -12139,25 +12317,6 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-07-15'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: ARC-AGI-2
-  model_version: gemini-3-flash-preview
-  model_base: gemini-3-flash-preview
-  effort: null
-  cost_usd: null
-  model_display: Gemini 3 Flash Preview (High)
-  organization: Google DeepMind
-  harness: null
-  harness_org: null
-  score: 0.3361
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-12-17'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -12410,25 +12569,6 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
-  model_version: gpt-5.2-2025-12-11_medium
-  model_base: gpt-5.2-2025-12-11
-  effort: medium
-  cost_usd: 0.7594
-  model_display: GPT-5.2 (Medium)
-  organization: OpenAI
-  harness: null
-  harness_org: null
-  score: 0.2667
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-12-11'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: ARC-AGI-2
   model_version: claude-sonnet-5-5_low
   model_base: claude-sonnet-5-5
   effort: low
@@ -12676,25 +12816,6 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
-  model_version: gemini-3-flash-preview
-  model_base: gemini-3-flash-preview
-  effort: null
-  cost_usd: null
-  model_display: Gemini 3 Flash Preview (Medium)
-  organization: Google DeepMind
-  harness: null
-  harness_org: null
-  score: 0.1278
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-12-17'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: ARC-AGI-2
   model_version: kimi-k3_low
   model_base: kimi-k3
   effort: low
@@ -12766,25 +12887,6 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-07-21'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: ARC-AGI-2
-  model_version: gpt-5.2-2025-12-11_low
-  model_base: gpt-5.2-2025-12-11
-  effort: low
-  cost_usd: 0.2642
-  model_display: GPT-5.2 (Low)
-  organization: OpenAI
-  harness: null
-  harness_org: null
-  score: 0.0972
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-12-11'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -13075,25 +13177,6 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
-  model_version: gemini-3-flash-preview
-  model_base: gemini-3-flash-preview
-  effort: null
-  cost_usd: null
-  model_display: Gemini 3 Flash Preview (Minimal)
-  organization: Google DeepMind
-  harness: null
-  harness_org: null
-  score: 0.0333
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-12-17'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: ARC-AGI-2
   model_version: beam-1.0_low
   model_base: beam-1.0
   effort: low
@@ -13284,25 +13367,6 @@ scores:
   source_url: https://epoch.ai/benchmarks
   evidence_url: null
 - benchmark: ARC-AGI-2
-  model_version: gemini-3-flash-preview
-  model_base: gemini-3-flash-preview
-  effort: null
-  cost_usd: null
-  model_display: Gemini 3 Flash Preview (Low)
-  organization: Google DeepMind
-  harness: null
-  harness_org: null
-  score: 0.0125
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-12-17'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: ARC-AGI-2
   model_version: deepseek-v4.1-flash_none
   model_base: deepseek-v4.1-flash
   effort: null
@@ -13374,25 +13438,6 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-08-13'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://epoch.ai/benchmarks
-  evidence_url: null
-- benchmark: ARC-AGI-2
-  model_version: gpt-5.2-2025-12-11_unknown
-  model_base: gpt-5.2-2025-12-11
-  effort: null
-  cost_usd: null
-  model_display: GPT-5.2
-  organization: OpenAI
-  harness: null
-  harness_org: null
-  score: 0.0083
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-12-11'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://epoch.ai/benchmarks
@@ -14799,25 +14844,6 @@ scores:
   stderr: null
   protocol: null
   model_released_on: '2026-02-02'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://artificialanalysis.ai/evaluations/scicode
-  evidence_url: null
-- benchmark: SciCode
-  model_version: devstral-small-2512
-  model_base: devstral-small-2512
-  effort: null
-  cost_usd: null
-  model_display: Devstral Small 2
-  organization: Mistral AI
-  harness: null
-  harness_org: null
-  score: 0.2882
-  unit: fraction
-  raw_score: null
-  stderr: null
-  protocol: null
-  model_released_on: '2025-12-09'
   run_date: null
   provenance: independent_leaderboard
   source_url: https://artificialanalysis.ai/evaluations/scicode
@@ -17292,1593 +17318,6 @@ scores:
   provenance: independent_leaderboard
   source_url: https://artificialanalysis.ai/evaluations/scicode
   evidence_url: null
-- benchmark: DeepSWE
-  model_version: gpt-5.6-sol_max
-  model_base: gpt-5.6-sol
-  effort: max
-  cost_usd: 8.3864
-  model_display: gpt-5-6-sol (max)
-  organization: OpenAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.7267
-  unit: fraction
-  raw_score: null
-  stderr: 0.0144
-  protocol:
-    Pass@4: '0.8584070796460178'
-    Mean output tokens: '60013.64444444444'
-    Mean agent steps: '61.25333333333333'
-    Runs: '4'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gpt-5.6-sol_xhigh
-  model_base: gpt-5.6-sol
-  effort: xhigh
-  cost_usd: 4.7037
-  model_display: gpt-5-6-sol (xhigh)
-  organization: OpenAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.7073
-  unit: fraction
-  raw_score: null
-  stderr: 0.0042
-  protocol:
-    Pass@4: '0.8584070796460178'
-    Mean output tokens: '40744.59201773836'
-    Mean agent steps: '44.0'
-    Runs: '4'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: claude-fable-5_xhigh
-  model_base: claude-fable-5
-  effort: xhigh
-  cost_usd: 13.4145
-  model_display: claude-fable-5 (xhigh)
-  organization: Anthropic
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.6991
-  unit: fraction
-  raw_score: null
-  stderr: 0.0166
-  protocol:
-    Pass@4: '0.8849557522123894'
-    Mean output tokens: '80352.1703539823'
-    Mean agent steps: '68.40044247787611'
-    Runs: '4'
-  model_released_on: '2026-06-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: claude-fable-5_max
-  model_base: claude-fable-5
-  effort: max
-  cost_usd: 21.6347
-  model_display: claude-fable-5 (max)
-  organization: Anthropic
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.6972
-  unit: fraction
-  raw_score: null
-  stderr: 0.0206
-  protocol:
-    Pass@4: '0.84070796460177'
-    Mean output tokens: '118592.77293577982'
-    Mean agent steps: '88.4288990825688'
-    Runs: '4'
-  model_released_on: '2026-06-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gpt-5.6-terra_max
-  model_base: gpt-5.6-terra
-  effort: max
-  cost_usd: 4.9458
-  model_display: gpt-5-6-terra (max)
-  organization: OpenAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.6962
-  unit: fraction
-  raw_score: null
-  stderr: 0.013
-  protocol:
-    Pass@4: '0.8849557522123894'
-    Mean output tokens: '71938.62527716186'
-    Mean agent steps: '75.9290465631929'
-    Runs: '4'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gpt-5.6-sol_high
-  model_base: gpt-5.6-sol
-  effort: high
-  cost_usd: 3.4698
-  model_display: gpt-5-6-sol (high)
-  organization: OpenAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.694
-  unit: fraction
-  raw_score: null
-  stderr: 0.0073
-  protocol:
-    Pass@4: '0.8672566371681416'
-    Mean output tokens: '28450.31929046563'
-    Mean agent steps: '36.889135254988915'
-    Runs: '4'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: claude-fable-5_high
-  model_base: claude-fable-5
-  effort: high
-  cost_usd: 9.1776
-  model_display: claude-fable-5 (high)
-  organization: Anthropic
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.686
-  unit: fraction
-  raw_score: null
-  stderr: 0.0057
-  protocol:
-    Pass@4: '0.8672566371681416'
-    Mean output tokens: '57287.06976744186'
-    Mean agent steps: '58.73720930232558'
-    Runs: '4'
-  model_released_on: '2026-06-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gpt-5.6-luna_max
-  model_base: gpt-5.6-luna
-  effort: max
-  cost_usd: 3.0281
-  model_display: gpt-5-6-luna (max)
-  organization: OpenAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.6719
-  unit: fraction
-  raw_score: null
-  stderr: 0.0204
-  protocol:
-    Pass@4: '0.9026548672566371'
-    Mean output tokens: '73399.70758928571'
-    Mean agent steps: '101.68080357142857'
-    Runs: '4'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gpt-5.5_xhigh
-  model_base: gpt-5.5
-  effort: xhigh
-  cost_usd: 7.2262
-  model_display: gpt-5-5 (xhigh)
-  organization: OpenAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.6704
-  unit: fraction
-  raw_score: null
-  stderr: 0.033
-  protocol:
-    Pass@4: '0.8849557522123894'
-    Mean output tokens: '46294.72345132743'
-    Mean agent steps: '82.01548672566372'
-    Runs: '4'
-  model_released_on: '2026-04-23'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gpt-5.5_high
-  model_base: gpt-5.5
-  effort: high
-  cost_usd: 5.1004
-  model_display: gpt-5-5 (high)
-  organization: OpenAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.6438
-  unit: fraction
-  raw_score: null
-  stderr: 0.0159
-  protocol:
-    Pass@4: '0.9026548672566371'
-    Mean output tokens: '31159.49778761062'
-    Mean agent steps: '61.924778761061944'
-    Runs: '4'
-  model_released_on: '2026-04-23'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gpt-5.6-sol_medium
-  model_base: gpt-5.6-sol
-  effort: medium
-  cost_usd: 1.862
-  model_display: gpt-5-6-sol (medium)
-  organization: OpenAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.6106
-  unit: fraction
-  raw_score: null
-  stderr: 0.0081
-  protocol:
-    Pass@4: '0.8053097345132745'
-    Mean output tokens: '18425.216814159292'
-    Mean agent steps: '30.913716814159294'
-    Runs: '4'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gpt-5.6-terra_xhigh
-  model_base: gpt-5.6-terra
-  effort: xhigh
-  cost_usd: 2.1272
-  model_display: gpt-5-6-terra (xhigh)
-  organization: OpenAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.6018
-  unit: fraction
-  raw_score: null
-  stderr: 0.0108
-  protocol:
-    Pass@4: '0.8053097345132745'
-    Mean output tokens: '39616.53982300885'
-    Mean agent steps: '43.06637168141593'
-    Runs: '4'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: claude-opus-4-8_max
-  model_base: claude-opus-4-8
-  effort: max
-  cost_usd: 13.2226
-  model_display: claude-opus-4-8 (max)
-  organization: Anthropic
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.5897
-  unit: fraction
-  raw_score: null
-  stderr: 0.009
-  protocol:
-    Pass@4: '0.7927927927927928'
-    Mean output tokens: '135031.67132867133'
-    Mean agent steps: '120.0'
-    Runs: '4'
-  model_released_on: '2026-05-28'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gpt-5.6-luna_xhigh
-  model_base: gpt-5.6-luna
-  effort: xhigh
-  cost_usd: 1.5356
-  model_display: gpt-5-6-luna (xhigh)
-  organization: OpenAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.5686
-  unit: fraction
-  raw_score: null
-  stderr: 0.0111
-  protocol:
-    Pass@4: '0.7876106194690266'
-    Mean output tokens: '44677.900442477876'
-    Mean agent steps: '71.09955752212389'
-    Runs: '4'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: claude-opus-4-8_xhigh
-  model_base: claude-opus-4-8
-  effort: xhigh
-  cost_usd: 8.0064
-  model_display: claude-opus-4-8 (xhigh)
-  organization: Anthropic
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.5436
-  unit: fraction
-  raw_score: null
-  stderr: 0.0189
-  protocol:
-    Pass@4: '0.8053097345132745'
-    Mean output tokens: '86088.7874720358'
-    Mean agent steps: '94.64429530201342'
-    Runs: '4'
-  model_released_on: '2026-05-28'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gpt-5.5_medium
-  model_base: gpt-5.5
-  effort: medium
-  cost_usd: 2.7493
-  model_display: gpt-5-5 (medium)
-  organization: OpenAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.5398
-  unit: fraction
-  raw_score: null
-  stderr: 0.013
-  protocol:
-    Pass@4: '0.7787610619469026'
-    Mean output tokens: '19625.433628318584'
-    Mean agent steps: '45.982300884955755'
-    Runs: '4'
-  model_released_on: '2026-04-23'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: claude-sonnet-5_max
-  model_base: claude-sonnet-5
-  effort: max
-  cost_usd: 26.3999
-  model_display: claude-sonnet-5 (max)
-  organization: Anthropic
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.5385
-  unit: fraction
-  raw_score: null
-  stderr: 0.0216
-  protocol:
-    Pass@4: '0.7876106194690266'
-    Mean output tokens: '214117.54977375566'
-    Mean agent steps: '268.4547511312217'
-    Runs: '4'
-  model_released_on: '2026-06-30'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gpt-5.6-terra_high
-  model_base: gpt-5.6-terra
-  effort: high
-  cost_usd: 1.1344
-  model_display: gpt-5-6-terra (high)
-  organization: OpenAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.5376
-  unit: fraction
-  raw_score: null
-  stderr: 0.0221
-  protocol:
-    Pass@4: '0.8053097345132745'
-    Mean output tokens: '21517.03982300885'
-    Mean agent steps: '33.51327433628319'
-    Runs: '4'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: muse-spark-1.1
-  model_base: muse-spark-1.1
-  effort: xhigh
-  cost_usd: 2.3611
-  model_display: muse-spark-1-1 (xhigh)
-  organization: Meta AI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.5332
-  unit: fraction
-  raw_score: null
-  stderr: 0.0155
-  protocol:
-    Pass@4: '0.7964601769911505'
-    Mean output tokens: '74008.4203539823'
-    Mean agent steps: '95.82522123893806'
-    Runs: '4'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: claude-opus-4-8_high
-  model_base: claude-opus-4-8
-  effort: high
-  cost_usd: 4.2819
-  model_display: claude-opus-4-8 (high)
-  organization: Anthropic
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.5177
-  unit: fraction
-  raw_score: null
-  stderr: 0.0233
-  protocol:
-    Pass@4: '0.7787610619469026'
-    Mean output tokens: '50063.52654867257'
-    Mean agent steps: '72.5'
-    Runs: '4'
-  model_released_on: '2026-05-28'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gpt-5.4-2026-03-05_xhigh
-  model_base: gpt-5.4-2026-03-05
-  effort: xhigh
-  cost_usd: 5.6525
-  model_display: gpt-5-4 (xhigh)
-  organization: OpenAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.5177
-  unit: fraction
-  raw_score: null
-  stderr: 0.0077
-  protocol:
-    Pass@4: '0.7787610619469026'
-    Mean output tokens: '71408.87389380531'
-    Mean agent steps: '70.47123893805309'
-    Runs: '4'
-  model_released_on: '2026-03-05'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: claude-sonnet-5_xhigh
-  model_base: claude-sonnet-5
-  effort: xhigh
-  cost_usd: 11.8906
-  model_display: claude-sonnet-5 (xhigh)
-  organization: Anthropic
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.4967
-  unit: fraction
-  raw_score: null
-  stderr: 0.0176
-  protocol:
-    Pass@4: '0.7522123893805309'
-    Mean output tokens: '120698.59201773835'
-    Mean agent steps: '185.53215077605321'
-    Runs: '4'
-  model_released_on: '2026-06-30'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: claude-opus-4-8_medium
-  model_base: claude-opus-4-8
-  effort: medium
-  cost_usd: 3.4439
-  model_display: claude-opus-4-8 (medium)
-  organization: Anthropic
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.4867
-  unit: fraction
-  raw_score: null
-  stderr: 0.0114
-  protocol:
-    Pass@4: '0.7610619469026548'
-    Mean output tokens: '41313.45132743363'
-    Mean agent steps: '65.57300884955752'
-    Runs: '4'
-  model_released_on: '2026-05-28'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: claude-sonnet-5_high
-  model_base: claude-sonnet-5
-  effort: high
-  cost_usd: 7.4256
-  model_display: claude-sonnet-5 (high)
-  organization: Anthropic
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.4823
-  unit: fraction
-  raw_score: null
-  stderr: 0.023
-  protocol:
-    Pass@4: '0.7964601769911505'
-    Mean output tokens: '87294.75609756098'
-    Mean agent steps: '146.57649667405764'
-    Runs: '4'
-  model_released_on: '2026-06-30'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gpt-5.6-sol_low
-  model_base: gpt-5.6-sol
-  effort: low
-  cost_usd: 1.0743
-  model_display: gpt-5-6-sol (low)
-  organization: OpenAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.4535
-  unit: fraction
-  raw_score: null
-  stderr: 0.0122
-  protocol:
-    Pass@4: '0.7168141592920354'
-    Mean output tokens: '10579.141592920354'
-    Mean agent steps: '23.358407079646017'
-    Runs: '4'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gpt-5.6-luna_high
-  model_base: gpt-5.6-luna
-  effort: high
-  cost_usd: 0.7779
-  model_display: gpt-5-6-luna (high)
-  organization: OpenAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.4425
-  unit: fraction
-  raw_score: null
-  stderr: 0.0149
-  protocol:
-    Pass@4: '0.7522123893805309'
-    Mean output tokens: '25778.274336283186'
-    Mean agent steps: '49.02212389380531'
-    Runs: '4'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: glm-5.2_max
-  model_base: glm-5.2
-  effort: max
-  cost_usd: 3.9199
-  model_display: glm-5-2 (max)
-  organization: Z.ai (Zhipu AI)
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.4378
-  unit: fraction
-  raw_score: null
-  stderr: 0.0088
-  protocol:
-    Pass@4: '0.7699115044247787'
-    Mean output tokens: '78175.30666666667'
-    Mean agent steps: '129.12666666666667'
-    Runs: '4'
-  model_released_on: '2026-06-16'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: claude-opus-4-8_low
-  model_base: claude-opus-4-8
-  effort: low
-  cost_usd: 2.2934
-  model_display: claude-opus-4-8 (low)
-  organization: Anthropic
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.408
-  unit: fraction
-  raw_score: null
-  stderr: 0.0075
-  protocol:
-    Pass@4: '0.6814159292035398'
-    Mean output tokens: '28922.736141906873'
-    Mean agent steps: '53.97782705099778'
-    Runs: '4'
-  model_released_on: '2026-05-28'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: glm-5.2_high
-  model_base: glm-5.2
-  effort: high
-  cost_usd: 2.8355
-  model_display: glm-5-2 (high)
-  organization: Z.ai (Zhipu AI)
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.3628
-  unit: fraction
-  raw_score: null
-  stderr: 0.0242
-  protocol:
-    Pass@4: '0.6814159292035398'
-    Mean output tokens: '54245.50442477876'
-    Mean agent steps: '121.88274336283186'
-    Runs: '4'
-  model_released_on: '2026-06-16'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gpt-5.6-terra_medium
-  model_base: gpt-5.6-terra
-  effort: medium
-  cost_usd: 0.5832
-  model_display: gpt-5-6-terra (medium)
-  organization: OpenAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.3511
-  unit: fraction
-  raw_score: null
-  stderr: 0.0173
-  protocol:
-    Pass@4: '0.6017699115044248'
-    Mean output tokens: '11746.56'
-    Mean agent steps: '25.14666666666667'
-    Runs: '4'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: kimi-k2.7-code
-  model_base: kimi-k2.7-code
-  effort: null
-  cost_usd: 2.8155
-  model_display: kimi-k2-7-code
-  organization: Moonshot
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.3053
-  unit: fraction
-  raw_score: null
-  stderr: 0.0026
-  protocol:
-    Pass@4: '0.6106194690265486'
-    Mean output tokens: '59297.24778761062'
-    Mean agent steps: '149.1150442477876'
-    Runs: '4'
-  model_released_on: '2026-06-12'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: claude-sonnet-4-6_high
-  model_base: claude-sonnet-4-6
-  effort: high
-  cost_usd: 5.5224
-  model_display: claude-sonnet-4-6 (high)
-  organization: Anthropic
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.2993
-  unit: fraction
-  raw_score: null
-  stderr: 0.0209
-  protocol:
-    Pass@4: '0.5663716814159292'
-    Mean output tokens: '76160.31263858093'
-    Mean agent steps: '133.65853658536585'
-    Runs: '4'
-  model_released_on: '2026-02-17'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gpt-5.5_low
-  model_base: gpt-5.5
-  effort: low
-  cost_usd: 1.2002
-  model_display: gpt-5-5 (low)
-  organization: OpenAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.2699
-  unit: fraction
-  raw_score: null
-  stderr: 0.0117
-  protocol:
-    Pass@4: '0.4778761061946903'
-    Mean output tokens: '9442.774336283186'
-    Mean agent steps: '28.06637168141593'
-    Runs: '4'
-  model_released_on: '2026-04-23'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gpt-5.6-terra_low
-  model_base: gpt-5.6-terra
-  effort: low
-  cost_usd: 0.4277
-  model_display: gpt-5-6-terra (low)
-  organization: OpenAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.2405
-  unit: fraction
-  raw_score: null
-  stderr: 0.004
-  protocol:
-    Pass@4: '0.4424778761061947'
-    Mean output tokens: '8572.26280623608'
-    Mean agent steps: '21.456570155902003'
-    Runs: '4'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gemini-3.1-pro-preview
-  model_base: gemini-3.1-pro-preview
-  effort: high
-  cost_usd: 2.1434
-  model_display: gemini-3-1-pro-preview (high)
-  organization: Google DeepMind
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.1173
-  unit: fraction
-  raw_score: null
-  stderr: 0.0076
-  protocol:
-    Pass@4: '0.2831858407079646'
-    Mean output tokens: '28368.884444444444'
-    Mean agent steps: '75.56444444444445'
-    Runs: '4'
-  model_released_on: '2026-02-19'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gpt-5.6-luna_medium
-  model_base: gpt-5.6-luna
-  effort: medium
-  cost_usd: 0.2163
-  model_display: gpt-5-6-luna (medium)
-  organization: OpenAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.1128
-  unit: fraction
-  raw_score: null
-  stderr: 0.0042
-  protocol:
-    Pass@4: '0.2743362831858407'
-    Mean output tokens: '8179.570796460177'
-    Mean agent steps: '23.67699115044248'
-    Runs: '4'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gpt-5.6-luna_low
-  model_base: gpt-5.6-luna
-  effort: low
-  cost_usd: 0.0724
-  model_display: gpt-5-6-luna (low)
-  organization: OpenAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.0155
-  unit: fraction
-  raw_score: null
-  stderr: 0.0042
-  protocol:
-    Pass@4: '0.04424778761061947'
-    Mean output tokens: '3127.754424778761'
-    Mean agent steps: '12.464601769911505'
-    Runs: '4'
-  model_released_on: '2026-07-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: claude-opus-5_max
-  model_base: claude-opus-5
-  effort: max
-  cost_usd: 11.8376
-  model_display: claude-opus-5 (max)
-  organization: Anthropic
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.7365
-  unit: fraction
-  raw_score: null
-  stderr: 0.0198
-  protocol:
-    Pass@4: '0.8849557522123894'
-    Mean output tokens: '117565.6936936937'
-    Mean agent steps: '99.0427927927928'
-    Runs: '4'
-  model_released_on: '2026-07-24'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: claude-opus-5_xhigh
-  model_base: claude-opus-5
-  effort: xhigh
-  cost_usd: 9.0722
-  model_display: claude-opus-5 (xhigh)
-  organization: Anthropic
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.7315
-  unit: fraction
-  raw_score: null
-  stderr: 0.0156
-  protocol:
-    Pass@4: '0.8584070796460178'
-    Mean output tokens: '91672.01565995526'
-    Mean agent steps: '88.7248322147651'
-    Runs: '4'
-  model_released_on: '2026-07-24'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: claude-opus-5_high
-  model_base: claude-opus-5
-  effort: high
-  cost_usd: 6.0761
-  model_display: claude-opus-5 (high)
-  organization: Anthropic
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.7283
-  unit: fraction
-  raw_score: null
-  stderr: 0.0099
-  protocol:
-    Pass@4: '0.8761061946902655'
-    Mean output tokens: '64207.43429844098'
-    Mean agent steps: '72.92204899777283'
-    Runs: '4'
-  model_released_on: '2026-07-24'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: claude-opus-5_medium
-  model_base: claude-opus-5
-  effort: medium
-  cost_usd: 3.2898
-  model_display: claude-opus-5 (medium)
-  organization: Anthropic
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.689
-  unit: fraction
-  raw_score: null
-  stderr: 0.006
-  protocol:
-    Pass@4: '0.8938053097345133'
-    Mean output tokens: '36981.530201342284'
-    Mean agent steps: '52.29530201342282'
-    Runs: '4'
-  model_released_on: '2026-07-24'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: kimi-k3_max
-  model_base: kimi-k3
-  effort: max
-  cost_usd: 4.6547
-  model_display: kimi-k3 (max)
-  organization: Moonshot
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.6851
-  unit: fraction
-  raw_score: null
-  stderr: 0.0231
-  protocol:
-    Pass@4: '0.8938053097345133'
-    Mean output tokens: '81499.84257206209'
-    Mean agent steps: '97.58758314855876'
-    Runs: '4'
-  model_released_on: '2026-07-16'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: claude-fable-5_medium
-  model_base: claude-fable-5
-  effort: medium
-  cost_usd: 6.0882
-  model_display: claude-fable-5 (medium)
-  organization: Anthropic
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.6537
-  unit: fraction
-  raw_score: null
-  stderr: 0.0226
-  protocol:
-    Pass@4: '0.831858407079646'
-    Mean output tokens: '40201.35321100918'
-    Mean agent steps: '48.36697247706422'
-    Runs: '4'
-  model_released_on: '2026-06-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: claude-fable-5_low
-  model_base: claude-fable-5
-  effort: low
-  cost_usd: 3.7579
-  model_display: claude-fable-5 (low)
-  organization: Anthropic
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.5958
-  unit: fraction
-  raw_score: null
-  stderr: 0.0143
-  protocol:
-    Pass@4: '0.8141592920353984'
-    Mean output tokens: '25242.833718244805'
-    Mean agent steps: '37.79907621247113'
-    Runs: '4'
-  model_released_on: '2026-06-09'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: claude-opus-5_low
-  model_base: claude-opus-5
-  effort: low
-  cost_usd: 1.6626
-  model_display: claude-opus-5 (low)
-  organization: Anthropic
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.5813
-  unit: fraction
-  raw_score: null
-  stderr: 0.0119
-  protocol:
-    Pass@4: '0.8495575221238939'
-    Mean output tokens: '19884.3140311804'
-    Mean agent steps: '35.641425389755014'
-    Runs: '4'
-  model_released_on: '2026-07-24'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: grok-4.5_high
-  model_base: grok-4.5
-  effort: high
-  cost_usd: 2.4157
-  model_display: grok-4-5 (high)
-  organization: xAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.5376
-  unit: fraction
-  raw_score: null
-  stderr: 0.0116
-  protocol:
-    Pass@4: '0.7787610619469026'
-    Mean output tokens: '35525.33185840708'
-    Mean agent steps: '61.33185840707964'
-    Runs: '4'
-  model_released_on: '2026-07-08'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gemini-3.6-flash_high
-  model_base: gemini-3.6-flash
-  effort: high
-  cost_usd: 4.419
-  model_display: gemini-3-6-flash (high)
-  organization: Google DeepMind
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.4668
-  unit: fraction
-  raw_score: null
-  stderr: 0.0189
-  protocol:
-    Pass@4: '0.7522123893805309'
-    Mean output tokens: '95844.86222222222'
-    Mean agent steps: '116.73333333333333'
-    Runs: '4'
-  model_released_on: '2026-07-21'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: claude-sonnet-5_medium
-  model_base: claude-sonnet-5
-  effort: medium
-  cost_usd: 4.079
-  model_display: claude-sonnet-5 (medium)
-  organization: Anthropic
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.3978
-  unit: fraction
-  raw_score: null
-  stderr: 0.016
-  protocol:
-    Pass@4: '0.6460176991150443'
-    Mean output tokens: '56816.753333333334'
-    Mean agent steps: '107.61111111111111'
-    Runs: '4'
-  model_released_on: '2026-06-30'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gemini-3.5-flash_medium
-  model_base: gemini-3.5-flash
-  effort: medium
-  cost_usd: 7.3418
-  model_display: gemini-3-5-flash (medium)
-  organization: Google DeepMind
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.3739
-  unit: fraction
-  raw_score: null
-  stderr: 0.0091
-  protocol:
-    Pass@4: '0.6637168141592921'
-    Mean output tokens: '275777.50884955755'
-    Mean agent steps: '85.71681415929204'
-    Runs: '4'
-  model_released_on: '2026-05-19'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: claude-sonnet-5_low
-  model_base: claude-sonnet-5
-  effort: low
-  cost_usd: 2.1866
-  model_display: claude-sonnet-5 (low)
-  organization: Anthropic
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.3051
-  unit: fraction
-  raw_score: null
-  stderr: 0.0057
-  protocol:
-    Pass@4: '0.5752212389380531'
-    Mean output tokens: '35595.08240534521'
-    Mean agent steps: '76.88864142538975'
-    Runs: '4'
-  model_released_on: '2026-06-30'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: grok-4.6_medium
-  model_base: grok-4.6
-  effort: medium
-  cost_usd: 3.449
-  model_display: grok-4-6 (medium)
-  organization: xAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.6748
-  unit: fraction
-  raw_score: null
-  stderr: 0.0116
-  protocol:
-    Pass@4: '0.84070796460177'
-    Mean output tokens: '49763.99778761062'
-    Mean agent steps: '70.28982300884955'
-    Runs: '4'
-  model_released_on: '2026-08-12'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: grok-4.6_xhigh
-  model_base: grok-4.6
-  effort: xhigh
-  cost_usd: 5.4977
-  model_display: grok-4-6 (xhigh)
-  organization: xAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.6674
-  unit: fraction
-  raw_score: null
-  stderr: 0.0111
-  protocol:
-    Pass@4: '0.8495575221238939'
-    Mean output tokens: '71403.54323725056'
-    Mean agent steps: '87.21951219512195'
-    Runs: '4'
-  model_released_on: '2026-08-12'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: grok-4.6_high
-  model_base: grok-4.6
-  effort: high
-  cost_usd: 4.3849
-  model_display: grok-4-6 (high)
-  organization: xAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.6519
-  unit: fraction
-  raw_score: null
-  stderr: 0.0078
-  protocol:
-    Pass@4: '0.8495575221238939'
-    Mean output tokens: '61160.94456762749'
-    Mean agent steps: '78.960088691796'
-    Runs: '4'
-  model_released_on: '2026-08-12'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: qwen3.8-max_xhigh
-  model_base: qwen3.8-max
-  effort: xhigh
-  cost_usd: 3.7291
-  model_display: qwen3-8-max (xhigh)
-  organization: Alibaba
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.5746
-  unit: fraction
-  raw_score: null
-  stderr: 0.0136
-  protocol:
-    Pass@4: '0.831858407079646'
-    Mean output tokens: '95075.18262806236'
-    Mean agent steps: '111.33853006681514'
-    Runs: '4'
-  model_released_on: '2026-08-02'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: grok-4.6_low
-  model_base: grok-4.6
-  effort: low
-  cost_usd: 1.0424
-  model_display: grok-4-6 (low)
-  organization: xAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.4165
-  unit: fraction
-  raw_score: null
-  stderr: 0.0118
-  protocol:
-    Pass@4: '0.6902654867256637'
-    Mean output tokens: '16458.3429844098'
-    Mean agent steps: '44.18708240534521'
-    Runs: '4'
-  model_released_on: '2026-08-12'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gemini-3.5-flash_high
-  model_base: gemini-3.5-flash
-  effort: high
-  cost_usd: 3.4467
-  model_display: gemini-3-5-flash (high)
-  organization: Google DeepMind
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.3606
-  unit: fraction
-  raw_score: null
-  stderr: 0.0202
-  protocol:
-    Pass@4: '0.6371681415929203'
-    Mean output tokens: '75730.19290465632'
-    Mean agent steps: '105.30376940133037'
-    Runs: '4'
-  model_released_on: '2026-05-19'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gemini-3.7-flash_medium
-  model_base: gemini-3.7-flash
-  effort: medium
-  cost_usd: 2.0251
-  model_display: gemini-3-7-flash (medium)
-  organization: Google DeepMind
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.6549
-  unit: fraction
-  raw_score: null
-  stderr: 0.0157
-  protocol:
-    Pass@4: '0.831858407079646'
-    Mean output tokens: '93990.8517699115'
-    Mean agent steps: '117.36946902654867'
-    Runs: '4'
-  model_released_on: '2026-08-13'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gemini-3.7-flash_high
-  model_base: gemini-3.7-flash
-  effort: high
-  cost_usd: 2.1763
-  model_display: gemini-3-7-flash (high)
-  organization: Google DeepMind
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.6527
-  unit: fraction
-  raw_score: null
-  stderr: 0.0091
-  protocol:
-    Pass@4: '0.8230088495575221'
-    Mean output tokens: '107248.30309734514'
-    Mean agent steps: '124.51548672566372'
-    Runs: '4'
-  model_released_on: '2026-08-13'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gemini-3.7-flash_low
-  model_base: gemini-3.7-flash
-  effort: low
-  cost_usd: 1.8323
-  model_display: gemini-3-7-flash (low)
-  organization: Google DeepMind
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.5376
-  unit: fraction
-  raw_score: null
-  stderr: 0.0132
-  protocol:
-    Pass@4: '0.7787610619469026'
-    Mean output tokens: '73364.9557522124'
-    Mean agent steps: '130.37610619469027'
-    Runs: '4'
-  model_released_on: '2026-08-13'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: glm-5.3_max
-  model_base: glm-5.3
-  effort: max
-  cost_usd: 3.9934
-  model_display: glm-5-3 (max)
-  organization: Z.ai (Zhipu AI)
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.6896
-  unit: fraction
-  raw_score: null
-  stderr: 0.0154
-  protocol:
-    Pass@4: '0.8761061946902655'
-    Mean output tokens: '80435.60975609756'
-    Mean agent steps: '124.47228381374723'
-    Runs: '4'
-  model_released_on: '2026-08-14'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: muse-spark-1.2_xhigh
-  model_base: muse-spark-1.2
-  effort: xhigh
-  cost_usd: 3.6955
-  model_display: muse-spark-1-2 (xhigh)
-  organization: Meta AI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.5487
-  unit: fraction
-  raw_score: null
-  stderr: 0.0108
-  protocol:
-    Pass@4: '0.8141592920353984'
-    Mean output tokens: '99226.38053097345'
-    Mean agent steps: '100.75884955752213'
-    Runs: '4'
-  model_released_on: '2026-08-05'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gemini-3.8-flash_high
-  model_base: gemini-3.8-flash
-  effort: high
-  cost_usd: 2.3623
-  model_display: gemini-3-8-flash (high)
-  organization: Google DeepMind
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.7383
-  unit: fraction
-  raw_score: null
-  stderr: 0.0072
-  protocol:
-    Pass@4: '0.8584070796460178'
-    Mean output tokens: '143242.6644295302'
-    Mean agent steps: '166.3131991051454'
-    Runs: '4'
-  model_released_on: '2026-09-02'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gemini-3.8-flash_medium
-  model_base: gemini-3.8-flash
-  effort: medium
-  cost_usd: 1.9671
-  model_display: gemini-3-8-flash (medium)
-  organization: Google DeepMind
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.7102
-  unit: fraction
-  raw_score: null
-  stderr: 0.0116
-  protocol:
-    Pass@4: '0.831858407079646'
-    Mean output tokens: '124684.36283185841'
-    Mean agent steps: '147.30088495575222'
-    Runs: '4'
-  model_released_on: '2026-09-02'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: glm-5.3-flash_max
-  model_base: glm-5.3-flash
-  effort: max
-  cost_usd: 0.482
-  model_display: glm-5-3-flash (max)
-  organization: Z.ai (Zhipu AI)
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.6339
-  unit: fraction
-  raw_score: null
-  stderr: 0.0223
-  protocol:
-    Pass@4: '0.8495575221238939'
-    Mean output tokens: '72829.77008928571'
-    Mean agent steps: '122.890625'
-    Runs: '4'
-  model_released_on: '2026-08-20'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gpt-6-astra_xhigh
-  model_base: gpt-6-astra
-  effort: xhigh
-  cost_usd: 4.4291
-  model_display: gpt-6-astra (xhigh)
-  organization: OpenAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.7412
-  unit: fraction
-  raw_score: null
-  stderr: 0.0146
-  protocol:
-    Pass@4: '0.8053097345132745'
-    Mean output tokens: '29557.327433628318'
-    Mean agent steps: '28.754424778761063'
-    Runs: '4'
-  model_released_on: '2026-09-03'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gpt-6-astra_high
-  model_base: gpt-6-astra
-  effort: high
-  cost_usd: 3.9237
-  model_display: gpt-6-astra (high)
-  organization: OpenAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.7323
-  unit: fraction
-  raw_score: null
-  stderr: 0.0175
-  protocol:
-    Pass@4: '0.8230088495575221'
-    Mean output tokens: '26505.853982300883'
-    Mean agent steps: '27.424778761061948'
-    Runs: '4'
-  model_released_on: '2026-09-03'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gpt-6-astra_max
-  model_base: gpt-6-astra
-  effort: max
-  cost_usd: 7.4978
-  model_display: gpt-6-astra (max)
-  organization: OpenAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.7323
-  unit: fraction
-  raw_score: null
-  stderr: 0.0042
-  protocol:
-    Pass@4: '0.7964601769911505'
-    Mean output tokens: '61148.50663716814'
-    Mean agent steps: '28.45353982300885'
-    Runs: '4'
-  model_released_on: '2026-09-03'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gpt-6-astra_medium
-  model_base: gpt-6-astra
-  effort: medium
-  cost_usd: 3.0755
-  model_display: gpt-6-astra (medium)
-  organization: OpenAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.7279
-  unit: fraction
-  raw_score: null
-  stderr: 0.0132
-  protocol:
-    Pass@4: '0.8230088495575221'
-    Mean output tokens: '20361.809734513274'
-    Mean agent steps: '26.030973451327434'
-    Runs: '4'
-  model_released_on: '2026-09-03'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
-- benchmark: DeepSWE
-  model_version: gpt-6-astra_low
-  model_base: gpt-6-astra
-  effort: low
-  cost_usd: 1.5952
-  model_display: gpt-6-astra (low)
-  organization: OpenAI
-  harness: mini-swe-agent
-  harness_org: null
-  score: 0.6704
-  unit: fraction
-  raw_score: null
-  stderr: 0.0066
-  protocol:
-    Pass@4: '0.7964601769911505'
-    Mean output tokens: '10579.53982300885'
-    Mean agent steps: '19.537610619469028'
-    Runs: '4'
-  model_released_on: '2026-09-03'
-  run_date: null
-  provenance: independent_leaderboard
-  source_url: https://deepswe.datacurve.ai/
-  evidence_url: null
 - benchmark: FrontierSWE
   model_version: claude-fable-5-2_max
   model_base: claude-fable-5-2
@@ -19501,6 +17940,27 @@ scores:
   source_url: https://www.frontierswe.com/
   evidence_url: null
 - benchmark: Terminal-Bench 4.1
+  model_version: gpt-6.3-astra_max
+  model_base: gpt-6.3-astra
+  effort: max
+  cost_usd: 5.0092
+  model_display: GPT-6.3 Astra
+  organization: OpenAI
+  harness: Codex
+  harness_org: OpenAI
+  score: 0.6818
+  unit: fraction
+  raw_score: 68.18
+  stderr: 0.0107
+  protocol:
+    Trials: '330'
+    Pass@5: '0.7424'
+  model_released_on: '2026-12-11'
+  run_date: '2026-12-12'
+  provenance: independent_leaderboard
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
+  evidence_url: null
+- benchmark: Terminal-Bench 4.1
   model_version: claude-opus-5-5_max
   model_base: claude-opus-5-5
   effort: max
@@ -20022,6 +18482,27 @@ scores:
     Pass@5: '0.7273'
   model_released_on: '2026-07-24'
   run_date: '2026-11-03'
+  provenance: independent_leaderboard
+  source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
+  evidence_url: null
+- benchmark: Terminal-Bench 4.1
+  model_version: muse-ember-1.1_xhigh
+  model_base: muse-ember-1.1
+  effort: xhigh
+  cost_usd: 0.1017
+  model_display: Muse Ember 1.1
+  organization: Meta AI
+  harness: Muse Code
+  harness_org: Meta
+  score: 0.4727
+  unit: fraction
+  raw_score: 47.27
+  stderr: 0.0186
+  protocol:
+    Trials: '330'
+    Pass@5: '0.6667'
+  model_released_on: '2026-12-07'
+  run_date: '2026-12-09'
   provenance: independent_leaderboard
   source_url: https://www.tbench.ai/leaderboard/terminal-bench/4.1
   evidence_url: null

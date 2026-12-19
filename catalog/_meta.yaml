@@ -4,13 +4,13 @@ audit:
   previous_edition: 2026-10
   next_review_due: '2027-03-15'
 fx:
-  usd_eur: 0.8666
-  source_url: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html
-  verified_on: '2026-09-15'
+  usd_eur: 0.9342
+  source_url: https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml
+  verified_on: '2026-12-19'
   status: verified
-  eur_usd: 1.1539
-  note: 'Taux de référence BCE du 15/09/2026 : 1 EUR = 1,1539 USD. Le taux precedent (0,92) surevaluait
-    toutes les conversions de pres de 6 %.'
+  eur_usd: 1.0704
+  note: 'Taux de référence BCE du 18/12/2026 : 1 EUR = 1,0704 USD (précédent relevé : 1,1539 le 15/09/2026).
+    Toutes les conversions en euros en héritent.'
 vat:
   country: FR
   rate: 0.2
