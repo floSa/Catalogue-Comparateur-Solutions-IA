@@ -595,12 +595,6 @@
    "price_in": 0.8,
    "price_out": 3.1
   },
-  "codestral-2508": {
-   "lab": "mistral",
-   "status": "active",
-   "price_in": 0.3,
-   "price_out": 0.9
-  },
   "ministral-3-14b-2512": {
    "lab": "mistral",
    "status": "active",
@@ -720,12 +714,6 @@
    "status": "active",
    "price_in": null,
    "price_out": null
-  },
-  "gpt-5-pro": {
-   "lab": "openai",
-   "status": "active",
-   "price_in": 15.0,
-   "price_out": 120.0
   },
   "gpt-5.1": {
    "lab": "openai",
@@ -1592,7 +1580,7 @@
   "grok-ultra": 200
  },
  "counts": {
-  "models": 178,
+  "models": 176,
   "scores": 1014,
   "tools": 100
  }

@@ -22,8 +22,10 @@ Comparaison avec l'instantané `2026-12-07.json`.
 ## Modèles sortants
 
 - `claude-opus-4-6_120K`
+- `codestral-2508`
 - `devstral-small-2512`
 - `gemini-3-flash-preview`
+- `gpt-5-pro`
 - `gpt-5.2-2025-12-11`
 - `gpt-5.2-2025-12-11_none`
 - `gpt-5.2-pro-2025-12-11`
@@ -72,7 +74,7 @@ Relevés le 24/12/2026 sur les pages des éditeurs.
 
 | | précédent | courant |
 | :-- | --: | --: |
-| Modèles | 171 | 178 |
+| Modèles | 171 | 176 |
 | Harnais | 99 | 100 |
 | Mesures | 1058 | 1014 |
 

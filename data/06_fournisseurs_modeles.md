@@ -15,11 +15,11 @@
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
 | Claude Haiku 5.5 | $0.1 | $0.01 | $0.5 | 1000k | 2026-12-24 |
-| Claude Haiku 4.5 | $1 | $0.1 | $5 | 200k | 2026-11-12 |
+| Claude Haiku 4.5 | $1 | $0.1 | $5 | 200k | 2026-12-24 |
 | Claude Sonnet 5 | $2 | $0.2 | $10 | 1000k | 2026-12-24 |
 | Claude Sonnet 5.5 | $2 | $0.1 | $10 | 1000k | 2026-12-24 |
 | Claude Sonnet 5.6 | $2 | $0.1 | $10 | — | 2026-12-24 |
-| Claude Sonnet 4.5 | $3 | $0.3 | $15 | — | 2026-11-12 |
+| Claude Sonnet 4.5 | $3 | $0.3 | $15 | — | 2026-12-24 |
 | Claude Sonnet 4.6 | $3 | $0.3 | $15 | — | 2026-12-24 |
 | Claude Sonnet 4.6 (32k thinking) | $3 | $0.3 | $15 | — | 2026-12-24 |
 | Claude Opus 5.5 | $4 | $0.2 | $20 | 1000k | 2026-12-24 |
@@ -49,33 +49,33 @@
 - **Pays :** US
 - **Tarifs :** [https://developers.openai.com/api/docs/pricing](https://developers.openai.com/api/docs/pricing)
 - **Documentation :** [https://platform.openai.com/docs/models](https://platform.openai.com/docs/models)
-- **Modèles au catalogue :** 41 · **tarifés :** 37
+- **Modèles au catalogue :** 40 · **tarifés :** 36
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
 | GPT-6 Luna | $0.1 | $0.01 | $0.5 | 1050k | 2026-12-24 |
 | GPT-6 Luna (none) | $0.1 | $0.01 | $0.5 | 1050k | 2026-12-24 |
-| GPT-5.4 nano | $0.2 | $0.02 | $1.25 | — | 2026-11-12 |
-| GPT-5.4 nano (high) | $0.2 | $0.02 | $1.25 | — | 2026-11-12 |
-| GPT-5.4 nano (no thinking) | $0.2 | $0.02 | $1.25 | — | 2026-11-12 |
+| GPT-5.4 nano | $0.2 | $0.02 | $1.25 | — | 2026-12-24 |
+| GPT-5.4 nano (high) | $0.2 | $0.02 | $1.25 | — | 2026-12-24 |
+| GPT-5.4 nano (no thinking) | $0.2 | $0.02 | $1.25 | — | 2026-12-24 |
 | GPT-5.6 Luna | $0.2 | $0.02 | $1.2 | 1050k | 2026-12-24 |
 | GPT-5.6 Luna (none) | $0.2 | $0.02 | $1.2 | 1050k | 2026-12-24 |
-| GPT-5.4 mini | $0.75 | $0.075 | $4.5 | — | 2026-11-12 |
-| GPT-5.4 mini (high) | $0.75 | $0.075 | $4.5 | — | 2026-11-12 |
-| GPT-5.4 mini (none) | $0.75 | $0.075 | $4.5 | — | 2026-11-12 |
+| GPT-5.4 mini | $0.75 | $0.075 | $4.5 | — | 2026-12-24 |
+| GPT-5.4 mini (high) | $0.75 | $0.075 | $4.5 | — | 2026-12-24 |
+| GPT-5.4 mini (none) | $0.75 | $0.075 | $4.5 | — | 2026-12-24 |
 | GPT-6.1 Terra | $1 | $0.05 | $5 | 1050k | 2026-12-24 |
 | GPT-6.1 Terra (none) | $1 | $0.05 | $5 | 1050k | 2026-12-24 |
-| GPT-5.1 | $1.25 | $0.125 | $10 | — | 2026-11-12 |
-| GPT-5.2 | $1.75 | $0.175 | $14 | — | 2026-11-12 |
+| GPT-5.1 | $1.25 | $0.125 | $10 | — | 2026-12-24 |
+| GPT-5.2 | $1.75 | $0.175 | $14 | — | 2026-12-24 |
 | GPT-5.6 Terra | $2 | $0.2 | $12 | 1050k | 2026-12-24 |
 | GPT-5.6 Terra (none) | $2 | $0.2 | $12 | 1050k | 2026-12-24 |
 | GPT-6 Sol | $2 | $0.2 | $10 | 1050k | 2026-12-24 |
 | GPT-6 Sol (none) | $2 | $0.2 | $10 | 1050k | 2026-12-24 |
 | GPT-6.1 Sol | $2 | $0.1 | $10 | 1050k | 2026-12-24 |
 | GPT-6.2 Sol | $2 | $0.1 | $10 | 1050k | 2026-12-24 |
-| GPT-5.4 | $2.5 | $0.25 | $15 | — | 2026-11-12 |
-| GPT-5.4 (high) | $2.5 | $0.25 | $15 | — | 2026-11-12 |
-| GPT-5.4 (none) | $2.5 | $0.25 | $15 | — | 2026-11-12 |
+| GPT-5.4 | $2.5 | $0.25 | $15 | — | 2026-12-24 |
+| GPT-5.4 (high) | $2.5 | $0.25 | $15 | — | 2026-12-24 |
+| GPT-5.4 (none) | $2.5 | $0.25 | $15 | — | 2026-12-24 |
 | GPT-5.5 | $5 | $0.5 | $30 | — | 2026-12-24 |
 | GPT-5.5 (no thinking) | $5 | $0.5 | $30 | — | 2026-12-24 |
 | GPT-5.6 Sol | $5 | $0.5 | $30 | 1050k | 2026-12-24 |
@@ -85,10 +85,9 @@
 | GPT-6.3 Astra | $8 | $0.4 | $40 | — | 2026-12-24 |
 | GPT-6 Astra | $10 | $1 | $50 | 1050k | 2026-12-24 |
 | GPT-6 Astra (none) | $10 | $1 | $50 | 1050k | 2026-12-24 |
-| GPT-5 Pro | $15 | — | $120 | — | 2026-11-12 |
-| GPT-5.2 Pro | $21 | — | $168 | — | 2026-11-12 |
-| GPT-5.4 Pro | $30 | — | $180 | — | 2026-11-12 |
-| GPT-5.4 Pro | $30 | — | $180 | — | 2026-11-12 |
+| GPT-5.2 Pro | $21 | — | $168 | — | 2026-12-24 |
+| GPT-5.4 Pro | $30 | — | $180 | — | 2026-12-24 |
+| GPT-5.4 Pro | $30 | — | $180 | — | 2026-12-24 |
 | GPT-5.5 Pro | $30 | — | $180 | — | 2026-12-24 |
 
 **Meilleurs scores mesurés**
@@ -193,7 +192,7 @@
 - **Pays :** FR
 - **Tarifs :** [https://docs.mistral.ai/inference/pricing](https://docs.mistral.ai/inference/pricing)
 - **Documentation :** [https://docs.mistral.ai/getting-started/models/models_overview/](https://docs.mistral.ai/getting-started/models/models_overview/)
-- **Modèles au catalogue :** 11 · **tarifés :** 9
+- **Modèles au catalogue :** 10 · **tarifés :** 8
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
@@ -203,7 +202,6 @@
 | Mistral Small 4 | $0.15 | — | $0.6 | 256k | 2026-12-24 |
 | Ministral 3 14B | $0.2 | — | $0.2 | — | 2026-12-24 |
 | Mistral 5 Flash | $0.21 | $0.025 | $0.6 | — | 2026-12-24 |
-| Codestral | $0.3 | — | $0.9 | — | 2026-11-12 |
 | Mistral Large 4 | $0.7 | $0.07 | $2.1 | 1000k | 2026-12-24 |
 | Mistral Large 4 Preview (high) | $0.7 | $0.07 | $2.1 | 1000k | 2026-12-24 |
 
@@ -224,7 +222,7 @@
 | :-- | --: | --: | --: | --: | :-- |
 | Kimi K2.6 | $0.95 | $0.16 | $4 | 262k | 2026-12-24 |
 | Kimi K2.7 Code | $0.95 | $0.19 | $4 | 262k | 2026-12-24 |
-| Kimi K2.7 Code Highspeed | $1.9 | $0.38 | $8 | 262k | 2026-11-12 |
+| Kimi K2.7 Code Highspeed | $1.9 | $0.38 | $8 | 262k | 2026-12-24 |
 | Kimi K3.1 Pro | $2 | $0.2 | $10 | 1048k | 2026-12-24 |
 | Kimi K3 | $3 | $0.3 | $15 | 1048k | 2026-12-24 |
 | Kimi K3.1 Pro Highspeed | $4 | $0.2 | $20 | 1048k | 2026-12-24 |
@@ -247,7 +245,7 @@
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
-| GLM-4.7-Flash | gratuit | gratuit | gratuit | 200k | 2026-11-12 |
+| GLM-4.7-Flash | gratuit | gratuit | gratuit | 200k | 2026-12-24 |
 | GLM-5.3-Flash | $0.15 | $0.03 | $0.5 | 1000k | 2026-12-24 |
 | GLM-5.3-FlashX | $0.37 | $0.075 | $1.25 | 1000k | 2026-12-24 |
 | GLM-4.7 | $0.6 | $0.11 | $2.2 | 200k | 2026-12-24 |
@@ -301,9 +299,9 @@
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
 | Muse Ember 1.1 | $0.07 | $0.002 | $0.35 | 1000k | 2026-12-24 |
-| Muse Ember 1.0 | $0.1 | $0.004 | $0.5 | 1000k | 2026-11-12 |
-| Muse Spark 1.1 | $1.25 | $0.15 | $4.25 | 1000k | 2026-10-23 |
-| Muse Spark 1.2 | $1.25 | $0.15 | $4.25 | 1000k | 2026-10-23 |
+| Muse Ember 1.0 | $0.1 | $0.004 | $0.5 | 1000k | 2026-12-24 |
+| Muse Spark 1.1 | $1.25 | $0.15 | $4.25 | 1000k | 2026-12-24 |
+| Muse Spark 1.2 | $1.25 | $0.15 | $4.25 | 1000k | 2026-12-24 |
 | Muse Spark 1.3 | $1.25 | $0.15 | $4.25 | 1000k | 2026-12-24 |
 | Muse Wonder 1.0 | $4 | $0.2 | $20 | 1048k | 2026-12-24 |
 

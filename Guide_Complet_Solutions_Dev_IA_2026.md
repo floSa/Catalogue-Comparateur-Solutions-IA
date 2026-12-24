@@ -11,8 +11,8 @@
 | Couche | Couverture |
 | :-- | :-- |
 | Mesures de benchmark | 1 014 sur 13 benchmarks |
-| Modèles au catalogue | 178 |
-| Tarifs API relevés sur page officielle | 129 / 178 |
+| Modèles au catalogue | 176 |
+| Tarifs API relevés sur page officielle | 127 / 176 |
 | Forfaits d'abonnement relevés | 50 |
 | Harnais re-vérifiés | 100 / 100 |
 | Taux de change USD→EUR | 0.9342 — vérifié |
@@ -289,14 +289,14 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 
 | Fournisseur | Modèle | Rôle | Contexte | Entrée $ | Cache $ | Sortie $ | Entrée € HT | Sortie € HT | Relevé le |
 | :-- | :-- | :-- | --: | --: | --: | --: | --: | --: | :-- |
-| Z.ai (Zhipu AI) | **GLM-4.7-Flash** | Gratuit avec limites de débit | 200k | gratuit | gratuit | gratuit | 0,00 € | 0,00 € | 2026-11-12 |
+| Z.ai (Zhipu AI) | **GLM-4.7-Flash** | Gratuit avec limites de débit | 200k | gratuit | gratuit | gratuit | 0,00 € | 0,00 € | 2026-12-24 |
 | Alibaba | **Qwen3.7-Flash** | Flash économique | 1000k | $0.03 | — | $0.13 | 0,03 € | 0,12 € | 2026-12-24 |
 | Alibaba | **Qwen3.7 Flash** | Flash économique | 1000k | $0.03 | — | $0.13 | 0,03 € | 0,12 € | 2026-12-24 |
 | Alibaba | **Qwen4-35B-A3B** | Open source, MoE 3 Md actifs | 1048k | $0.06 | — | $0.36 | 0,06 € | 0,34 € | 2026-12-24 |
 | Meta AI | **Muse Ember 1.1** | Petit modèle économique, étapes à fort volume | 1000k | $0.07 | $0.002 | $0.35 | 0,07 € | 0,33 € | 2026-12-24 |
 | Alibaba | **Qwen3.5-Flash** | — | 1000k | $0.1 | — | $0.4 | 0,09 € | 0,37 € | 2026-12-24 |
 | Anthropic | **Claude Haiku 5.5** | Rapide et économique (classification, extraction, routage) | 1000k | $0.1 | $0.01 | $0.5 | 0,09 € | 0,47 € | 2026-12-24 |
-| Meta AI | **Muse Ember 1.0** | Modèle économique | 1000k | $0.1 | $0.004 | $0.5 | 0,09 € | 0,47 € | 2026-11-12 |
+| Meta AI | **Muse Ember 1.0** | Modèle économique | 1000k | $0.1 | $0.004 | $0.5 | 0,09 € | 0,47 € | 2026-12-24 |
 | Mistral AI | **Ministral 3 3B** | Embarqué et périphérie | — | $0.1 | — | $0.1 | 0,09 € | 0,09 € | 2026-12-24 |
 | OpenAI | **GPT-6 Luna** | Ultra-économique | 1050k | $0.1 | $0.01 | $0.5 | 0,09 € | 0,47 € | 2026-12-24 |
 | OpenAI | **GPT-6 Luna (none)** | Ultra-économique | 1050k | $0.1 | $0.01 | $0.5 | 0,09 € | 0,47 € | 2026-12-24 |
@@ -307,9 +307,9 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 | Mistral AI | **Mistral Small 4** | Généraliste économique, Apache 2.0 | 256k | $0.15 | — | $0.6 | 0,14 € | 0,56 € | 2026-12-24 |
 | Z.ai (Zhipu AI) | **GLM-5.3-Flash** | Flash économique | 1000k | $0.15 | $0.03 | $0.5 | 0,14 € | 0,47 € | 2026-12-24 |
 | Mistral AI | **Ministral 3 14B** | Embarqué et périphérie | — | $0.2 | — | $0.2 | 0,19 € | 0,19 € | 2026-12-24 |
-| OpenAI | **GPT-5.4 nano** | — | — | $0.2 | $0.02 | $1.25 | 0,19 € | 1,17 € | 2026-11-12 |
-| OpenAI | **GPT-5.4 nano (high)** | — | — | $0.2 | $0.02 | $1.25 | 0,19 € | 1,17 € | 2026-11-12 |
-| OpenAI | **GPT-5.4 nano (no thinking)** | — | — | $0.2 | $0.02 | $1.25 | 0,19 € | 1,17 € | 2026-11-12 |
+| OpenAI | **GPT-5.4 nano** | — | — | $0.2 | $0.02 | $1.25 | 0,19 € | 1,17 € | 2026-12-24 |
+| OpenAI | **GPT-5.4 nano (high)** | — | — | $0.2 | $0.02 | $1.25 | 0,19 € | 1,17 € | 2026-12-24 |
+| OpenAI | **GPT-5.4 nano (no thinking)** | — | — | $0.2 | $0.02 | $1.25 | 0,19 € | 1,17 € | 2026-12-24 |
 | OpenAI | **GPT-5.6 Luna** | Flash / économique | 1050k | $0.2 | $0.02 | $1.2 | 0,19 € | 1,12 € | 2026-12-24 |
 | OpenAI | **GPT-5.6 Luna (none)** | Flash / économique | 1050k | $0.2 | $0.02 | $1.2 | 0,19 € | 1,12 € | 2026-12-24 |
 | Mistral AI | **Mistral 5 Flash** | Flash, poids ouverts en préversion (422 Md dont 24 Md actifs) | — | $0.21 | $0.025 | $0.6 | 0,20 € | 0,56 € | 2026-12-24 |
@@ -322,7 +322,6 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 | Google DeepMind | **Gemini 3.5 Flash-Lite** | Ultra-économique | 1000k | $0.3 | $0.03 | $2.5 | 0,28 € | 2,34 € | 2026-12-24 |
 | MiniMax | **MiniMax-M3** | Flagship agentique | 1000k | $0.3 | $0.06 | $1.2 | 0,28 € | 1,12 € | 2026-12-24 |
 | MiniMax | **MiniMax-M3_none** | Flagship agentique | 1000k | $0.3 | $0.06 | $1.2 | 0,28 € | 1,12 € | 2026-12-24 |
-| Mistral AI | **Codestral** | Dédié développement logiciel | — | $0.3 | — | $0.9 | 0,28 € | 0,84 € | 2026-11-12 |
 | Z.ai (Zhipu AI) | **GLM-5.3-FlashX** | — | 1000k | $0.37 | $0.075 | $1.25 | 0,35 € | 1,17 € | 2026-12-24 |
 | Alibaba | **Qwen3.5-Plus** | — | 1000k | $0.4 | — | $2.4 | 0,37 € | 2,24 € | 2026-12-24 |
 | Alibaba | **Qwen3.7-Plus** | Généraliste équilibré | 1000k | $0.4 | — | $1.6 | 0,37 € | 1,49 € | 2026-12-24 |
@@ -333,21 +332,21 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 | Mistral AI | **Mistral Large 4 Preview (high)** | Flagship multimodal, poids ouverts | 1000k | $0.7 | $0.07 | $2.1 | 0,65 € | 1,96 € | 2026-12-24 |
 | Google DeepMind | **Gemini 3.6 Flash** | — | — | $0.75 | $0.075 | $3.75 | 0,70 € | 3,50 € | 2026-12-24 |
 | Google DeepMind | **Gemini 3.8 Flash** | Flash génération courante | 1000k | $0.75 | $0.075 | $3.75 | 0,70 € | 3,50 € | 2026-12-24 |
-| OpenAI | **GPT-5.4 mini** | — | — | $0.75 | $0.075 | $4.5 | 0,70 € | 4,20 € | 2026-11-12 |
-| OpenAI | **GPT-5.4 mini (high)** | — | — | $0.75 | $0.075 | $4.5 | 0,70 € | 4,20 € | 2026-11-12 |
-| OpenAI | **GPT-5.4 mini (none)** | — | — | $0.75 | $0.075 | $4.5 | 0,70 € | 4,20 € | 2026-11-12 |
+| OpenAI | **GPT-5.4 mini** | — | — | $0.75 | $0.075 | $4.5 | 0,70 € | 4,20 € | 2026-12-24 |
+| OpenAI | **GPT-5.4 mini (high)** | — | — | $0.75 | $0.075 | $4.5 | 0,70 € | 4,20 € | 2026-12-24 |
+| OpenAI | **GPT-5.4 mini (none)** | — | — | $0.75 | $0.075 | $4.5 | 0,70 € | 4,20 € | 2026-12-24 |
 | MiniMax | **MiniMax-M4** | Flagship agentique | 1000k | $0.8 | $0.05 | $3.1 | 0,75 € | 2,90 € | 2026-12-24 |
 | Moonshot | **Kimi K2.6** | — | 262k | $0.95 | $0.16 | $4 | 0,89 € | 3,74 € | 2026-12-24 |
 | Moonshot | **Kimi K2.7 Code** | Dédié développement logiciel | 262k | $0.95 | $0.19 | $4 | 0,89 € | 3,74 € | 2026-12-24 |
 | Amazon | **Amazon Ergo 1.0** | Agentique et code, poids ouverts | 1000k | $1 | $0.03 | $3 | 0,93 € | 2,80 € | 2026-12-24 |
-| Anthropic | **Claude Haiku 4.5** | Flash / économique | 200k | $1 | $0.1 | $5 | 0,93 € | 4,67 € | 2026-11-12 |
+| Anthropic | **Claude Haiku 4.5** | Flash / économique | 200k | $1 | $0.1 | $5 | 0,93 € | 4,67 € | 2026-12-24 |
 | OpenAI | **GPT-6.1 Terra** | Intermédiaire génération courante | 1050k | $1 | $0.05 | $5 | 0,93 € | 4,67 € | 2026-12-24 |
 | OpenAI | **GPT-6.1 Terra (none)** | Intermédiaire génération courante | 1050k | $1 | $0.05 | $5 | 0,93 € | 4,67 € | 2026-12-24 |
 | Z.ai (Zhipu AI) | **GLM-5** | — | 200k | $1 | $0.2 | $3.2 | 0,93 € | 2,99 € | 2026-12-24 |
-| Meta AI | **Muse Spark 1.1** | — | 1000k | $1.25 | $0.15 | $4.25 | 1,17 € | 3,97 € | 2026-10-23 |
-| Meta AI | **Muse Spark 1.2** | — | 1000k | $1.25 | $0.15 | $4.25 | 1,17 € | 3,97 € | 2026-10-23 |
+| Meta AI | **Muse Spark 1.1** | — | 1000k | $1.25 | $0.15 | $4.25 | 1,17 € | 3,97 € | 2026-12-24 |
+| Meta AI | **Muse Spark 1.2** | — | 1000k | $1.25 | $0.15 | $4.25 | 1,17 € | 3,97 € | 2026-12-24 |
 | Meta AI | **Muse Spark 1.3** | Flagship | 1000k | $1.25 | $0.15 | $4.25 | 1,17 € | 3,97 € | 2026-12-24 |
-| OpenAI | **GPT-5.1** | — | — | $1.25 | $0.125 | $10 | 1,17 € | 9,34 € | 2026-11-12 |
+| OpenAI | **GPT-5.1** | — | — | $1.25 | $0.125 | $10 | 1,17 € | 9,34 € | 2026-12-24 |
 | xAI | **Grok 4.20 (raisonnement)** | — | 1000k | $1.25 | $0.2 | $2.5 | 1,17 € | 2,34 € | 2026-12-24 |
 | xAI | **Grok 4.3** | — | 1000k | $1.25 | $0.2 | $2.5 | 1,17 € | 2,34 € | 2026-12-24 |
 | DeepSeek | **DeepSeek V4-Pro** | Flagship raisonnement | 1000k | $1.32 | $0.044 | $3.96 | 1,23 € | 3,70 € | 2026-12-24 |
@@ -362,8 +361,8 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 | Alibaba | **Qwen4-Max** | Flagship | 1000k | $1.5 | — | $4.5 | 1,40 € | 4,20 € | 2026-12-24 |
 | Google DeepMind | **Gemini 4 Hydrogen** | Modèle rapide et économique | 1048k | $1.5 | $0.075 | $7.5 | 1,40 € | 7,01 € | 2026-12-24 |
 | Google DeepMind | **Gemini Helium** | Modèle rapide, successeur de Gemini 4 Hydrogen | 1048k | $1.5 | $0.075 | $7.5 | 1,40 € | 7,01 € | 2026-12-24 |
-| OpenAI | **GPT-5.2** | — | — | $1.75 | $0.175 | $14 | 1,63 € | 13,08 € | 2026-11-12 |
-| Moonshot | **Kimi K2.7 Code Highspeed** | Kimi K2.7 Code servi à haut débit (~180 jetons/s) | 262k | $1.9 | $0.38 | $8 | 1,77 € | 7,47 € | 2026-11-12 |
+| OpenAI | **GPT-5.2** | — | — | $1.75 | $0.175 | $14 | 1,63 € | 13,08 € | 2026-12-24 |
+| Moonshot | **Kimi K2.7 Code Highspeed** | Kimi K2.7 Code servi à haut débit (~180 jetons/s) | 262k | $1.9 | $0.38 | $8 | 1,77 € | 7,47 € | 2026-12-24 |
 | Alibaba | **Qwen3.8-Max** | Flagship | 1000k | $2 | — | $6 | 1,87 € | 5,61 € | 2026-12-24 |
 | Alibaba | **Qwen3.8 Max (0902) (unknown)** | Flagship | 1000k | $2 | — | $6 | 1,87 € | 5,61 € | 2026-12-24 |
 | Anthropic | **Claude Sonnet 5** | Référence ingénierie logicielle | 1000k | $2 | $0.2 | $10 | 1,87 € | 9,34 € | 2026-12-24 |
@@ -381,10 +380,10 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 | xAI | **Grok 4.6** | Flagship | 500k | $2 | $0.5 | $6 | 1,87 € | 5,61 € | 2026-12-24 |
 | xAI | **Grok 4.7** | Flagship | 500k | $2 | $0.5 | $6 | 1,87 € | 5,61 € | 2026-12-24 |
 | Alibaba | **Qwen3.7-Max** | — | 1000k | $2.5 | — | $7.5 | 2,34 € | 7,01 € | 2026-12-24 |
-| OpenAI | **GPT-5.4** | — | — | $2.5 | $0.25 | $15 | 2,34 € | 14,01 € | 2026-11-12 |
-| OpenAI | **GPT-5.4 (high)** | — | — | $2.5 | $0.25 | $15 | 2,34 € | 14,01 € | 2026-11-12 |
-| OpenAI | **GPT-5.4 (none)** | — | — | $2.5 | $0.25 | $15 | 2,34 € | 14,01 € | 2026-11-12 |
-| Anthropic | **Claude Sonnet 4.5** | — | — | $3 | $0.3 | $15 | 2,80 € | 14,01 € | 2026-11-12 |
+| OpenAI | **GPT-5.4** | — | — | $2.5 | $0.25 | $15 | 2,34 € | 14,01 € | 2026-12-24 |
+| OpenAI | **GPT-5.4 (high)** | — | — | $2.5 | $0.25 | $15 | 2,34 € | 14,01 € | 2026-12-24 |
+| OpenAI | **GPT-5.4 (none)** | — | — | $2.5 | $0.25 | $15 | 2,34 € | 14,01 € | 2026-12-24 |
+| Anthropic | **Claude Sonnet 4.5** | — | — | $3 | $0.3 | $15 | 2,80 € | 14,01 € | 2026-12-24 |
 | Anthropic | **Claude Sonnet 4.6** | — | — | $3 | $0.3 | $15 | 2,80 € | 14,01 € | 2026-12-24 |
 | Anthropic | **Claude Sonnet 4.6 (32k thinking)** | — | — | $3 | $0.3 | $15 | 2,80 € | 14,01 € | 2026-12-24 |
 | Google DeepMind | **Gemini 4 Neon** | Flagship | 1048k | $3 | $0.15 | $15 | 2,80 € | 14,01 € | 2026-12-24 |
@@ -413,10 +412,9 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 | Anthropic | **Claude Fable 5.1** | Flagship raisonnement étendu | 1000k | $10 | $0.25 | $50 | 9,34 € | 46,71 € | 2026-12-24 |
 | OpenAI | **GPT-6 Astra** | Flagship nouvelle génération | 1050k | $10 | $1 | $50 | 9,34 € | 46,71 € | 2026-12-24 |
 | OpenAI | **GPT-6 Astra (none)** | Flagship nouvelle génération | 1050k | $10 | $1 | $50 | 9,34 € | 46,71 € | 2026-12-24 |
-| OpenAI | **GPT-5 Pro** | — | — | $15 | — | $120 | 14,01 € | 112,10 € | 2026-11-12 |
-| OpenAI | **GPT-5.2 Pro** | — | — | $21 | — | $168 | 19,62 € | 156,95 € | 2026-11-12 |
-| OpenAI | **GPT-5.4 Pro** | — | — | $30 | — | $180 | 28,03 € | 168,16 € | 2026-11-12 |
-| OpenAI | **GPT-5.4 Pro** | — | — | $30 | — | $180 | 28,03 € | 168,16 € | 2026-11-12 |
+| OpenAI | **GPT-5.2 Pro** | — | — | $21 | — | $168 | 19,62 € | 156,95 € | 2026-12-24 |
+| OpenAI | **GPT-5.4 Pro** | — | — | $30 | — | $180 | 28,03 € | 168,16 € | 2026-12-24 |
+| OpenAI | **GPT-5.4 Pro** | — | — | $30 | — | $180 | 28,03 € | 168,16 € | 2026-12-24 |
 | OpenAI | **GPT-5.5 Pro** | — | — | $30 | — | $180 | 28,03 € | 168,16 € | 2026-12-24 |
 
 **Particularités tarifaires**
@@ -435,6 +433,7 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 - **Amazon Ergo 1.0** — Profil d'inférence Global. Profil US : 1,10 / 0,033 / 3,30. Standard, Flex et Batch au même tarif ; écriture de cache 1,25 $ (30 min). Inférence inter-régions uniquement, identifiant de base non appelable (us.amazon.ergo-1.0 ou global.amazon.ergo-1.0).
 - **Claude Fable 5.2** — Écriture en cache 10,00 $ (TTL 5 min) ou 16,00 $ (TTL 1 h). Mode rapide 16,00 / 80,00. Sortie max 128K. Sorti le 09/11/2026.
 - **Claude Haiku 5.5** — Tarif pour les requêtes ≤100k jetons. Au-delà : 0,50 / 0,05 / 2,50 (écriture en cache 0,625).
+- **Claude Sonnet 4.5** — Retiré de l'API Anthropic : ce tarif ne vaut plus que sur Amazon Bedrock.
 - **DeepSeek Flash** — heures creuses : $0.15 en entrée, $0.6 en sortie (01:00-04:00 et 06:00-10:00, lundi-vendredi).
 - **DeepSeek Flash** — L'alias `deepseek-flash` sert DeepSeek-V4.1-Flash-1214 depuis le 14/12/2026 (1017 avant). Tarif inchangé. Les anciens noms deepseek-v4-flash et deepseek-v4-flash-vision-exp sont servis par le même modèle.
 - **DeepSeek V4-Pro** — heures creuses : $0.66 en entrée, $1.98 en sortie (01:00-04:00 et 06:00-10:00, lundi-vendredi).
@@ -458,8 +457,8 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 - **Gemini Helium** — Sorti le 18/12/2026, poids fermés (API seule). Même tarif standard que Hydrogen. Batch 0,75 / 3,75 ; Priority 2,70 / 13,50. Prix du cache non relevé.
 - **Muse Ember 1.0** — Au-delà de 200k tokens de contexte : 0,30 / 0,012 / 1,50.
 - **Muse Ember 1.1** — Sorti le 08/12/2026 (API). Tarif lu sur la page du modèle.
-- **Muse Spark 1.2** — Variante `muse-spark-1.2-contributor` à 0,10 / 0,002 / 0,20.
-- **Muse Spark 1.3** — Variante `muse-spark-1.3-contributor` à 0,10 / 0,002 / 0,20 : les échanges y servent à améliorer le produit.
+- **Muse Spark 1.2** — La variante Contributor, moins chère, a été retirée de l'API le 16/12/2026.
+- **Muse Spark 1.3** — La variante Contributor, moins chère, a été retirée de l'API le 16/12/2026.
 - **Muse Wonder 1.0** — Pas de variante Contributor sur l'API. La version « Wonder Full » n'est servie que dans les forfaits Muse Code Power et Maximum.
 - **MiniMax-M3** — MiniMax affiche « permanent 50% off » : ce tarif est promotionnel. (jusqu'au ?).
 - **MiniMax-M3** — Tarif ≤512k tokens d'entrée. Au-delà : 0,60 / 0,12 / 2,40.
