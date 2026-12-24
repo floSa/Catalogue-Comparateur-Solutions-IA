@@ -26,6 +26,7 @@ def state() -> dict:
         return yaml.safe_load(p.read_text(encoding="utf-8")) if p.exists() else {}
     models, scores = load("models.yaml").get("models", []), load("scores.yaml").get("scores", [])
     tools = load("tools.yaml").get("tools", [])
+    plans = load("plans.yaml").get("plans", [])
     best: dict[str, dict] = {}
     for s in scores:
         if s.get("score") is None:
@@ -43,6 +44,7 @@ def state() -> dict:
         } for m in models},
         "tools": {t["id"]: {"status": t.get("status"), "name": t.get("name")} for t in tools},
         "benchmarks": best,
+        "plans": {p["id"]: p.get("price_usd_month") for p in plans},
         "counts": {"models": len(models), "scores": len(scores), "tools": len(tools)},
     }
 
@@ -111,6 +113,16 @@ def main() -> int:
         L += [f"- entrant : `{t}`" for t in tnew]
         L += [f"- sorti du catalogue : `{t}`" for t in tgone]
         L += tmov + [""]
+
+    # Forfaits : absents des instantanés antérieurs au 24/12/2026, donc comparés ensuite.
+    if "plans" in prev:
+        a, b = prev["plans"], cur["plans"]
+        lignes = [f"- entrant : `{p}` {fmt(b[p])}/mois" for p in sorted(set(b) - set(a))]
+        lignes += [f"- sorti : `{p}`" for p in sorted(set(a) - set(b))]
+        lignes += [f"- `{p}` : {fmt(a[p])} → {fmt(b[p])}/mois"
+                   for p in sorted(set(a) & set(b)) if a[p] != b[p]]
+        if lignes:
+            L += ["## Forfaits", ""] + lignes + [""]
 
     # Benchmarks : nouveaux états de l'art
     sota = []
