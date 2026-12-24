@@ -49,6 +49,12 @@ class TestPage(unittest.TestCase):
         self.assertEqual(b["jev-decision-index"]["mis_a_jour"], gen["upstream_generated_utc"][:10])
         self.assertEqual(b["jevbench"]["edition"], gen["jevbench"]["revision"])
 
+    def test_un_harnais_na_qu_un_seul_nom(self):
+        """« claude-code » et « Claude Code » comptaient pour deux outils."""
+        noms = {s["harness"] for s in build_site.load("scores.yaml")["scores"] if s.get("harness")}
+        cles = [n.lower().replace("-", " ").replace(" cli", "") for n in noms - {"devin-cli", "cursor-cli"}]
+        self.assertEqual(sorted(cles), sorted(set(cles)), sorted(noms))
+
 
 if __name__ == "__main__":
     unittest.main()

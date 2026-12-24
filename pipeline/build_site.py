@@ -677,9 +677,8 @@ section[role="tabpanel"]{min-height:calc(100vh - 200px)}
   <h2>Harnais <span class="en-h">harness</span></h2>
   <p class="layer"><b>Couche 1 — l'interface développeur.</b> Le <b>harnais</b> est le logiciel
   avec lequel on code et qui pilote le modèle : il lit le dépôt, construit le contexte, décide
-  quels outils appeler et enchaîne les étapes. Deux harnais donnant le même modèle n'obtiennent
-  pas le même résultat — sur Terminal-Bench, l'écart entre harnais dépasse souvent l'écart entre
-  deux modèles concurrents.</p>
+  quels outils appeler et enchaîne les étapes. Un score dépend donc du couple modèle et harnais.
+  <span id="har-ecart"></span></p>
   <div class="frow"><div class="seg" id="har-cat" role="group" aria-label="Catégories de harnais"></div>
   <span class="fsep" aria-hidden="true"></span>
   <div class="seg props" id="har-prop" role="group" aria-label="Filtrer par propriété"></div></div>
@@ -1039,6 +1038,14 @@ let K='rank';
 // ── bandeau ────────────────────────────────────────────────────────────────
 $('#meta').textContent=`${D.edition} · benchmarks relevés le ${D.generated.split('-').reverse().join('/')}`;
 const C=D.counts;
+// L'écart propre au harnais ne se mesure que sur un même modèle passé par deux outils
+// dans le même benchmark : on le compte, plutôt que de l'affirmer.
+const paires=new Map();
+D.scores.filter(s=>s.h&&s.mb).forEach(s=>{const k=s.b+'|'+s.mb;(paires.get(k)||paires.set(k,new Set()).get(k)).add(s.h);});
+const NB2=[...paires.values()].filter(v=>v.size>1).length;
+const ECART=NB2?`${NB2} mesure${NB2>1?'s':''} d'un même modèle sous deux harnais permettent d'isoler leur écart.`
+  :"Aucun benchmark suivi ne mesure aujourd'hui un même modèle sous deux harnais : leur écart propre n'est pas chiffré ici.";
+$('#har-ecart').textContent=ECART;
 $('#strip').innerHTML=[
  [C.scores.toLocaleString('fr-FR'),'mesures sourcées'],
  [C.models,'modèles'],
@@ -2081,9 +2088,8 @@ const carteEcart=e=>`<div class="bc"><h3>${esc(e.name)}</h3><p class="au" style=
 $('#meth').innerHTML=[
  ['Un score appartient à un triplet',
   "Modèle, harnais et effort de raisonnement. Le catalogue recense "+
-  new Set(D.scores.map(s=>s.h).filter(Boolean)).size+" harnais distincts, et l'écart "+
-  "qu'ils produisent dépasse souvent l'écart entre deux modèles concurrents. Aucun "+
-  "classement n'est publié sans son harnais."],
+  new Set(D.scores.map(s=>s.h).filter(Boolean)).size+" harnais distincts. "+ECART+
+  " Aucun classement n'est publié sans son harnais, quand le benchmark le nomme."],
  ['Aucun chiffre sans source',
   "Chaque tarif porte l'URL réellement consultée, la date du relevé et un niveau de "+
   "provenance. En cas de doute, le champ reste vide plutôt que rempli d'une valeur plausible."],

@@ -227,6 +227,8 @@ rejected:
   reason: 'Problèmes d''échecs : sans rapport avec le code.'
 - benchmark: CritPt
   reason: Aucune mesure dans l'export Epoch.
+- benchmark: CritPt v2
+  reason: 'Problèmes de recherche en physique : pas du développement logiciel.'
 - benchmark: Cybench
   reason: Aucune mesure depuis février 2026 ; son successeur ExploitBench est lui aussi figé (avril 2026).
 - benchmark: DTBench
@@ -240,6 +242,8 @@ rejected:
     si de nouveaux résultats sont publiés.'
 - benchmark: EBR-bench
   reason: 'Apprentissage par la pratique sur un jeu de société : sans rapport avec le code.'
+- benchmark: EBR-bench (before practice)
+  reason: Variante d'EBR-bench, écarté.
 - benchmark: EnigmaEval
   reason: Aucune mesure dans l'export Epoch.
 - benchmark: ExploitBench
@@ -296,6 +300,8 @@ rejected:
   reason: Suite v1.1 saturée (horizon > 16 h, IC jusqu'à 55 h) et aucune mesure depuis avril 2026.
 - benchmark: MMLU
   reason: Saturé (>90% pour tout modèle de pointe) — pouvoir discriminant nul.
+- benchmark: MazeBench
+  reason: 'Résolution de labyrinthes : sans rapport avec le code.'
 - benchmark: MindCube
   reason: Aucune mesure dans l'export Epoch.
 - benchmark: Mystery Game Puzzles
@@ -314,6 +320,8 @@ rejected:
 - benchmark: PostTrainBench
   reason: 'Le classement officiel (posttrainbench.com) mesure jusqu''à GPT-6.1 Sol (06/10/2026), mais
     Epoch ne relaie plus ses mesures depuis juillet 2026 : à réintégrer quand le relais reprend.'
+- benchmark: Precision Chess
+  reason: 'Échecs : sans rapport avec le code.'
 - benchmark: ProofBench
   reason: 'Preuves mathématiques formelles (Lean 4) : mathématiques, pas développement logiciel.'
 - benchmark: SWE-Bench verified
@@ -335,6 +343,14 @@ rejected:
 - benchmark: SpireClimb (Slay the Spire 1, Ascension 20 Heart)
   reason: Variante de SpireClimb, écarté.
 - benchmark: SpireClimb (Slay the Spire 2, Ascension 10)
+  reason: Variante de SpireClimb, écarté.
+- benchmark: SpireClimb learning (Slay the Spire 1, Ascension 20 Heart, Defect, text harness, cold baseline)
+  reason: Variante de SpireClimb, écarté.
+- benchmark: SpireClimb learning (Slay the Spire 1, Ascension 20 Heart, Defect, text harness, marathon)
+  reason: Variante de SpireClimb, écarté.
+- benchmark: SpireClimb learning (Slay the Spire 2, Ascension 10, Necrobinder, text harness, cold baseline)
+  reason: Variante de SpireClimb, écarté.
+- benchmark: SpireClimb learning (Slay the Spire 2, Ascension 10, Necrobinder, text harness, marathon)
   reason: Variante de SpireClimb, écarté.
 - benchmark: SuperGLUE
   reason: Obsolète (ère pré-LLM).

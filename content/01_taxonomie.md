@@ -28,7 +28,7 @@ de facturation choisi.
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
-La couche 1 n'est pas neutre. Un même modèle n'obtient pas le même score selon le
-harnais qui l'exécute, et l'écart qu'ils produisent dépasse souvent l'écart entre
-deux modèles concurrents. C'est la
-raison d'être de ce document : un score ne se lit jamais sans son harnais.
+La couche 1 n'est pas neutre : un score dépend du couple modèle et harnais, et ne se lit
+jamais sans son harnais. C'est la raison d'être de ce document. L'écart propre au harnais
+ne se chiffre que sur un même modèle passé par deux outils dans un même benchmark, ce
+qu'aucun benchmark suivi ne publie au 24/12/2026.

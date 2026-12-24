@@ -49,10 +49,10 @@ de facturation choisi.
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
-La couche 1 n'est pas neutre. Un même modèle n'obtient pas le même score selon le
-harnais qui l'exécute, et l'écart qu'ils produisent dépasse souvent l'écart entre
-deux modèles concurrents. C'est la
-raison d'être de ce document : un score ne se lit jamais sans son harnais.
+La couche 1 n'est pas neutre : un score dépend du couple modèle et harnais, et ne se lit
+jamais sans son harnais. C'est la raison d'être de ce document. L'écart propre au harnais
+ne se chiffre que sur un même modèle passé par deux outils dans un même benchmark, ce
+qu'aucun benchmark suivi ne publie au 24/12/2026.
 
 ---
 
@@ -84,7 +84,7 @@ second passe à l'échelle d'une équipe.
 
 ## 3. Couche 1 — Les harnais d'exécution
 
-L'interface développeur : le logiciel avec lequel on travaille, et qui exécute le modèle. Son effet sur la performance mesurée est loin d'être négligeable — sur Terminal-Bench, l'écart entre deux harnais dépasse souvent l'écart entre deux modèles.
+L'interface développeur : le logiciel avec lequel on travaille, et qui exécute le modèle. Un score dépend du couple modèle et harnais : comparer deux modèles mesurés sous deux harnais différents compare aussi les harnais.
 
 ### 3.1 Applications desktop
 
@@ -492,7 +492,7 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 
 ## 7. Performance mesurée
 
-13 benchmarks suivis, 79 écartés (saturés, obsolètes ou mesurant de la mémorisation). Chaque rejet est documenté avec son motif dans `catalog/benchmarks.yaml`.
+13 benchmarks suivis, 87 écartés (saturés, obsolètes ou mesurant de la mémorisation). Chaque rejet est documenté avec son motif dans `catalog/benchmarks.yaml`.
 
 ### 7.1 État de l'art par benchmark
 
@@ -504,7 +504,7 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 | **Terminal-Bench 4.1** | Tâches multi-étapes en ligne de commande : navigation, exécution, vérifica | 70.3% | `claude-opus-5-6_max` | Claude Code |
 | **APEX-Agents** | Tâches de banque d'affaires, de conseil et de droit dans un environnement  | 84.2% | `gemini-4-carbon_unknown` | — |
 | **ARC-AGI-2** | Raisonnement abstrait sur grilles, résistant à la mémorisation. | 95.8% | `gpt-6.2-astra_xhigh` | — |
-| **FrontierCode** | Modifications de code sur de vrais dépôts, notées sur leur acceptabilité p | 54.6% | `claude-opus-5-5_medium` | claude-code |
+| **FrontierCode** | Modifications de code sur de vrais dépôts, notées sur leur acceptabilité p | 54.6% | `claude-opus-5-5_medium` | Claude Code |
 | **FrontierSWE** | Projets d'ingénierie de plusieurs heures (implémentation, performance, rec | 69.9% | `claude-fable-5-2_max` | proximus |
 | **GDP.pdf** | Questions précises sur des PDF professionnels (baux, plans, fiches techniq | 56.4% | `gemini-4-carbon_high` | — |
 | **MirrorCode** | Réécrire de zéro un programme entier à partir de son seul comportement. | 98.9% | `claude-fable-5-2_max` | — |

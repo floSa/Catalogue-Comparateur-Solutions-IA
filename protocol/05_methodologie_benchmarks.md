@@ -10,10 +10,11 @@ indépendant de tout agent et doit pouvoir être appliqué par un tiers.
 > **Un score n'est pas un attribut d'un modèle. C'est le résultat d'un triplet :
 > (modèle × harnais × protocole), mesuré à une date donnée par un acteur donné.**
 
-Ce n'est pas une précaution théorique, c'est mesurable dans nos propres données.
-Un même modèle change de score de plusieurs points selon l'agent qui l'exécute ;
-le catalogue contient **17 harnais distincts**, dont 4 sur Terminal-Bench 4.1. Le graphique « Effet du harnais » de `site/index.html` existe
-précisément pour rendre cet écart visible.
+Le harnais fait partie de la mesure : deux modèles notés sous deux agents différents ne
+sont pas comparés à armes égales. Le graphique « Effet du harnais » de `site/index.html`
+n'apparaît que lorsqu'un benchmark mesure un même modèle sous deux agents. Au 24/12/2026,
+aucun benchmark suivi ne le fait : l'écart propre au harnais n'est donc pas chiffré, et ne
+doit pas être affirmé.
 
 Conséquence pratique : **« quel est le meilleur modèle ? » est une question mal
 posée.** La question exploitable est « quel couple modèle + harnais, à quel coût,
@@ -45,8 +46,7 @@ intervalles de confiance à 95 % se chevauchent sont **à égalité statistique*
 les classer l'un devant l'autre est une erreur de lecture, pas une nuance.
 
 `pipeline/validate.py` applique ce test automatiquement et signale les cas où les
-deux premiers d'un classement ne sont pas séparables. Au moment de l'écriture,
-c'est le cas sur Terminal-Bench 4.1, DeepSWE et GPQA diamond entre les deux modèles de tête.
+deux premiers d'un classement ne sont pas séparables. Sa sortie fait foi.
 
 **Règle de rédaction : ne jamais titrer sur un vainqueur que le validateur
 signale comme non séparé.**
@@ -141,10 +141,9 @@ modèle : le tarif au token est identique, seule la consommation change. Seul le
 coût mesuré rend la comparaison possible — c'est pourquoi la vue
 « Coût × performance » n'accepte que les benchmarks qui le publient.
 
-Benchmarks fournissant un coût mesuré : **DeepSWE** (le plus complet — jusqu'à 5
-niveaux d'effort par modèle, sous un harnais unique, donc comparaison contrôlée),
-**CursorBench**, **FrontierSWE**, **Terminal-Bench 4.1** (coût du run rapporté à un
-essai), **ARC-AGI-2**, **OSWorld 2.0**.
+Benchmarks suivis fournissant un coût mesuré : **CursorBench** (harnais unique, donc
+comparaison contrôlée), **Terminal-Bench 4.1** (coût du run rapporté à un essai),
+**ARC-AGI-2**, **FrontierSWE**, **WeirdML v3**.
 
 ### L'effort de raisonnement est une variable de décision
 

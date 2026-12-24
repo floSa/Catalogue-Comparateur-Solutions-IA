@@ -193,6 +193,15 @@ REJECTED = {
     "VideoMME": "Aucune mesure dans l'export Epoch.",
     "SpireClimb (Slay the Spire 1, Ascension 20 Heart)": "Variante de SpireClimb, écarté.",
     "SpireClimb (Slay the Spire 2, Ascension 10)": "Variante de SpireClimb, écarté.",
+    # Apparus dans l'export du 24/12/2026.
+    "EBR-bench (before practice)": "Variante d'EBR-bench, écarté.",
+    "CritPt v2": "Problèmes de recherche en physique : pas du développement logiciel.",
+    "SpireClimb learning (Slay the Spire 1, Ascension 20 Heart, Defect, text harness, cold baseline)": "Variante de SpireClimb, écarté.",
+    "SpireClimb learning (Slay the Spire 1, Ascension 20 Heart, Defect, text harness, marathon)": "Variante de SpireClimb, écarté.",
+    "SpireClimb learning (Slay the Spire 2, Ascension 10, Necrobinder, text harness, cold baseline)": "Variante de SpireClimb, écarté.",
+    "SpireClimb learning (Slay the Spire 2, Ascension 10, Necrobinder, text harness, marathon)": "Variante de SpireClimb, écarté.",
+    "MazeBench": "Résolution de labyrinthes : sans rapport avec le code.",
+    "Precision Chess": "Échecs : sans rapport avec le code.",
 }
 
 
@@ -238,9 +247,12 @@ FALLBACK_FILE = {"SciCode": "scicode_external.csv",
                  "HLE": "hle_external.csv",          # vide en amont depuis le 23/10/2026
                  "DeepSWE": "deepswe_external.csv"}
 
-# Noms d'agents écrits en identifiants dans certaines sources (WeirdML v3).
-HARNESS_NAMES = {"claude_code": "Claude Code", "codex_cli": "Codex CLI", "gemini_cli": "Gemini CLI",
-                 "kimi_code": "Kimi Code", "opencode": "OpenCode"}
+# Un même agent est écrit différemment d'une source à l'autre : sans ce rapprochement, il
+# compte pour deux harnais et la comparaison « même modèle, deux harnais » est faussée.
+HARNESS_NAMES = {"claude_code": "Claude Code", "claude-code": "Claude Code",
+                 "codex_cli": "Codex CLI", "codex": "Codex CLI", "Codex": "Codex CLI",
+                 "gemini_cli": "Gemini CLI", "kimi_code": "Kimi Code", "opencode": "OpenCode",
+                 "mini-SWE-agent": "mini-swe-agent", "grok-build": "Grok Build"}
 
 # Vocabulaire d'effort : chaque source a le sien (`Extra High`, `xhigh`…).
 EFFORT_ALIASES = {"extra high": "xhigh", "extra-high": "xhigh", "x-high": "xhigh"}
@@ -402,6 +414,8 @@ def build_scores(z: zipfile.ZipFile, registry: dict, since: str, force: bool = F
             kept += 1
         print(f"  {kept:>5} scores  {bench['name']}")
     rows += tbench_ingest.build_scores(z, since, force)
+    for r in rows:
+        r["harness"] = HARNESS_NAMES.get(r["harness"], r["harness"])
     return {
         "_generated": {
             "by": "pipeline/epoch_ingest.py --scores",

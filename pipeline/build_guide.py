@@ -208,8 +208,8 @@ def main() -> int:
     A("## 3. Couche 1 — Les harnais d\'exécution")
     A("")
     A("L'interface développeur : le logiciel avec lequel on travaille, et qui exécute le "
-      "modèle. Son effet sur la performance mesurée est loin d'être négligeable — sur "
-      "Terminal-Bench, l'écart entre deux harnais dépasse souvent l'écart entre deux modèles.")
+      "modèle. Un score dépend du couple modèle et harnais : comparer deux modèles mesurés "
+      "sous deux harnais différents compare aussi les harnais.")
     A("")
     by_cat = collections.defaultdict(list)
     for t in tools:
