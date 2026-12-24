@@ -8,9 +8,10 @@ provient de catalog/, y compris les conversions en euros.
 """
 from __future__ import annotations
 import collections, sys
-from datetime import date
 from pathlib import Path
 import yaml
+
+import scope
 
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG, CONTENT = ROOT / "catalog", ROOT / "content"
@@ -71,7 +72,7 @@ def build_fiches(labs, models, plans, tools, scores, fx, vat) -> int:
             continue
         L = [hdr.rstrip(), "", f"# {label}", "",
              f"{len(items)} outils au catalogue. "
-             f"Généré le {date.today().isoformat()} depuis `catalog/tools.yaml`.", ""]
+             f"Relevé du {scope.date_releve()}, généré depuis `catalog/tools.yaml`.", ""]
         for t in items:
             L.append(f"## {t['name']}")
             L.append("")
@@ -115,7 +116,7 @@ def build_fiches(labs, models, plans, tools, scores, fx, vat) -> int:
             best[k][b] = s_
     L = [hdr.rstrip(), "", "# Fournisseurs de modèles", "",
          f"{len(labs)} laboratoires suivis. "
-         f"Généré le {date.today().isoformat()} depuis `catalog/`.", ""]
+         f"Relevé du {scope.date_releve()}, généré depuis `catalog/`.", ""]
     for lab in labs.values():
         ms = [m for m in models if m["lab"] == lab["id"]]
         pr = [m for m in ms if (m.get("pricing") or {}).get("input_per_1m") is not None]
@@ -167,7 +168,7 @@ def main() -> int:
     # ── En-tête ───────────────────────────────────────────────────────────
     A("# Tandem — guide de référence")
     A("")
-    A(f"**{ed['label']}** · document généré le {date.today().isoformat()} "
+    A(f"**{ed['label']}** · benchmarks relevés le {scope.date_releve()}, document généré "
       f"depuis `catalog/` · prochaine révision prévue le {ed['next_review_due']}")
     A("")
     A("> [!NOTE]")

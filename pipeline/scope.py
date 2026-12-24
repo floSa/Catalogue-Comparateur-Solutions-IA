@@ -16,6 +16,7 @@ plan de travail — d'où ce module unique plutôt que quatre seuils recopiés :
 from __future__ import annotations
 
 import collections
+import itertools
 from datetime import date
 from pathlib import Path
 
@@ -43,6 +44,23 @@ def cutoff(today: date | None = None, months: int | None = None) -> str:
         except ValueError:
             continue
     raise AssertionError("inaccessible")
+
+
+def date_releve(chemin: Path = ROOT / "catalog" / "scores.yaml") -> str:
+    """Date à laquelle les benchmarks ont été téléchargés.
+
+    C'est elle qu'affichent la page et le Guide : la date du jour ferait passer un
+    vieux relevé pour frais à chaque publication, et rendrait les sorties
+    différentes d'un jour à l'autre pour un catalogue identique.
+    """
+    with chemin.open(encoding="utf-8") as f:
+        entete = yaml.safe_load("".join(itertools.takewhile(lambda l: not l.startswith("scores:"), f)))
+    return str(entete["_generated"]["on"])
+
+
+def du_fichier(chemin: Path) -> str:
+    """Date ISO de dernière écriture d'un fichier téléchargé : celle du relevé."""
+    return date.fromtimestamp(chemin.stat().st_mtime).isoformat()
 
 
 def dormant_after_days() -> int:

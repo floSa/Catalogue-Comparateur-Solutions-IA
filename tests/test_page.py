@@ -1,8 +1,15 @@
 """La page publiée : ce qu'un navigateur doit trouver en tête pour l'afficher correctement."""
+import sys
 import unittest
+from datetime import date
 from pathlib import Path
+from unittest import mock
 
-PAGE = Path(__file__).resolve().parent.parent / "site" / "index.html"
+ROOT = Path(__file__).resolve().parent.parent
+PAGE = ROOT / "site" / "index.html"
+sys.path.insert(0, str(ROOT / "pipeline"))
+
+import build_site
 
 
 class TestPage(unittest.TestCase):
@@ -11,6 +18,19 @@ class TestPage(unittest.TestCase):
         tete = PAGE.read_text(encoding="utf-8")[:300].lower()
         for attendu in ("<!doctype html>", '<meta charset="utf-8">', 'name="viewport"'):
             self.assertIn(attendu, tete)
+
+    def test_la_page_ne_depend_pas_du_jour_ou_on_la_construit(self):
+        """Sinon la publication affiche « données du jour » sur un vieux relevé, et le
+        contrôle « sorties à jour » de la CI échoue dès le lendemain."""
+        class PlusTard(date):
+            @classmethod
+            def today(cls):
+                return cls(2031, 1, 1)
+
+        avant = build_site.build_payload()
+        with mock.patch.object(build_site, "date", PlusTard):
+            apres = build_site.build_payload()
+        self.assertEqual(avant, apres)
 
 
 if __name__ == "__main__":

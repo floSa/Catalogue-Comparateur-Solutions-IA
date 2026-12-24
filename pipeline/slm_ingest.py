@@ -22,12 +22,12 @@ import json
 import re
 import urllib.request
 import zipfile
-from datetime import date
 from pathlib import Path
 
 import yaml
 
 import net
+import scope
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "sources" / "raw"
@@ -139,7 +139,7 @@ def main() -> int:
             rows.append({"benchmark": "vectara-hhem", "entry": e, "name": x["name"], "score": x["rate"]})
     out = {
         "_generated": {
-            "by": "pipeline/slm_ingest.py", "on": date.today().isoformat(),
+            "by": "pipeline/slm_ingest.py", "on": scope.du_fichier(LMA_RAW),
             "epoch": EPOCH_URL, "lmarena": LMA_PAGE,
             "lmarena_published": lma[0].get("leaderboard_publish_date"),
             "vectara": VEC_PAGE,

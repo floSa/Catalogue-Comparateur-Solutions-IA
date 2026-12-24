@@ -405,7 +405,7 @@ def build_scores(z: zipfile.ZipFile, registry: dict, since: str, force: bool = F
     return {
         "_generated": {
             "by": "pipeline/epoch_ingest.py --scores",
-            "on": date.today().isoformat(),
+            "on": scope.du_fichier(EPOCH_ZIP),
             "upstream": "Epoch AI — Capabilities & Benchmarking (CC-BY 4.0)",
             "upstream_url": "https://epoch.ai/benchmarks",
             "filter": f"modèles publiés à partir du {since}",

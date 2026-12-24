@@ -18,12 +18,12 @@ import argparse
 import json
 import urllib.error
 import urllib.request
-from datetime import date
 from pathlib import Path
 
 import yaml
 
 import net
+import scope
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "sources" / "raw" / "jev_decision_index.json"
@@ -168,7 +168,7 @@ def main() -> int:
     out = {
         "_generated": {
             "by": "pipeline/dm_ingest.py",
-            "on": date.today().isoformat(),
+            "on": scope.du_fichier(RAW),
             "upstream": f"Jev Decision Index — {suite.get('label', '')}",
             "upstream_url": SPACE,
             "data_url": DATA_URL,
