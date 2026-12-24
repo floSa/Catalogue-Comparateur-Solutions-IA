@@ -21,6 +21,9 @@ un agent. Ce qui a le droit d'entrer au catalogue est dit dans
 | Le 1er du mois : travail « veille » du contrôle GitHub en rouge | Une passe. Le détail est dans le résumé du run |
 | Sortie d'un grand modèle ou annonce de prix | Étapes 1, 4, 5 puis 9 |
 
+GitHub suspend les tâches planifiées d'un dépôt resté 60 jours sans commit : lancer alors le
+contrôle à la main (onglet Actions, « Run workflow »), ou `pipeline/veille.py` sur son poste.
+
 La veille signale et ne modifie rien. Elle ne voit pas un prix qui change à adresse égale :
 c'est pourquoi un prix se relit au bout de 35 jours.
 
