@@ -13,7 +13,7 @@ modèles ouverts. Lisible sur téléphone.
 
 ## À quoi ça sert
 
-Choisir un modèle et l'outil qui le pilote sans se fier à une annonce commerciale. Le principe :
+Pour un développeur qui veut choisir un modèle et l'outil qui le pilote sans se fier à une annonce commerciale. Le principe :
 un score appartient à un **modèle, un harnais et un effort de raisonnement**, pas à un modèle
 seul. Chaque score renvoie à sa source, chaque tarif porte la date de son relevé.
 
@@ -85,6 +85,15 @@ suivis (`scope`, 12 mois).
 | Variable | Défaut | Effet |
 |---|---|---|
 | `AA_API_KEY` | vide | Active le recoupement des tarifs avec Artificial Analysis (`crosscheck_aa.py`) |
+
+## Où changer quoi
+
+| Pour changer | Ouvrir |
+|---|---|
+| Un tarif d'API, un forfait, un harnais | `catalog/pricing_verified.yaml`, `plans.yaml`, `tools.yaml` |
+| Les benchmarks suivis ou écartés | `CURATION` et `REJECTED` dans `pipeline/epoch_ingest.py` |
+| L'affichage de la page | `pipeline/build_site.py` |
+| Ce qui bloque une publication | `pipeline/validate.py` et `tests/` |
 
 ## Tests
 
