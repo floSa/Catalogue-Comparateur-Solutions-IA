@@ -1,5 +1,5 @@
 _generated:
-  note: Fichier manuel. Tarifs relevés en septembre 2026.
+  note: Fichier manuel. La date de relevé de chaque forfait fait foi (verified_on).
 plans:
 - id: claude-free
   vendor: Anthropic
@@ -10,7 +10,7 @@ plans:
   claude_code: false
   source:
     url: https://claude.com/pricing
-    verified_on: '2026-09-15'
+    verified_on: '2026-12-24'
     status: official_pricing_page
 - id: claude-pro
   vendor: Anthropic
@@ -22,7 +22,7 @@ plans:
   claude_code: true
   source:
     url: https://claude.com/pricing
-    verified_on: '2026-09-15'
+    verified_on: '2026-12-24'
     status: official_pricing_page
 - id: claude-max
   vendor: Anthropic
@@ -30,11 +30,23 @@ plans:
   name: Max
   price_usd_month: 100
   price_usd_month_max: 200
-  includes: 5x ou 20x l'usage de Pro, limites de sortie supérieures, accès prioritaire.
+  includes: 5× l'usage de Pro, 100 $/mois de crédits API, accès prioritaire.
   claude_code: true
   source:
     url: https://claude.com/pricing
-    verified_on: '2026-09-15'
+    verified_on: '2026-12-24'
+    status: official_pricing_page
+- id: claude-ultra
+  vendor: Anthropic
+  product: Claude
+  name: Ultra
+  price_usd_month: 200
+  price_usd_month_max: 200
+  includes: 10× l'usage hebdomadaire de Pro, sans limite sur 5 heures (compte vérifié), 200 $/mois de crédits API.
+  claude_code: true
+  source:
+    url: https://claude.com/pricing
+    verified_on: '2026-12-24'
     status: official_pricing_page
 - id: copilot-free
   vendor: GitHub
@@ -44,7 +56,7 @@ plans:
   includes: 2 000 complétions/mois, 24+ modèles dont Haiku 4.5 et GPT-5 mini.
   source:
     url: https://github.com/features/copilot/plans
-    verified_on: '2026-09-15'
+    verified_on: '2026-12-24'
     status: official_pricing_page
 - id: copilot-pro
   vendor: GitHub
@@ -55,7 +67,7 @@ plans:
   includes: Complétion et next-edit illimitées, 15 $ de crédits mensuels.
   source:
     url: https://github.com/features/copilot/plans
-    verified_on: '2026-09-15'
+    verified_on: '2026-12-24'
     status: official_pricing_page
 - id: copilot-pro-plus
   vendor: GitHub
@@ -66,7 +78,7 @@ plans:
   includes: 70 $ de crédits mensuels, 4x+ l'usage de Pro.
   source:
     url: https://github.com/features/copilot/plans
-    verified_on: '2026-09-15'
+    verified_on: '2026-12-24'
     status: official_pricing_page
 - id: copilot-max
   vendor: GitHub
@@ -77,7 +89,7 @@ plans:
   includes: 200 $ de crédits mensuels, 2,9x+ l'usage de Pro+.
   source:
     url: https://github.com/features/copilot/plans
-    verified_on: '2026-09-15'
+    verified_on: '2026-12-24'
     status: official_pricing_page
 - id: cursor-hobby
   vendor: Anysphere
@@ -115,20 +127,30 @@ plans:
   product: Mistral Vibe
   name: Free
   price_usd_month: 0
-  includes: Messages et recherches limités, 10 $/mois de crédits API.
+  includes: Messages, recherches et sessions de code limités.
   source:
     url: https://mistral.ai/pricing
-    verified_on: '2026-09-15'
+    verified_on: '2026-12-24'
     status: official_pricing_page
 - id: mistral-pro
   vendor: Mistral AI
   product: Mistral Vibe
   name: Pro
   price_usd_month: 14.99
-  includes: Capacité de code étendue, 15 $/mois de crédits API. 5,99 $ pour les étudiants vérifiés.
+  includes: Usage étendu de Vibe (web, CLI, IDE). Hors taxes.
   source:
     url: https://mistral.ai/pricing
-    verified_on: '2026-09-15'
+    verified_on: '2026-12-24'
+    status: official_pricing_page
+- id: mistral-max
+  vendor: Mistral AI
+  product: Mistral Vibe
+  name: Max
+  price_usd_month: 74.99
+  includes: 5× l'usage de Pro, priorité aux heures de pointe. Hors taxes.
+  source:
+    url: https://mistral.ai/pricing
+    verified_on: '2026-12-24'
     status: official_pricing_page
 - id: mistral-team
   vendor: Mistral AI
@@ -136,10 +158,10 @@ plans:
   name: Team
   price_usd_month: 24.99
   per_seat: true
-  includes: Minimum 50 $/mois, 30 Go de stockage par utilisateur, vérification de domaine.
+  includes: 30 Go de stockage par utilisateur, vérification de domaine. Hors taxes.
   source:
     url: https://mistral.ai/pricing
-    verified_on: '2026-09-15'
+    verified_on: '2026-12-24'
     status: official_pricing_page
 - id: zed-personal
   vendor: Zed Industries
@@ -149,7 +171,7 @@ plans:
   includes: 2 000 prédictions d'édition acceptées. BYOK et agents externes illimités.
   source:
     url: https://zed.dev/pricing
-    verified_on: '2026-09-15'
+    verified_on: '2026-12-24'
     status: official_pricing_page
 - id: zed-pro
   vendor: Zed Industries
@@ -160,7 +182,7 @@ plans:
   includes: Prédictions illimitées, 5 $ de tokens inclus, facturation à l'usage au-delà.
   source:
     url: https://zed.dev/pricing
-    verified_on: '2026-09-15'
+    verified_on: '2026-12-24'
     status: official_pricing_page
 - id: zed-business
   vendor: Zed Industries
@@ -171,89 +193,80 @@ plans:
   includes: Politiques de modèles à l'échelle de l'organisation, gouvernance des données, RBAC.
   source:
     url: https://zed.dev/pricing
-    verified_on: '2026-09-15'
+    verified_on: '2026-12-24'
     status: official_pricing_page
 - id: trae-free
   vendor: ByteDance
   product: Trae
   name: Free
   price_usd_month: 0
-  includes: 5 000 autocomplétions/mois, 2 tâches cloud simultanées.
+  includes: 5 000 autocomplétions/mois, 2 tâches cloud simultanées, mode Auto seul.
   source:
     url: https://trae.ai/pricing
-    verified_on: '2026-09-15'
-    status: official_pricing_page
-- id: trae-lite
-  vendor: ByteDance
-  product: Trae
-  name: Lite
-  price_usd_month: 3
-  credits_usd_month: 5
-  includes: Autocomplétion illimitée, 5 $ d'usage, 2 tâches simultanées.
-  source:
-    url: https://trae.ai/pricing
-    verified_on: '2026-09-15'
+    verified_on: '2026-12-24'
     status: official_pricing_page
 - id: trae-pro
   vendor: ByteDance
   product: Trae
   name: Pro
-  price_usd_month: 10
+  price_usd_month: 20
   credits_usd_month: 20
-  includes: 20 $ d'usage, 10 tâches simultanées, essai de 7 jours.
+  includes: 20 $ d'usage, autocomplétion illimitée, 10 tâches cloud simultanées.
   source:
     url: https://trae.ai/pricing
-    verified_on: '2026-09-15'
+    verified_on: '2026-12-24'
     status: official_pricing_page
 - id: trae-pro-plus
   vendor: ByteDance
   product: Trae
   name: Pro+
-  price_usd_month: 30
-  includes: 3,5× l'usage de Pro, 15 tâches simultanées.
+  price_usd_month: 60
+  credits_usd_month: 60
+  includes: 60 $ d'usage (3× Pro), 15 tâches cloud simultanées.
   source:
     url: https://trae.ai/pricing
-    verified_on: '2026-09-15'
+    verified_on: '2026-12-24'
     status: official_pricing_page
 - id: trae-ultra
   vendor: ByteDance
   product: Trae
   name: Ultra
-  price_usd_month: 100
-  includes: 20× l'usage de Pro, accès anticipé aux modèles, 20 tâches simultanées.
+  price_usd_month: 200
+  credits_usd_month: 200
+  includes: 200 $ d'usage (10× Pro), accès anticipé aux modèles, 20 tâches cloud simultanées.
   source:
     url: https://trae.ai/pricing
-    verified_on: '2026-09-15'
+    verified_on: '2026-12-24'
     status: official_pricing_page
 - id: zcode-lite
   vendor: Z.ai (Zhipu AI)
   product: ZCode
   name: Lite
   price_usd_month: 12.6
-  includes: 10 000 crédits hebdomadaires. GLM-5.3 et GLM-5.3-Flash.
+  includes: 10 000 crédits hebdomadaires, derniers modèles phares. Prix remisé (18 $ barré).
   source:
     url: https://zcode.z.ai/en
-    verified_on: '2026-09-15'
+    verified_on: '2026-12-24'
     status: official_pricing_page
 - id: zcode-pro
   vendor: Z.ai (Zhipu AI)
   product: ZCode
   name: Pro
   price_usd_month: 56.0
-  includes: 6× l'usage de Lite.
+  includes: 6× l'usage de Lite. Prix remisé (80 $ barré).
   source:
     url: https://zcode.z.ai/en
-    verified_on: '2026-09-15'
+    verified_on: '2026-12-24'
     status: official_pricing_page
 - id: zcode-max
   vendor: Z.ai (Zhipu AI)
   product: ZCode
   name: Max
   price_usd_month: 117.6
-  includes: 14× l'usage de Lite.
+  includes: 14× l'usage de Lite. Prix remisé (168 $ barré).
   source:
     url: https://zcode.z.ai/en
-    verified_on: '2026-09-15'
+    verified_on: '2026-12-24'
     status: official_pricing_page
 - id: antigravity-free
   vendor: Google
@@ -264,7 +277,7 @@ plans:
     publié.
   source:
     url: https://antigravity.google/pricing
-    verified_on: '2026-09-15'
+    verified_on: '2026-12-24'
     status: official_pricing_page
 - id: mistral-enterprise
   vendor: Mistral AI
@@ -283,8 +296,8 @@ plans:
   price_usd_month: 5
   includes: 10 à 50 requêtes par tranche de 5 heures, mode vocal, recherche web.
   source:
-    url: https://developer.meta.com/ai/products/muse-code/
-    verified_on: '2026-09-15'
+    url: https://dev.meta.ai/products/muse-code
+    verified_on: '2026-12-24'
     status: official_pricing_page
 - id: muse-code-high
   vendor: Meta
@@ -293,8 +306,8 @@ plans:
   price_usd_month: 15
   includes: 5x l'usage de l'offre de base.
   source:
-    url: https://developer.meta.com/ai/products/muse-code/
-    verified_on: '2026-09-15'
+    url: https://dev.meta.ai/products/muse-code
+    verified_on: '2026-12-24'
     status: official_pricing_page
 - id: muse-code-power
   vendor: Meta
@@ -303,8 +316,8 @@ plans:
   price_usd_month: 50
   includes: 20x l'usage de l'offre de base, accès anticipé aux nouveautés, quotas de fichiers supérieurs.
   source:
-    url: https://developer.meta.com/ai/products/muse-code/
-    verified_on: '2026-09-15'
+    url: https://dev.meta.ai/products/muse-code
+    verified_on: '2026-12-24'
     status: official_pricing_page
 - id: muse-code-maximum
   vendor: Meta
@@ -314,7 +327,7 @@ plans:
   includes: 80x l'usage de l'offre de base, accès à Muse Wonder Full.
   source:
     url: https://dev.meta.ai/products/muse-code
-    verified_on: '2026-10-23'
+    verified_on: '2026-12-24'
     status: official_pricing_page
 - id: droid-pro
   vendor: Factory

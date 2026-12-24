@@ -42,6 +42,7 @@ tools:
   plans:
   - claude-pro
   - claude-max
+  - claude-ultra
   note: Agent en terminal d'abord, aussi dans VS Code, Cursor, JetBrains, l'application Claude, le web
     et Slack. Inclus dans Claude Pro, Max, Team et Enterprise, ou facturé à l'usage via clé API.
   verification:
@@ -237,6 +238,7 @@ tools:
   - claude-free
   - claude-pro
   - claude-max
+  - claude-ultra
   note: macOS et Windows ; Linux en bêta (Ubuntu, Debian). Serveurs MCP, accès aux fichiers et outils
     locaux.
   verification:
@@ -406,7 +408,6 @@ tools:
     finding: Éditeur (ByteDance) non vérifiable sur les pages légales, rendues uniquement en JavaScript.
   plans:
   - trae-free
-  - trae-lite
   - trae-pro
   - trae-pro-plus
   - trae-ultra
@@ -927,6 +928,7 @@ tools:
   plans:
   - mistral-free
   - mistral-pro
+  - mistral-max
   - mistral-team
   - mistral-enterprise
   note: Volet code de Vibe, l'assistant de Mistral (ex-Le Chat, renommé le 28/05/2026). CLI open-source
@@ -965,6 +967,7 @@ tools:
   plans:
   - mistral-free
   - mistral-pro
+  - mistral-max
   - mistral-team
   - mistral-enterprise
   note: Application desktop de Vibe (ex-Le Chat) pour macOS et Windows, Linux annoncé « bientôt ». Sessions
