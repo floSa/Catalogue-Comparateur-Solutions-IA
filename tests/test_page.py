@@ -1,4 +1,5 @@
 """La page publiée : ce qu'un navigateur doit trouver en tête pour l'afficher correctement."""
+import json
 import sys
 import unittest
 from datetime import date
@@ -31,6 +32,15 @@ class TestPage(unittest.TestCase):
         with mock.patch.object(build_site, "date", PlusTard):
             apres = build_site.build_payload()
         self.assertEqual(avant, apres)
+
+    def test_une_source_tierce_ne_peut_pas_injecter_de_code(self):
+        """Les noms et liens du Jev Decision Index et de JevBench sont saisis par des tiers."""
+        piege = {"n": "</script><img src=x onerror=alert(1)>"}
+        texte = build_site.embarquer(piege)
+        self.assertNotIn("<", texte)
+        self.assertEqual(json.loads(texte), piege)
+        self.assertIsNone(build_site.web("javascript:alert(1)"))
+        self.assertEqual(build_site.web("https://exemple.test"), "https://exemple.test")
 
 
 if __name__ == "__main__":

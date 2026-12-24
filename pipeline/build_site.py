@@ -24,6 +24,17 @@ def load(n):
 FRAICHEUR_JOURS = 120
 
 
+def web(u):
+    """Les liens des classements viennent de tiers : seuls http et https deviennent cliquables
+    (un « javascript: » s'exécuterait au clic)."""
+    return u if str(u).startswith(("https://", "http://")) else None
+
+
+def embarquer(payload: dict) -> str:
+    """JSON placé dans une balise <script> : un nom contenant « </script> » la fermerait."""
+    return json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+
+
 def build_payload() -> dict:
     meta, bench = load("_meta.yaml"), load("benchmarks.yaml")
     labs = {l["id"]: l for l in load("labs.yaml").get("labs", [])}
@@ -114,8 +125,8 @@ def build_payload() -> dict:
             "e": s.get("stderr"),
             "r": s.get("model_released_on"),
             "p": s.get("provenance"),
-            "u": s.get("source_url"),
-            "v": s.get("evidence_url"),
+            "u": web(s.get("source_url")),
+            "v": web(s.get("evidence_url")),
         })
 
     guide = {g["name"]: g for g in load("benchmark_guide.yaml").get("benchmarks", [])}
@@ -152,13 +163,13 @@ def build_payload() -> dict:
                 "k": r.get("kind") or r.get("board"), "t": r.get("tie_band"), "d": r.get("domains"),
                 "x": r.get("axes"), "c": r.get("composite"), "p": r.get("params_b"),
                 "lt": r.get("licence"), "lc": r.get("licence_classe"),
-                "u": r.get("weights_url"), "w": bool(r.get("weights_url")) and r.get("board") != "api"
+                "u": web(r.get("weights_url")), "w": bool(r.get("weights_url")) and r.get("board") != "api"
                 and r.get("kind") != "hosted API"}
                for r in dms.get("scores", [])]
     dm_rows += [{"b": r["benchmark"], "n": r["model"], "s": r["score"], "e": fiche(r["model"]),
                  "k": r.get("kind"), "x": {k: v for k, v in (r.get("subscores") or {}).items()
                                             if not k.startswith(("cost", "time"))},
-                 "u": r.get("source_url"), "w": False, "g": r.get("kind") == "LLM"}
+                 "u": web(r.get("source_url")), "w": False, "g": r.get("kind") == "LLM"}
                 for r in dm.get("aa_scores", [])]
     # Le suivi de vérification (non_verifie, verified_on) reste au catalogue.
     nett = lambda d: {k: v for k, v in d.items() if k not in ("non_verifie", "verified_on")}
@@ -2694,7 +2705,7 @@ INIT=true;route();INIT=false;
 def main() -> int:
     SITE.mkdir(exist_ok=True)
     p = build_payload()
-    out = HTML.replace("__DATA__", json.dumps(p, ensure_ascii=False, separators=(",", ":")))
+    out = HTML.replace("__DATA__", embarquer(p))
     (SITE / "index.html").write_text(out, encoding="utf-8")
     kb = (SITE / "index.html").stat().st_size / 1024
     print(f"✓ site/index.html — {kb:.0f} Ko · {p['counts']['scores']} mesures · "
