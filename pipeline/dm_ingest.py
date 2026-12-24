@@ -16,11 +16,14 @@ from __future__ import annotations
 
 import argparse
 import json
+import urllib.error
 import urllib.request
 from datetime import date
 from pathlib import Path
 
 import yaml
+
+import net
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "sources" / "raw" / "jev_decision_index.json"
@@ -61,7 +64,9 @@ def licences(urls: set[str], force: bool) -> dict:
                 d = json.load(r)
             cache[u] = (d.get("cardData") or {}).get("license") or next(
                 (t[8:] for t in d.get("tags", []) if t.startswith("license:")), None)
-        except Exception:
+        except urllib.error.HTTPError as e:
+            if e.code not in (401, 403, 404):
+                raise        # 429 ou panne : ne pas graver « non relevée » dans le cache
             cache[u] = "?"   # dépôt supprimé, privé ou renommé : licence non relevée
     LIC_RAW.parent.mkdir(parents=True, exist_ok=True)
     LIC_RAW.write_text(json.dumps(cache, ensure_ascii=False, indent=0), encoding="utf-8")
@@ -72,7 +77,7 @@ def fetch(force: bool, url: str = DATA_URL, raw: Path = RAW) -> dict:
     if force or not raw.exists():
         raw.parent.mkdir(parents=True, exist_ok=True)
         print(f"  téléchargement {url}")
-        urllib.request.urlretrieve(url, raw)
+        net.telecharger(url, raw, json.loads)
     return json.loads(raw.read_text(encoding="utf-8"))
 
 
@@ -135,7 +140,12 @@ def main() -> int:
         rows.append(ligne(d["jev"], jev=True))
     rows.sort(key=lambda r: -r["score"])
     jb = fetch(a.force_download, JB_URL, JB_RAW)
-    rows += jevbench(jb)
+    banc = jevbench(jb)
+    # Zéro ligne = le format a changé chez la source, pas un classement vide.
+    if not rows or not banc:
+        raise SystemExit(f"✗ {len(rows)} ligne(s) Jev Decision Index, {len(banc)} ligne(s) JevBench : "
+                         "format changé ? catalog/dm_scores.yaml non réécrit")
+    rows += banc
     hf = {r["weights_url"] for r in rows if (r.get("weights_url") or "").startswith("https://huggingface.co/")}
     lic = licences(hf, a.force_download)
     for r in rows:

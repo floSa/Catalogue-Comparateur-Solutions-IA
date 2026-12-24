@@ -131,6 +131,15 @@ def main() -> int:
     with ThreadPoolExecutor(max_workers=8) as ex:
         res = list(ex.map(lambda c: fetch(c[2], c[3], args.force_download), cibles))
 
+    # Panne ou quota (0, 429, 5xx) : ce n'est pas une réponse de l'éditeur. Réécrire
+    # archi.yaml effacerait des structures déjà relevées.
+    pannes = [f"{c[2]}/{c[3]} ({code or 'réseau'})" for c, (code, _) in zip(cibles, res)
+              if code == 0 or code == 429 or code >= 500]
+    if pannes:
+        print(f"✗ {len(pannes)} config.json injoignables, catalog/archi.yaml non réécrit : "
+              + ", ".join(pannes[:3]))
+        return 1
+
     sortie: dict[str, dict] = {s: {} for s in ("llm", *SECTIONS)}
     ok = 0
     for (sec, eid, org, repo), (code, cfg) in zip(cibles, res):

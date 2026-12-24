@@ -27,6 +27,8 @@ from pathlib import Path
 
 import yaml
 
+import net
+
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "sources" / "raw"
 OUT = ROOT / "catalog" / "slm_scores.yaml"
@@ -53,7 +55,7 @@ def get(url: str, raw: Path, force: bool) -> Path:
     if force or not raw.exists():
         raw.parent.mkdir(parents=True, exist_ok=True)
         print(f"  téléchargement {url}")
-        urllib.request.urlretrieve(url, raw)
+        net.telecharger(url, raw)
     return raw
 
 
@@ -69,6 +71,8 @@ def lmarena(force: bool) -> list[dict]:
             if not page or page[-1]["category"] != "overall":
                 break
             o += 100
+        if not rows:
+            raise SystemExit("✗ LMArena : aucune ligne « overall » en tête du jeu : cache inchangé")
         LMA_RAW.parent.mkdir(parents=True, exist_ok=True)
         LMA_RAW.write_text(json.dumps(rows, ensure_ascii=False), encoding="utf-8")
     return json.loads(LMA_RAW.read_text(encoding="utf-8"))
@@ -120,19 +124,24 @@ def main() -> int:
                 best[e] = r
         rows += best.values()
     lma = lmarena(a.force_download)
+    vec = vectara(a.force_download)
+    # Zéro ligne = le format a changé chez la source, pas un classement vide.
+    if not lma or not vec:
+        raise SystemExit(f"✗ LMArena : {len(lma)} ligne(s), Vectara : {len(vec)} ligne(s) : "
+                         "format changé ? catalog/slm_scores.yaml non réécrit")
     for x in lma:
         if e := fiche(x["model_name"]):
             rows.append({"benchmark": "lmarena-text", "entry": e, "name": x["model_name"],
                          "score": round(x["rating"]), "ci": [round(x["rating_lower"]), round(x["rating_upper"])],
                          "rank": int(x["rank"]), "votes": int(x["vote_count"])})
-    for x in vectara(a.force_download):
+    for x in vec:
         if e := fiche(x["name"].split("/")[-1]):
             rows.append({"benchmark": "vectara-hhem", "entry": e, "name": x["name"], "score": x["rate"]})
     out = {
         "_generated": {
             "by": "pipeline/slm_ingest.py", "on": date.today().isoformat(),
             "epoch": EPOCH_URL, "lmarena": LMA_PAGE,
-            "lmarena_published": lma[0].get("leaderboard_publish_date") if lma else None,
+            "lmarena_published": lma[0].get("leaderboard_publish_date"),
             "vectara": VEC_PAGE,
             "warning": "Fichier généré. Relancer pipeline/slm_ingest.py, ne pas éditer.",
         },

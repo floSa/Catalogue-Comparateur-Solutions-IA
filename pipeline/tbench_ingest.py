@@ -24,13 +24,14 @@ import csv
 import io
 import json
 import re
-import urllib.request
 import zipfile
 from pathlib import Path
 
+import net
+
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "sources" / "raw"
-URL = "https://www.tbench.ai/leaderboard/terminal-bench/4.1"
+URL = "https://www.tbench.ai/?version=4.1"
 CACHE = RAW / "tbench_4.1.html"
 NAME = "Terminal-Bench 4.1"
 
@@ -71,10 +72,8 @@ def fetch(force: bool = False) -> Path:
     RAW.mkdir(parents=True, exist_ok=True)
     if CACHE.exists() and not force:
         return CACHE
-    req = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0 (tandem-ai)"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        CACHE.write_bytes(r.read())
-    return CACHE
+    # La page n'est gardée que si le classement s'y lit encore.
+    return net.telecharger(URL, CACHE, lambda d: parse_rows(d.decode("utf-8")))
 
 
 def parse_rows(html: str) -> list[dict]:

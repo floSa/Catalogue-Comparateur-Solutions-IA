@@ -25,7 +25,6 @@ import io
 import json
 import re
 import sys
-import urllib.request
 import zipfile
 from datetime import date, datetime
 from pathlib import Path
@@ -34,6 +33,7 @@ import yaml
 
 import variantes
 
+import net
 import scope
 import tbench_ingest
 
@@ -253,7 +253,7 @@ def fetch(force: bool = False) -> Path:
         print(f"  cache      {EPOCH_ZIP.relative_to(ROOT)} ({EPOCH_ZIP.stat().st_size:,} o)")
         return EPOCH_ZIP
     print(f"  téléchargement {EPOCH_URL}")
-    urllib.request.urlretrieve(EPOCH_URL, EPOCH_ZIP)
+    net.telecharger(EPOCH_URL, EPOCH_ZIP, lambda d: zipfile.ZipFile(io.BytesIO(d)).getinfo("benchmark_metadata.csv"))
     print(f"  écrit      {EPOCH_ZIP.relative_to(ROOT)} ({EPOCH_ZIP.stat().st_size:,} o)")
     return EPOCH_ZIP
 
@@ -313,11 +313,12 @@ def build_scores(z: zipfile.ZipFile, registry: dict, since: str, force: bool = F
         if not bench["track"] or not bench.get("epoch_source_file"):
             continue
         fname = bench["epoch_source_file"]
+        # Un fichier ou une colonne disparus signifient que la source a changé de
+        # format : on s'arrête, plutôt que de publier sans ce benchmark.
         try:
             data = read_csv(z, fname)
         except KeyError:
-            print(f"  ⚠  fichier absent de l'export : {fname}")
-            continue
+            raise SystemExit(f"✗ {bench['name']} : {fname} absent de l'export Epoch — scores non réécrits")
         cm = COLUMN_MAP.get(bench["name"], {})
         cols = list(data[0].keys()) if data else []
         score_col = cm.get("score")
@@ -325,8 +326,8 @@ def build_scores(z: zipfile.ZipFile, registry: dict, since: str, force: bool = F
             score_col = next((c for c in ("mean_score", "Accuracy mean",
                                           "Best score (across scorers)", "score") if c in cols), None)
         if not score_col:
-            print(f"  ⚠  colonne de score introuvable dans {fname} (colonnes: {cols[:7]})")
-            continue
+            raise SystemExit(f"✗ {bench['name']} : colonne de score introuvable dans {fname} "
+                             f"(colonnes : {cols[:7]}) — scores non réécrits")
         se_col = cm.get("se") if cm.get("se") in cols else None
         ci_cols = cm.get("ci") if all(c in cols for c in cm.get("ci", ("",))) else None
         harness_col = cm.get("harness") if cm.get("harness") in cols else (
