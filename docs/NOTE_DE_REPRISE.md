@@ -21,6 +21,9 @@ notés ici que les points qu'il ne voit pas.
   changé de nom et redirigent : `fastino/GLiDE`, `autotrust/JEV-9B`, `SeerRay-Lab/Xiaomi-OCR-0`,
   `llamaindex/OCRia-nano-1`.
 - Tarifs encore datés d'avant le 24/12 : la colonne de date du Guide les montre.
+- Artificial Analysis Decision Index v2.1 : Drex, Koa Decisions, SubQ Snap, Bison, Solon,
+  Nemotron 3.5 Decision, Mercury Decide et Celeris y figurent sans fiche dans `catalog/dm.yaml`.
+  JevBench est passé à une révision 1.8 : relire le texte qui l'explique.
 - Serveurs locaux (`tools.yaml`) : vLLM et llama.cpp manquent.
 - `protocol/06_protocole_operatoire.md` et `.claude/skills/audit-referentiel/SKILL.md` disent
   presque la même chose : n'en garder qu'un.
