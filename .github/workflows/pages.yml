@@ -3,7 +3,7 @@ name: Publier la page sur GitHub Pages
 on:
   push:
     branches: [main]
-    paths: ['site/**', 'catalog/**', 'pipeline/build_site.py']
+    paths: ['site/**', 'catalog/**', 'pipeline/**']
   workflow_dispatch:
 
 permissions:
@@ -27,6 +27,11 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
+      # Rien n'est publié si le code ou la donnée ne passent pas leur contrôle.
+      - name: Tests du pipeline
+        run: python3 -m unittest discover -s tests
+      - name: Contrôle du catalogue
+        run: python3 pipeline/validate.py
       # La page se régénère depuis le catalogue : on ne publie jamais un artefact
       # qui aurait divergé de sa source.
       - name: Régénérer la page depuis le catalogue
