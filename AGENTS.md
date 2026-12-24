@@ -38,7 +38,7 @@ Dans `catalog/`, deux fichiers sont eux-mêmes générés et ne s'éditent pas :
 ## Par où commencer
 
 ```bash
-python3 pipeline/worklist.py
+uv run python pipeline/worklist.py
 ```
 
 **C'est le point d'entrée de toute mise à jour.** Il répond à « qu'est-ce qui est
@@ -56,30 +56,18 @@ changelog — plutôt que d'être corrigé silencieusement.
 
 ## Commandes
 
-```bash
-python3 pipeline/worklist.py                        # QUOI FAIRE MAINTENANT
-python3 pipeline/epoch_ingest.py --force-download   # rafraîchit les benchmarks (+ tbench.ai)
-python3 pipeline/seed_catalog.py                    # amorce modèles et labs
-python3 pipeline/apply_pricing.py                   # injecte les tarifs relevés
-python3 pipeline/dm_ingest.py --force-download      # modèles de décision (Jev)
-python3 pipeline/slm_ingest.py --force-download     # petits modèles : Epoch, LMArena, Vectara
-python3 pipeline/hf_config_ingest.py --force-download # structure des modèles : config.json Hugging Face (couches, experts…)
-python3 -m unittest discover -s tests                # tests du pipeline
-python3 pipeline/validate.py                        # contrôle qualité (code 1 si erreur)
-python3 pipeline/build_site.py                      # régénère la page
-python3 pipeline/changelog.py                       # diff vs édition précédente
-```
+Environnement : `uv venv && uv pip install -r requirements.txt` (Python 3.12 ou plus, PyYAML).
+La suite complète d'une mise à jour, dans l'ordre, est dans le [README](README.md#mettre-à-jour-les-données).
 
-Deux portes avant publication : **les tests du pipeline** (le code qui produit la
-donnée) puis **`validate.py`** (la donnée elle-même). **Tant que l'une échoue, on
-ne publie pas.**
-Ses alertes indiquent ce que le document n'a pas le droit d'affirmer — notamment
-les classements dont les deux premiers ne sont pas séparés statistiquement.
+Deux portes avant publication : **les tests du pipeline** (`uv run python -m unittest discover
+-s tests`) puis **`uv run python pipeline/validate.py`** (la donnée elle-même). **Tant que l'une
+échoue, on ne publie pas.** Ses alertes disent ce que le document n'a pas le droit d'affirmer,
+notamment les classements dont les deux premiers ne sont pas séparés statistiquement.
 
-## Dépendances
+Après toute modification du catalogue, lancer `build_guide.py` **et** `build_site.py` : la CI
+refuse des sorties qui ne correspondent pas.
 
-Python 3.10+ et `pyyaml`. Rien d'autre. La page HTML n'a aucune dépendance
-externe hors la police Google Fonts.
+La page n'a aucune dépendance externe hors les polices Google Fonts.
 
 ## Licences
 
