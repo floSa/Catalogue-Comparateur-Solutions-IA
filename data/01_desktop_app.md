@@ -138,7 +138,7 @@ Agent open-source (Apache-2.0) lancé par Block, désormais hébergé par l'Agen
 ## Hermes Desktop
 
 - **Éditeur :** Nous Research
-- **Site :** [https://hermes-agent.nousresearch.com](https://hermes-agent.nousresearch.com)
+- **Site :** [https://hermesagent.com/](https://hermesagent.com/)
 - **Dépôt :** [https://github.com/NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
 - **Statut :** active
 - **Capacités :** BYOK, modèles locaux, MCP, gratuit

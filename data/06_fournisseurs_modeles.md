@@ -216,7 +216,7 @@
 ## Moonshot
 
 - **Pays :** CN
-- **Tarifs :** [https://platform.kimi.ai/docs/pricing](https://platform.kimi.ai/docs/pricing)
+- **Tarifs :** [https://platform.kimi.ai/docs/pricing/chat](https://platform.kimi.ai/docs/pricing/chat)
 - **Documentation :** [https://platform.moonshot.ai/docs](https://platform.moonshot.ai/docs)
 - **Modèles au catalogue :** 10 · **tarifés :** 6
 
@@ -270,7 +270,7 @@
 ## xAI
 
 - **Pays :** US
-- **Tarifs :** [https://docs.x.ai/docs/models](https://docs.x.ai/docs/models)
+- **Tarifs :** [https://docs.grok.com/developers/models](https://docs.grok.com/developers/models)
 - **Documentation :** [https://docs.x.ai](https://docs.x.ai)
 - **Modèles au catalogue :** 7 · **tarifés :** 5
 
@@ -294,7 +294,7 @@
 ## Meta AI
 
 - **Pays :** US
-- **Tarifs :** [https://developer.meta.com/ai/models/muse-spark/](https://developer.meta.com/ai/models/muse-spark/)
+- **Tarifs :** [https://dev.meta.ai/models/muse-spark](https://dev.meta.ai/models/muse-spark)
 - **Documentation :** [https://llama.developer.meta.com/docs](https://llama.developer.meta.com/docs)
 - **Modèles au catalogue :** 11 · **tarifés :** 6
 
@@ -334,7 +334,7 @@
 ## MiniMax
 
 - **Pays :** CN
-- **Tarifs :** [https://platform.minimax.io/docs/guides/pricing-paygo](https://platform.minimax.io/docs/guides/pricing-paygo)
+- **Tarifs :** [https://platform.minimax.io/docs/pricing/overview](https://platform.minimax.io/docs/pricing/overview)
 - **Documentation :** [https://platform.minimax.io/docs](https://platform.minimax.io/docs)
 - **Modèles au catalogue :** 6 · **tarifés :** 4
 

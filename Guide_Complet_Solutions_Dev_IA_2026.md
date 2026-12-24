@@ -102,7 +102,7 @@ L'interface développeur : le logiciel avec lequel on travaille, et qui exécute
 | [GitHub Copilot (application)](https://github.com/features/copilot) | GitHub / Microsoft | BYOK, modèles locaux, MCP, gratuit | — |
 | [Google Antigravity](https://antigravity.google/) | Google | BYOK, MCP, gratuit | Individuel |
 | [Goose](https://goose-docs.ai/) | Agentic AI Foundation (Linux Foundation) | BYOK, modèles locaux, MCP, gratuit | — |
-| [Hermes Desktop](https://hermes-agent.nousresearch.com) | Nous Research | BYOK, modèles locaux, MCP, gratuit | — |
+| [Hermes Desktop](https://hermesagent.com/) | Nous Research | BYOK, modèles locaux, MCP, gratuit | — |
 | [Jan](https://jan.ai) | Menlo Research | BYOK, modèles locaux, MCP, gratuit | — |
 | [Kimi Code](https://www.kimi.com/code) | Moonshot AI | BYOK, MCP, gratuit | — |
 | [Kimi Work](https://www.kimi.com/products/kimi-work) | Moonshot AI | MCP | — |
@@ -166,8 +166,8 @@ L'interface développeur : le logiciel avec lequel on travaille, et qui exécute
 | [Gemini CLI](https://geminicli.com) | Google | MCP | — |
 | [GitHub Copilot CLI](https://github.com/features/copilot/cli) | GitHub / Microsoft | BYOK, modèles locaux, MCP, gratuit | — |
 | [GitLab Duo CLI](https://about.gitlab.com/blog/gitlab-duo-cli-generally-available/) | GitLab | MCP | — |
-| [Grok Build](https://x.ai/build) | SpaceXAI (xAI) | BYOK, modèles locaux, MCP, gratuit | Plus, Premium, Super, Ultra |
-| [Hermes Agent](https://hermes-agent.nousresearch.com) | Nous Research | BYOK, modèles locaux, MCP, gratuit | — |
+| [Grok Build](https://grok.com/product/build) | SpaceXAI (xAI) | BYOK, modèles locaux, MCP, gratuit | Plus, Premium, Super, Ultra |
+| [Hermes Agent](https://hermesagent.com/) | Nous Research | BYOK, modèles locaux, MCP, gratuit | — |
 | [Junie CLI](https://junie.jetbrains.com) | JetBrains | BYOK, modèles locaux, MCP, gratuit | — |
 | [Kiro CLI](https://kiro.dev/cli/) | Amazon Web Services | MCP, gratuit | — |
 | [MiMo Code](https://mimo.xiaomi.com/mimocode) | Xiaomi | BYOK, MCP, gratuit | — |

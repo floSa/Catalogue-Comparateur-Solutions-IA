@@ -883,7 +883,7 @@ tools:
   category: cli_agent
   layer: 1
   status: active
-  url: https://x.ai/build
+  url: https://grok.com/product/build
   docs_url: https://docs.x.ai/build/overview
   repo_url: https://github.com/xai-org/grok-build
   pricing_url: https://grok.com/pricing
@@ -1102,7 +1102,7 @@ tools:
   category: cli_agent
   layer: 1
   status: active
-  url: https://hermes-agent.nousresearch.com
+  url: https://hermesagent.com/
   repo_url: https://github.com/NousResearch/hermes-agent
   byok: true
   free: true
@@ -1131,7 +1131,7 @@ tools:
   category: desktop_app
   layer: 1
   status: active
-  url: https://hermes-agent.nousresearch.com
+  url: https://hermesagent.com/
   repo_url: https://github.com/NousResearch/hermes-agent
   byok: true
   free: true

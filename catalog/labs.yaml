@@ -3,7 +3,7 @@ _generated:
   'on': '2026-12-24'
   basis: Identités de modèles observées dans les données de benchmark Epoch AI (CC-BY).
   warning: 'AMORCE. Les champs tarifaires sont vides et marqués `unverified` : ils doivent être renseignés
-    depuis la page /pricing officielle de chaque lab. Voir protocol/04_collecte_donnees.md.'
+    depuis la page /pricing officielle de chaque lab. Voir protocol/06_protocole_operatoire.md.'
 labs:
 - id: anthropic
   name: Anthropic
@@ -97,12 +97,12 @@ labs:
 - id: moonshot
   name: Moonshot
   country: CN
-  pricing_url: https://platform.kimi.ai/docs/pricing
+  pricing_url: https://platform.kimi.ai/docs/pricing/chat
   api_docs_url: https://platform.moonshot.ai/docs
   console_url: https://platform.moonshot.ai
   model_count_tracked: 8
   source:
-    url: https://platform.kimi.ai/docs/pricing
+    url: https://platform.kimi.ai/docs/pricing/chat
     verified_on: '2026-09-15'
     status: official_pricing_page
   tooling:
@@ -125,12 +125,12 @@ labs:
 - id: xai
   name: xAI
   country: US
-  pricing_url: https://docs.x.ai/docs/models
+  pricing_url: https://docs.grok.com/developers/models
   api_docs_url: https://docs.x.ai
   console_url: https://console.x.ai
   model_count_tracked: 7
   source:
-    url: https://docs.x.ai/docs/models
+    url: https://docs.grok.com/developers/models
     verified_on: '2026-09-15'
     status: official_pricing_page
   tooling:
@@ -139,12 +139,12 @@ labs:
 - id: meta
   name: Meta AI
   country: US
-  pricing_url: https://developer.meta.com/ai/models/muse-spark/
+  pricing_url: https://dev.meta.ai/models/muse-spark
   api_docs_url: https://llama.developer.meta.com/docs
   console_url: https://llama.developer.meta.com
   model_count_tracked: 11
   source:
-    url: https://developer.meta.com/ai/models/muse-spark/
+    url: https://dev.meta.ai/models/muse-spark
     verified_on: '2026-09-15'
     status: official_pricing_page
   tooling:
@@ -169,12 +169,12 @@ labs:
 - id: minimax
   name: MiniMax
   country: CN
-  pricing_url: https://platform.minimax.io/docs/guides/pricing-paygo
+  pricing_url: https://platform.minimax.io/docs/pricing/overview
   api_docs_url: https://platform.minimax.io/docs
   console_url: https://platform.minimax.io
   model_count_tracked: 4
   source:
-    url: https://platform.minimax.io/docs/guides/pricing-paygo
+    url: https://platform.minimax.io/docs/pricing/overview
     verified_on: '2026-09-15'
     status: official_pricing_page
   tooling:

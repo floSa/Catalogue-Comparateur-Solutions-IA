@@ -29,7 +29,7 @@ SOURCES = {
                   "ai.google.dev/gemini-api/docs/pricing redirige (301) vers aistudio.google.com/docs/pricing."),
     "deepseek":  ("https://api-docs.deepseek.com/quick_start/pricing/index.html", "official_pricing_page",
                   "Tarification dynamique : heures creuses à 50%. Montants = tarif de pointe."),
-    "moonshot":  ("https://platform.kimi.ai/docs/pricing", "official_pricing_page",
+    "moonshot":  ("https://platform.kimi.ai/docs/pricing/chat", "official_pricing_page",
                   "platform.moonshot.ai redirige vers platform.kimi.ai."),
     "zhipu":     ("https://docs.z.ai/guides/overview/pricing", "official_pricing_page", None),
     "alibaba":   ("https://www.alibabacloud.com/help/en/model-studio/model-pricing",
@@ -43,11 +43,11 @@ SOURCES = {
                   "official_docs",
                   "Tarif lu sur la fiche Bedrock du modèle : aws.amazon.com/bedrock/pricing n'a pas pu "
                   "être lu. Profil d'inférence Global ; le profil US est 10 % plus cher."),
-    "minimax":   ("https://platform.minimax.io/docs/guides/pricing-paygo", "official_pricing_page",
-                  "platform.minimax.io/docs/price est en 404 : la grille est sous /docs/guides/."),
-    "meta":      ("https://dev.meta.ai/models/muse-spark/", "official_pricing_page",
+    "minimax":   ("https://platform.minimax.io/docs/pricing/overview", "official_pricing_page",
+                  "Les anciennes adresses /docs/price et /docs/guides/pricing-paygo ne portent plus la grille."),
+    "meta":      ("https://dev.meta.ai/models/muse-spark", "official_pricing_page",
                   "developer.meta.com/ai/models/muse-spark redirige (302) vers dev.meta.ai."),
-    "xai":       ("https://docs.x.ai/docs/models", "official_pricing_page",
+    "xai":       ("https://docs.grok.com/developers/models", "official_pricing_page",
                   "Grille à deux paliers : au-delà de 200k tokens de contexte, le tarif double."),
 }
 

@@ -60,11 +60,11 @@ LABS = {
                              api_docs="https://docs.z.ai",
                              console="https://z.ai"),
     "xAI":              dict(id="xai", country="US",
-                             pricing_url="https://docs.x.ai/docs/models",
+                             pricing_url="https://docs.grok.com/developers/models",
                              api_docs="https://docs.x.ai",
                              console="https://console.x.ai"),
     "Meta AI":          dict(id="meta", country="US",
-                             pricing_url="https://llama.developer.meta.com/docs/pricing",
+                             pricing_url="https://dev.meta.ai/models/muse-spark",
                              api_docs="https://llama.developer.meta.com/docs",
                              console="https://llama.developer.meta.com"),
     "Amazon":           dict(id="amazon", country="US",
@@ -156,7 +156,7 @@ def main() -> int:
             "basis": "Identités de modèles observées dans les données de benchmark Epoch AI (CC-BY).",
             "warning": "AMORCE. Les champs tarifaires sont vides et marqués `unverified` : "
                        "ils doivent être renseignés depuis la page /pricing officielle de chaque lab. "
-                       "Voir protocol/04_collecte_donnees.md.",
+                       "Voir protocol/06_protocole_operatoire.md.",
         }}
     labs_path.write_text(
         yaml.safe_dump({**hdr, "labs": labs_out}, allow_unicode=True, sort_keys=False, width=100),

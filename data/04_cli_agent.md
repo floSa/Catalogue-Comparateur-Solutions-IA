@@ -167,7 +167,7 @@ Chat agentique de GitLab Duo dans le terminal, disponible pour tous depuis le 16
 ## Grok Build
 
 - **Éditeur :** SpaceXAI (xAI)
-- **Site :** [https://x.ai/build](https://x.ai/build)
+- **Site :** [https://grok.com/product/build](https://grok.com/product/build)
 - **Documentation :** [https://docs.x.ai/build/overview](https://docs.x.ai/build/overview)
 - **Dépôt :** [https://github.com/xai-org/grok-build](https://github.com/xai-org/grok-build)
 - **Tarifs :** [https://grok.com/pricing](https://grok.com/pricing)
@@ -183,7 +183,7 @@ Agent de codage et TUI plein écran de xAI, écrit en Rust. Sessions interactive
 ## Hermes Agent
 
 - **Éditeur :** Nous Research
-- **Site :** [https://hermes-agent.nousresearch.com](https://hermes-agent.nousresearch.com)
+- **Site :** [https://hermesagent.com/](https://hermesagent.com/)
 - **Dépôt :** [https://github.com/NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
 - **Statut :** active
 - **Capacités :** BYOK, modèles locaux, MCP, gratuit

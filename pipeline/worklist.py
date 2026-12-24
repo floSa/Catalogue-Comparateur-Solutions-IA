@@ -27,29 +27,33 @@ CATALOG = ROOT / "catalog"
 # Pièges d'accès rencontrés lors des relevés précédents. Les consigner évite de
 # les redécouvrir à chaque édition.
 GOTCHAS = {
-    "anthropic": "anthropic.com/pricing renvoie une 301 vers claude.com/pricing.",
-    "openai": "openai.com/api/pricing renvoie 403. Utiliser developers.openai.com/api/docs/pricing.",
-    "moonshot": "platform.moonshot.ai/docs/pricing redirige vers platform.kimi.ai/docs/pricing/chat. "
-                "Les tableaux sont vides dans le rendu HTML : les lire dans le code source (colonnes "
-                "cache, entrée, sortie, dans cet ordre).",
+    "anthropic": "claude.com/pricing porte les forfaits ; la grille API complète est sur "
+                 "platform.claude.com/docs/en/about-claude/pricing (ajouter « .md » pour l'avoir en texte).",
+    "openai": "openai.com/api/pricing répond 403. La page developers.openai.com/api/docs/pricing replie "
+              "les anciens modèles (bouton « All models ») et affiche quatre barèmes (Standard, Fast, "
+              "Ultrafast, Batch) : relever Standard et recouper avec la fiche …/models/<id>.",
+    "moonshot": "platform.kimi.ai/docs/pricing/chat : les tableaux ne se remplissent qu'avec un vrai "
+                "navigateur (JavaScript).",
     "mistral": "mistral.ai/pricing ne porte que les abonnements Vibe. La grille API par modèle "
                "vit sur docs.mistral.ai/inference/pricing, et la correspondance nom commercial → "
                "identifiant versionné sur docs.mistral.ai/models/overview.",
-    "google": "Tarifs à paliers (≤200k / >200k) et promotions datées : relever les deux. "
-              "ai.google.dev/gemini-api/docs/… redirige (301) vers aistudio.google.com/docs/… depuis novembre 2026.",
+    "google": "Tarifs à paliers (≤200k / >200k) et tarifs de lancement datés : relever les deux, avec "
+              "`promo_until`. ai.google.dev redirige vers aistudio.google.com/docs/pricing. Un modèle "
+              "déprécié disparaît de la grille : ouvrir sa fiche …/docs/models/<id>.",
     "deepseek": "Tarification heures pleines / heures creuses : relever les deux grilles. "
                 "…/quick_start/pricing sans « /index.html » affiche la page « Your First API Call ».",
     "alibaba": "La page /models ne porte pas de tarif : la grille est sur "
                "alibabacloud.com/help/en/model-studio/model-pricing. Prix par région — "
-               "le catalogue relève Singapour (International), la Chine continentale est "
-               "nettement moins chère. Beaucoup de modèles sont à paliers de contexte.",
-    "minimax": "platform.minimax.io/docs/price renvoie 404 : la grille est sous "
-               "/docs/guides/pricing-paygo.",
-    "meta": "La grille vit sur dev.meta.ai/models/muse-spark/. Les deux anciennes adresses "
-            "y mènent par redirections successives : llama.developer.meta.com → "
-            "ai.developer.meta.com (404), et developer.meta.com/ai/models/muse-spark → dev.meta.ai.",
-    "xai": "docs.x.ai/docs/models porte la grille. x.ai/grok renvoie 403 : les paliers "
-           "d'abonnement SuperGrok n'ont pas pu être relevés.",
+               "le catalogue relève Singapour (International), pas « Global » ni la Chine. "
+               "Beaucoup de modèles sont à paliers de contexte ; « Original $x (limited-time …) » "
+               "donne le prix normal et la remise.",
+    "minimax": "La grille est sur platform.minimax.io/docs/pricing/overview (« .md » pour le texte, "
+               "qui contient aussi les prix barrés des remises).",
+    "meta": "Une page par modèle : dev.meta.ai/models/muse-spark, muse-ember, muse-wonder.",
+    "xai": "docs.x.ai/docs/models redirige vers docs.grok.com/developers/models. Le tableau affiché "
+           "ne montre que le dernier modèle ; les autres, et le prix du cache, sont dans le code "
+           "source (`promptTextTokenPrice`, unité : 1e-4 $ par million). Ignorer les lignes "
+           "régionales, majorées de 10 %. x.ai/grok répond 403.",
 }
 
 # Pièges d'accès rencontrés sur les pages d'outils, pas de modèles.
@@ -89,6 +93,7 @@ def main() -> int:
 
     warn = meta.get("freshness", {}).get("warn_after_days", 90)
     stale = meta.get("freshness", {}).get("stale_after_days", 180)
+    revoir = meta.get("freshness", {}).get("price_review_after_days", warn)  # prix : plus court
 
     # Chaque tâche : (priorité, catégorie, intitulé, url, détail)
     tasks: list[tuple[int, str, str, str | None, str]] = []
@@ -111,7 +116,7 @@ def main() -> int:
         d = age(src.get("verified_on"))
         if d is None or d > stale:
             per_lab[lab]["stale"].append((weight, m["id"], d))
-        elif d > warn:
+        elif d > revoir:
             per_lab[lab]["warn"].append((weight, m["id"], d))
         else:
             per_lab[lab]["ok"] += 1
@@ -137,7 +142,7 @@ def main() -> int:
                           + (f"\n    ⓘ {g}" if g else "")))
         if st["warn"]:
             tasks.append((2, "TARIFS", f"{name} — {len(st['warn'])} tarifs à rafraîchir", url,
-                          f"vérifiés il y a plus de {warn} jours"))
+                          f"vérifiés il y a plus de {revoir} jours"))
 
     if a.pricing:
         emit(tasks, a.markdown)
@@ -157,7 +162,7 @@ def main() -> int:
     urls: dict[str, str | None] = {}
     for p in plans:
         d = age((p.get("source") or {}).get("verified_on"))
-        if d is None or d > warn:
+        if d is None or d > revoir:
             vendors[p["vendor"]].append((p.get("product"), p.get("name"), d))
             urls.setdefault(p["vendor"], (p.get("source") or {}).get("url"))
     for v, items in sorted(vendors.items()):
@@ -195,7 +200,7 @@ def main() -> int:
                       f"{len(sans_outil)} fournisseurs sans aucun outil au catalogue", None,
                       ", ".join(l["name"] for l in sans_outil)
                       + "\n    ⓘ pour chacun : application desktop officielle ? agent CLI ? "
-                        "extension IDE ? Voir protocol/04 §5."))
+                        "extension IDE ? Voir protocol/06, étape 6."))
 
     # ── 4. Harnais ────────────────────────────────────────────────────────
     never, old = [], []
@@ -416,8 +421,8 @@ def emit(tasks, markdown: bool) -> None:
     n = collections.Counter(t[0] for t in tasks)
     print("\n" + "─" * 78)
     print(f"  {n[0]} bloquant · {n[1]} important · {n[2]} à faire · {n[3]} veille")
-    print("  Une fois les relevés faits : saisir dans catalog/pricing_verified.yaml,")
-    print("  puis apply_pricing.py → validate.py → build_site.py")
+    print("  Ordre des gestes et contrôles : protocol/06_protocole_operatoire.md.")
+    print("  Adresses, dépôts archivés et versions : pipeline/veille.py")
 
 
 if __name__ == "__main__":
