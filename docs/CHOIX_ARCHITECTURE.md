@@ -44,7 +44,8 @@ fichier de 2 700 lignes : le découper est le premier remaniement utile.
 
 **Retenu : mixte.** Le plan de travail et le seuil de péremption compensent le vieillissement.
 **Limite constatée** : le 24/12/2026, un éditeur avait doublé ses forfaits alors que le seuil
-de 90 jours venait à peine de les signaler. **Ferait changer** : une source de tarifs exportée et fiable,
+de 90 jours venait à peine de les signaler ; un tarif de lancement expiré et un tarif d'API faux
+étaient affichés avec moins de 45 jours d'âge. **Ferait changer** : une source de tarifs exportée et fiable,
 ou la clé Artificial Analysis pour signaler les écarts sans relecture complète.
 
 ## Quand publier
