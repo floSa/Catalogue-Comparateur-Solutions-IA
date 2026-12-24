@@ -163,7 +163,7 @@ models:
     currency: USD
     source:
       url: https://www.alibabacloud.com/help/en/model-studio/model-pricing
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: Grille région Singapour (International). La région Chine continentale est sensiblement moins
         chère — elle n'est pas relevée ici.
@@ -186,7 +186,7 @@ models:
     currency: USD
     source:
       url: https://www.alibabacloud.com/help/en/model-studio/model-pricing
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: Grille région Singapour (International). La région Chine continentale est sensiblement moins
         chère — elle n'est pas relevée ici.
@@ -276,7 +276,7 @@ models:
     currency: USD
     source:
       url: https://www.alibabacloud.com/help/en/model-studio/model-pricing
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: Grille région Singapour (International). La région Chine continentale est sensiblement moins
         chère — elle n'est pas relevée ici.
@@ -319,7 +319,7 @@ models:
     currency: USD
     source:
       url: https://www.alibabacloud.com/help/en/model-studio/model-pricing
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: Grille région Singapour (International). La région Chine continentale est sensiblement moins
         chère — elle n'est pas relevée ici.
@@ -343,7 +343,7 @@ models:
     currency: USD
     source:
       url: https://www.alibabacloud.com/help/en/model-studio/model-pricing
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: Grille région Singapour (International). La région Chine continentale est sensiblement moins
         chère — elle n'est pas relevée ici.
@@ -368,7 +368,7 @@ models:
     tier_note: 'Tarif 0-32k tokens. 32k-256k : 0,10 / 0,40. 256k-1M : 0,20 / 0,80.'
     source:
       url: https://www.alibabacloud.com/help/en/model-studio/model-pricing
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: Grille région Singapour (International). La région Chine continentale est sensiblement moins
         chère — elle n'est pas relevée ici.
@@ -393,7 +393,7 @@ models:
     currency: USD
     source:
       url: https://www.alibabacloud.com/help/en/model-studio/model-pricing
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: Grille région Singapour (International). La région Chine continentale est sensiblement moins
         chère — elle n'est pas relevée ici.
@@ -416,11 +416,12 @@ models:
     currency: USD
     source:
       url: https://www.alibabacloud.com/help/en/model-studio/model-pricing
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: Grille région Singapour (International). La région Chine continentale est sensiblement moins
         chère — elle n'est pas relevée ici.
-    promo_note: Remise temporaire de 20 % affichée par Alibaba au 24/09/2026.
+    promo_note: Remise temporaire de 20 % annoncée sur la grille de l'éditeur ; le prix affiché est le
+      tarif normal.
     tier_note: 'Tarif 0-256k tokens. 256k-1M : 1,20 / 4,80.'
   context_window: 1000000
   context_source: https://www.alibabacloud.com/help/en/model-studio/qwen3-7-plus
@@ -439,11 +440,12 @@ models:
     input_per_1m: 0.4
     output_per_1m: 1.6
     currency: USD
-    promo_note: Remise temporaire de 20 % affichée par Alibaba au 24/09/2026.
+    promo_note: Remise temporaire de 20 % annoncée sur la grille de l'éditeur ; le prix affiché est le
+      tarif normal.
     tier_note: 'Tarif 0-256k tokens. 256k-1M : 1,20 / 4,80.'
     source:
       url: https://www.alibabacloud.com/help/en/model-studio/model-pricing
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: Grille région Singapour (International). La région Chine continentale est sensiblement moins
         chère — elle n'est pas relevée ici.
@@ -503,7 +505,7 @@ models:
     currency: USD
     source:
       url: https://www.alibabacloud.com/help/en/model-studio/model-pricing
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: Grille région Singapour (International). La région Chine continentale est sensiblement moins
         chère — elle n'est pas relevée ici.
@@ -527,7 +529,7 @@ models:
     currency: USD
     source:
       url: https://www.alibabacloud.com/help/en/model-studio/model-pricing
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: Grille région Singapour (International). La région Chine continentale est sensiblement moins
         chère — elle n'est pas relevée ici.
@@ -551,7 +553,7 @@ models:
     currency: USD
     source:
       url: https://www.alibabacloud.com/help/en/model-studio/model-pricing
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: Grille région Singapour (International). La région Chine continentale est sensiblement moins
         chère — elle n'est pas relevée ici.
@@ -574,7 +576,7 @@ models:
     currency: USD
     source:
       url: https://www.alibabacloud.com/help/en/model-studio/model-pricing
-      verified_on: '2026-12-07'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: Grille région Singapour (International). La région Chine continentale est sensiblement moins
         chère — elle n'est pas relevée ici.
@@ -603,7 +605,7 @@ models:
     currency: USD
     source:
       url: https://www.alibabacloud.com/help/en/model-studio/model-pricing
-      verified_on: '2026-11-25'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: Grille région Singapour (International). La région Chine continentale est sensiblement moins
         chère — elle n'est pas relevée ici.
@@ -629,7 +631,7 @@ models:
     currency: USD
     source:
       url: https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html
-      verified_on: '2026-12-07'
+      verified_on: '2026-12-24'
       status: official_docs
       note: 'Tarif lu sur la fiche Bedrock du modèle : aws.amazon.com/bedrock/pricing n''a pas pu être
         lu. Profil d''inférence Global ; le profil US est 10 % plus cher.'
@@ -2110,7 +2112,7 @@ models:
     currency: USD
     source:
       url: https://dev.meta.ai/models/muse-spark/
-      verified_on: '2026-12-19'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: developer.meta.com/ai/models/muse-spark redirige (302) vers dev.meta.ai.
     tier_note: Sorti le 08/12/2026 (API). Tarif lu sur la page du modèle.
@@ -2230,7 +2232,7 @@ models:
     currency: USD
     source:
       url: https://dev.meta.ai/models/muse-spark/
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: developer.meta.com/ai/models/muse-spark redirige (302) vers dev.meta.ai.
     tier_note: 'Variante `muse-spark-1.3-contributor` à 0,10 / 0,002 / 0,20 : les échanges y servent à
@@ -2261,7 +2263,7 @@ models:
     currency: USD
     source:
       url: https://dev.meta.ai/models/muse-spark/
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: developer.meta.com/ai/models/muse-spark redirige (302) vers dev.meta.ai.
     tier_note: Pas de variante Contributor sur l'API. La version « Wonder Full » n'est servie que dans
@@ -2325,7 +2327,7 @@ models:
     currency: USD
     source:
       url: https://platform.minimax.io/docs/guides/pricing-paygo
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: 'platform.minimax.io/docs/price est en 404 : la grille est sous /docs/guides/.'
     promo_note: 'MiniMax affiche « permanent 50% off » : ce tarif est promotionnel.'
@@ -2349,7 +2351,7 @@ models:
     currency: USD
     source:
       url: https://platform.minimax.io/docs/guides/pricing-paygo
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: 'platform.minimax.io/docs/price est en 404 : la grille est sous /docs/guides/.'
   context_window: 1000000
@@ -2374,7 +2376,7 @@ models:
     tier_note: 'Tarif ≤512k tokens d''entrée. Au-delà : 0,60 / 0,12 / 2,40.'
     source:
       url: https://platform.minimax.io/docs/guides/pricing-paygo
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: 'platform.minimax.io/docs/price est en 404 : la grille est sous /docs/guides/.'
       variant_of: MiniMax-M3
@@ -2398,7 +2400,7 @@ models:
     currency: USD
     source:
       url: https://platform.minimax.io/docs/guides/pricing-paygo
-      verified_on: '2026-12-07'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: 'platform.minimax.io/docs/price est en 404 : la grille est sous /docs/guides/.'
     tier_note: 'Un seul tarif, sans palier de contexte. Réflexion toujours active (effort low à max, défaut
@@ -3239,7 +3241,7 @@ models:
     currency: USD
     source:
       url: https://developers.openai.com/api/docs/pricing
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: platform.openai.com/docs/pricing redirige vers developers.openai.com.
 - id: gpt-5.5-instant
@@ -3300,7 +3302,7 @@ models:
     currency: USD
     source:
       url: https://developers.openai.com/api/docs/pricing
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: platform.openai.com/docs/pricing redirige vers developers.openai.com.
 - id: gpt-5.5-pro-pre-release
@@ -3341,7 +3343,7 @@ models:
     currency: USD
     source:
       url: https://developers.openai.com/api/docs/pricing
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: platform.openai.com/docs/pricing redirige vers developers.openai.com.
       variant_of: gpt-5.5
@@ -3370,7 +3372,7 @@ models:
     currency: USD
     source:
       url: https://developers.openai.com/api/docs/pricing
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: platform.openai.com/docs/pricing redirige vers developers.openai.com.
   context_window: 1050000
@@ -3393,7 +3395,7 @@ models:
     currency: USD
     source:
       url: https://developers.openai.com/api/docs/pricing
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: platform.openai.com/docs/pricing redirige vers developers.openai.com.
       variant_of: gpt-5.6-luna
@@ -3417,15 +3419,16 @@ models:
   api_model_id: gpt-5.6-sol
   role: Haute capacité multimodal
   pricing:
-    input_per_1m: 4.0
-    input_cached_per_1m: 0.4
-    output_per_1m: 20.0
+    input_per_1m: 5.0
+    input_cached_per_1m: 0.5
+    output_per_1m: 30.0
     currency: USD
     source:
       url: https://developers.openai.com/api/docs/pricing
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: platform.openai.com/docs/pricing redirige vers developers.openai.com.
+    tier_note: 'Au-delà de 272k jetons en entrée : entrée 2×, sortie 1,5× sur toute la requête.'
   context_window: 1050000
   context_source: https://developers.openai.com/api/docs/models/gpt-5.6-sol
 - id: gpt-5.6-sol_none
@@ -3440,13 +3443,14 @@ models:
   api_model_id: gpt-5.6-sol
   role: Haute capacité multimodal
   pricing:
-    input_per_1m: 4.0
-    input_cached_per_1m: 0.4
-    output_per_1m: 20.0
+    input_per_1m: 5.0
+    input_cached_per_1m: 0.5
+    output_per_1m: 30.0
     currency: USD
+    tier_note: 'Au-delà de 272k jetons en entrée : entrée 2×, sortie 1,5× sur toute la requête.'
     source:
       url: https://developers.openai.com/api/docs/pricing
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: platform.openai.com/docs/pricing redirige vers developers.openai.com.
       variant_of: gpt-5.6-sol
@@ -3465,13 +3469,14 @@ models:
   api_model_id: gpt-5.6-sol
   role: Haute capacité multimodal
   pricing:
-    input_per_1m: 4.0
-    input_cached_per_1m: 0.4
-    output_per_1m: 20.0
+    input_per_1m: 5.0
+    input_cached_per_1m: 0.5
+    output_per_1m: 30.0
     currency: USD
+    tier_note: 'Au-delà de 272k jetons en entrée : entrée 2×, sortie 1,5× sur toute la requête.'
     source:
       url: https://developers.openai.com/api/docs/pricing
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: platform.openai.com/docs/pricing redirige vers developers.openai.com.
       variant_of: gpt-5.6-sol
@@ -3501,7 +3506,7 @@ models:
     currency: USD
     source:
       url: https://developers.openai.com/api/docs/pricing
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: platform.openai.com/docs/pricing redirige vers developers.openai.com.
   context_window: 1050000
@@ -3524,7 +3529,7 @@ models:
     currency: USD
     source:
       url: https://developers.openai.com/api/docs/pricing
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: platform.openai.com/docs/pricing redirige vers developers.openai.com.
       variant_of: gpt-5.6-terra
@@ -3554,7 +3559,7 @@ models:
     currency: USD
     source:
       url: https://developers.openai.com/api/docs/pricing
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: platform.openai.com/docs/pricing redirige vers developers.openai.com.
   context_window: 1050000
@@ -3577,7 +3582,7 @@ models:
     currency: USD
     source:
       url: https://developers.openai.com/api/docs/pricing
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: platform.openai.com/docs/pricing redirige vers developers.openai.com.
       variant_of: gpt-6-astra
@@ -3660,7 +3665,7 @@ models:
     currency: USD
     source:
       url: https://developers.openai.com/api/docs/pricing
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: platform.openai.com/docs/pricing redirige vers developers.openai.com.
   context_window: 1050000
@@ -3683,7 +3688,7 @@ models:
     currency: USD
     source:
       url: https://developers.openai.com/api/docs/pricing
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: platform.openai.com/docs/pricing redirige vers developers.openai.com.
       variant_of: gpt-6-sol
@@ -3713,7 +3718,7 @@ models:
     currency: USD
     source:
       url: https://developers.openai.com/api/docs/pricing
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: platform.openai.com/docs/pricing redirige vers developers.openai.com.
   context_window: 1050000
@@ -3798,7 +3803,7 @@ models:
     currency: USD
     source:
       url: https://developers.openai.com/api/docs/pricing
-      verified_on: '2026-11-18'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: platform.openai.com/docs/pricing redirige vers developers.openai.com.
     tier_note: 'Entrée max 922 000, sortie max 128 000. Au-delà de 272K en entrée : entrée et cache ×2,
@@ -3915,11 +3920,12 @@ models:
   role: null
   pricing:
     input_per_1m: 1.25
+    input_cached_per_1m: 0.2
     output_per_1m: 2.5
     currency: USD
     source:
       url: https://docs.x.ai/docs/models
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: 'Grille à deux paliers : au-delà de 200k tokens de contexte, le tarif double.'
     tier_note: 'Tarif <200k tokens. Au-delà : 2,50 / 5,00.'
@@ -3939,11 +3945,12 @@ models:
   role: null
   pricing:
     input_per_1m: 1.25
+    input_cached_per_1m: 0.2
     output_per_1m: 2.5
     currency: USD
     source:
       url: https://docs.x.ai/docs/models
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: 'Grille à deux paliers : au-delà de 200k tokens de contexte, le tarif double.'
     tier_note: 'Tarif <200k tokens. Au-delà : 2,50 / 5,00.'
@@ -3965,11 +3972,12 @@ models:
   role: null
   pricing:
     input_per_1m: 2.0
+    input_cached_per_1m: 0.3
     output_per_1m: 6.0
     currency: USD
     source:
       url: https://docs.x.ai/docs/models
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: 'Grille à deux paliers : au-delà de 200k tokens de contexte, le tarif double.'
     tier_note: 'Tarif <200k tokens. Au-delà : 4,00 / 12,00.'
@@ -3992,11 +4000,12 @@ models:
   role: Flagship
   pricing:
     input_per_1m: 2.0
+    input_cached_per_1m: 0.5
     output_per_1m: 6.0
     currency: USD
     source:
       url: https://docs.x.ai/docs/models
-      verified_on: '2026-11-12'
+      verified_on: '2026-12-24'
       status: official_pricing_page
       note: 'Grille à deux paliers : au-delà de 200k tokens de contexte, le tarif double.'
     tier_note: 'Tarif <200k tokens. Au-delà : 4,00 / 12,00.'
@@ -4019,6 +4028,7 @@ models:
   role: Flagship
   pricing:
     input_per_1m: 2.0
+    input_cached_per_1m: 0.5
     output_per_1m: 6.0
     currency: USD
     source:
@@ -4041,17 +4051,13 @@ models:
   api_model_id: grok-build-0.1
   role: Dédié développement logiciel
   pricing:
-    input_per_1m: 1.0
-    output_per_1m: 2.0
     currency: USD
     source:
-      url: https://docs.x.ai/docs/models
-      verified_on: '2026-11-12'
-      status: official_pricing_page
-      note: 'Grille à deux paliers : au-delà de 200k tokens de contexte, le tarif double.'
-    tier_note: 'Tarif <200k tokens. Au-delà : 2,00 / 4,00.'
-  context_window: 256000
-  context_source: https://docs.x.ai/docs/models
+      url: null
+      verified_on: null
+      status: no_public_price
+      note: 'Absent de la liste officielle des modèles xAI le 24/12/2026 : l''alias grok-build-latest
+        désigne désormais grok-4.5.'
 - id: glm-4.7
   lab: zhipu
   display_name: GLM-4.7

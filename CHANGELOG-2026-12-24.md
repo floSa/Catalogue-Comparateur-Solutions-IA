@@ -37,6 +37,14 @@ Comparaison avec l'instantané `2026-12-07.json`.
 - `gemini-4-argon` sortie : $10 → — •
 - `gemini-4-carbon` entrée : $2 → $4 ↑
 - `gemini-4-carbon` sortie : $10 → $20 ↑
+- `gpt-5.6-sol` entrée : $4 → $5 ↑
+- `gpt-5.6-sol` sortie : $20 → $30 ↑
+- `gpt-5.6-sol_none` entrée : $4 → $5 ↑
+- `gpt-5.6-sol_none` sortie : $20 → $30 ↑
+- `gpt-5.6-sol_promax` entrée : $4 → $5 ↑
+- `gpt-5.6-sol_promax` sortie : $20 → $30 ↑
+- `grok-build-0.1` entrée : $1 → — •
+- `grok-build-0.1` sortie : $2 → — •
 - `qwen3.6-max-preview` entrée : $1.3 → — •
 - `qwen3.6-max-preview` sortie : $7.8 → — •
 

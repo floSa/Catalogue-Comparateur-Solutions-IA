@@ -862,20 +862,20 @@
   "gpt-5.6-sol": {
    "lab": "openai",
    "status": "active",
-   "price_in": 4.0,
-   "price_out": 20.0
+   "price_in": 5.0,
+   "price_out": 30.0
   },
   "gpt-5.6-sol_none": {
    "lab": "openai",
    "status": "active",
-   "price_in": 4.0,
-   "price_out": 20.0
+   "price_in": 5.0,
+   "price_out": 30.0
   },
   "gpt-5.6-sol_promax": {
    "lab": "openai",
    "status": "active",
-   "price_in": 4.0,
-   "price_out": 20.0
+   "price_in": 5.0,
+   "price_out": 30.0
   },
   "gpt-5.6-terra": {
    "lab": "openai",
@@ -1006,8 +1006,8 @@
   "grok-build-0.1": {
    "lab": "xai",
    "status": "active",
-   "price_in": 1.0,
-   "price_out": 2.0
+   "price_in": null,
+   "price_out": null
   },
   "glm-4.7": {
    "lab": "zhipu",
