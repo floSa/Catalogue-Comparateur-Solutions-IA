@@ -39,7 +39,7 @@ flowchart LR
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Composants, fichiers du catalogue, contrôles, pannes |
 | [docs/CADRAGE.md](docs/CADRAGE.md) | Objectifs, périmètre, hypothèses |
 | [docs/NOTE_DE_REPRISE.md](docs/NOTE_DE_REPRISE.md) | Ce qui reste à faire |
-| [protocol/06_protocole_operatoire.md](protocol/06_protocole_operatoire.md) | Mettre à jour, pas à pas |
+| [protocol/06_protocole_operatoire.md](protocol/06_protocole_operatoire.md) | La procédure de mise à jour |
 | [AGENTS.md](AGENTS.md) | Consignes pour un agent de code |
 | [Guide complet](Guide_Complet_Solutions_Dev_IA_2026.md) | Tableaux comparatifs (généré) |
 
@@ -58,28 +58,20 @@ Aucun serveur, aucun port, aucune clé n'est nécessaire.
 
 ## Mettre à jour les données
 
-Dans cet ordre (le détail est dans le [protocole](protocol/06_protocole_operatoire.md)) :
+Une seule procédure, dans l'ordre, avec pour chaque source l'adresse, le geste, la fréquence et
+le contrôle : [protocol/06_protocole_operatoire.md](protocol/06_protocole_operatoire.md).
 
 ```bash
-uv run python pipeline/epoch_ingest.py --force-download   # benchmarks, dont Terminal-Bench
-uv run python pipeline/seed_catalog.py                    # nouveaux modèles mesurés
-uv run python pipeline/apply_pricing.py                   # tarifs saisis à la main
-uv run python pipeline/dm_ingest.py --force-download      # modèles de décision
-uv run python pipeline/slm_ingest.py --force-download     # petits modèles
-uv run python pipeline/hf_config_ingest.py --force-download  # structure des modèles
-uv run python pipeline/validate.py
-uv run python pipeline/build_guide.py
-uv run python pipeline/build_site.py
-uv run python pipeline/changelog.py                       # puis --snapshot
+uv run python pipeline/veille.py     # ce qui a bougé ou vieilli ; ne modifie rien
 ```
 
-Une source en panne arrête le script sans rien abîmer. Hugging Face limite les requêtes
-anonymes (erreur 429) : attendre cinq minutes, relancer **sans** `--force-download`.
+Le 1er du mois, GitHub lance ce contrôle : le travail « veille » passe au rouge quand il y a
+quelque chose à traiter.
 
 ## Configuration
 
 Dans [catalog/_meta.yaml](catalog/_meta.yaml) : taux de change (`fx`), TVA (`vat`), seuils de
-péremption (`freshness` : alerte à 90 jours, blocage à 180 pour un tarif), fenêtre des modèles
+péremption (`freshness` : un prix se relit à 35 jours, alerte à 90, blocage à 180), fenêtre des modèles
 suivis (`scope`, 12 mois).
 
 | Variable | Défaut | Effet |

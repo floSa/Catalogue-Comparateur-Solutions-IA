@@ -24,6 +24,7 @@ Les sorties ne dépendent pas du jour où on les construit : elles affichent la 
 | [net.py](../pipeline/net.py) | Téléchargement qui ne détruit pas le cache | `sources/raw/` |
 | [worklist.py](../pipeline/worklist.py) | Ce qui est à vérifier | rien |
 | [validate.py](../pipeline/validate.py) | Contrôles du catalogue, code 1 si erreur | rien |
+| [veille.py](../pipeline/veille.py) | Adresses, dépôts, versions et dates ; signale, mensuel dans GitHub | rien |
 | [crosscheck_aa.py](../pipeline/crosscheck_aa.py) | Écarts avec Artificial Analysis | rien |
 | [build_guide.py](../pipeline/build_guide.py) | Guide et fiches | Markdown |
 | [build_site.py](../pipeline/build_site.py) | Page autonome | `site/index.html` |
@@ -106,7 +107,7 @@ sequenceDiagram
     participant S as Sources
     participant C as catalog
     participant G as Publication
-    O->>C: worklist.py
+    O->>C: veille.py, worklist.py
     O->>S: ingestion et relevés
     O->>C: saisie, apply_pricing.py
     O->>C: validate.py, tests

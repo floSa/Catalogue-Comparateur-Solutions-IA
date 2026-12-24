@@ -14,8 +14,6 @@ notés ici que les points qu'il ne voit pas.
 
 - Lignes Terminal-Bench écartées faute d'identifiant Epoch : compléter `ALIASES` dans
   `tbench_ingest.py` seulement quand l'identité est certaine.
-- Dépôts archivés et sites redirigés : rien ne les signale. Trouvés à la main le 24/12 (Tabby,
-  Reasonix, Superset devenu Paradev) ; à ajouter à `worklist.py`.
 - Fiches des modèles de décision et des petits modèles, classements OCR : non relus le 24/12 (seules les
   licences déclarées sur Hugging Face ont été comparées : aucune divergence). Quatre dépôts ont
   changé de nom et redirigent : `fastino/GLiDE`, `autotrust/JEV-9B`, `SeerRay-Lab/Xiaomi-OCR-0`,
@@ -28,5 +26,3 @@ notés ici que les points qu'il ne voit pas.
   Ki-OCR et Sangfor-OCR suivent PaddleOCR-VL-1.8. Aucun des quatre n'est au catalogue OCR, donc
   le classement affiché n'est plus complet : ouvrir leurs fiches ou les écarter avec un motif.
 - Serveurs locaux (`tools.yaml`) : vLLM et llama.cpp manquent.
-- `protocol/06_protocole_operatoire.md` et `.claude/skills/audit-referentiel/SKILL.md` disent
-  presque la même chose : n'en garder qu'un.

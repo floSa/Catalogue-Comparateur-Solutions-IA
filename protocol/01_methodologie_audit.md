@@ -42,14 +42,7 @@ L'objectif est d'éliminer toute ambiguïté conceptuelle en séparant distincte
 
 ---
 
-## 3. Démarche de Recherche & Collecte de Données
+## 3. Collecte des données
 
-Pour garantir la fraîcheur et la fiabilité des informations :
-1. **Recherches en Anglais :** Les requêtes doivent cibler la documentation technique anglophone, les dépôts GitHub officiels et les pages `/pricing` officielles.
-2. **Double Vérification des Modèles de Production :** Toujours vérifier les derniers identifiants de modèles (`model_id`) et les dépréciations d'anciens alias.
-3. **Décomposition Précise des Tarifs API :**
-   * Coût Input standard (*Cache Miss*).
-   * Coût Input avec mise en cache (*Prompt Caching / Cache Hit*).
-   * Coût Output (génération).
-   * Variations horaires éventuelles (*Peak / Off-Peak hours*).
-4. **Distinction entre Abonnements Grand Public et Crédits Développeurs :** Ne pas confondre un abonnement de chat grand public (ex: ChatGPT Plus à 20$/mois) avec une consommation API par token pour un agent de code.
+La collecte suit la procédure unique : [06_protocole_operatoire.md](06_protocole_operatoire.md).
+

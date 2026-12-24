@@ -1,225 +1,262 @@
-<!-- Version portable du skill Claude Code `audit-referentiel`.
-     Applicable par n'importe quel agent ou par un humain. -->
+# Mettre à jour le référentiel
 
-# Protocole de mise à jour du référentiel
+**C'est la seule procédure de mise à jour.** Elle se suit dans l'ordre, par une personne ou par
+un agent. Ce qui a le droit d'entrer au catalogue est dit dans
+[04_sources_et_collecte.md](04_sources_et_collecte.md).
 
-## Démarrer : toujours par le plan de travail
+## Règles
 
-```bash
-python3 pipeline/worklist.py
-```
+1. Aucun chiffre sans source lue, date de relevé et niveau de provenance. Dans le doute, laisser
+   vide : un trou déclaré est exploitable, un chiffre plausible contamine tout.
+2. `verified_on` est le jour où **ce chiffre a été lu à la source**. Jamais le jour du build ni
+   celui de la publication, et jamais posé sur un bloc entier sans avoir lu chaque ligne.
+3. Un score appartient au triplet (modèle × harnais × protocole).
+4. On corrige dans `catalog/`. Le Guide, `data/`, `site/`, `scores.yaml`, `benchmarks.yaml`,
+   `dm_scores.yaml`, `slm_scores.yaml`, `archi.yaml` et `models.yaml` sont générés.
 
-Ce plan est le point d'entrée. Il liste ce qui est à vérifier **maintenant**,
-trié par impact, avec l'URL à ouvrir et les pièges d'accès connus pour chaque
-fournisseur. Ne pas improviser un ordre : le suivre.
+## Quand
 
-Si l'utilisateur veut une liste cochable à garder sous les yeux :
-`python3 pipeline/worklist.py --markdown`
+| Déclencheur | Quoi |
+|---|---|
+| Le 1er du mois : travail « veille » du contrôle GitHub en rouge | Une passe. Le détail est dans le résumé du run |
+| Sortie d'un grand modèle ou annonce de prix | Étapes 1, 4, 5 puis 9 |
 
-Annoncer le plan avant d'agir, puis traiter dans l'ordre **BLOQUANT →
-IMPORTANT → À FAIRE**. La VEILLE se traite en fin d'édition.
+La veille signale et ne modifie rien. Elle ne voit pas un prix qui change à adresse égale :
+c'est pourquoi un prix se relit au bout de 35 jours.
 
-## Les deux règles qui ne se négocient pas
-
-1. **Aucun chiffre sans source vérifiable, date de relevé et niveau de
-   provenance.** En cas de doute : laisser vide et marqué `unverified`. Un trou
-   déclaré est exploitable ; un chiffre plausible mais non sourcé contamine tout
-   le document. Cette règle a déjà servi : en septembre 2026, les tarifs Mistral
-   n'ont pas été saisis faute de page officielle accessible — c'était la bonne
-   décision.
-2. **Un score de benchmark appartient au triplet (modèle × harnais × protocole)**,
-   jamais au modèle seul. Ne jamais publier un classement sans dire sous quel
-   harnais il a été obtenu.
-
-Le catalogue `catalog/` est la seule source de vérité. Le Guide et
-`site/index.html` sont **générés** : les corriger à la main est inutile, le build
-suivant les écrase. Dans `catalog/`, `benchmarks.yaml` et `scores.yaml` sont eux
-aussi générés (par `epoch_ingest.py`) — ne pas les éditer.
-
----
-
-## Vérifier un tarif API
-
-**Le point crucial, et le plus souvent oublié : il ne s'agit pas seulement de
-remplir les cases vides, mais de re-contrôler ce qui est déjà là.** Un tarif
-saisi il y a quatre mois a pu baisser, changer de structure, ou porter sur un
-modèle déprécié. `worklist.py` distingue explicitement les deux cas.
-
-Pour chaque lab du plan :
-
-1. Ouvrir la `pricing_url`. **Lire le piège d'accès** affiché par le worklist
-   (redirections, 403, 404 déjà rencontrés) avant de perdre du temps.
-2. Relever en **USD par 1M de tokens** : entrée standard, entrée en cache,
-   sortie. Relever aussi la fenêtre de contexte et l'identifiant d'API exact.
-3. **Comparer à ce que le catalogue contient déjà.** Tout écart est une
-   information à consigner, pas une simple correction silencieuse :
-   - un prix qui bouge → le noter pour le changelog ;
-   - un modèle qui disparaît de la page → passer son `status` à `deprecated`,
-     ne pas le supprimer (une disparition est une information) ;
-   - un palier qui n'existe plus → le consigner dans `verification.finding`.
-4. Saisir dans **`catalog/pricing_verified.yaml`** — le seul endroit où l'on
-   écrit un tarif.
-5. Si l'URL réellement consultée diffère de celle de `labs.yaml` (redirection),
-   mettre à jour `SOURCES` dans `pipeline/apply_pricing.py` **et** `GOTCHAS`
-   dans `pipeline/worklist.py`, pour que l'édition suivante n'y repasse pas.
+## Étape 0 : constater
 
 ```bash
-python3 pipeline/apply_pricing.py
+uv venv && uv pip install -r requirements.txt
+uv run python -m unittest discover -s tests     # doit être vert avant de toucher à quoi que ce soit
+uv run python pipeline/veille.py                # ce qui a bougé ou vieilli (réseau)
+uv run python pipeline/worklist.py              # ce qui manque ou est à relire, par priorité
 ```
 
-Pièges à traiter explicitement plutôt qu'à écraser :
+**Bon quand** : les deux listes sont lues. Elles disent quoi traiter aux étapes suivantes.
 
-- **tarification dynamique** (DeepSeek : heures pleines/creuses) → champ `offpeak` ;
-- **paliers de contexte** (Google : ≤200k vs >200k) → champ `tier_note` ;
-- **promotions datées** (Google jusqu'au 31/12/2026) → `promo_until` + `promo_note` ;
-- **variations régionales** (Alibaba) → préciser la région dans `note` ;
-- **tarifs batch** : à distinguer du temps réel, jamais à confondre.
+## Étape 1 : benchmarks
 
-Ne jamais saisir d'euros : la conversion est calculée au build depuis
-`catalog/_meta.yaml`. Si le taux de change est signalé non vérifié, le traiter —
-c'est un BLOQUANT parce que toutes les valeurs en euros en héritent.
+À chaque passe.
 
----
-
-## Vérifier un forfait d'abonnement
-
-Même discipline, dans `catalog/plans.yaml`. Relever le prix affiché **HT en USD**
-et laisser le build calculer le HT en euros (pro, autoliquidation) et le TTC
-(particulier, TVA 20 %).
-
-Points à relever systématiquement :
-
-- les paliers **et** ce qu'ils incluent réellement (quotas, crédits en dollars) ;
-- le prix avec engagement annuel s'il diffère ;
-- la facturation par siège et le minimum de sièges ;
-- si l'agent CLI du fournisseur est inclus ou non — c'est souvent le
-  discriminant réel entre deux forfaits.
-
-Rattacher le forfait au harnais correspondant via le champ `plans` de
-`catalog/tools.yaml`.
-
----
-
-## Vérifier un harnais
-
-Pour chaque outil listé par le worklist, contrôler **dans cet ordre** :
-
-1. **Le projet vit-il encore ?** Actif, en maintenance, archivé, racheté,
-   renommé. Pour un projet open-source : date du dernier commit.
-2. **Les URL répondent-elles ?** Site, docs, dépôt, page tarifaire.
-3. **Le modèle économique a-t-il changé de nature ?** Passage d'un forfait à des
-   crédits, suppression d'un palier, arrêt d'une offre grand public.
-4. **Les capacités ont-elles bougé ?** BYOK, modèles locaux, MCP, agent autonome.
-
-Puis remplir le bloc `verification` de la fiche :
-
-```yaml
-verification:
-  status: official_pricing_page     # ou official_docs, community…
-  verified_on: 2026-09-15
-  finding: "Les paliers Pro+ et Ultra ne figurent plus sur la page."
-```
-
-`finding` est important : c'est ce qui remonte dans la page publiée et signale au
-lecteur ce qui a changé. Un outil disparu passe en `status: retired` avec sa
-date — on ne le supprime pas.
-
----
-
-## Rafraîchir les benchmarks
+| Source | Adresse |
+|---|---|
+| Epoch AI (export) | <https://epoch.ai/data/benchmark_data.zip> |
+| Terminal-Bench | <https://www.tbench.ai/?version=4.1> (lu par la même commande) |
 
 ```bash
-python3 pipeline/epoch_ingest.py --force-download
-python3 pipeline/seed_catalog.py
-python3 pipeline/apply_pricing.py
+uv run python pipeline/epoch_ingest.py --force-download
+uv run python pipeline/seed_catalog.py          # ajoute les modèles nouvellement mesurés
+uv run python pipeline/apply_pricing.py         # obligatoire : seed réécrit models.yaml sans tarifs
 ```
 
-Epoch AI republie régulièrement ; `--force-download` ignore le cache local et relit
-aussi Terminal-Bench 4.1 sur tbench.ai (`pipeline/tbench_ingest.py`), qu'Epoch ne
-relaie pas. `seed_catalog.py` ajoute les modèles nouvellement mesurés — sans jamais
-inventer : un modèle n'entre que s'il apparaît dans une source de benchmark. Il ne
-touche pas aux champs relevés à la main dans `labs.yaml`. `apply_pricing.py` doit
-suivre : `seed_catalog.py` réécrit `models.yaml` sans tarifs.
+**Bon quand** : aucune ligne `✗` ; le nombre de mesures n'a pas chuté ; aucune ligne « benchmark non
+classé » (sinon le mettre dans `CURATION` ou dans `REJECTED` avec son motif, dans
+`epoch_ingest.py`). Les lignes Terminal-Bench écartées sont nommées : n'ajouter un alias dans
+`tbench_ingest.py` que si l'identité du modèle est certaine.
 
-**Fenêtre glissante.** Un modèle publié il y a plus de `scope.model_window_months`
-(12 mois, `catalog/_meta.yaml`) est obsolète : ses scores ne sont plus ingérés et il
-sort du catalogue. Quand un modèle sort ainsi, retirer aussi son entrée de
-`catalog/pricing_verified.yaml` (et des listes `no_public_price`) — sinon
-`apply_pricing.py` le réintroduit comme « commercialisé non mesuré ».
+- Une nouvelle version de Terminal-Bench est signalée par la veille : changer `URL`, `CACHE` et
+  `NAME` dans `tbench_ingest.py`, et la fiche dans `benchmark_guide.yaml`.
+- Benchmark saturé (au-delà de 92 % du plafond) ou en sommeil (90 jours de retard) : chercher
+  une version plus récente à la source d'origine avant de le retirer.
+- Un modèle sorti de la fenêtre (`scope.model_window_months`) : retirer aussi son entrée de
+  `pricing_verified.yaml`, sinon il revient comme « commercialisé non mesuré ».
 
-**Vitalité, benchmark par benchmark.** Un benchmark dont le modèle mesuré le plus
-récent a plus de `freshness.benchmark_dormant_after_days` (90 j) de retard sur le plus
-récent du catalogue est en sommeil : il ne compare plus l'offre actuelle. Le
-validateur et le plan de travail le signalent. Avant de le retirer, vérifier la
-source d'origine : une version plus récente existe peut-être ailleurs que chez Epoch
-— c'est ainsi que Terminal-Bench 2.0 a été remplacé par la 4.0 en septembre 2026.
+## Étape 2 : classements ingérés des autres familles
 
-Pour ajouter ou retirer un benchmark du suivi, éditer `CURATION` dans
-`pipeline/epoch_ingest.py`, jamais `catalog/benchmarks.yaml`. Tout rejet se
-documente avec son motif dans `REJECTED`.
+À chaque passe.
 
-Traiter les alertes de saturation : au-delà de 92 % du plafond, un benchmark a
-épuisé son pouvoir discriminant et doit être remplacé.
+| Source | Commande | Bon quand |
+|---|---|---|
+| [Jev Decision Index](https://huggingface.co/spaces/multimodalart/jev-decision-index) et [JevBench](https://benchmarkheaven.com/jev-models) | `uv run python pipeline/dm_ingest.py --force-download` | Les deux comptes de lignes sont non nuls |
+| Epoch, [LMArena](https://lmarena.ai/leaderboard), [Vectara](https://github.com/vectara/hallucination-leaderboard) | `uv run python pipeline/slm_ingest.py --force-download` | Aucun `✗` |
+| `config.json` sur Hugging Face | `uv run python pipeline/hf_config_ingest.py --force-download` | Aucun `✗` |
 
-Si un benchmark remonte 0 mesure, c'est un mapping de colonne cassé en amont —
-vérifier `COLUMN_MAP` : chaque benchmark nomme sa colonne de score différemment,
-et certains publient en pourcentage quand d'autres publient en fraction.
+Si la révision de JevBench ou la suite du Jev Index a changé (en-tête de `dm_scores.yaml`),
+relire leur explication dans `benchmarks` de `dm.yaml` : elle est écrite à la main.
 
----
+**En cas de panne** : le script s'arrête sans rien réécrire. Relancer plus tard. Sur une erreur
+429 de Hugging Face, attendre cinq minutes et relancer **sans** `--force-download` : les
+lectures faites sont gardées.
 
-## Clôturer une édition
+## Étape 3 : classements relevés à la main
 
-Dans cet ordre, sans en sauter :
+À chaque passe.
+
+### Artificial Analysis Decision Index
+
+- Adresse : <https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index>,
+  méthode sur <https://artificialanalysis.ai/methodology/decision-index>.
+- Geste : pas d'export. Dans le code source de la page, chaque modèle est un objet portant
+  `indexScore`, `scores`, `costPerTaskUsd` et `timePerTaskMs`. Reporter **tous** les modèles
+  dans `aa_scores` de `catalog/dm.yaml`.
+- Bon quand : la somme pondérée des épreuves (poids de la page méthode) redonne chaque indice.
+- **Une nouvelle version ne se compare pas à l'ancienne** (la veille la signale) : remplacer
+  toutes les lignes, puis réécrire la fiche `aa-decision-index` et les colonnes `VUES` de
+  `build_site.py`.
+
+### OCR
+
+- Adresses : champ `classement` de `catalog/ocr_benchmarks.yaml`.
+- Geste : reporter les nouvelles lignes avec leur `provenance` (officiel, editeur, tiers) ;
+  mettre `mis_a_jour` et `verified_on`.
+- Bon quand : les premiers du classement d'origine sont au catalogue, avec une fiche dans
+  `ocr.yaml`, ou écartés avec un motif.
+
+## Étape 4 : tarifs API
+
+Relire ce que la veille et le plan de travail listent : **les prix déjà saisis comme les
+cases vides**. Saisie dans `catalog/pricing_verified.yaml` et nulle part ailleurs, en **USD par
+million de jetons** (entrée, entrée en cache, écriture en cache, sortie). Jamais d'euros.
+
+| Éditeur | Grille | Geste |
+|---|---|---|
+| Anthropic | <https://platform.claude.com/docs/en/about-claude/pricing> | Ajouter `.md` pour le texte |
+| OpenAI | <https://developers.openai.com/api/docs/pricing> | Navigateur, bouton « All models » ; barème **Standard** ; recouper avec `/api/docs/models/<id>` |
+| Google | <https://aistudio.google.com/docs/pricing> | Navigateur ; paliers et dates de promotion |
+| DeepSeek | <https://api-docs.deepseek.com/quick_start/pricing/index.html> | Heures pleines et creuses |
+| Alibaba | <https://www.alibabacloud.com/help/en/model-studio/model-pricing> | Lignes « International » (Singapour), pas « Global » |
+| Mistral | <https://docs.mistral.ai/inference/pricing> | Navigateur |
+| Moonshot | <https://platform.kimi.ai/docs/pricing/chat> | Navigateur (tableaux en JavaScript) |
+| Z.ai | <https://docs.z.ai/guides/overview/pricing> | |
+| xAI | <https://docs.grok.com/developers/models> | Code source : `promptTextTokenPrice`, `cachedPromptTokenPrice`, en 1e-4 $ par million ; ignorer les lignes régionales |
+| Meta | <https://dev.meta.ai/models/muse-spark> (et `muse-ember`, `muse-wonder`) | Navigateur, une page par modèle |
+| Amazon | <https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html> | Profil Global |
+| MiniMax | <https://platform.minimax.io/docs/pricing/overview> | Ajouter `.md` pour le texte et les remises |
+
+« Navigateur » : la page ne donne pas ses prix à un simple téléchargement.
+
+Pour chaque ligne lue :
+
+| Ce qu'on voit | Ce qu'on écrit |
+|---|---|
+| Même prix | `verified_on` du jour |
+| Prix différent | le nouveau prix et `verified_on` ; le changelog le signalera |
+| Tarif de lancement ou remise datée | `promo_until` **et** `promo_note` avec le prix d'après |
+| Remise sans date | `promo_note` qui dit quel prix est affiché |
+| Paliers de contexte, heures creuses | `tier_note`, `offpeak` |
+| Modèle absent de la grille | ouvrir sa fiche. Dit « déprécié » ou « retiré » : `no_public_price` avec le motif et la date. Sinon le noter et attendre la passe suivante avant de le classer |
+| Modèle remplacé mais toujours vendu | `superseded` avec la date ; son prix reste affiché, donc relu |
+
+- Plusieurs identifiants pour **le même** modèle facturé : `applies_to`. Jamais un modèle
+  « proche » (Opus 4.1 et Opus 4.6 diffèrent du simple au triple). Les suffixes de réglage
+  (`_high`, `_32K`) sont propagés seuls.
+- Modèle sans tarif éditeur (poids ouverts, alias de revendeur) : `no_public_price`, motif
+  obligatoire.
+- Modèle annoncé, pas encore sur la grille : `source_override` vers l'annonce.
+- La fenêtre de contexte ne se lit pas sur la grille ni ne se déduit d'un palier, mais sur la
+  fiche du modèle, saisie avec `context_source` : Anthropic
+  `platform.claude.com/docs/en/models/<nom>/overview`, OpenAI
+  `developers.openai.com/api/docs/models/<id>`, Google `deepmind.google/models/gemini/<famille>/`,
+  Alibaba `…/model-studio/<id-avec-tirets>`, Z.ai `docs.z.ai/guides/llm/<id>`, Mistral
+  `docs.mistral.ai/models/<nom-version>`.
+- Adresse qui a changé : la mettre dans `labs.yaml`, `SOURCES` (`apply_pricing.py`),
+  `seed_catalog.py`, et le piège dans `GOTCHAS` (`worklist.py`).
 
 ```bash
-python3 pipeline/validate.py        # doit sortir en 0
-python3 pipeline/changelog.py       # ce qui a changé depuis l'instantané
-python3 pipeline/build_site.py      # régénère la page
-python3 pipeline/changelog.py --snapshot   # fige la nouvelle référence
+uv run python pipeline/apply_pricing.py
 ```
 
-Puis mettre à jour `audit.edition` et `audit.next_review_due` dans
-`catalog/_meta.yaml`, et commiter avec le changelog en corps de message.
+**Bon quand** : aucune ligne d'avertissement ; la veille ne liste plus les lignes relues.
 
-**`validate.py` est la porte de sortie : tant qu'il échoue, on ne publie pas.**
-Ses alertes ne sont pas du bruit, elles disent ce que le document n'a pas le
-droit d'affirmer. En particulier, quand il signale que les deux premiers d'un
-classement ne sont pas séparés statistiquement, **ne pas titrer sur un vainqueur**.
+## Étape 5 : forfaits
 
-Ne figer l'instantané qu'**après** publication : c'est lui qui sert de base de
-comparaison à l'édition suivante.
+Au bout de 35 jours, ou quand le plan de travail le demande. Adresses : `source.url` de
+`catalog/plans.yaml`. Plusieurs pages exigent un navigateur.
 
----
+Relever **tous les paliers de la page**, pas seulement ceux déjà connus : prix HT en USD par
+mois, ce qui est inclus, prix annuel s'il diffère, minimum de sièges, présence de l'agent en
+ligne de commande. Palier disparu : retirer la ligne et sa référence `plans` dans `tools.yaml`.
 
-## Rendre compte à l'utilisateur
+**Bon quand** : chaque palier de la page a sa ligne, et les tests passent.
 
-À la fin d'une passe, dire :
+## Étape 6 : harnais et outils
 
-- ce qui a été **re-vérifié** et ce qui a **changé** (pas seulement ce qui a été
-  ajouté) ;
-- ce qui reste **non vérifié**, et pourquoi — un trou assumé est un résultat ;
-- ce que le validateur **interdit d'affirmer**.
+Fichier `catalog/tools.yaml`. Traiter d'abord les signaux de la veille (dépôt archivé, site
+redirigé, adresse morte), puis les fiches listées par le plan de travail.
 
-Ne pas présenter comme « à jour » un document dont une partie n'a pas été
-contrôlée. Le tableau d'état du README doit refléter la réalité après chaque
-passe.
+| Signal | Geste |
+|---|---|
+| Dépôt archivé, ou annonce d'arrêt | `status: retired`, date et constat dans `verification.finding`. Ne pas supprimer la fiche |
+| Site ou dépôt redirigé | Vérifier le nom : renommage (nom, `url`, `repo_url`, licence), rachat, ou simple déplacement |
+| Domaine qui ne répond plus | Chercher le successeur dans le dépôt, sinon `retired` |
+| Prix ou formule changés | Étape 5 |
 
----
+Pour chaque fiche relue : projet vivant, adresses, modèle économique, capacités (gratuit, clé
+personnelle, MCP, modèles locaux, sourcées dans `caps_sources`). La catégorie se lit sur la page
+de l'éditeur et dans son dépôt, jamais dans la presse.
 
-## Erreurs déjà commises, à ne pas refaire
+**Nouveaux outils**, à chaque passe, les deux recherches :
 
-- **Conclure qu'une donnée est fausse parce qu'elle est absente d'une source.**
-  Les jeux de benchmark ont du retard sur les annonces commerciales : un modèle
-  peut être vendu sans être encore mesuré. Vérifier sur la page du fournisseur
-  avant de qualifier quoi que ce soit d'erroné.
-- Éditer un fichier généré (Guide, `site/`, `benchmarks.yaml`, `scores.yaml`).
-- **Juger la fraîcheur sur la mesure la plus récente, tous benchmarks confondus.**
-  Jusqu'en septembre 2026, GPQA recevait des mesures chaque semaine pendant que
-  Terminal-Bench 2.0, METR et SWE-bench Verified étaient figés depuis des mois : la
-  page présentait une photo de 2025 comme actuelle. La vitalité se contrôle par
-  benchmark.
-- Laisser un script re-dater un tarif qui n'a pas été re-vérifié : la date d'un
-  tarif est celle du relevé (`_meta.verified_on` de `pricing_verified.yaml`).
-- Saisir un prix en euros dans le catalogue.
-- Comparer des scores obtenus sous des harnais différents sans le dire.
-- Écraser un tarif sans noter qu'il a changé : le changelog perd l'information.
+1. Éditeur par éditeur (`labs.yaml`) : application de bureau, agent en ligne de commande,
+   extension, forfait. Regarder **toutes** ses organisations GitHub. Noter le résultat, même
+   vide, dans `tooling` (`checked_on`).
+2. Recherche large : `"AI code editor" 2026`, `"autonomous coding agent" CLI 2026`,
+   `site:github.com "coding agent" stars:>2000`.
+
+Tout harnais nommé par une mesure est catalogué ou écarté avec un motif (`ecartes`). Un même
+outil écrit de deux façons se réunit dans `HARNESS_NAMES` (`epoch_ingest.py`).
+
+## Étape 7 : fiches de modèles (OCR, décision, petits modèles)
+
+Au bout de 45 jours (90 pour l'OCR), selon le plan de travail. Fichiers `ocr.yaml`, `dm.yaml`,
+`slm.yaml`.
+
+- Relire la licence sur la fiche Hugging Face **et** le fichier `LICENSE` du dépôt, et chercher
+  une nouvelle version (dépôt renommé compris).
+- Nouveaux venus en tête d'un classement : ouvrir une fiche ou les écarter avec un motif.
+- `motif` rattache les lignes d'un classement à une fiche : après un relevé, vérifier qu'un
+  modèle d'un autre éditeur ne tombe pas sur la fiche (un test le contrôle pour AA).
+
+## Étape 8 : taux de change
+
+Au bout de 90 jours. <https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml> donne
+1 EUR en USD. Dans `fx` de `_meta.yaml` : `eur_usd`, son inverse `usd_eur`, `verified_on`,
+`note`.
+
+## Étape 9 : clore l'édition
+
+Mettre `audit.edition`, `label`, `previous_edition` et `next_review_due` à jour dans
+`_meta.yaml`, puis :
+
+```bash
+uv run python pipeline/validate.py              # code 0, sinon on s'arrête
+uv run python pipeline/changelog.py             # écrit CHANGELOG-<date>.md
+uv run python pipeline/build_guide.py
+uv run python pipeline/build_site.py
+uv run python -m unittest discover -s tests
+uv run python pipeline/changelog.py --snapshot  # en dernier
+```
+
+Un changelog refait le jour même se comparerait à l'instantané du jour : déplacer d'abord
+`snapshots/<date>.json` hors du dépôt.
+
+Commiter catalogue, sorties, changelog et instantané ensemble. La publication part au push sur
+`main` si les tests et `validate.py` passent.
+
+**Bon quand** : la page publiée affiche la date du relevé, et le contrôle GitHub est vert.
+
+Les alertes de `validate.py` disent ce que le document n'a pas le droit d'affirmer : ne pas
+titrer sur un vainqueur quand les deux premiers ne sont pas départagés.
+
+## Rendre compte
+
+Dire ce qui a été relu, ce qui a changé, ce qui **n'a pas** été relu et pourquoi.
+
+## Pièges déjà rencontrés
+
+| Piège | Comment on le voit | Geste |
+|---|---|---|
+| Page de tarifs déplacée ou redirigée | Veille, « redirigé vers » | Étape 4, mettre l'adresse à jour |
+| La nouvelle page ne porte plus les prix (autre page, vide sans JavaScript) | Aucun montant trouvé | Navigateur ; sinon ne rien re-dater |
+| Plusieurs barèmes sur une page | La fiche du modèle contredit la grille | La fiche et le barème Standard font foi |
+| Classement passé à une nouvelle version | Veille, « la source publie la version » | Étape 3 ; ne pas mélanger deux versions |
+| Tarif de lancement resté affiché | `validate.py` et veille, si `promo_until` est saisi | Toujours saisir la date de fin |
+| Date de publication prise pour date du relevé | Un test compare les sorties à la date du jour | Ne pas toucher à `verified_on` sans lecture |
+| Panne ou quota pendant une ingestion | `✗` et arrêt | Relancer, sans `--force-download` après un 429 |
+| Source qui change de format | `✗ fichier absent`, `colonne introuvable` ou zéro ligne | Corriger `COLUMN_MAP` ou le script |
+| Outil abandonné ou renommé | Veille, « archivé » ou « renommé » | Étape 6 |
+| Modèle absent d'une grille puis revenu | Changelog qui oscille | Attendre une passe avant de le classer |
+| Absent d'une source de benchmark, pris pour inexistant | Il figure chez son éditeur | Vérifier chez l'éditeur |
+| Benchmark figé masqué par un benchmark actif | « en sommeil » au plan de travail | Juger la fraîcheur benchmark par benchmark |
+| Score attribué au mauvais modèle par un `motif` | Test des fiches de décision ; relecture | Resserrer le `motif` |

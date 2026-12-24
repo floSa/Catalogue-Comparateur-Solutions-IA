@@ -35,37 +35,16 @@ Dans `catalog/`, deux fichiers sont eux-mêmes générés et ne s'éditent pas :
    jamais au modèle seul. Publier un classement sans nommer le harnais est une
    erreur méthodologique.
 
-## Par où commencer
+## Mettre à jour
 
-```bash
-uv run python pipeline/worklist.py
-```
-
-**C'est le point d'entrée de toute mise à jour.** Il répond à « qu'est-ce qui est
-à vérifier maintenant ? » : ce qui n'a jamais été relevé, ce qui a dépassé sa date
-de péremption, avec l'URL à ouvrir et les pièges d'accès déjà rencontrés
-(redirections, 403, 404). Le suivre dans l'ordre BLOQUANT → IMPORTANT → À FAIRE.
-
-Le protocole opératoire complet est dans
-[`protocol/06_protocole_operatoire.md`](./protocol/06_protocole_operatoire.md).
-
-Point souvent oublié : une mise à jour ne consiste pas seulement à **remplir les
-cases vides**, mais à **re-contrôler ce qui est déjà là**. Un tarif relevé il y a
-quatre mois a pu bouger. Tout écart constaté se consigne — il alimente le
-changelog — plutôt que d'être corrigé silencieusement.
-
-## Commandes
+**Une seule procédure : [`protocol/06_protocole_operatoire.md`](./protocol/06_protocole_operatoire.md).**
+La suivre dans l'ordre. Elle commence par `uv run python pipeline/veille.py` (ce qui a bougé ou
+vieilli) et `uv run python pipeline/worklist.py` (ce qui manque).
 
 Environnement : `uv venv && uv pip install -r requirements.txt` (Python 3.12 ou plus, PyYAML).
-La suite complète d'une mise à jour, dans l'ordre, est dans le [README](README.md#mettre-à-jour-les-données).
 
-Deux portes avant publication : **les tests du pipeline** (`uv run python -m unittest discover
--s tests`) puis **`uv run python pipeline/validate.py`** (la donnée elle-même). **Tant que l'une
-échoue, on ne publie pas.** Ses alertes disent ce que le document n'a pas le droit d'affirmer,
-notamment les classements dont les deux premiers ne sont pas séparés statistiquement.
-
-Après toute modification du catalogue, lancer `build_guide.py` **et** `build_site.py` : la CI
-refuse des sorties qui ne correspondent pas.
+Deux portes avant publication : les tests (`uv run python -m unittest discover -s tests`) puis
+`uv run python pipeline/validate.py`. **Tant que l'une échoue, on ne publie pas.**
 
 La page n'a aucune dépendance externe hors les polices Google Fonts.
 
