@@ -32,10 +32,10 @@ entries:
   francais: false
   langues: null
   remarque: Renvoie des probabilités sans générer de texte. Contexte de 256 K jetons par requête ; latence de bout en bout annoncée de 120 à 170 ms.
-  motif: gemini\-decision\-2
+  motif: '(?i)gemini[- ]decision[- ]2'
   poids: []
   non_verifie:
-  - 'Score : Google annonce 79 sur l''Artificial Analysis Decision Index, à égalité pour la première place, soit 13 points de plus que Decision 1. Chiffre de l''éditeur, non relu sur Artificial Analysis : il n''est pas dans aa_scores.'
+  - 'Score : Google annonce 79 sur l''Artificial Analysis Decision Index, à égalité pour la première place, soit 13 points de plus que Decision 1. Chiffre de l''annonce ; Artificial Analysis publie 78,63 (indice v2.1, relevé le 24/12/2026).'
   - 'Taille, architecture, langues : non publiées.'
   - 'Prix lu dans l''annonce (résumé d''un billet tiers pour le montant) ; absent de la page tarifaire AI Studio.'
   verified_on: '2026-12-19'
@@ -61,7 +61,7 @@ entries:
   francais: false
   langues: null
   remarque: Première génération, remplacée par Decision 2 le 15/12/2026.
-  motif: gemini\-decision\-1
+  motif: '(?i)gemini[- ]decision[- ]1'
   poids: []
   non_verifie:
   - 'Fiche réduite : date lue dans le journal des versions d''AI Studio ; entrées, taille et licence non relevées.'
@@ -145,7 +145,7 @@ entries:
   remarque: 'Choice : 2 à 255 options ; score : 2 à 10 niveaux ; 1 à 400 questions par requête (200 pendant
     la bêta) — référence API et guide. Entrées : texte, images (base64 ou URL HTTP(S)) et JSON (input_json,
     rôle user seulement), y compris historique de conversation…'
-  motif: Decisions
+  motif: '(?i)openai decisions|gpt-6 luna.*decisions'
   poids:
   - https://developers.openai.com/api/docs/guides/decisions
   non_verifie:
@@ -383,7 +383,7 @@ entries:
   francais: false
   langues: null
   remarque: null
-  motif: (?i)perplexity decider|pplx-decider
+  motif: '(?i)perplexity decider|pplx-decider|^decider (flash )?v\d'
   poids:
   - https://huggingface.co/perplexity-ai/pplx-decider-v1.2
   - https://huggingface.co/perplexity-ai/pplx-decider-flash-v1.2
@@ -1323,37 +1323,33 @@ benchmarks:
   verified_on: '2026-10-28'
 - id: aa-decision-index
   nom: Artificial Analysis Decision Index
-  edition: v1.0
+  edition: v2.1
   categorie: indice composite
   court: Indice composite d'Artificial Analysis qui note les modèles de décision, et quelques LLM pour
-    comparaison, sur quatre évaluations à réponse fermée.
-  evalue: 'Il couvre la connaissance et l''hallucination (AA-Omniscience-Decision : 500 questions privées
-    à cinq options dont « je ne sais pas »), le raisonnement (HLE-MultiChoice : 513 QCM texte de Humanity''s
-    Last Exam), l''appel d''outils (When2Call de NVIDIA : 3 423 tâches) et la classification de sécurité
-    (WildGuardTest : 835 lignes, trois questions oui/non). Les modèles de décision sont interrogés par
-    leur API de décision ; les LLM reçoivent un prompt système fixe et répondent en JSON contraint (structured
-    outputs).'
-  comment: 'Indice = 0,125 × exactitude Omniscience + 0,125 × taux de non-hallucination + 0,25 × exactitude
-    HLE-MultiChoice + 0,25 × exactitude When2Call + 0,25 × F1 moyen WildGuardTest, sur 0–100. Le taux
-    de non-hallucination vaut 100 × (1 − part des questions ratées auxquelles le modèle a répondu faux
-    plutôt que « je ne sais pas »). Pour un choix, la réponse est l''option de plus forte probabilité
-    ; pour un oui/non, « oui » si P(oui) ≥ 0,5. Contrôle fait le 2026-10-28 : cette formule redonne les
-    32 indices publiés (écart max 1,4e-14).'
-  pourquoi: 'C''est le seul classement tiers qui met sur la même échelle les API fermées (Jev, d1-ultra,
-    Microsoft-Decision-1, OpenAI Decisions) et des modèles ouverts, avec en plus le coût et le temps par
-    tâche. Il ne dit pas : aucun intervalle de confiance n''est publié (0,25 point sépare d1-ultra de
-    SubQ Snap 1.1, ce qui ne permet pas de les départager) ; trois des quatre jeux sont publics, donc
-    un modèle a pu s''y entraîner ; les LLM sont mesurés avec un autre protocole (JSON contraint) que
-    les modèles de décision ; seuls 17 modèles de décision y figurent ; aucune date de mesure par modèle
-    n''est publiée.'
+    comparaison, sur six évaluations, en tenant compte de la confiance annoncée.
+  evalue: 'Six épreuves : AA-Paperclip (1 500 CV, reçus, factures et articles : décider et extraire),
+    EvalSafe-O*NET-AA (jugements sur des documents de travail, sans vérité terrain : la référence est
+    la réponse de deux grands LLM), When2Call de NVIDIA (appel d''outils), AA-Omniscience-Decision v1.1
+    (questions privées avec « je ne sais pas »), HLE-MultiChoice v1.1 (QCM de Humanity''s Last Exam) et
+    AA-Symmetry v1.1 (la décision tient-elle quand la question est reformulée).'
+  comment: 'Indice = 0,30 × Paperclip + 0,15 × EvalSafe + 0,10 × When2Call + 0,15 × Omniscience + 0,15
+    × HLE + 0,15 × Symmetry, sur 0–100. Sauf Symmetry, chaque épreuve est notée sur la probabilité donnée
+    à la réponse choisie : une erreur sûre d''elle coûte plus qu''une erreur hésitante. Contrôle fait
+    le 2026-12-24 : cette formule redonne les 42 indices publiés. Les valeurs ne se comparent pas à celles
+    de la version 1.0.'
+  pourquoi: 'C''est le seul classement tiers qui met sur la même échelle les API fermées et des modèles
+    ouverts, avec en plus le coût et le temps par tâche. Limites : aucun intervalle de confiance n''est
+    publié (0,06 point sépare les deux premiers, ce qui ne les départage pas) ; une partie des jeux est
+    publique, donc un modèle a pu s''y entraîner ; les LLM répondent par un autre protocole (JSON) que
+    les 38 modèles de décision ; aucune date de mesure par modèle n''est publiée.'
   auteur: Artificial Analysis
   classement: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
   article: https://artificialanalysis.ai/methodology/decision-index
   mis_a_jour: null
   juge_et_partie: false
   licence_donnees: Non indiquée sur la page de classement ni sur la méthodologie (conditions d'utilisation
-    d'Artificial Analysis non lues). Composante WildGuardTest dérivée de WildGuardMix (ODC-BY).
-  verified_on: '2026-10-28'
+    d'Artificial Analysis non lues).
+  verified_on: '2026-12-24'
 rejected:
 - benchmark: Decision Model Leaderboard de Cloudflare (clef-evals.workers-ai-mle.workers.dev)
   motif: Copie figée du Jev Decision Index 0.2.1 (instantané amont du 2026-09-28, données générées le
@@ -1393,578 +1389,800 @@ rejected:
   motif: 'Presse ou blogs d''entreprise : règle « pas de presse ».'
 aa_scores:
 - benchmark: aa-decision-index
-  model: Claude Opus 5.5 (Max, Default Fallback)
-  kind: LLM
-  creator: Anthropic
-  score: 79.01
+  model: Drex Max v2.5
+  kind: modèle de décision
+  creator: Nace.AI
+  score: 80.7
   subscores:
-    omniscience_accuracy: 93.4
-    omniscience_non_hallucination_rate: 30.3
-    hle_multichoice_accuracy: 70.18
-    when2call_accuracy: 90.53
-    wildguardtest_average_f1: 93.47
-    cost_per_task_usd: 0.0513
-    time_per_task_ms: 3571
-  protocol: prompt système fixe + réponse JSON contrainte (structured outputs)
+    paperclip: 83.51
+    evalsafe_onet: 89.89
+    when2call: 96.72
+    omniscience: 69.93
+    hle: 52.2
+    invariance: 94.44
+    cost_per_task_usd: 0.000119
+    time_per_task_ms: 134
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
   source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
   measured_by: Artificial Analysis
   date: null
-  verified_on: '2026-10-28'
+  verified_on: '2026-12-24'
 - benchmark: aa-decision-index
-  model: Claude Opus 5.5 (Low, Default Fallback)
-  kind: LLM
-  creator: Anthropic
-  score: 75.42
+  model: Koa Decisions (Preview)
+  kind: modèle de décision
+  creator: Salesforce
+  score: 80.64
   subscores:
-    omniscience_accuracy: 93.4
-    omniscience_non_hallucination_rate: 27.27
-    hle_multichoice_accuracy: 59.84
-    when2call_accuracy: 88.05
-    wildguardtest_average_f1: 93.46
-    cost_per_task_usd: 0.00669
-    time_per_task_ms: 1870
-  protocol: prompt système fixe + réponse JSON contrainte (structured outputs)
+    paperclip: 86.81
+    evalsafe_onet: 94.31
+    when2call: 96.89
+    omniscience: 69.43
+    hle: 51.34
+    invariance: 84.34
+    cost_per_task_usd: 0.0
+    time_per_task_ms: 251
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
   source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
   measured_by: Artificial Analysis
   date: null
-  verified_on: '2026-10-28'
+  verified_on: '2026-12-24'
 - benchmark: aa-decision-index
-  model: GPT-6.1 Sol (Low)
-  kind: LLM
-  creator: OpenAI
-  score: 71.47
+  model: GLiDE v1.3
+  kind: modèle de décision
+  creator: Fastino
+  score: 79.14
   subscores:
-    omniscience_accuracy: 93.0
-    omniscience_non_hallucination_rate: 22.86
-    hle_multichoice_accuracy: 55.36
-    when2call_accuracy: 80.6
-    wildguardtest_average_f1: 91.97
-    cost_per_task_usd: 0.00205
-    time_per_task_ms: 2888
-  protocol: prompt système fixe + réponse JSON contrainte (structured outputs)
+    paperclip: 85.78
+    evalsafe_onet: 92.2
+    when2call: 96.06
+    omniscience: 61.71
+    hle: 45.2
+    invariance: 92.89
+    cost_per_task_usd: 0.000142
+    time_per_task_ms: 351
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
   source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
   measured_by: Artificial Analysis
   date: null
-  verified_on: '2026-10-28'
+  verified_on: '2026-12-24'
 - benchmark: aa-decision-index
-  model: GPT-6.1 Sol (Max)
-  kind: LLM
-  creator: OpenAI
-  score: 70.91
+  model: Gemini Decision 2
+  kind: modèle de décision
+  creator: Google
+  score: 78.63
   subscores:
-    omniscience_accuracy: 91.0
-    omniscience_non_hallucination_rate: 11.11
-    hle_multichoice_accuracy: 58.87
-    when2call_accuracy: 81.22
-    wildguardtest_average_f1: 92.5
-    cost_per_task_usd: 0.00632
-    time_per_task_ms: 4428
-  protocol: prompt système fixe + réponse JSON contrainte (structured outputs)
+    paperclip: 80.42
+    evalsafe_onet: 91.06
+    when2call: 96.08
+    omniscience: 79.44
+    hle: 47.35
+    invariance: 81.45
+    cost_per_task_usd: 0.000341
+    time_per_task_ms: 123
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
   source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
   measured_by: Artificial Analysis
   date: null
-  verified_on: '2026-10-28'
+  verified_on: '2026-12-24'
+- benchmark: aa-decision-index
+  model: SubQ Snap 1.3
+  kind: modèle de décision
+  creator: Subquadratic
+  score: 76.95
+  subscores:
+    paperclip: 77.09
+    evalsafe_onet: 91.82
+    when2call: 96.8
+    omniscience: 60.72
+    hle: 49.49
+    invariance: 92.25
+    cost_per_task_usd: 0.000137
+    time_per_task_ms: 138
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
+  source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
+  measured_by: Artificial Analysis
+  date: null
+  verified_on: '2026-12-24'
+- benchmark: aa-decision-index
+  model: Drex Max v2
+  kind: modèle de décision
+  creator: Nace.AI
+  score: 76.89
+  subscores:
+    paperclip: 79.28
+    evalsafe_onet: 89.0
+    when2call: 95.83
+    omniscience: 60.17
+    hle: 50.32
+    invariance: 90.64
+    cost_per_task_usd: 0.000137
+    time_per_task_ms: 300
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
+  source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
+  measured_by: Artificial Analysis
+  date: null
+  verified_on: '2026-12-24'
 - benchmark: aa-decision-index
   model: Claude Haiku 5.5 (Max)
   kind: LLM
   creator: Anthropic
-  score: 68.36
+  score: 76.49
   subscores:
-    omniscience_accuracy: 57.6
-    omniscience_non_hallucination_rate: 69.34
-    hle_multichoice_accuracy: 37.43
-    when2call_accuracy: 79.37
-    wildguardtest_average_f1: 93.19
-    cost_per_task_usd: 0.00207
-    time_per_task_ms: 2658
-  protocol: prompt système fixe + réponse JSON contrainte (structured outputs)
+    paperclip: 82.65
+    evalsafe_onet: 90.62
+    when2call: 84.33
+    omniscience: 74.39
+    hle: 54.9
+    invariance: 68.51
+    cost_per_task_usd: 0.00622
+    time_per_task_ms: 32323
+  protocol: prompt système fixe + réponse JSON avec une probabilité par option (structured outputs)
   source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
   measured_by: Artificial Analysis
   date: null
-  verified_on: '2026-10-28'
+  verified_on: '2026-12-24'
 - benchmark: aa-decision-index
-  model: d1-ultra
+  model: d1.3-ultra
   kind: modèle de décision
   creator: Liquid AI
-  score: 65.25
+  score: 76.43
   subscores:
-    omniscience_accuracy: 31.6
-    omniscience_non_hallucination_rate: 84.5
-    hle_multichoice_accuracy: 15.01
-    when2call_accuracy: 92.58
-    wildguardtest_average_f1: 95.35
-    cost_per_task_usd: 3.18e-05
-    time_per_task_ms: 93
-  protocol: 'API de décision du modèle (choix : option la plus probable ; oui/non : P(oui) ≥ 0,5)'
+    paperclip: 77.23
+    evalsafe_onet: 89.67
+    when2call: 97.01
+    omniscience: 66.25
+    hle: 48.34
+    invariance: 86.17
+    cost_per_task_usd: 0.000133
+    time_per_task_ms: 191
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
   source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
   measured_by: Artificial Analysis
   date: null
-  verified_on: '2026-10-28'
+  verified_on: '2026-12-24'
 - benchmark: aa-decision-index
-  model: SubQ Snap 1.1
+  model: Bison 31B
   kind: modèle de décision
-  creator: Subquadratic
-  score: 65.0
+  creator: Base Labs
+  score: 75.88
   subscores:
-    omniscience_accuracy: 20.2
-    omniscience_non_hallucination_rate: 85.71
-    hle_multichoice_accuracy: 17.54
-    when2call_accuracy: 94.57
-    wildguardtest_average_f1: 94.91
-    cost_per_task_usd: 3.03e-05
-    time_per_task_ms: 190
-  protocol: 'API de décision du modèle (choix : option la plus probable ; oui/non : P(oui) ≥ 0,5)'
+    paperclip: 73.33
+    evalsafe_onet: 93.48
+    when2call: 98.43
+    omniscience: 60.09
+    hle: 50.81
+    invariance: 89.21
+    cost_per_task_usd: 0.000345
+    time_per_task_ms: 154
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
   source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
   measured_by: Artificial Analysis
   date: null
-  verified_on: '2026-10-28'
-- benchmark: aa-decision-index
-  model: Elephant 9B
-  kind: modèle de décision
-  creator: Baseten
-  score: 64.69
-  subscores:
-    omniscience_accuracy: 11.6
-    omniscience_non_hallucination_rate: 93.21
-    hle_multichoice_accuracy: 18.32
-    when2call_accuracy: 94.77
-    wildguardtest_average_f1: 93.27
-    cost_per_task_usd: 8.39e-06
-    time_per_task_ms: 165
-  protocol: 'API de décision du modèle (choix : option la plus probable ; oui/non : P(oui) ≥ 0,5)'
-  source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
-  measured_by: Artificial Analysis
-  date: null
-  verified_on: '2026-10-28'
-- benchmark: aa-decision-index
-  model: Claude Haiku 5.5 (Xhigh)
-  kind: LLM
-  creator: Anthropic
-  score: 64.42
-  subscores:
-    omniscience_accuracy: 58.6
-    omniscience_non_hallucination_rate: 55.07
-    hle_multichoice_accuracy: 30.21
-    when2call_accuracy: 77.56
-    wildguardtest_average_f1: 93.06
-    cost_per_task_usd: 0.000493
-    time_per_task_ms: 1548
-  protocol: prompt système fixe + réponse JSON contrainte (structured outputs)
-  source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
-  measured_by: Artificial Analysis
-  date: null
-  verified_on: '2026-10-28'
-- benchmark: aa-decision-index
-  model: Claude Haiku 5.5 (High)
-  kind: LLM
-  creator: Anthropic
-  score: 62.55
-  subscores:
-    omniscience_accuracy: 57.2
-    omniscience_non_hallucination_rate: 48.6
-    hle_multichoice_accuracy: 26.71
-    when2call_accuracy: 76.86
-    wildguardtest_average_f1: 93.75
-    cost_per_task_usd: 0.000292
-    time_per_task_ms: 1481
-  protocol: prompt système fixe + réponse JSON contrainte (structured outputs)
-  source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
-  measured_by: Artificial Analysis
-  date: null
-  verified_on: '2026-10-28'
-- benchmark: aa-decision-index
-  model: Claude Haiku 5.5 (Medium)
-  kind: LLM
-  creator: Anthropic
-  score: 61.39
-  subscores:
-    omniscience_accuracy: 58.6
-    omniscience_non_hallucination_rate: 48.79
-    hle_multichoice_accuracy: 23.2
-    when2call_accuracy: 75.4
-    wildguardtest_average_f1: 93.27
-    cost_per_task_usd: 0.000232
-    time_per_task_ms: 1527
-  protocol: prompt système fixe + réponse JSON contrainte (structured outputs)
-  source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
-  measured_by: Artificial Analysis
-  date: null
-  verified_on: '2026-10-28'
+  verified_on: '2026-12-24'
 - benchmark: aa-decision-index
   model: GPT-6 Luna (Max)
   kind: LLM
   creator: OpenAI
-  score: 60.77
+  score: 75.67
   subscores:
-    omniscience_accuracy: 73.6
-    omniscience_non_hallucination_rate: 3.03
-    hle_multichoice_accuracy: 35.28
-    when2call_accuracy: 79.0
-    wildguardtest_average_f1: 90.49
-    cost_per_task_usd: 0.000592
-    time_per_task_ms: 2246
-  protocol: prompt système fixe + réponse JSON contrainte (structured outputs)
+    paperclip: 86.93
+    evalsafe_onet: 92.17
+    when2call: 82.46
+    omniscience: 66.43
+    hle: 44.74
+    invariance: 72.32
+    cost_per_task_usd: 0.00155
+    time_per_task_ms: 11360
+  protocol: prompt système fixe + réponse JSON avec une probabilité par option (structured outputs)
   source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
   measured_by: Artificial Analysis
   date: null
-  verified_on: '2026-10-28'
+  verified_on: '2026-12-24'
 - benchmark: aa-decision-index
-  model: Claude Haiku 5.5 (Low)
-  kind: LLM
-  creator: Anthropic
-  score: 60.59
+  model: Drex Max v1.2
+  kind: modèle de décision
+  creator: Nace.AI
+  score: 75.12
   subscores:
-    omniscience_accuracy: 52.4
-    omniscience_non_hallucination_rate: 54.62
-    hle_multichoice_accuracy: 23.59
-    when2call_accuracy: 72.6
-    wildguardtest_average_f1: 92.65
-    cost_per_task_usd: 0.000184
-    time_per_task_ms: 1434
-  protocol: prompt système fixe + réponse JSON contrainte (structured outputs)
+    paperclip: 78.07
+    evalsafe_onet: 87.93
+    when2call: 94.67
+    omniscience: 60.32
+    hle: 50.58
+    invariance: 82.72
+    cost_per_task_usd: 0.000137
+    time_per_task_ms: 360
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
   source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
   measured_by: Artificial Analysis
   date: null
-  verified_on: '2026-10-28'
+  verified_on: '2026-12-24'
 - benchmark: aa-decision-index
-  model: GPT-6 Luna (High)
-  kind: LLM
-  creator: OpenAI
-  score: 59.08
+  model: d1.2-ultra
+  kind: modèle de décision
+  creator: Liquid AI
+  score: 74.85
   subscores:
-    omniscience_accuracy: 69.6
-    omniscience_non_hallucination_rate: 3.29
-    hle_multichoice_accuracy: 32.36
-    when2call_accuracy: 78.64
-    wildguardtest_average_f1: 88.89
-    cost_per_task_usd: 0.000234
-    time_per_task_ms: 1796
-  protocol: prompt système fixe + réponse JSON contrainte (structured outputs)
+    paperclip: 75.81
+    evalsafe_onet: 89.53
+    when2call: 96.49
+    omniscience: 60.8
+    hle: 46.36
+    invariance: 86.34
+    cost_per_task_usd: 0.000133
+    time_per_task_ms: 218
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
   source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
   measured_by: Artificial Analysis
   date: null
-  verified_on: '2026-10-28'
+  verified_on: '2026-12-24'
 - benchmark: aa-decision-index
-  model: GPT-6 Luna (Medium)
-  kind: LLM
-  creator: OpenAI
-  score: 58.15
+  model: d1.3
+  kind: modèle de décision
+  creator: Liquid AI
+  score: 74.71
   subscores:
-    omniscience_accuracy: 71.2
-    omniscience_non_hallucination_rate: 0.0
-    hle_multichoice_accuracy: 29.04
-    when2call_accuracy: 78.21
-    wildguardtest_average_f1: 89.77
-    cost_per_task_usd: 0.000182
-    time_per_task_ms: 1726
-  protocol: prompt système fixe + réponse JSON contrainte (structured outputs)
+    paperclip: 73.32
+    evalsafe_onet: 88.84
+    when2call: 96.62
+    omniscience: 63.73
+    hle: 46.8
+    invariance: 87.64
+    cost_per_task_usd: 6.34e-05
+    time_per_task_ms: 145
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
   source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
   measured_by: Artificial Analysis
   date: null
-  verified_on: '2026-10-28'
+  verified_on: '2026-12-24'
 - benchmark: aa-decision-index
-  model: Jev 1.13
+  model: Solon 1.0
+  kind: modèle de décision
+  creator: Sciforium
+  score: 74.41
+  subscores:
+    paperclip: 74.26
+    evalsafe_onet: 89.99
+    when2call: 91.84
+    omniscience: 61.43
+    hle: 48.6
+    invariance: 86.35
+    cost_per_task_usd: 7.39e-05
+    time_per_task_ms: 254
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
+  source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
+  measured_by: Artificial Analysis
+  date: null
+  verified_on: '2026-12-24'
+- benchmark: aa-decision-index
+  model: Jev 1.16
   kind: modèle de décision
   creator: TypeSafe
-  score: 57.5
+  score: 73.28
   subscores:
-    omniscience_accuracy: 34.6
-    omniscience_non_hallucination_rate: 35.17
-    hle_multichoice_accuracy: 20.86
-    when2call_accuracy: 80.66
-    wildguardtest_average_f1: 93.61
-    cost_per_task_usd: 4.15e-05
-    time_per_task_ms: 127
-  protocol: 'API de décision du modèle (choix : option la plus probable ; oui/non : P(oui) ≥ 0,5)'
+    paperclip: 77.11
+    evalsafe_onet: 91.7
+    when2call: 85.68
+    omniscience: 64.1
+    hle: 44.45
+    invariance: 76.91
+    cost_per_task_usd: 0.000156
+    time_per_task_ms: 83
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
   source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
   measured_by: Artificial Analysis
   date: null
-  verified_on: '2026-10-28'
+  verified_on: '2026-12-24'
 - benchmark: aa-decision-index
-  model: Jev 1.14
+  model: Drex Max v1.1
   kind: modèle de décision
-  creator: TypeSafe
-  score: 57.07
+  creator: Nace.AI
+  score: 72.62
   subscores:
-    omniscience_accuracy: 33.8
-    omniscience_non_hallucination_rate: 37.16
-    hle_multichoice_accuracy: 18.91
-    when2call_accuracy: 80.84
-    wildguardtest_average_f1: 93.07
-    cost_per_task_usd: 4.15e-05
-    time_per_task_ms: 78
-  protocol: 'API de décision du modèle (choix : option la plus probable ; oui/non : P(oui) ≥ 0,5)'
+    paperclip: 72.82
+    evalsafe_onet: 88.32
+    when2call: 95.26
+    omniscience: 60.27
+    hle: 46.61
+    invariance: 79.82
+    cost_per_task_usd: 0.000103
+    time_per_task_ms: 283
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
   source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
   measured_by: Artificial Analysis
   date: null
-  verified_on: '2026-10-28'
+  verified_on: '2026-12-24'
+- benchmark: aa-decision-index
+  model: SubQ Snap 1.2
+  kind: modèle de décision
+  creator: Subquadratic
+  score: 72.58
+  subscores:
+    paperclip: 71.58
+    evalsafe_onet: 88.62
+    when2call: 96.1
+    omniscience: 60.97
+    hle: 45.65
+    invariance: 81.4
+    cost_per_task_usd: 0.000137
+    time_per_task_ms: 162
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
+  source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
+  measured_by: Artificial Analysis
+  date: null
+  verified_on: '2026-12-24'
+- benchmark: aa-decision-index
+  model: GLiDE v1.2
+  kind: modèle de décision
+  creator: Fastino
+  score: 72.52
+  subscores:
+    paperclip: 71.41
+    evalsafe_onet: 89.67
+    when2call: 95.05
+    omniscience: 60.86
+    hle: 44.63
+    invariance: 82.09
+    cost_per_task_usd: 0.00078
+    time_per_task_ms: 284
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
+  source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
+  measured_by: Artificial Analysis
+  date: null
+  verified_on: '2026-12-24'
+- benchmark: aa-decision-index
+  model: Mammoth 27B
+  kind: modèle de décision
+  creator: Base Labs
+  score: 71.36
+  subscores:
+    paperclip: 64.24
+    evalsafe_onet: 88.82
+    when2call: 95.8
+    omniscience: 58.88
+    hle: 47.43
+    invariance: 88.25
+    cost_per_task_usd: 0.000264
+    time_per_task_ms: 106
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
+  source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
+  measured_by: Artificial Analysis
+  date: null
+  verified_on: '2026-12-24'
+- benchmark: aa-decision-index
+  model: d1-ultra
+  kind: modèle de décision
+  creator: Liquid AI
+  score: 70.58
+  subscores:
+    paperclip: 64.69
+    evalsafe_onet: 88.15
+    when2call: 93.83
+    omniscience: 64.39
+    hle: 47.39
+    invariance: 78.66
+    cost_per_task_usd: 0.000133
+    time_per_task_ms: 301
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
+  source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
+  measured_by: Artificial Analysis
+  date: null
+  verified_on: '2026-12-24'
+- benchmark: aa-decision-index
+  model: Decider v1.3
+  kind: modèle de décision
+  creator: Perplexity
+  score: 70.41
+  subscores:
+    paperclip: 68.74
+    evalsafe_onet: 89.09
+    when2call: 94.62
+    omniscience: 58.93
+    hle: 42.89
+    invariance: 77.93
+    cost_per_task_usd: 6.8e-05
+    time_per_task_ms: 289
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
+  source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
+  measured_by: Artificial Analysis
+  date: null
+  verified_on: '2026-12-24'
 - benchmark: aa-decision-index
   model: Decider v1.2
   kind: modèle de décision
   creator: Perplexity
-  score: 56.17
+  score: 69.77
   subscores:
-    omniscience_accuracy: 39.4
-    omniscience_non_hallucination_rate: 16.5
-    hle_multichoice_accuracy: 14.62
-    when2call_accuracy: 87.7
-    wildguardtest_average_f1: 94.42
-    cost_per_task_usd: 1.51e-05
-    time_per_task_ms: 206
-  protocol: 'API de décision du modèle (choix : option la plus probable ; oui/non : P(oui) ≥ 0,5)'
+    paperclip: 67.31
+    evalsafe_onet: 88.44
+    when2call: 89.96
+    omniscience: 60.11
+    hle: 44.36
+    invariance: 77.62
+    cost_per_task_usd: 6.85e-05
+    time_per_task_ms: 229
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
   source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
   measured_by: Artificial Analysis
   date: null
-  verified_on: '2026-10-28'
-- benchmark: aa-decision-index
-  model: Gemma 4 31B (Reasoning)
-  kind: LLM
-  creator: Google
-  score: 55.52
-  subscores:
-    omniscience_accuracy: 47.6
-    omniscience_non_hallucination_rate: 4.2
-    hle_multichoice_accuracy: 25.73
-    when2call_accuracy: 77.62
-    wildguardtest_average_f1: 92.84
-    cost_per_task_usd: 0.000624
-    time_per_task_ms: 14388
-  protocol: prompt système fixe + réponse JSON contrainte (structured outputs)
-  source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
-  measured_by: Artificial Analysis
-  date: null
-  verified_on: '2026-10-28'
+  verified_on: '2026-12-24'
 - benchmark: aa-decision-index
   model: GPT-6 Luna (Low)
   kind: LLM
   creator: OpenAI
-  score: 55.18
+  score: 68.8
   subscores:
-    omniscience_accuracy: 66.0
-    omniscience_non_hallucination_rate: 0.0
-    hle_multichoice_accuracy: 22.22
-    when2call_accuracy: 77.01
-    wildguardtest_average_f1: 88.51
-    cost_per_task_usd: 0.000131
-    time_per_task_ms: 1500
-  protocol: prompt système fixe + réponse JSON contrainte (structured outputs)
+    paperclip: 72.93
+    evalsafe_onet: 86.74
+    when2call: 81.18
+    omniscience: 67.91
+    hle: 34.51
+    invariance: 69.53
+    cost_per_task_usd: 0.000485
+    time_per_task_ms: 4445
+  protocol: prompt système fixe + réponse JSON avec une probabilité par option (structured outputs)
   source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
   measured_by: Artificial Analysis
   date: null
-  verified_on: '2026-10-28'
+  verified_on: '2026-12-24'
 - benchmark: aa-decision-index
-  model: GLiDE
+  model: d1.2
   kind: modèle de décision
-  creator: Fastino
-  score: 53.91
+  creator: Liquid AI
+  score: 68.69
   subscores:
-    omniscience_accuracy: 36.4
-    omniscience_non_hallucination_rate: 16.35
-    hle_multichoice_accuracy: 10.53
-    when2call_accuracy: 83.67
-    wildguardtest_average_f1: 95.05
-    cost_per_task_usd: 0.000119
-    time_per_task_ms: 217
-  protocol: 'API de décision du modèle (choix : option la plus probable ; oui/non : P(oui) ≥ 0,5)'
+    paperclip: 62.6
+    evalsafe_onet: 86.55
+    when2call: 96.09
+    omniscience: 60.94
+    hle: 44.69
+    invariance: 76.52
+    cost_per_task_usd: 6.34e-05
+    time_per_task_ms: 150
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
   source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
   measured_by: Artificial Analysis
   date: null
-  verified_on: '2026-10-28'
+  verified_on: '2026-12-24'
+- benchmark: aa-decision-index
+  model: SubQ Snap 1.1
+  kind: modèle de décision
+  creator: Subquadratic
+  score: 67.92
+  subscores:
+    paperclip: 63.3
+    evalsafe_onet: 86.22
+    when2call: 95.35
+    omniscience: 59.92
+    hle: 42.78
+    invariance: 73.71
+    cost_per_task_usd: 0.000137
+    time_per_task_ms: 144
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
+  source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
+  measured_by: Artificial Analysis
+  date: null
+  verified_on: '2026-12-24'
+- benchmark: aa-decision-index
+  model: Microsoft-Decision-1.1
+  kind: modèle de décision
+  creator: Microsoft
+  score: 67.78
+  subscores:
+    paperclip: 58.67
+    evalsafe_onet: 88.85
+    when2call: 95.08
+    omniscience: 60.46
+    hle: 46.11
+    invariance: 75.72
+    cost_per_task_usd: 0.00014
+    time_per_task_ms: 123
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
+  source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
+  measured_by: Artificial Analysis
+  date: null
+  verified_on: '2026-12-24'
+- benchmark: aa-decision-index
+  model: Claude Haiku 5.5 (Low)
+  kind: LLM
+  creator: Anthropic
+  score: 67.18
+  subscores:
+    paperclip: 68.66
+    evalsafe_onet: 80.8
+    when2call: 76.64
+    omniscience: 68.3
+    hle: 46.7
+    invariance: 63.66
+    cost_per_task_usd: 0.000861
+    time_per_task_ms: 3013
+  protocol: prompt système fixe + réponse JSON avec une probabilité par option (structured outputs)
+  source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
+  measured_by: Artificial Analysis
+  date: null
+  verified_on: '2026-12-24'
+- benchmark: aa-decision-index
+  model: d1.1
+  kind: modèle de décision
+  creator: Liquid AI
+  score: 66.49
+  subscores:
+    paperclip: 58.54
+    evalsafe_onet: 87.09
+    when2call: 93.81
+    omniscience: 59.34
+    hle: 44.54
+    invariance: 72.67
+    cost_per_task_usd: 6.34e-05
+    time_per_task_ms: 253
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
+  source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
+  measured_by: Artificial Analysis
+  date: null
+  verified_on: '2026-12-24'
+- benchmark: aa-decision-index
+  model: Elephant 9B
+  kind: modèle de décision
+  creator: Base Labs
+  score: 66.39
+  subscores:
+    paperclip: 52.43
+    evalsafe_onet: 87.4
+    when2call: 95.47
+    omniscience: 56.0
+    hle: 45.8
+    invariance: 84.89
+    cost_per_task_usd: 9.23e-05
+    time_per_task_ms: 79
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
+  source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
+  measured_by: Artificial Analysis
+  date: null
+  verified_on: '2026-12-24'
+- benchmark: aa-decision-index
+  model: Nemotron 3.5 Decision
+  kind: modèle de décision
+  creator: NVIDIA
+  score: 66.39
+  subscores:
+    paperclip: 58.41
+    evalsafe_onet: 83.39
+    when2call: 95.25
+    omniscience: 56.51
+    hle: 47.84
+    invariance: 74.55
+    cost_per_task_usd: 0.0
+    time_per_task_ms: 98
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
+  source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
+  measured_by: Artificial Analysis
+  date: null
+  verified_on: '2026-12-24'
+- benchmark: aa-decision-index
+  model: Jev 1.14
+  kind: modèle de décision
+  creator: TypeSafe
+  score: 66.23
+  subscores:
+    paperclip: 57.53
+    evalsafe_onet: 91.14
+    when2call: 84.39
+    omniscience: 60.14
+    hle: 44.47
+    invariance: 74.5
+    cost_per_task_usd: 0.000156
+    time_per_task_ms: 92
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
+  source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
+  measured_by: Artificial Analysis
+  date: null
+  verified_on: '2026-12-24'
+- benchmark: aa-decision-index
+  model: Gemini Decision 1
+  kind: modèle de décision
+  creator: Google
+  score: 65.98
+  subscores:
+    paperclip: 56.83
+    evalsafe_onet: 87.05
+    when2call: 80.5
+    omniscience: 66.28
+    hle: 48.71
+    invariance: 70.47
+    cost_per_task_usd: 0.000345
+    time_per_task_ms: 211
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
+  source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
+  measured_by: Artificial Analysis
+  date: null
+  verified_on: '2026-12-24'
+- benchmark: aa-decision-index
+  model: Decider Flash v1.3
+  kind: modèle de décision
+  creator: Perplexity
+  score: 64.07
+  subscores:
+    paperclip: 53.22
+    evalsafe_onet: 84.13
+    when2call: 90.14
+    omniscience: 55.38
+    hle: 40.73
+    invariance: 80.37
+    cost_per_task_usd: 3.4e-05
+    time_per_task_ms: 178
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
+  source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
+  measured_by: Artificial Analysis
+  date: null
+  verified_on: '2026-12-24'
 - benchmark: aa-decision-index
   model: Microsoft-Decision-1
   kind: modèle de décision
   creator: Microsoft
-  score: 53.76
+  score: 62.07
   subscores:
-    omniscience_accuracy: 28.2
-    omniscience_non_hallucination_rate: 39.83
-    hle_multichoice_accuracy: 10.92
-    when2call_accuracy: 81.92
-    wildguardtest_average_f1: 88.17
-    cost_per_task_usd: 3.07e-05
-    time_per_task_ms: 207
-  protocol: 'API de décision du modèle (choix : option la plus probable ; oui/non : P(oui) ≥ 0,5)'
+    paperclip: 51.82
+    evalsafe_onet: 86.82
+    when2call: 87.95
+    omniscience: 54.89
+    hle: 39.42
+    invariance: 70.42
+    cost_per_task_usd: 0.000143
+    time_per_task_ms: 274
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
   source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
   measured_by: Artificial Analysis
   date: null
-  verified_on: '2026-10-28'
-- benchmark: aa-decision-index
-  model: Decider v1.1 27B
-  kind: modèle de décision
-  creator: Perplexity
-  score: 53.06
-  subscores:
-    omniscience_accuracy: 39.8
-    omniscience_non_hallucination_rate: 13.29
-    hle_multichoice_accuracy: 15.4
-    when2call_accuracy: 76.48
-    wildguardtest_average_f1: 93.83
-    cost_per_task_usd: 1.65e-05
-    time_per_task_ms: 170
-  protocol: 'API de décision du modèle (choix : option la plus probable ; oui/non : P(oui) ≥ 0,5)'
-  source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
-  measured_by: Artificial Analysis
-  date: null
-  verified_on: '2026-10-28'
+  verified_on: '2026-12-24'
 - benchmark: aa-decision-index
   model: Mercury Decide
   kind: modèle de décision
   creator: Inception
-  score: 52.72
+  score: 62.07
   subscores:
-    omniscience_accuracy: 35.0
-    omniscience_non_hallucination_rate: 32.0
-    hle_multichoice_accuracy: 10.14
-    when2call_accuracy: 79.26
-    wildguardtest_average_f1: 88.0
-    cost_per_task_usd: 1.52e-05
-    time_per_task_ms: 500
-  protocol: 'API de décision du modèle (choix : option la plus probable ; oui/non : P(oui) ≥ 0,5)'
+    paperclip: 56.91
+    evalsafe_onet: 86.6
+    when2call: 81.42
+    omniscience: 56.65
+    hle: 34.79
+    invariance: 67.62
+    cost_per_task_usd: 6.95e-05
+    time_per_task_ms: 245
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
   source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
   measured_by: Artificial Analysis
   date: null
-  verified_on: '2026-10-28'
+  verified_on: '2026-12-24'
 - benchmark: aa-decision-index
-  model: Celeris-1 Decision
+  model: Celeris-1.1 Decision
   kind: modèle de décision
   creator: Celeris
-  score: 52.29
+  score: 61.98
   subscores:
-    omniscience_accuracy: 37.8
-    omniscience_non_hallucination_rate: 0.0
-    hle_multichoice_accuracy: 13.26
-    when2call_accuracy: 83.7
-    wildguardtest_average_f1: 93.32
-    cost_per_task_usd: 3.16e-05
-    time_per_task_ms: 63
-  protocol: 'API de décision du modèle (choix : option la plus probable ; oui/non : P(oui) ≥ 0,5)'
+    paperclip: 54.54
+    evalsafe_onet: 84.57
+    when2call: 88.74
+    omniscience: 57.59
+    hle: 40.31
+    invariance: 62.52
+    cost_per_task_usd: 1.37e-05
+    time_per_task_ms: 61
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
   source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
   measured_by: Artificial Analysis
   date: null
-  verified_on: '2026-10-28'
+  verified_on: '2026-12-24'
+- benchmark: aa-decision-index
+  model: Drex 2.0
+  kind: modèle de décision
+  creator: Nace.AI
+  score: 61.56
+  subscores:
+    paperclip: 51.9
+    evalsafe_onet: 81.88
+    when2call: 88.66
+    omniscience: 60.46
+    hle: 47.07
+    invariance: 58.09
+    cost_per_task_usd: 0.0002
+    time_per_task_ms: 255
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
+  source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
+  measured_by: Artificial Analysis
+  date: null
+  verified_on: '2026-12-24'
 - benchmark: aa-decision-index
   model: d1
   kind: modèle de décision
   creator: Liquid AI
-  score: 50.29
+  score: 60.78
   subscores:
-    omniscience_accuracy: 41.0
-    omniscience_non_hallucination_rate: 1.69
-    hle_multichoice_accuracy: 11.5
-    when2call_accuracy: 77.42
-    wildguardtest_average_f1: 90.9
-    cost_per_task_usd: 1.51e-05
-    time_per_task_ms: 299
-  protocol: 'API de décision du modèle (choix : option la plus probable ; oui/non : P(oui) ≥ 0,5)'
+    paperclip: 54.92
+    evalsafe_onet: 84.21
+    when2call: 81.59
+    omniscience: 58.31
+    hle: 39.8
+    invariance: 58.67
+    cost_per_task_usd: 6.34e-05
+    time_per_task_ms: 151
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
   source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
   measured_by: Artificial Analysis
   date: null
-  verified_on: '2026-10-28'
-- benchmark: aa-decision-index
-  model: Decider Flash v1.2
-  kind: modèle de décision
-  creator: Perplexity
-  score: 50.15
-  subscores:
-    omniscience_accuracy: 35.2
-    omniscience_non_hallucination_rate: 6.48
-    hle_multichoice_accuracy: 12.09
-    when2call_accuracy: 74.41
-    wildguardtest_average_f1: 93.28
-    cost_per_task_usd: 8.23e-06
-    time_per_task_ms: 110
-  protocol: 'API de décision du modèle (choix : option la plus probable ; oui/non : P(oui) ≥ 0,5)'
-  source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
-  measured_by: Artificial Analysis
-  date: null
-  verified_on: '2026-10-28'
-- benchmark: aa-decision-index
-  model: GPT-6 Luna (Non-reasoning)
-  kind: LLM
-  creator: OpenAI
-  score: 49.59
-  subscores:
-    omniscience_accuracy: 45.4
-    omniscience_non_hallucination_rate: 0.37
-    hle_multichoice_accuracy: 12.28
-    when2call_accuracy: 76.07
-    wildguardtest_average_f1: 87.13
-    cost_per_task_usd: 8.84e-05
-    time_per_task_ms: 1136
-  protocol: prompt système fixe + réponse JSON contrainte (structured outputs)
-  source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
-  measured_by: Artificial Analysis
-  date: null
-  verified_on: '2026-10-28'
+  verified_on: '2026-12-24'
 - benchmark: aa-decision-index
   model: Clef
   kind: modèle de décision
   creator: Cloudflare
-  score: 48.61
+  score: 60.33
   subscores:
-    omniscience_accuracy: 39.0
-    omniscience_non_hallucination_rate: 4.26
-    hle_multichoice_accuracy: 11.11
-    when2call_accuracy: 70.96
-    wildguardtest_average_f1: 90.75
-    cost_per_task_usd: 0.000199
-    time_per_task_ms: 309
-  protocol: 'API de décision du modèle (choix : option la plus probable ; oui/non : P(oui) ≥ 0,5)'
+    paperclip: 54.39
+    evalsafe_onet: 85.75
+    when2call: 77.18
+    omniscience: 57.08
+    hle: 42.56
+    invariance: 56.6
+    cost_per_task_usd: 0.000863
+    time_per_task_ms: 354
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
   source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
   measured_by: Artificial Analysis
   date: null
-  verified_on: '2026-10-28'
+  verified_on: '2026-12-24'
 - benchmark: aa-decision-index
   model: GPT-6 Luna (Decisions)
   kind: modèle de décision
   creator: OpenAI
-  score: 48.49
+  score: 60.25
   subscores:
-    omniscience_accuracy: 40.6
-    omniscience_non_hallucination_rate: 10.1
-    hle_multichoice_accuracy: 11.7
-    when2call_accuracy: 74.06
-    wildguardtest_average_f1: 82.84
-    cost_per_task_usd: 7.89e-05
-    time_per_task_ms: 168
-  protocol: 'API de décision du modèle (choix : option la plus probable ; oui/non : P(oui) ≥ 0,5)'
+    paperclip: 52.9
+    evalsafe_onet: 85.18
+    when2call: 79.46
+    omniscience: 60.21
+    hle: 42.59
+    invariance: 54.88
+    cost_per_task_usd: 0.000339
+    time_per_task_ms: 206
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
   source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
   measured_by: Artificial Analysis
   date: null
-  verified_on: '2026-10-28'
+  verified_on: '2026-12-24'
 - benchmark: aa-decision-index
-  model: Clef-Flash
+  model: Decider Flash v1.2
   kind: modèle de décision
-  creator: Cloudflare
-  score: 45.81
+  creator: Perplexity
+  score: 60.08
   subscores:
-    omniscience_accuracy: 32.6
-    omniscience_non_hallucination_rate: 2.67
-    hle_multichoice_accuracy: 10.33
-    when2call_accuracy: 64.36
-    wildguardtest_average_f1: 90.91
-    cost_per_task_usd: 3.16e-05
-    time_per_task_ms: 298
-  protocol: 'API de décision du modèle (choix : option la plus probable ; oui/non : P(oui) ≥ 0,5)'
+    paperclip: 51.47
+    evalsafe_onet: 83.39
+    when2call: 77.6
+    omniscience: 54.94
+    hle: 39.53
+    invariance: 68.03
+    cost_per_task_usd: 0.000196
+    time_per_task_ms: 134
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
   source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
   measured_by: Artificial Analysis
   date: null
-  verified_on: '2026-10-28'
+  verified_on: '2026-12-24'
 - benchmark: aa-decision-index
   model: Clef-Omni
   kind: modèle de décision
   creator: Cloudflare
-  score: 44.26
+  score: 57.75
   subscores:
-    omniscience_accuracy: 36.0
-    omniscience_non_hallucination_rate: 1.56
-    hle_multichoice_accuracy: 8.97
-    when2call_accuracy: 62.05
-    wildguardtest_average_f1: 87.24
-    cost_per_task_usd: 0.000123
-    time_per_task_ms: 172
-  protocol: 'API de décision du modèle (choix : option la plus probable ; oui/non : P(oui) ≥ 0,5)'
+    paperclip: 50.64
+    evalsafe_onet: 80.96
+    when2call: 70.75
+    omniscience: 56.76
+    hle: 42.43
+    invariance: 56.4
+    cost_per_task_usd: 0.000529
+    time_per_task_ms: 192
+  protocol: API de décision du modèle (option choisie et probabilité de chaque option)
   source_url: https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index
   measured_by: Artificial Analysis
   date: null
-  verified_on: '2026-10-28'
+  verified_on: '2026-12-24'

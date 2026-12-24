@@ -2248,10 +2248,10 @@ const VUES={
    DM.scores.some(r=>r.d&&r.d[k]!=null)).map(([k,l])=>['d.'+k,l])],
  'jevbench':[['s','Capacité (exactitude + calibration)'],['c','Composite (avec vitesse et coût)'],
    ['x.intelligence','Exactitude'],['x.calibration','Calibration'],['x.speed','Vitesse'],['x.cost','Coût']],
- 'aa-decision-index':[['s','Indice global'],['x.omniscience_accuracy','Omniscience : exactitude'],
-   ['x.omniscience_non_hallucination_rate','Omniscience : non-hallucination'],
-   ['x.hle_multichoice_accuracy','HLE (choix multiple)'],['x.when2call_accuracy','When2Call'],
-   ['x.wildguardtest_average_f1','WildGuardTest']]};
+ 'aa-decision-index':[['s','Indice global'],['x.paperclip','Documents (Paperclip)'],
+   ['x.evalsafe_onet','Jugement sur documents (EvalSafe)'],['x.when2call','Appel d’outils (When2Call)'],
+   ['x.omniscience','Connaissance (Omniscience)'],['x.hle','Raisonnement (HLE)'],
+   ['x.invariance','Stabilité de la décision (Symmetry)']]};
 // Licence d'une ligne sans fiche : celle que déclare son dépôt Hugging Face, sinon « non relevée ».
 const lcRepo=x=>x.lc?`<span class="lc lc-${x.lc}" title="licence déclarée sur le dépôt : ${esc(x.lt)} — un dérivé hérite aussi des conditions de son modèle de base">${LCL[x.lc]}</span>`:
   x.lt?`<span class="lc lc-inconnue" title="licence maison déclarée sur le dépôt (${esc(x.lt)}) : texte à lire">licence maison</span>`:
@@ -2279,7 +2279,7 @@ function dmRank(){
       <div class="v">${val(x,v).toFixed(1)}</div></div>`;}).join('')||'<p class="empty">Aucun modèle pour ce filtre.</p>';
   $('#dnote').innerHTML=`<div class="note"><b>Comment lire.</b> Score sur 100, plus haut = mieux. `+
     (bande?`<b>=n</b> est la bande d'égalité publiée par l'index : les modèles à moins de 0,9 point du premier de leur bande partagent son rang ; aucun vainqueur unique ne se lit donc dans une même bande. `:'')+
-    (b.id==='aa-decision-index'?`Les LLM généralistes (en gris) ont été ajoutés par Artificial Analysis comme points de comparaison : un modèle de décision fait-il mieux qu'un grand LLM ? Ils sont interrogés avec un autre protocole (réponse JSON contrainte) : la comparaison reste indicative. `:'')+
+    (b.id==='aa-decision-index'?`Les LLM généralistes (en gris) ont été ajoutés par Artificial Analysis comme points de comparaison : un modèle de décision fait-il mieux qu'un grand LLM ? Ils sont interrogés avec un autre protocole (réponse JSON avec ses probabilités) : la comparaison reste indicative. `:'')+
     (sansTaille?`${sansTaille} lignes sans taille publiée sont masquées par le filtre de taille. `:'')+
     (b.id==='jevbench'?`Seuls figurent les systèmes classés, sous les plafonds de coût et de latence fixés par le benchmark ; coût et vitesse sont des notes (plus haut = moins cher, plus rapide). `:'')+
     `Classement : <a href="${esc(b.classement)}" rel="noopener">source</a>${b.mis_a_jour?', mis à jour le '+esc(b.mis_a_jour):''}.</div>`;

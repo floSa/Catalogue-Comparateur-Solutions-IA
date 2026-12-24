@@ -32,6 +32,14 @@ class TestDM(unittest.TestCase):
             hits = [e["id"] for e in self.dm["entries"] if re.search(e["motif"], n)]
             self.assertLessEqual(len(hits), 1, f"{n} rattaché à {hits}")
 
+    def test_une_fiche_ne_recoit_pas_le_score_d_un_autre_editeur(self):
+        """« Koa Decisions » (Salesforce) tombait sur la fiche OpenAI Decisions."""
+        for r in self.dm["aa_scores"]:
+            for e in self.dm["entries"]:
+                if re.search(e["motif"], r["model"]):
+                    self.assertIn(r["creator"].lower(), e["editeur"].lower(),
+                                  f"{r['model']} ({r['creator']}) rattaché à {e['id']}")
+
     def test_scores_sources(self):
         bids = {b["id"] for b in self.dm["benchmarks"]}
         for r in self.sc["scores"] + self.dm["aa_scores"]:
