@@ -4,8 +4,10 @@ from __future__ import annotations
 
 import contextlib
 import io
+import socket
 import sys
 import unittest
+import urllib.error
 from datetime import date
 from pathlib import Path
 from unittest import mock
@@ -44,8 +46,19 @@ class TestAdresses(unittest.TestCase):
     def test_morte_contre_non_verifiable(self):
         for code in (0, 404, 410):
             self.assertEqual(self.juge("https://a.io/x", code=code)[0], "signal")
-        for code in (403, 429, 503):   # limite de débit ou pare-feu : ni mort ni vivant
+        # limite de débit, pare-feu, site muet : ni mort ni vivant
+        for code in (403, 429, 503, veille.MUETTE):
             self.assertEqual(self.juge("https://a.io/x", code=code)[0], "info")
+
+    def test_domaine_disparu_contre_site_muet(self):
+        cas = [(socket.gaierror(socket.EAI_NONAME, "inconnu"), 0),
+               (socket.gaierror(socket.EAI_AGAIN, "résolveur en panne"), veille.MUETTE),
+               (TimeoutError("délai"), veille.MUETTE), (ConnectionResetError(), veille.MUETTE)]
+        for cause, attendu in cas:
+            with mock.patch.object(veille.urllib.request, "urlopen",
+                                   side_effect=urllib.error.URLError(cause)) as appel:
+                self.assertEqual(veille.ouvrir("https://a.io/x")[1], attendu, repr(cause))
+                self.assertEqual(appel.call_count, 2)
 
     def test_redirections(self):
         u = "https://docs.x.ai/docs/models"

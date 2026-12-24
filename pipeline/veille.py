@@ -19,8 +19,10 @@ from __future__ import annotations
 
 import argparse
 import concurrent.futures as cf
+import http.client
 import os
 import re
+import socket
 import sys
 import urllib.error
 import urllib.parse
@@ -111,6 +113,9 @@ def forfaits_anciens(doc: dict, seuil: int, today: date) -> list[str]:
 
 
 # ── adresses ──────────────────────────────────────────────────────────────
+MUETTE = -1   # code de `ouvrir` quand le site existe mais ne répond pas
+
+
 def domaine(url: str) -> str:
     return ".".join((urllib.parse.urlparse(url).hostname or "").split(".")[-2:])
 
@@ -129,7 +134,9 @@ def juger(url: str, final: str, code: int, corps: str, strict: bool) -> tuple[st
     Sinon seul un changement de domaine est signalé (les sites réorganisent leurs pages).
     """
     if code in (404, 410) or code == 0:
-        return "signal", f"ne répond plus ({code or 'réseau ou nom de domaine'})"
+        return "signal", f"ne répond plus ({code or 'nom de domaine inconnu'})"
+    if code == MUETTE:
+        return "info", "non vérifiable (aucune réponse, à ouvrir dans un navigateur)"
     if code >= 400:
         return "info", f"non vérifiable ({code})"
     if domaine(url) == "github.com":
@@ -144,15 +151,24 @@ def juger(url: str, final: str, code: int, corps: str, strict: bool) -> tuple[st
 
 
 def ouvrir(url: str) -> tuple[str, int, str]:
-    """(adresse finale, code HTTP, début du corps). Code 0 : pas de réponse."""
+    """(adresse finale, code HTTP, début du corps). Code 0 : le nom de domaine n'existe plus.
+
+    MUETTE : délai dépassé ou connexion coupée. Des sites vivants ignorent les serveurs de
+    GitHub (codebuddy.ai, le 24/12/2026) : cela ne prouve pas une adresse morte.
+    """
     req = urllib.request.Request(url, headers={"User-Agent": AGENT})
-    try:
-        with urllib.request.urlopen(req, timeout=30) as r:
-            return r.url, r.status, r.read(3_000_000).decode("utf-8", "replace")
-    except urllib.error.HTTPError as e:
-        return e.url or url, e.code, ""
-    except (OSError, ValueError):
-        return url, 0, ""
+    code = MUETTE
+    for _ in range(2):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.url, r.status, r.read(3_000_000).decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            return e.url or url, e.code, ""
+        except (OSError, ValueError, http.client.HTTPException) as e:
+            cause = getattr(e, "reason", e)
+            inconnu = isinstance(cause, socket.gaierror) and cause.errno == socket.EAI_NONAME
+            code = 0 if inconnu else MUETTE
+    return url, code, ""
 
 
 def adresses() -> dict[str, tuple[bool, str]]:

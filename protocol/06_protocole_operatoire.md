@@ -190,6 +190,7 @@ redirigé, adresse morte), puis les fiches listées par le plan de travail.
 | Dépôt archivé, ou annonce d'arrêt | `status: retired`, date et constat dans `verification.finding`. Ne pas supprimer la fiche |
 | Site ou dépôt redirigé | Vérifier le nom : renommage (nom, `url`, `repo_url`, licence), rachat, ou simple déplacement |
 | Domaine qui ne répond plus | Chercher le successeur dans le dépôt, sinon `retired` |
+| Site « aucune réponse » dans la partie « pour information » | L'ouvrir dans un navigateur ; s'il est bien mort, même geste |
 | Prix ou formule changés | Étape 5 |
 
 Pour chaque fiche relue : projet vivant, adresses, modèle économique, capacités (gratuit, clé
