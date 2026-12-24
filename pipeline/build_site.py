@@ -11,6 +11,8 @@ from datetime import date, timedelta
 from pathlib import Path
 import yaml
 
+import scope
+
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG, SITE = ROOT / "catalog", ROOT / "site"
 
@@ -141,7 +143,7 @@ def build_payload() -> dict:
     archi = load("archi.yaml")  # structure lue dans les config.json (pipeline/hf_config_ingest.py)
     hf_dep = load("hf_depots.yaml").get("depots", {})
     # Fenêtre glissante : un modèle sorti il y a plus de 18 mois quitte la page à la génération suivante.
-    lim = (date.today() - timedelta(days=548)).isoformat()
+    lim = (date.fromisoformat(scope.date_releve()) - timedelta(days=548)).isoformat()
     slm["entries"] = [e for e in slm.get("entries", []) if str(e.get("sortie") or e.get("depot_cree")) >= lim]
     import re
     def fiche(nom):
@@ -188,7 +190,7 @@ def build_payload() -> dict:
                                 else "tiers") for x in slms.get("scores", [])]
                           + [dict(x, prov="editeur") for x in slm.get("editeur_scores", [])]},
         "edition": meta.get("audit", {}).get("label", ""),
-        "generated": date.today().isoformat(),
+        "generated": scope.date_releve(),
         "fx": meta.get("fx", {}),
         "benchmarks": benches,
         "rejected": bench.get("rejected", []),
@@ -349,15 +351,15 @@ h2 .en-h{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink-3)
 .sr:first-of-type{border-top:0}
 .sr .nm small,.sr .v small{display:block;color:var(--ink-3);font-size:11px;font-weight:400}
 .sr .v{text-align:right;font-variant-numeric:tabular-nums;font-size:15px;font-weight:600}
-.strip{position:relative;height:18px}
-.strip u{position:absolute;left:0;right:0;top:8px;height:2px;background:var(--grid)}
-.strip b{position:absolute;top:4px;width:2px;height:10px;background:var(--line-strong)}
-.strip em{position:absolute;top:0;width:10px;height:18px;margin-left:-5px;border-radius:3px;background:var(--s1)}
+.pos{position:relative;height:18px}
+.pos u{position:absolute;left:0;right:0;top:8px;height:2px;background:var(--grid)}
+.pos b{position:absolute;top:4px;width:2px;height:10px;background:var(--line-strong)}
+.pos em{position:absolute;top:0;width:10px;height:18px;margin-left:-5px;border-radius:3px;background:var(--s1)}
 .ends{display:flex;justify-content:space-between;font-size:10.5px;color:var(--ink-3)}
 .nv{margin:0;padding-left:18px;font-size:13px;color:var(--ink-2)}
 .res{margin:0;padding-left:18px;line-height:1.7}
 .det{margin-top:12px}
-@media(max-width:700px){.fg{grid-template-columns:1fr}.sr{grid-template-columns:1fr}.sr .v{text-align:left}}
+@media(max-width:700px){.fh .chips{flex-basis:100%}.fg{grid-template-columns:1fr}.sr{grid-template-columns:1fr}.sr .v{text-align:left}}
 
 nav.tabs{display:flex;width:100%;margin:10px 0 4px;border-bottom:1px solid var(--line)}
 nav.tabs button{flex:1 1 0;background:none;border:0;border-bottom:2px solid transparent;
@@ -371,7 +373,7 @@ nav.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(-
 nav.tabs button[aria-selected="true"] .fr{font-weight:600}
 nav.tabs button[aria-selected="true"] .en{color:var(--s1)}
 nav.tabs button:focus-visible{outline:2px solid var(--s1);outline-offset:-2px;border-radius:4px}
-@media(max-width:700px){nav.tabs{flex-wrap:wrap}nav.tabs button{flex:1 1 33%}}
+@media(max-width:700px){nav.tabs{display:grid;grid-template-columns:repeat(3,1fr)}nav.tabs button .en{letter-spacing:.03em}}
 h3.grp{font-family:"IBM Plex Serif",Georgia,serif;font-size:15.5px;font-weight:600;
  margin:26px 0 3px;letter-spacing:-.01em}
 h3.grp .c{color:var(--ink-3);font-weight:400;font-size:12px;font-family:"IBM Plex Sans",sans-serif;
@@ -436,6 +438,9 @@ select:focus-visible{outline:2px solid var(--s1);outline-offset:1px}
 .seg button:disabled:hover{border-color:var(--line-strong);color:var(--ink-2)}
 .chart{width:100%;overflow-x:auto}
 svg{display:block;max-width:100%;height:auto;font:inherit}
+/* Sur téléphone, un graphique réduit à la largeur de l'écran a des libellés de 4 px :
+   on garde une largeur lisible et on fait glisser. */
+@media(max-width:700px){.chart>svg:not(.etroit){max-width:none;width:760px}}
 .gl{stroke:var(--grid);stroke-width:1}
 .ax{fill:var(--ink-3);font-size:11px;font-family:"IBM Plex Mono",ui-monospace,monospace}
 .lbl{fill:var(--ink);font-size:11.5px}
@@ -1016,7 +1021,7 @@ const pct=(v,u)=>u==='minutes'?v.toFixed(2):(v*100).toFixed(1)+'%';
 let K='rank';
 
 // ── bandeau ────────────────────────────────────────────────────────────────
-$('#meta').textContent=`${D.edition} · données arrêtées au ${D.generated}`;
+$('#meta').textContent=`${D.edition} · benchmarks relevés le ${D.generated.split('-').reverse().join('/')}`;
 const C=D.counts;
 $('#strip').innerHTML=[
  [C.scores.toLocaleString('fr-FR'),'mesures sourcées'],
@@ -1120,23 +1125,26 @@ function rank(){
     r=[...g.values()];}
   const n=+$('#top').value; if(n)r=r.slice(0,n);
   if(!r.length)return empty('Aucune mesure pour ce filtre.');
-  const W=940,L=290,R=78,BH=25,H=r.length*BH+52,max=Math.max(...r.map(x=>x.s+(x.e||0)))*1.06;
-  const sv=mk('svg',{viewBox:`0 0 ${W} ${H}`,width:W,role:'group',
+  // Sur téléphone, le nom passe au-dessus de sa barre et le dessin tient dans l'écran.
+  const petit=matchMedia('(max-width:700px)').matches;
+  const W=petit?360:940,L=petit?4:290,R=petit?48:78,BH=petit?38:25,D0=petit?13:0,
+    H=r.length*BH+52,max=Math.max(...r.map(x=>x.s+(x.e||0)))*1.06;
+  const sv=mk('svg',{viewBox:`0 0 ${W} ${H}`,width:W,role:'group',class:petit?'etroit':'',
     'aria-label':`Classement sur ${b.name}`});
   const x=v=>L+v/max*(W-L-R);
   for(let i=0;i<=4;i++){const v=max*i/4;
     sv.append(mk('line',{x1:x(v),x2:x(v),y1:30,y2:H-20,class:'gl'}));
-    const t=mk('text',{x:x(v),y:22,'text-anchor':'middle',class:'ax'});
+    const t=mk('text',{x:x(v),y:22,'text-anchor':petit&&!i?'start':'middle',class:'ax'});
     t.textContent=unit==='minutes'?v.toFixed(1):(v*100).toFixed(0)+'%';sv.append(t);}
   // Le meilleur score et son IC95 : tout ce qui chevauche n'est pas séparable.
   const t0=r[0], band=t0.e?t0.s-1.96*t0.e:null;
   if(band!==null){sv.append(mk('rect',{x:x(band),y:30,width:x(t0.s)-x(band),height:H-50,
     fill:cv('--s1'),opacity:.07}));
-   const tt=mk('text',{x:x(band)+3,y:H-6,class:'ax'});
-   tt.textContent='◂ égalité statistique avec le 1ᵉʳ';sv.append(tt);}
-  r.forEach((s,i)=>{const y=34+i*BH,c=cv(LABC[s.l]||'--ink-3');
+   const tt=mk('text',petit?{x:x(t0.s),y:H-6,'text-anchor':'end',class:'ax'}:{x:x(band)+3,y:H-6,class:'ax'});
+   tt.textContent=petit?'bande : égalité avec le 1ᵉʳ':'◂ égalité statistique avec le 1ᵉʳ';sv.append(tt);}
+  r.forEach((s,i)=>{const y0=34+i*BH,y=y0+D0,c=cv(LABC[s.l]||'--ink-3');
     const g=mk('g');
-    const lb=mk('text',{x:L-9,y:y+13,'text-anchor':'end',class:'lbl'});
+    const lb=mk('text',petit?{x:L,y:y0+11,class:'lbl'}:{x:L-9,y:y+13,'text-anchor':'end',class:'lbl'});
     // Sans nom d'affichage, l'identifiant porte l'effort en suffixe (« _high ») : l'étiquette le montre déjà.
     lb.textContent=((s.d&&s.d!==s.m?s.d:(s.mb||s.m))+(s.h?' · '+s.h:'')).slice(0,40);g.append(lb);
     if(s.ef){  // l'effort est une variable de décision, pas un détail de nommage
@@ -2469,7 +2477,7 @@ $('#rlist').innerHTML=D.rejected.map(b=>
 $('#foot').innerHTML=`Données de benchmark : <a href="https://epoch.ai/benchmarks" rel="noopener">`+
  `Epoch AI — Capabilities &amp; Benchmarking</a>, sous licence `+
  `<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC-BY 4.0</a>. `+
- `Page générée par <code>pipeline/build_site.py</code> le ${D.generated} — ne pas éditer à la main.`;
+ `Page générée par <code>pipeline/build_site.py</code> à partir du relevé du ${D.generated} — ne pas éditer à la main.`;
 
 // ── Fiche d'un modèle : une page de l'app, lisible hors ligne ─────────────────
 // Adresse : #fiche/<slm|ocr|dm|llm>/<id>. Tout vient du payload embarqué ; seuls les
@@ -2568,7 +2576,7 @@ function structureBloc(e){const s=e.structure;if(!s)return '';
 // Position d'un score parmi tous ceux du même classement (ticks gris = autres modèles).
 const strip=(vals,mine,fmt=nf)=>{const all=vals.concat(mine),lo=Math.min(...all),hi=Math.max(...all);
   const pos=v=>hi>lo?(v-lo)/(hi-lo)*100:50;
-  return `<div class="strip" title="${vals.length?'Position parmi les '+(vals.length+1)+' modèles mesurés':'seul modèle mesuré'}"><u></u>${vals.map(v=>`<b style="left:${pos(v)}%"></b>`).join('')}${mine.map(v=>`<em style="left:${pos(v)}%"></em>`).join('')}</div>`+
+  return `<div class="pos" title="${vals.length?'Position parmi les '+(vals.length+1)+' modèles mesurés':'seul modèle mesuré'}"><u></u>${vals.map(v=>`<b style="left:${pos(v)}%"></b>`).join('')}${mine.map(v=>`<em style="left:${pos(v)}%"></em>`).join('')}</div>`+
     `<div class="ends"><span>${fmt(lo)}</span><span></span><span>${fmt(hi)}</span></div>`;};
 const srow=(nom,court,val,sub,peers,mine,src,fmt)=>`<div class="sr"><div class="nm"><b>${nom}</b><small>${esc(court||'')}</small></div>`+
   `<div>${peers.length||mine.length?strip(peers,mine,fmt):''}</div><div class="v">${val}<small>${sub}</small>${src?`<small>${lienExt(src,'source')}</small>`:''}</div></div>`;
