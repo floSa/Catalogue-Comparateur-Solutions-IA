@@ -84,7 +84,7 @@ Fork de Cline, modes spécialisés (Code, Architect, Ask, Debug, Custom).
 - **Éditeur :** TabbyML
 - **Site :** [https://www.tabbyml.com](https://www.tabbyml.com)
 - **Dépôt :** [https://github.com/TabbyML/tabby](https://github.com/TabbyML/tabby)
-- **Statut :** maintenance
+- **Statut :** retired
 - **Capacités :** BYOK, modèles locaux, gratuit
 
 Assistant de code auto-hébergé : un serveur sur son infrastructure et des extensions IDE. Code sous Apache-2.0 hors module entreprise (édition Community gratuite). Rythme ralenti : dernière version le 25/01/2026.

@@ -208,6 +208,16 @@ Agent pour le travail et le code, annonce par l'editeur comme couvrant les tache
 
 Agent d'ingénierie open-source (MIT), proposé d'abord sous forme d'Agent Canvas : une interface graphique servie en local, sur la machine du développeur ; aussi en interface terminal, en CLI, en SDK et en cloud. Sandbox Docker facultative. Offre cloud individuelle gratuite (clé personnelle ou fournisseurs à prix coûtant) ; seule l'offre Enterprise est payante.
 
+## Paradev
+
+- **Éditeur :** Superset Inc.
+- **Site :** [https://paradev.com](https://paradev.com)
+- **Dépôt :** [https://github.com/ParadevAI/Paradev](https://github.com/ParadevAI/Paradev)
+- **Statut :** active
+- **Capacités :** BYOK, gratuit
+
+« The IDE for parallel agents » : application de bureau (macOS, Linux expérimental) pour piloter plusieurs agents de code en parallèle. Code source sous licence MIT. Free ; Pro 20 $ ; Team 60 $ ; Ultra 200 $/utilisateur/mois. Ancien nom : Superset.
+
 ## Qoder
 
 - **Éditeur :** Bright Zenith Pte Ltd
@@ -230,22 +240,12 @@ Application desktop Windows et macOS donnant accès aux modèles Qwen : recherch
 ## Reasonix
 
 - **Éditeur :** Reasonix (communauté)
-- **Site :** [https://reasonix.io](https://reasonix.io)
+- **Site :** [https://github.com/esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix)
 - **Dépôt :** [https://github.com/esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix)
-- **Statut :** active
+- **Statut :** retired
 - **Capacités :** BYOK, modèles locaux, MCP, gratuit
 
 Agent de code open-source (MIT) disponible en application de bureau (Studio, conseillée pour commencer), en terminal, dans le navigateur et dans l'éditeur. Préréglé pour DeepSeek mais compatible avec tout service au format OpenAI. Projet communautaire, sans lien officiel avec DeepSeek.
-
-## Superset
-
-- **Éditeur :** Superset
-- **Site :** [https://superset.sh](https://superset.sh)
-- **Dépôt :** [https://github.com/superset-sh/superset](https://github.com/superset-sh/superset)
-- **Statut :** active
-- **Capacités :** BYOK, gratuit
-
-« The IDE for parallel agents » : application de bureau (macOS, Linux expérimental) pour piloter plusieurs agents de code en parallèle. Code source sous licence Elastic-2.0. Free ; Pro 20 $ ; Team 60 $ ; Ultra 200 $/utilisateur/mois. L'éditeur annonce un changement de nom prochain.
 
 ## Vibe Desktop
 

@@ -2678,7 +2678,7 @@ tools:
   vendor: TabbyML
   category: vscode_extension
   layer: 1
-  status: maintenance
+  status: retired
   url: https://www.tabbyml.com
   repo_url: https://github.com/TabbyML/tabby
   local_models: true
@@ -2688,7 +2688,8 @@ tools:
     le 25/01/2026.'
   verification:
     status: official_docs
-    verified_on: '2026-10-23'
+    verified_on: '2026-12-24'
+    finding: 'Dépôt archivé par son propriétaire le 09/12/2026, en lecture seule.'
   compliance:
     status: unverified
     verified_on: null
@@ -2732,20 +2733,21 @@ tools:
     via ANTHROPIC_API_KEY, OpenRouter/Bedrock/Vercel par variables d'env ; MCP = serveurs de Claude Code/Codex
     ; aucune mention d'Ollama/localhost.
 - id: superset
-  name: Superset
-  vendor: Superset
+  name: Paradev
+  vendor: Superset Inc.
   category: desktop_app
   layer: 1
   status: active
-  url: https://superset.sh
-  repo_url: https://github.com/superset-sh/superset
+  url: https://paradev.com
+  repo_url: https://github.com/ParadevAI/Paradev
   free: true
   note: '« The IDE for parallel agents » : application de bureau (macOS, Linux expérimental) pour piloter
-    plusieurs agents de code en parallèle. Code source sous licence Elastic-2.0. Free ; Pro 20 $ ; Team
-    60 $ ; Ultra 200 $/utilisateur/mois. L''éditeur annonce un changement de nom prochain.'
+    plusieurs agents de code en parallèle. Code source sous licence MIT. Free ; Pro 20 $ ; Team
+    60 $ ; Ultra 200 $/utilisateur/mois. Ancien nom : Superset.'
   verification:
     status: official_pricing_page
-    verified_on: '2026-10-23'
+    verified_on: '2026-12-24'
+    finding: 'superset.sh redirige vers paradev.com, dépôt renommé ParadevAI/Paradev, fichier LICENSE MIT ; Free, Pro 20 $ et Team 60 $ relus.'
   compliance:
     status: unverified
     verified_on: null
@@ -2757,8 +2759,8 @@ tools:
     byok: https://docs.paradev.com/providers
     free: https://paradev.com/pricing
   caps_checked_on: '2026-10-28'
-  caps_note: 'Renommé Paradev : superset.sh redirige vers paradev.com, dépôt devenu ParadevAI/Paradev
-    (Elastic-2.0) ; MCP et modèles locaux passent par les agents CLI lancés, pas par l''outil.'
+  caps_note: 'Renommé Paradev : superset.sh redirige vers paradev.com, dépôt devenu ParadevAI/Paradev ;
+    MCP et modèles locaux passent par les agents CLI lancés, pas par l''outil.'
 - id: emdash
   name: Emdash
   vendor: General Action
@@ -2850,8 +2852,8 @@ tools:
   vendor: Reasonix (communauté)
   category: desktop_app
   layer: 1
-  status: active
-  url: https://reasonix.io
+  status: retired
+  url: https://github.com/esengine/DeepSeek-Reasonix
   repo_url: https://github.com/esengine/DeepSeek-Reasonix
   byok: true
   free: true
@@ -2861,7 +2863,8 @@ tools:
     service au format OpenAI. Projet communautaire, sans lien officiel avec DeepSeek.
   verification:
     status: official_docs
-    verified_on: '2026-10-23'
+    verified_on: '2026-12-24'
+    finding: 'Dépôt archivé le 12/11/2026, plus maintenu (dernière version v2.61.0) ; le domaine reasonix.io ne répond plus.'
   compliance:
     status: unverified
     verified_on: null

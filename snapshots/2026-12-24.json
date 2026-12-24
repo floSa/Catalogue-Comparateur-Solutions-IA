@@ -1400,7 +1400,7 @@
    "name": "CodeGPT"
   },
   "tabby": {
-   "status": "maintenance",
+   "status": "retired",
    "name": "Tabby"
   },
   "conductor": {
@@ -1409,7 +1409,7 @@
   },
   "superset": {
    "status": "active",
-   "name": "Superset"
+   "name": "Paradev"
   },
   "emdash": {
    "status": "active",
@@ -1424,7 +1424,7 @@
    "name": "stagewise"
   },
   "deepseek-reasonix": {
-   "status": "active",
+   "status": "retired",
    "name": "Reasonix"
   },
   "dyad": {

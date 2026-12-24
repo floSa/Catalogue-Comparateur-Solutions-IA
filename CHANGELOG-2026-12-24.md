@@ -51,6 +51,8 @@ Comparaison avec l'instantané `2026-12-07.json`.
 ## Harnais
 
 - entrant : `magpie`
+- `deepseek-reasonix` : active → retired
+- `tabby` : maintenance → retired
 
 ## Forfaits
 

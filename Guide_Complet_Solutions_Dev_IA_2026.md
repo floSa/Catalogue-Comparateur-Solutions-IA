@@ -109,10 +109,10 @@ L'interface développeur : le logiciel avec lequel on travaille, et qui exécute
 | [Kiro Crew](https://kiro.dev/crew/) | Amazon Web Services | MCP, gratuit | — |
 | [LM Studio Bionic](https://lmstudio.ai) | Element Labs, Inc. | modèles locaux, gratuit | — |
 | [OpenHands](https://www.openhands.dev) | OpenHands | BYOK, modèles locaux, MCP, gratuit | — |
+| [Paradev](https://paradev.com) | Superset Inc. | BYOK, gratuit | — |
 | [Qoder](https://qoder.com) | Bright Zenith Pte Ltd | BYOK, MCP, gratuit | — |
 | [Qwen Studio](https://chat.qwen.ai) | Alibaba | gratuit | — |
-| [Reasonix](https://reasonix.io) | Reasonix (communauté) | BYOK, modèles locaux, MCP, gratuit | — |
-| [Superset](https://superset.sh) | Superset | BYOK, gratuit | — |
+| [Reasonix](https://github.com/esengine/DeepSeek-Reasonix) *(retired)* | Reasonix (communauté) | BYOK, modèles locaux, MCP, gratuit | — |
 | [Vibe Desktop](https://docs.mistral.ai/vibe/code/desktop) | Mistral AI | — | Free, Pro, Max, Team, Enterprise |
 | [Warp](https://www.warp.dev) | Warp | BYOK, modèles locaux, MCP, gratuit | — |
 | [ZCode](https://zcode.z.ai/en) | Z.ai (Zhipu AI) | BYOK, MCP, gratuit | Lite, Pro, Max |
@@ -130,7 +130,7 @@ L'interface développeur : le logiciel avec lequel on travaille, et qui exécute
 | [JetBrains AI Assistant](https://www.jetbrains.com/help/ai-assistant/) | JetBrains | BYOK, modèles locaux, MCP, gratuit | — |
 | [Kilo Code](https://kilo.ai) | Kilo-Org | BYOK, modèles locaux, MCP, gratuit | — |
 | Roo Code *(retired)* | RooCodeInc (open-source) | BYOK, modèles locaux, MCP, gratuit | — |
-| [Tabby](https://www.tabbyml.com) *(maintenance)* | TabbyML | BYOK, modèles locaux, gratuit | — |
+| [Tabby](https://www.tabbyml.com) *(retired)* | TabbyML | BYOK, modèles locaux, gratuit | — |
 | [Tabnine](https://docs.tabnine.com) | Tricentis | BYOK, MCP | — |
 | [Tongyi Lingma](https://lingma.aliyun.com) | Alibaba Cloud | BYOK, MCP, gratuit | — |
 
