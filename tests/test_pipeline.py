@@ -647,6 +647,28 @@ class TestFraicheur(unittest.TestCase):
             self.assertNotEqual(r.returncode, 0,
                                 "des tarifs sont périmés mais le validateur passe")
 
+    def test_un_tarif_de_lancement_expire_est_signale(self):
+        """Gemini 4 Carbon a affiché son prix de lancement 24 jours après sa fin."""
+        import contextlib, io, shutil, tempfile
+        sys.path.insert(0, str(ROOT / "pipeline"))
+        import validate
+        vrai = validate.CATALOG
+        with tempfile.TemporaryDirectory() as tmp:
+            copie = Path(shutil.copytree(vrai, Path(tmp) / "catalog"))
+            doc = yaml.safe_load((copie / "models.yaml").read_text(encoding="utf-8"))
+            m = next(m for m in doc["models"] if m.get("pricing"))
+            m["pricing"]["promo_until"] = str(date.today() - timedelta(days=1))
+            (copie / "models.yaml").write_text(yaml.safe_dump(doc, allow_unicode=True),
+                                               encoding="utf-8")
+            sortie = io.StringIO()
+            validate.CATALOG, validate.findings[:] = copie, []
+            try:
+                with contextlib.redirect_stdout(sortie):
+                    validate.main()
+            finally:
+                validate.CATALOG, validate.findings[:] = vrai, []
+        self.assertIn(f"`{m['id']}` : tarif promotionnel expiré", sortie.getvalue())
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

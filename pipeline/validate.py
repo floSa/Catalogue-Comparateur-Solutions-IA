@@ -136,6 +136,13 @@ def main() -> int:
             add(ERR, "FRAÎCHEUR", f"tarif de `{m['id']}` vérifié il y a {d} j (> {stale_days} j) : périmé")
         elif d > warn_days:
             add(WARN, "FRAÎCHEUR", f"tarif de `{m['id']}` vérifié il y a {d} j : à re-vérifier")
+    # Un tarif de lancement a une date de fin : passée celle-ci, le prix affiché est faux
+    # même si le relevé a moins de 90 jours.
+    for m in models:
+        fin = (m.get("pricing") or {}).get("promo_until")
+        d = days_since(fin)
+        if d and d > 0:
+            add(WARN, "FRAÎCHEUR", f"`{m['id']}` : tarif promotionnel expiré le {fin}, à relever")
     # Par benchmark : un benchmark qui reçoit des mesures chaque semaine ne doit pas
     # masquer un benchmark figé depuis des mois. C'est ce qui a laissé Terminal-Bench
     # 2.0, METR et SWE-bench Verified présentés comme actuels jusqu'en septembre 2026.
