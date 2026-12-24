@@ -51,7 +51,7 @@ models:
     url: https://platform.claude.com/docs/en/models/fable-5-2/overview
     status: official_docs
     note: 'La section API de claude.com/pricing était tronquée au relevé : prix lus sur la fiche du modèle.'
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: claude-fable-5-1
   lab: anthropic
   display_name: Claude Fable 5.1
@@ -64,7 +64,7 @@ models:
     cache_write_per_1m: 12.5
     output_per_1m: 50.0
   context_source: https://platform.claude.com/docs/en/about-claude/models/overview
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: claude-opus-5
   lab: anthropic
   display_name: Claude Opus 5
@@ -77,7 +77,7 @@ models:
     output_per_1m: 25.0
   context_window: 1000000
   context_source: https://platform.claude.com/docs/en/models/opus-5/overview
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: claude-sonnet-5
   lab: anthropic
   display_name: Claude Sonnet 5
@@ -90,7 +90,7 @@ models:
     output_per_1m: 10.0
   context_window: 1000000
   context_source: https://platform.claude.com/docs/en/models/sonnet-5/overview
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: claude-haiku-4-5
   superseded: Génération remplacée par une plus récente du même fournisseur (19/12/2026)
   lab: anthropic
@@ -116,7 +116,7 @@ models:
     output_per_1m: 50.0
   context_window: 1000000
   context_source: https://platform.claude.com/docs/en/models/fable-5/overview
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: claude-opus-4-8
   lab: anthropic
   display_name: Claude Opus 4.8
@@ -126,7 +126,7 @@ models:
     input_cached_per_1m: 0.5
     cache_write_per_1m: 6.25
     output_per_1m: 25.0
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: claude-opus-4-7
   lab: anthropic
   display_name: Claude Opus 4.7
@@ -136,7 +136,7 @@ models:
     input_cached_per_1m: 0.5
     cache_write_per_1m: 6.25
     output_per_1m: 25.0
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: claude-opus-4-6
   lab: anthropic
   display_name: Claude Opus 4.6
@@ -146,7 +146,7 @@ models:
     input_cached_per_1m: 0.5
     cache_write_per_1m: 6.25
     output_per_1m: 25.0
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: claude-sonnet-4-6
   lab: anthropic
   display_name: Claude Sonnet 4.6
@@ -156,7 +156,7 @@ models:
     input_cached_per_1m: 0.3
     cache_write_per_1m: 3.75
     output_per_1m: 15.0
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: claude-sonnet-4-5
   superseded: Génération remplacée par une plus récente du même fournisseur (19/12/2026)
   lab: anthropic
@@ -229,7 +229,7 @@ models:
   promo_note: 'Tarif promotionnel. Au-delà : 1,50 / 0,15 / 7,50.'
   context_window: 1000000
   context_source: https://deepmind.google/models/gemini/flash/
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: gemini-3.5-flash-lite
   lab: google
   display_name: Gemini 3.5 Flash-Lite
@@ -241,7 +241,7 @@ models:
     output_per_1m: 2.5
   context_window: 1000000
   context_source: https://deepmind.google/models/gemini/flash-lite/
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: gemini-3.1-pro-preview
   lab: google
   display_name: Gemini 3.1 Pro
@@ -254,7 +254,7 @@ models:
   tier_note: 'Tarif ≤200k tokens. Au-delà : 4,00 / 0,40 / 18,00.'
   context_window: 1000000
   context_source: https://deepmind.google/models/gemini/pro/
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: gemini-3.6-flash
   lab: google
   display_name: Gemini 3.6 Flash
@@ -265,7 +265,7 @@ models:
     output_per_1m: 3.75
   promo_until: '2026-12-31'
   promo_note: 'Tarif promotionnel. Au-delà : 1,50 / 0,15 / 7,50.'
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: deepseek-v4-pro
   lab: deepseek
   display_name: DeepSeek V4-Pro
@@ -284,7 +284,7 @@ models:
   applies_to:
   - deepseek-v4-pro-0813
   context_source: https://api-docs.deepseek.com/quick_start/pricing
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: deepseek-flash
   lab: deepseek
   display_name: DeepSeek Flash
@@ -307,7 +307,7 @@ models:
   tier_note: L'alias `deepseek-flash` sert DeepSeek-V4.1-Flash-1214 depuis le 14/12/2026 (1017 avant).
     Tarif inchangé. Les anciens noms deepseek-v4-flash et deepseek-v4-flash-vision-exp sont servis par
     le même modèle.
-  verified_on: '2026-12-19'
+  verified_on: '2026-12-24'
 - id: kimi-k3
   lab: moonshot
   display_name: Kimi K3
@@ -320,7 +320,7 @@ models:
     output_per_1m: 15.0
   context_source: https://platform.kimi.ai/docs/pricing
   tier_note: Écriture en cache facturée 3,00 $ (TTL 5 min, par défaut) ou 6,00 $ (TTL 1 h).
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: kimi-k3.1-pro-highspeed
   lab: moonshot
   display_name: Kimi K3.1 Pro Highspeed
@@ -333,7 +333,7 @@ models:
     output_per_1m: 20.0
   context_source: https://platform.kimi.ai/docs/pricing/chat
   tier_note: Écriture en cache 4,00 $ (TTL 5 min) ou 8,00 $ (TTL 1 h).
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: kimi-k3.1-pro
   lab: moonshot
   display_name: Kimi K3.1 Pro
@@ -346,7 +346,7 @@ models:
     output_per_1m: 10.0
   context_source: https://platform.kimi.ai/docs/pricing/chat
   tier_note: Écriture en cache 2,00 $ (TTL 5 min) ou 4,00 $ (TTL 1 h) ; batch à 60 % du prix standard.
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: kimi-k2.7-code
   lab: moonshot
   display_name: Kimi K2.7 Code
@@ -358,7 +358,8 @@ models:
     input_cached_per_1m: 0.19
     output_per_1m: 4.0
   context_source: https://platform.kimi.ai/docs/pricing
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
+  tier_note: 'Série K2 : retrait annoncé par l''éditeur d''ici fin décembre 2026, fermée aux nouveaux comptes depuis le 31/10/2026.'
 - id: kimi-k2.7-code-highspeed
   superseded: Génération remplacée par une plus récente du même fournisseur (19/12/2026)
   lab: moonshot
@@ -382,7 +383,8 @@ models:
     input_cached_per_1m: 0.16
     output_per_1m: 4.0
   context_source: https://platform.kimi.ai/docs/pricing
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
+  tier_note: 'Série K2 : retrait annoncé par l''éditeur d''ici fin décembre 2026, fermée aux nouveaux comptes depuis le 31/10/2026.'
 - id: qwen4-35b-a3b
   lab: alibaba
   display_name: Qwen4-35B-A3B
@@ -612,7 +614,7 @@ models:
     output_per_1m: 4.4
   context_window: 1000000
   context_source: https://docs.z.ai/guides/overview/overview
-  verified_on: '2026-12-07'
+  verified_on: '2026-12-24'
 - id: glm-5.3
   lab: zhipu
   display_name: GLM-5.3
@@ -624,7 +626,7 @@ models:
     output_per_1m: 4.4
   context_window: 1000000
   context_source: https://docs.z.ai/guides/llm/glm-5.3
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: glm-5.3-flash
   lab: zhipu
   display_name: GLM-5.3-Flash
@@ -636,7 +638,7 @@ models:
     output_per_1m: 0.5
   context_window: 1000000
   context_source: https://docs.z.ai/guides/llm/glm-5.3-flash
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: glm-4.7-flash
   superseded: Génération remplacée par une plus récente du même fournisseur (19/12/2026)
   lab: zhipu
@@ -660,7 +662,7 @@ models:
     input_cached_per_1m: 0.26
   context_window: 1000000
   context_source: https://docs.z.ai/guides/llm/glm-5.2
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: glm-5.1
   lab: zhipu
   display_name: GLM-5.1
@@ -671,7 +673,7 @@ models:
     input_cached_per_1m: 0.26
   context_window: 200000
   context_source: https://docs.z.ai/guides/llm/glm-5.1
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: glm-5
   lab: zhipu
   display_name: GLM-5
@@ -682,7 +684,7 @@ models:
     input_cached_per_1m: 0.2
   context_window: 200000
   context_source: https://docs.z.ai/guides/llm/glm-5
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: glm-4.7
   lab: zhipu
   display_name: GLM-4.7
@@ -693,7 +695,7 @@ models:
     input_cached_per_1m: 0.11
   context_window: 200000
   context_source: https://docs.z.ai/guides/llm/glm-4.7
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: claude-opus-5-5
   lab: anthropic
   display_name: Claude Opus 5.5
@@ -706,7 +708,7 @@ models:
     cache_write_per_1m: 5.0
     output_per_1m: 20.0
   context_source: https://platform.claude.com/docs/en/about-claude/models/overview
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: gpt-6-sol
   lab: openai
   display_name: GPT-6 Sol
@@ -729,7 +731,7 @@ models:
     output_per_1m: 0.5
   context_window: 1050000
   context_source: https://developers.openai.com/api/docs/models
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: grok-4.7
   lab: xai
   display_name: Grok 4.7
@@ -741,7 +743,7 @@ models:
     output_per_1m: 6.0
   tier_note: 'Tarif <200k tokens. Au-delà : 4,00 / 12,00.'
   context_source: https://docs.x.ai/docs/models
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: qwen3.8-flash
   lab: alibaba
   display_name: Qwen3.8-Flash
@@ -844,7 +846,7 @@ models:
     input_cached_per_1m: 0.075
   context_window: 1000000
   context_source: https://docs.z.ai/guides/llm/glm-5.3-flash
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: gpt-5.5
   lab: openai
   display_name: GPT-5.5
@@ -971,7 +973,7 @@ models:
     input_per_1m: 1.0
     input_cached_per_1m: 0.05
     output_per_1m: 5.0
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
   context_window: 1050000
   context_source: https://developers.openai.com/api/docs/models/gpt-6.1-terra
   tier_note: 'Entrée max 922 000, sortie max 128 000. Au-delà de 272K en entrée : entrée et cache ×2,
@@ -1003,7 +1005,7 @@ models:
   tier_note: 'Entrée max 922 000, sortie max 128 000. Au-delà de 272K en entrée : entrée et cache ×2,
     sortie ×1,5. Batch à 50 %, mode rapide ×2. Sorti le 17/11/2026.'
   context_source: https://developers.openai.com/api/docs/models/gpt-6.2-sol
-  verified_on: '2026-11-18'
+  verified_on: '2026-12-24'
 - id: claude-sonnet-5-5
   lab: anthropic
   display_name: Claude Sonnet 5.5
@@ -1016,7 +1018,7 @@ models:
     cache_write_per_1m: 2.5
     output_per_1m: 10.0
   context_source: https://platform.claude.com/docs/en/about-claude/models/overview
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: claude-haiku-5-5
   lab: anthropic
   display_name: Claude Haiku 5.5
@@ -1030,22 +1032,7 @@ models:
     output_per_1m: 0.5
   tier_note: 'Tarif pour les requêtes ≤100k jetons. Au-delà : 0,50 / 0,05 / 2,50 (écriture en cache 0,625).'
   context_source: https://platform.claude.com/docs/en/models/haiku-5-5/overview
-  verified_on: '2026-11-12'
-- id: gemini-4-argon
-  lab: google
-  display_name: Gemini 4 Argon
-  api_model_id: gemini-4-argon
-  context_window: 1048576
-  role: Flagship raisonnement long-horizon
-  pricing:
-    input_per_1m: 2.0
-    input_cached_per_1m: 0.1
-    output_per_1m: 10.0
-  promo_note: 'Tarif promotionnel jusqu''au 30/11/2026. À partir du 01/12/2026 : 4,00 / 0,20 / 20,00.
-    Disponible pour tous depuis le 13/10/2026 ; pas d''offre gratuite.'
-  context_source: https://ai.google.dev/gemini-api/docs/models/gemini-4-argon
-  promo_until: '2026-11-30'
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: gemini-4-hydrogen
   lab: google
   display_name: Gemini 4 Hydrogen
@@ -1058,7 +1045,7 @@ models:
     output_per_1m: 7.5
   tier_note: Tarif unique sur tout le contexte (pas de palier). Disponible le 12/11/2026.
   context_source: https://aistudio.google.com/docs/models/gemini-4-hydrogen
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: gemini-4-neon
   lab: google
   display_name: Gemini 4 Neon
@@ -1073,7 +1060,7 @@ models:
     Sortie jusqu''à 65 536 tokens (jusqu''à 1 048 576 en « long decode »). Pas d''offre gratuite. Sorti
     le 18/11/2026.'
   context_source: https://aistudio.google.com/docs/models/gemini-4-neon
-  verified_on: '2026-11-18'
+  verified_on: '2026-12-24'
 - id: gemini-4-carbon
   lab: google
   display_name: Gemini 4 Carbon
@@ -1081,14 +1068,12 @@ models:
   context_window: 1048576
   role: Flagship
   pricing:
-    input_per_1m: 2.0
-    input_cached_per_1m: 0.1
-    output_per_1m: 10.0
-  promo_note: 'Tarif introductif jusqu''au 30/11/2026. À partir du 01/12/2026 : 4,00 / 0,20 / 20,00. API
-    ouverte aux comptes payants le 10/11/2026 ; pas d''offre gratuite ; pas de palier de contexte.'
-  promo_until: '2026-11-30'
+    input_per_1m: 4.0
+    input_cached_per_1m: 0.2
+    output_per_1m: 20.0
   context_source: https://aistudio.google.com/docs/models/gemini-4-carbon
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
+  promo_note: 'Plein tarif depuis le 01/12/2026 (lancement à 2,00 / 0,10 / 10,00). Écritures en cache facturées 1,25× l''entrée à partir du 12/01/2027.'
 - id: mistral-large-4
   lab: mistral
   display_name: Mistral Large 4
@@ -1105,7 +1090,7 @@ models:
     affichée.
   applies_to:
   - mistral-large-4-0
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: mistral-small-2603
   lab: mistral
   display_name: Mistral Small 4
@@ -1116,7 +1101,7 @@ models:
   pricing:
     input_per_1m: 0.15
     output_per_1m: 0.6
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: codestral-2508
   superseded: Génération remplacée par une plus récente du même fournisseur (19/12/2026)
   lab: mistral
@@ -1135,7 +1120,7 @@ models:
   pricing:
     input_per_1m: 0.2
     output_per_1m: 0.2
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: ministral-3-8b-2512
   lab: mistral
   display_name: Ministral 3 8B
@@ -1144,7 +1129,7 @@ models:
   pricing:
     input_per_1m: 0.15
     output_per_1m: 0.15
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: ministral-3-3b-2512
   lab: mistral
   display_name: Ministral 3 3B
@@ -1153,7 +1138,7 @@ models:
   pricing:
     input_per_1m: 0.1
     output_per_1m: 0.1
-  verified_on: '2026-11-12'
+  verified_on: '2026-12-24'
 - id: MiniMax-M3.1-Flash
   lab: minimax
   display_name: MiniMax-M3.1-Flash
@@ -1174,11 +1159,12 @@ models:
   role: Modèle rapide, successeur de Gemini 4 Hydrogen
   pricing:
     input_per_1m: 1.5
+    input_cached_per_1m: 0.075
     output_per_1m: 7.5
   tier_note: Sorti le 18/12/2026, poids fermés (API seule). Même tarif standard que Hydrogen. Batch 0,75
     / 3,75 ; Priority 2,70 / 13,50. Prix du cache non relevé.
   context_source: https://deepmind.google/models/model-cards/gemini-helium/
-  verified_on: '2026-12-19'
+  verified_on: '2026-12-24'
 - id: gpt-6.3-astra
   lab: openai
   display_name: GPT-6.3 Astra
@@ -1190,7 +1176,7 @@ models:
     output_per_1m: 40.0
   tier_note: Même tarif que GPT-6.2 Astra. Date de sortie non confirmée (vers le 11/12/2026 d'après la
     presse ; l'annonce OpenAI ne la donne pas). Fenêtre de contexte non lue.
-  verified_on: '2026-12-19'
+  verified_on: '2026-12-24'
 - id: mistral-5-flash
   lab: mistral
   display_name: Mistral 5 Flash
@@ -1203,7 +1189,7 @@ models:
   tier_note: Sorti le 17/12/2026, licence « Mistral Ecosystem Open-Weight 5 » (MIT modifiée). Fenêtre
     de contexte non lue.
   context_source: https://mistral.ai/news/mistral-5/
-  verified_on: '2026-12-19'
+  verified_on: '2026-12-24'
 - id: mistral-5-nano
   lab: mistral
   display_name: Mistral 5 Nano
@@ -1216,7 +1202,7 @@ models:
   tier_note: Sorti le 17/12/2026, licence « Mistral Ecosystem Open-Weight 5 » (MIT modifiée). Fenêtre
     de contexte non lue.
   context_source: https://mistral.ai/news/mistral-5/
-  verified_on: '2026-12-19'
+  verified_on: '2026-12-24'
 no_public_price:
 - reason: 'Identifiant de passerelle : le préfixe désigne le revendeur qui sert le modèle, pas le laboratoire.
     Le tarif applicable est celui de la passerelle, relevé en couche 2 — pas celui de l''éditeur.'
@@ -1295,3 +1281,7 @@ no_public_price:
   models:
   - qwen3.6-max-preview
   - MiniMax-M2.7
+- reason: 'Déprécié par Google : les requêtes des projets existants sont redirigées vers Gemini
+    Carbon et les nouveaux projets ne peuvent plus l''appeler (page du modèle, 24/12/2026).'
+  models:
+  - gemini-4-argon

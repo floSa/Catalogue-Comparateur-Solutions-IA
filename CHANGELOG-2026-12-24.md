@@ -27,6 +27,18 @@ Comparaison avec l'instantané `2026-12-07.json`.
 - `gpt-5.2-2025-12-11`
 - `gpt-5.2-2025-12-11_none`
 - `gpt-5.2-pro-2025-12-11`
+- `qwen3-max`
+
+## Mouvements tarifaires et de statut
+
+- `MiniMax-M2.7` entrée : $0.3 → — •
+- `MiniMax-M2.7` sortie : $1.2 → — •
+- `gemini-4-argon` entrée : $2 → — •
+- `gemini-4-argon` sortie : $10 → — •
+- `gemini-4-carbon` entrée : $2 → $4 ↑
+- `gemini-4-carbon` sortie : $10 → $20 ↑
+- `qwen3.6-max-preview` entrée : $1.3 → — •
+- `qwen3.6-max-preview` sortie : $7.8 → — •
 
 ## Harnais
 
@@ -50,7 +62,7 @@ Relevés le 24/12/2026 sur les pages des éditeurs.
 
 | | précédent | courant |
 | :-- | --: | --: |
-| Modèles | 171 | 179 |
+| Modèles | 171 | 178 |
 | Harnais | 99 | 100 |
 | Mesures | 1058 | 1014 |
 
