@@ -285,14 +285,14 @@ models:
   context_source: https://www.alibabacloud.com/help/en/model-studio/qwen3-6-flash
 - id: qwen3.6-max-preview
   lab: alibaba
-  display_name: Qwen3.6-Max (preview)
+  display_name: Qwen 3.6 Max (Preview)
   released_on: '2026-04-20'
   accessibility: API access
   benchmark_records: 1
   epoch_model_versions:
   - qwen3.6-max-preview
   status: active
-  api_model_id: qwen3.6-max-preview
+  api_model_id: null
   role: null
   pricing:
     currency: USD
@@ -498,6 +498,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: qwen3.8-flash
+  context_window: 1000000
+  context_source: https://www.alibabacloud.com/help/en/model-studio/qwen3-8-flash
   role: Flash économique
   pricing:
     input_per_1m: 0.15
@@ -509,8 +511,6 @@ models:
       status: official_pricing_page
       note: Grille région Singapour (International). La région Chine continentale est sensiblement moins
         chère — elle n'est pas relevée ici.
-  context_window: 1000000
-  context_source: https://www.alibabacloud.com/help/en/model-studio/qwen3-8-flash
 - id: qwen3.8-max
   lab: alibaba
   display_name: Qwen3.8-Max
@@ -569,6 +569,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: qwen4-35b-a3b
+  context_window: 1048576
+  context_source: https://huggingface.co/Qwen/Qwen4-35B-A3B/raw/main/config.json
   role: Open source, MoE 3 Md actifs
   pricing:
     input_per_1m: 0.06
@@ -583,8 +585,6 @@ models:
     tier_note: 'Un seul palier (0 à 1M tokens), mêmes tarifs en modes thinking et non-thinking. Autres
       régions (Pékin, Hong Kong, Francfort, Virginie, Tokyo) : 0,057 / 0,339. Entrée max 991K, sortie
       max 128K côté API.'
-  context_window: 1048576
-  context_source: https://huggingface.co/Qwen/Qwen4-35B-A3B/raw/main/config.json
 - id: qwen4-max
   lab: alibaba
   display_name: Qwen4-Max
@@ -778,6 +778,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: claude-haiku-4-5-20251001
+  context_window: 200000
+  context_source: https://platform.claude.com/docs/en/about-claude/models/overview
   role: Flash / économique
   pricing:
     input_per_1m: 1.0
@@ -791,8 +793,6 @@ models:
       status: official_pricing_page
       note: anthropic.com/pricing redirige (301) vers claude.com/pricing.
   superseded: Génération remplacée par une plus récente du même fournisseur (19/12/2026)
-  context_window: 200000
-  context_source: https://platform.claude.com/docs/en/about-claude/models/overview
 - id: claude-haiku-5-5
   lab: anthropic
   display_name: Claude Haiku 5.5
@@ -1095,6 +1095,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: claude-sonnet-4-5-20250929
+  context_window: null
+  context_source: null
   role: null
   pricing:
     input_per_1m: 3.0
@@ -1256,6 +1258,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: deepseek-flash
+  context_window: 1000000
+  context_source: https://api-docs.deepseek.com/quick_start/pricing
   role: Flash ultra-économique
   pricing:
     input_per_1m: 0.3
@@ -1275,8 +1279,6 @@ models:
     tier_note: L'alias `deepseek-flash` sert DeepSeek-V4.1-Flash-1214 depuis le 14/12/2026 (1017 avant).
       Tarif inchangé. Les anciens noms deepseek-v4-flash et deepseek-v4-flash-vision-exp sont servis par
       le même modèle.
-  context_window: 1000000
-  context_source: https://api-docs.deepseek.com/quick_start/pricing
 - id: deepseek-v4-flash
   lab: deepseek
   display_name: DeepSeek v4 Flash (high)
@@ -1754,7 +1756,7 @@ models:
   context_source: https://deepmind.google/models/gemini/flash/
 - id: gemini-4-argon
   lab: google
-  display_name: Gemini 4 Argon
+  display_name: Gemini 4 Argon (high)
   released_on: '2026-10-13'
   accessibility: API access
   benchmark_records: 17
@@ -1765,8 +1767,8 @@ models:
   - gemini-4-argon_minimal
   - gemini-4-argon_unknown
   status: active
-  api_model_id: gemini-4-argon
-  role: Flagship raisonnement long-horizon
+  api_model_id: null
+  role: null
   pricing:
     currency: USD
     source:
@@ -2299,7 +2301,7 @@ models:
   epoch_model_versions:
   - MiniMax-M2.7
   status: active
-  api_model_id: MiniMax-M2.7
+  api_model_id: null
   role: null
   pricing:
     currency: USD
@@ -2343,6 +2345,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: MiniMax-M3.1-Flash
+  context_window: 1000000
+  context_source: https://platform.minimax.io/docs/guides/text-generation
   role: Modèle rapide
   pricing:
     input_per_1m: 0.15
@@ -2354,8 +2358,6 @@ models:
       verified_on: '2026-12-24'
       status: official_pricing_page
       note: Les anciennes adresses /docs/price et /docs/guides/pricing-paygo ne portent plus la grille.
-  context_window: 1000000
-  context_source: https://platform.minimax.io/docs/guides/text-generation
 - id: MiniMax-M3_none
   lab: minimax
   display_name: MiniMax-M3_none
@@ -2392,6 +2394,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: MiniMax-M4
+  context_window: 1000000
+  context_source: https://platform.minimax.io/docs/guides/text-generation
   role: Flagship agentique
   pricing:
     input_per_1m: 0.8
@@ -2406,8 +2410,6 @@ models:
     tier_note: 'Un seul tarif, sans palier de contexte. Réflexion toujours active (effort low à max, défaut
       max). Poids annoncés « bientôt » (dépôt GitHub MiniMax-AI/MiniMax-M4, 03/12/2026) : ni poids ni
       licence publiés à cette date.'
-  context_window: 1000000
-  context_source: https://platform.minimax.io/docs/guides/text-generation
 - id: ministral-3-14b-2512
   lab: mistral
   display_name: Ministral 3 14B
@@ -2417,6 +2419,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: ministral-3-14b-2512
+  context_window: null
+  context_source: null
   role: Embarqué et périphérie
   pricing:
     input_per_1m: 0.2
@@ -2437,6 +2441,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: ministral-3-3b-2512
+  context_window: null
+  context_source: null
   role: Embarqué et périphérie
   pricing:
     input_per_1m: 0.1
@@ -2457,6 +2463,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: ministral-3-8b-2512
+  context_window: null
+  context_source: null
   role: Embarqué et périphérie
   pricing:
     input_per_1m: 0.15
@@ -2477,6 +2485,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: mistral-5-flash
+  context_window: null
+  context_source: https://mistral.ai/news/mistral-5/
   role: Flash, poids ouverts en préversion (422 Md dont 24 Md actifs)
   pricing:
     input_per_1m: 0.21
@@ -2491,7 +2501,6 @@ models:
         versionnés viennent de docs.mistral.ai/models/overview.
     tier_note: Sorti le 17/12/2026, licence « Mistral Ecosystem Open-Weight 5 » (MIT modifiée). Fenêtre
       de contexte non lue.
-  context_source: https://mistral.ai/news/mistral-5/
 - id: mistral-5-nano
   lab: mistral
   display_name: Mistral 5 Nano
@@ -2501,6 +2510,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: mistral-5-nano
+  context_window: null
+  context_source: https://mistral.ai/news/mistral-5/
   role: Nano, poids ouverts en préversion (95 Md dont 7 Md actifs)
   pricing:
     input_per_1m: 0.105
@@ -2515,7 +2526,6 @@ models:
         versionnés viennent de docs.mistral.ai/models/overview.
     tier_note: Sorti le 17/12/2026, licence « Mistral Ecosystem Open-Weight 5 » (MIT modifiée). Fenêtre
       de contexte non lue.
-  context_source: https://mistral.ai/news/mistral-5/
 - id: mistral-large-4
   lab: mistral
   display_name: Mistral Large 4
@@ -2525,6 +2535,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: mistral-large-4
+  context_window: 1000000
+  context_source: https://docs.mistral.ai/models/mistral-large-4-0
   role: Flagship multimodal, poids ouverts
   pricing:
     input_per_1m: 0.7
@@ -2540,8 +2552,6 @@ models:
     promo_note: Disponibilité générale le 05/11/2026 (licence Mistral Ecosystem Open Weight License).
       Tarif ramené de 1,36 / 0,14 / 4,18 (préversion, relevé le 23/10) à 0,70 / 0,07 / 2,10 ; aucune promotion
       affichée.
-  context_window: 1000000
-  context_source: https://docs.mistral.ai/models/mistral-large-4-0
 - id: mistral-large-4-0
   lab: mistral
   display_name: Mistral Large 4 Preview (high)
@@ -2622,6 +2632,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: mistral-small-2603
+  context_window: 256000
+  context_source: https://docs.mistral.ai/models/mistral-small-4-0-26-03
   role: Généraliste économique, Apache 2.0
   pricing:
     input_per_1m: 0.15
@@ -2633,8 +2645,6 @@ models:
       status: official_pricing_page
       note: mistral.ai/pricing ne porte pas la grille par modèle ; elle vit dans la doc. Les identifiants
         versionnés viennent de docs.mistral.ai/models/overview.
-  context_window: 256000
-  context_source: https://docs.mistral.ai/models/mistral-small-4-0-26-03
 - id: fireworks/kimi-k2p5
   lab: moonshot
   display_name: Kimi K2.5 (Fireworks)
@@ -2733,6 +2743,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: kimi-k2.7-code-highspeed
+  context_window: 262144
+  context_source: https://platform.kimi.ai/docs/guide/kimi-k2-7-code-quickstart
   role: Kimi K2.7 Code servi à haut débit (~180 jetons/s)
   pricing:
     input_per_1m: 1.9
@@ -2745,8 +2757,6 @@ models:
       status: official_pricing_page
       note: platform.moonshot.ai redirige vers platform.kimi.ai.
   superseded: Génération remplacée par une plus récente du même fournisseur (19/12/2026)
-  context_window: 262144
-  context_source: https://platform.kimi.ai/docs/guide/kimi-k2-7-code-quickstart
 - id: kimi-k3
   lab: moonshot
   display_name: Kimi K3
@@ -2832,6 +2842,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: kimi-k3.1-pro-highspeed
+  context_window: 1048576
+  context_source: https://platform.kimi.ai/docs/pricing/chat
   role: Variante rapide
   pricing:
     input_per_1m: 4.0
@@ -2844,8 +2856,6 @@ models:
       status: official_pricing_page
       note: platform.moonshot.ai redirige vers platform.kimi.ai.
     tier_note: Écriture en cache 4,00 $ (TTL 5 min) ou 8,00 $ (TTL 1 h).
-  context_window: 1048576
-  context_source: https://platform.kimi.ai/docs/pricing/chat
 - id: kimi-k3.1-pro-together
   lab: moonshot
   display_name: Kimi K3.1 Pro (Together, high)
@@ -2876,6 +2886,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: gpt-5.1
+  context_window: null
+  context_source: null
   role: null
   pricing:
     input_per_1m: 1.25
@@ -2897,6 +2909,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: gpt-5.2
+  context_window: null
+  context_source: null
   role: null
   pricing:
     input_per_1m: 1.75
@@ -2918,6 +2932,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: gpt-5.2-pro
+  context_window: null
+  context_source: null
   role: null
   pricing:
     input_per_1m: 21.0
@@ -2938,6 +2954,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: gpt-5.4
+  context_window: null
+  context_source: null
   role: null
   pricing:
     input_per_1m: 2.5
@@ -3007,6 +3025,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: gpt-5.4-mini
+  context_window: null
+  context_source: null
   role: null
   pricing:
     input_per_1m: 0.75
@@ -3076,6 +3096,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: gpt-5.4-nano
+  context_window: null
+  context_source: null
   role: null
   pricing:
     input_per_1m: 0.2
@@ -3145,6 +3167,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: gpt-5.4-pro
+  context_window: null
+  context_source: null
   role: null
   pricing:
     input_per_1m: 30.0
@@ -4007,8 +4031,8 @@ models:
   epoch_model_versions:
   - grok-build-0.1
   status: active
-  api_model_id: grok-build-0.1
-  role: Dédié développement logiciel
+  api_model_id: null
+  role: null
   pricing:
     currency: USD
     source:
@@ -4026,6 +4050,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: glm-4.7
+  context_window: 200000
+  context_source: https://docs.z.ai/guides/llm/glm-4.7
   role: null
   pricing:
     input_per_1m: 0.6
@@ -4036,8 +4062,6 @@ models:
       url: https://docs.z.ai/guides/overview/pricing
       verified_on: '2026-12-24'
       status: official_pricing_page
-  context_window: 200000
-  context_source: https://docs.z.ai/guides/llm/glm-4.7
 - id: glm-4.7-flash
   lab: zhipu
   display_name: GLM-4.7-Flash
@@ -4047,6 +4071,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: glm-4.7-flash
+  context_window: 200000
+  context_source: https://docs.z.ai/guides/llm/glm-4.7
   role: Gratuit avec limites de débit
   pricing:
     input_per_1m: 0.0
@@ -4058,8 +4084,6 @@ models:
       verified_on: '2026-12-24'
       status: official_pricing_page
   superseded: Génération remplacée par une plus récente du même fournisseur (19/12/2026)
-  context_window: 200000
-  context_source: https://docs.z.ai/guides/llm/glm-4.7
 - id: glm-5
   lab: zhipu
   display_name: GLM-5
@@ -4214,6 +4238,8 @@ models:
   epoch_model_versions: []
   status: active
   api_model_id: glm-5.3-flashx
+  context_window: 1000000
+  context_source: https://docs.z.ai/guides/llm/glm-5.3-flash
   role: null
   pricing:
     input_per_1m: 0.37
@@ -4224,8 +4250,6 @@ models:
       url: https://docs.z.ai/guides/overview/pricing
       verified_on: '2026-12-24'
       status: official_pricing_page
-  context_window: 1000000
-  context_source: https://docs.z.ai/guides/llm/glm-5.3-flash
 - id: glm-5.4
   lab: zhipu
   display_name: GLM-5.4
