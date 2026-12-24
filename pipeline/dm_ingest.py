@@ -56,20 +56,32 @@ def classe(tag: str | None) -> str | None:
 def licences(urls: set[str], force: bool) -> dict:
     """Étiquette `license` de chaque dépôt, lue par l'API Hugging Face (une requête
     JSON par dépôt, mise en cache : seuls les dépôts nouveaux sont interrogés)."""
-    cache = json.loads(LIC_RAW.read_text(encoding="utf-8")) if LIC_RAW.exists() and not force else {}
-    for u in sorted(urls - cache.keys()):
-        repo = u.split("huggingface.co/", 1)[1].strip("/")
+    cache = json.loads(LIC_RAW.read_text(encoding="utf-8")) if LIC_RAW.exists() else {}
+    manquants = []
+    for u in sorted(urls if force else urls - cache.keys()):
+        parts = u.split("huggingface.co/", 1)[1].strip("/").split("/")
+        if len(parts) < 2:   # page d'un compte, pas un dépôt : l'API renverrait une liste
+            cache[u] = "?"
+            continue
+        repo = "/".join(parts[:2])   # « …/tree/<révision> » désigne le même dépôt
         try:
             with urllib.request.urlopen(f"https://huggingface.co/api/models/{repo}", timeout=30) as r:
                 d = json.load(r)
             cache[u] = (d.get("cardData") or {}).get("license") or next(
                 (t[8:] for t in d.get("tags", []) if t.startswith("license:")), None)
         except urllib.error.HTTPError as e:
-            if e.code not in (401, 403, 404):
-                raise        # 429 ou panne : ne pas graver « non relevée » dans le cache
-            cache[u] = "?"   # dépôt supprimé, privé ou renommé : licence non relevée
+            if e.code in (401, 403, 404):
+                cache[u] = "?"   # dépôt supprimé, privé ou renommé : licence non relevée
+            elif u not in cache:
+                manquants.append(f"{repo} ({e.code})")
+        except OSError:          # réseau coupé, délai dépassé
+            if u not in cache:
+                manquants.append(f"{repo} (réseau)")
     LIC_RAW.parent.mkdir(parents=True, exist_ok=True)
     LIC_RAW.write_text(json.dumps(cache, ensure_ascii=False, indent=0), encoding="utf-8")
+    if manquants:   # quota ou panne : ne pas publier « sans licence » par accident
+        raise SystemExit(f"✗ {len(manquants)} licence(s) non lues ({manquants[0]}…) : dm_scores.yaml "
+                         "non réécrit ; relancer sans --force-download, les lectures faites sont gardées")
     return cache
 
 
