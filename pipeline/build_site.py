@@ -171,6 +171,11 @@ def build_payload() -> dict:
                                             if not k.startswith(("cost", "time"))},
                  "u": web(r.get("source_url")), "w": False, "g": r.get("kind") == "LLM"}
                 for r in dm.get("aa_scores", [])]
+    # Édition et date de mise à jour des classements ingérés : lues dans le fichier généré,
+    # la fiche saisie à la main ne suit pas les rafraîchissements.
+    gen = dms.get("_generated") or {}
+    releve = {"jev-decision-index": {"mis_a_jour": str(gen.get("upstream_generated_utc") or "")[:10] or None},
+              "jevbench": {"edition": (gen.get("jevbench") or {}).get("revision"), "mis_a_jour": str(gen.get("on") or "") or None}}
     # Le suivi de vérification (non_verifie, verified_on) reste au catalogue.
     nett = lambda d: {k: v for k, v in d.items() if k not in ("non_verifie", "verified_on")}
     return {
@@ -186,7 +191,7 @@ def build_payload() -> dict:
                             "structure": archi.get("dm", {}).get(e["id"]),
                             "nv": e.get("non_verifie"), "vo": e.get("verified_on")}
                            for e in dm.get("entries", [])],
-               "benchmarks": [nett(b) for b in dm.get("benchmarks", [])],
+               "benchmarks": [dict(nett(b), **releve.get(b["id"], {})) for b in dm.get("benchmarks", [])],
                "rejected": dm.get("rejected", []), "ecartes": dm.get("ecartes", []),
                "domains": (dms.get("_generated") or {}).get("domains", {}),
                "scores": dm_rows},

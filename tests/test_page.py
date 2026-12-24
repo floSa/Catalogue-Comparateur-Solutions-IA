@@ -42,6 +42,13 @@ class TestPage(unittest.TestCase):
         self.assertIsNone(build_site.web("javascript:alert(1)"))
         self.assertEqual(build_site.web("https://exemple.test"), "https://exemple.test")
 
+    def test_les_classements_ingeres_affichent_la_date_du_releve(self):
+        charge = build_site.build_payload()
+        gen = build_site.load("dm_scores.yaml")["_generated"]
+        b = {x["id"]: x for x in charge["dm"]["benchmarks"]}
+        self.assertEqual(b["jev-decision-index"]["mis_a_jour"], gen["upstream_generated_utc"][:10])
+        self.assertEqual(b["jevbench"]["edition"], gen["jevbench"]["revision"])
+
 
 if __name__ == "__main__":
     unittest.main()
