@@ -24,6 +24,9 @@ notés ici que les points qu'il ne voit pas.
 - Artificial Analysis Decision Index v2.1 : Drex, Koa Decisions, SubQ Snap, Bison, Solon,
   Nemotron 3.5 Decision, Mercury Decide et Celeris y figurent sans fiche dans `catalog/dm.yaml`.
   JevBench est passé à une révision 1.8 : relire le texte qui l'explique.
+- OmniDocBench : Uzhi-OCR Luma 3.1 (97,52) et Lingee-OCR (97,49) sont en tête depuis le 17/12 ;
+  Ki-OCR et Sangfor-OCR suivent PaddleOCR-VL-1.8. Aucun des quatre n'est au catalogue OCR, donc
+  le classement affiché n'est plus complet : ouvrir leurs fiches ou les écarter avec un motif.
 - Serveurs locaux (`tools.yaml`) : vLLM et llama.cpp manquent.
 - `protocol/06_protocole_operatoire.md` et `.claude/skills/audit-referentiel/SKILL.md` disent
   presque la même chose : n'en garder qu'un.
