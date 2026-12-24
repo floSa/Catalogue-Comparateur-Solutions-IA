@@ -3,7 +3,7 @@
 
 # IDE dérivés
 
-8 outils au catalogue. Généré le 2026-12-19 depuis `catalog/tools.yaml`.
+8 outils au catalogue. Relevé du 2026-12-24, généré depuis `catalog/tools.yaml`.
 
 ## CodeBuddy
 
@@ -76,10 +76,9 @@ IDE d'AWS bâti sur la base de VS Code, avec un mode « spécifications » (exig
 - **Statut :** active
 - **Capacités :** BYOK, MCP, gratuit
 - **Forfait Free :** gratuit — 0,00 € HT · 0,00 € TTC
-- **Forfait Lite :** $3 — 2,80 € HT · 3,36 € TTC
-- **Forfait Pro :** $10 — 9,34 € HT · 11,21 € TTC
-- **Forfait Pro+ :** $30 — 28,03 € HT · 33,63 € TTC
-- **Forfait Ultra :** $100 — 93,42 € HT · 112,10 € TTC
+- **Forfait Pro :** $20 — 18,68 € HT · 22,42 € TTC
+- **Forfait Pro+ :** $60 — 56,05 € HT · 67,26 € TTC
+- **Forfait Ultra :** $200 — 186,84 € HT · 224,21 € TTC
 
 Éditeur de ByteDance renommé TraeCode, avec un mode IDE classique (compatible avec les extensions VS Code) et un mode SOLO où l'IA pilote. macOS, Windows, Linux.
 

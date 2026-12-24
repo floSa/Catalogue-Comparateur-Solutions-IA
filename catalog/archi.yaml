@@ -1,6 +1,6 @@
 _generated:
   by: pipeline/hf_config_ingest.py
-  'on': '2026-12-19'
+  'on': '2026-12-24'
   basis: config.json du dépôt Hugging Face de l'éditeur ; valeurs recopiées, jamais calculées.
   warning: GÉNÉRÉ — ne pas éditer à la main.
 llm:

@@ -1,10 +1,10 @@
 _generated:
   by: pipeline/dm_ingest.py
-  'on': '2026-12-19'
+  'on': '2026-12-24'
   upstream: Jev Decision Index — Decision Index 0.4.1
   upstream_url: https://huggingface.co/spaces/multimodalart/jev-decision-index
   data_url: https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json
-  upstream_generated_utc: '2026-12-12T11:17:10Z'
+  upstream_generated_utc: '2026-12-21T21:31:30Z'
   hardware: 1 x NVIDIA RTX PRO 6000
   domains:
     knowledge: Knowledge & Reasoning
@@ -16,31 +16,11 @@ _generated:
   jevbench:
     url: https://benchmarkheaven.com/jev-models
     api: https://benchmarkheaven.com/api/jevbench/latest
-    revision: v1.8.47
+    revision: v1.8.96
     headline: capability = moyenne exactitude + calibration, systèmes sous les plafonds de coût et de
       latence
   warning: Fichier généré. Relancer pipeline/dm_ingest.py, ne pas éditer.
 scores:
-- benchmark: jev-decision-index
-  name: REAX 1.4
-  engine: reax-1.4
-  kind: inference technique
-  base_model: null
-  params_b: 88.6
-  weights_url: https://huggingface.co/decisionmodels/REAX-1.4
-  code_url: null
-  score: 74.78
-  public: 75.63
-  tie_band: 1
-  coverage: 1
-  domains:
-    knowledge: 65.9
-    language: 77.2
-    retrieval: 77.7
-    tools: 89.1
-    arts: 68.0
-  licence: apache-2.0
-  licence_classe: libre
 - benchmark: jev-decision-index
   name: Duumvir Decider (31B)
   engine: duumvir-decider
@@ -62,6 +42,26 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
+  name: REAX 1.5
+  engine: reax-1.5
+  kind: inference technique
+  base_model: null
+  params_b: 88.6
+  weights_url: https://huggingface.co/decisionmodels/REAX-1.5
+  code_url: null
+  score: 74.03
+  public: 75.48
+  tie_band: 1
+  coverage: 1
+  domains:
+    knowledge: 65.5
+    language: 77.5
+    retrieval: 77.3
+    tools: 89.0
+    arts: 67.6
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
   name: karpo-decision-31B
   engine: karpo-decision-31b
   kind: full fine-tune
@@ -71,7 +71,7 @@ scores:
   code_url: null
   score: 73.86
   public: 75.05
-  tie_band: 2
+  tie_band: 1
   coverage: 0.9987
   domains:
     knowledge: 65.5
@@ -91,7 +91,7 @@ scores:
   code_url: null
   score: 73.45
   public: 75.46
-  tie_band: 2
+  tie_band: 1
   coverage: 1
   domains:
     knowledge: 65.9
@@ -258,6 +258,26 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
+  name: IF-YFXJ-27B v4
+  engine: if-yfxj-27b-v4
+  kind: inference technique
+  base_model: Qwen/Qwen3.8-27B
+  params_b: 27.4
+  weights_url: https://huggingface.co/peng12345/IF-YFXJ-27B-v4
+  code_url: null
+  score: 71.79
+  public: 74.33
+  tie_band: 3
+  coverage: 1
+  domains:
+    knowledge: 63.0
+    language: 77.4
+    retrieval: 75.6
+    tools: 88.8
+    arts: 66.6
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
+- benchmark: jev-decision-index
   name: FlexDM-LoRA 2.1 · Gemma-4-31B
   engine: flexdm-lora-2.1-gemma-4-31b
   kind: LoRA
@@ -278,23 +298,23 @@ scores:
   licence: cc-by-sa-4.0
   licence_classe: null
 - benchmark: jev-decision-index
-  name: APUS Reflex 2.2 (27B)
-  engine: apus-reflex2.2-jd400
+  name: APUS Reflex 2.2 Think (27B)
+  engine: apus-reflex2.2-think
   kind: inference technique
   base_model: Qwen/Qwen3.8-27B
   params_b: 26.9
-  weights_url: https://huggingface.co/gump2049/APUS_Reflex2.2
+  weights_url: https://huggingface.co/gump2049/APUS-Reflex-2.2-Think
   code_url: null
-  score: 71.55
-  public: 73.91
+  score: 71.61
+  public: 74.45
   tie_band: 3
   coverage: 1
   domains:
-    knowledge: 63.8
-    language: 75.7
-    retrieval: 75.4
-    tools: 89.7
-    arts: 63.6
+    knowledge: 65.8
+    language: 75.6
+    retrieval: 75.5
+    tools: 89.6
+    arts: 64.1
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
@@ -315,6 +335,26 @@ scores:
     retrieval: 75.9
     tools: 87.2
     arts: 61.6
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
+  name: APUS Reflex 2.2 Loop (27B)
+  engine: apus-reflex2.2-loop
+  kind: inference technique
+  base_model: Qwen/Qwen3.8-27B
+  params_b: 27.0
+  weights_url: https://huggingface.co/gump2049/APUS-Reflex-2.2-Loop
+  code_url: null
+  score: 71.41
+  public: 74.01
+  tie_band: 3
+  coverage: 1
+  domains:
+    knowledge: 64.0
+    language: 75.8
+    retrieval: 75.6
+    tools: 89.8
+    arts: 63.3
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
@@ -376,23 +416,43 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
-  name: OneJev1.6g-31B
-  engine: onejev1.6g-31b
+  name: sleabhac (Qwen3.8 27B)
+  engine: sleabhac
   kind: full fine-tune
-  base_model: google/gemma-4-31B-it
-  params_b: 31.3
-  weights_url: https://huggingface.co/OmniJev/OneJev1.6g-31B
+  base_model: Qwen/Qwen3.8-27B
+  params_b: 27.4
+  weights_url: https://huggingface.co/plantwaterer/sleabhac
   code_url: null
-  score: 70.86
-  public: 69.82
+  score: 71.1
+  public: 71.97
   tie_band: 4
   coverage: 1
   domains:
-    knowledge: 58.9
-    language: 71.5
-    retrieval: 72.7
-    tools: 84.1
-    arts: 61.9
+    knowledge: 61.8
+    language: 71.7
+    retrieval: 76.1
+    tools: 88.6
+    arts: 60.4
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
+  name: IF-YFXJ-32B v2
+  engine: if-yfxj-32b-v2
+  kind: inference technique
+  base_model: google/gemma-4-31B-it
+  params_b: 31.3
+  weights_url: https://huggingface.co/peng12345/IF-YFXJ-32B-v2
+  code_url: null
+  score: 70.95
+  public: 73.32
+  tie_band: 4
+  coverage: 0.9987
+  domains:
+    knowledge: 62.3
+    language: 75.8
+    retrieval: 76.3
+    tools: 87.2
+    arts: 64.0
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
@@ -476,6 +536,26 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
+  name: Seligo2-31B
+  engine: seligo2-31b
+  kind: full fine-tune
+  base_model: google/gemma-4-31B-it
+  params_b: 31.3
+  weights_url: https://huggingface.co/OmniJev/Seligo2-31B
+  code_url: null
+  score: 70.21
+  public: 73.58
+  tie_band: 5
+  coverage: 1
+  domains:
+    knowledge: 61.6
+    language: 76.9
+    retrieval: 75.7
+    tools: 87.5
+    arts: 66.4
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
   name: vLLM-SR d3-ultra (Decision 3.0, 27B)
   engine: vllm-sr-d3-ultra
   kind: full fine-tune
@@ -493,6 +573,26 @@ scores:
     retrieval: 71.8
     tools: 87.8
     arts: 63.5
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
+  name: Saif 27B r3
+  engine: saif-27b-r3
+  kind: inference technique
+  base_model: Qwen/Qwen3.8-27B
+  params_b: 26.9
+  weights_url: https://huggingface.co/GyrTech/saif-27b-r3
+  code_url: null
+  score: 70.17
+  public: 78.25
+  tie_band: 5
+  coverage: 1
+  domains:
+    knowledge: 69.8
+    language: 80.7
+    retrieval: 78.9
+    tools: 90.3
+    arts: 70.2
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
@@ -535,6 +635,26 @@ scores:
     arts: 63.8
   licence: cc-by-nc-4.0
   licence_classe: non_commercial
+- benchmark: jev-decision-index
+  name: H2O Lightning 27B v2.0
+  engine: h2o-lightning-27b-v2.0
+  kind: full fine-tune
+  base_model: Qwen/Qwen3.8-27B
+  params_b: 27.8
+  weights_url: https://huggingface.co/h2oai/h2o-lightning-27b
+  code_url: null
+  score: 69.96
+  public: 70.92
+  tie_band: 5
+  coverage: 1
+  domains:
+    knowledge: 61.9
+    language: 73.2
+    retrieval: 68.0
+    tools: 88.0
+    arts: 62.7
+  licence: other
+  licence_classe: null
 - benchmark: jev-decision-index
   name: H2O Lightning 31B v1.3.0
   engine: h2o-lightning-31b-v1.3.0
@@ -655,6 +775,26 @@ scores:
     arts: 57.2
   licence: apache-2.0
   licence_classe: libre
+- benchmark: jev-decision-index
+  name: Starlord 27B v2.2 EVoD Preview
+  engine: starlord-27b-v2.2-evod-preview
+  kind: full fine-tune
+  base_model: Qwen/Qwen3.8-27B
+  params_b: 27.4
+  weights_url: https://huggingface.co/vincentjinchuan/Starlord-27B-v2.2-EVoD-preview
+  code_url: null
+  score: 68.91
+  public: 81.06
+  tie_band: 6
+  coverage: 1
+  domains:
+    knowledge: 82.8
+    language: 76.3
+    retrieval: 78.5
+    tools: 91.0
+    arts: 75.6
+  licence: cc-by-nc-nd-4.0
+  licence_classe: non_commercial
 - benchmark: jev-decision-index
   name: Starlord 27B v2.1 Preview
   engine: starlord-27b-v2.1-preview
@@ -892,6 +1032,24 @@ scores:
     tools: 85.9
     arts: 54.7
 - benchmark: jev-decision-index
+  name: SearchOne-27b v2
+  engine: searchone-27b-v2
+  kind: full fine-tune
+  base_model: Qwen/Qwen3.8-27B
+  params_b: 27.4
+  weights_url: https://huggingface.co/jun-axi-2024/SearchOne-27b-v2
+  code_url: null
+  score: 67.67
+  public: 71.7
+  tie_band: 7
+  coverage: 1
+  domains:
+    knowledge: 58.8
+    language: 75.1
+    retrieval: 73.2
+    tools: 89.0
+    arts: 61.6
+- benchmark: jev-decision-index
   name: MISA AI 2.0 Decision Plus · oak 1.1 (31B)
   engine: oak-1.1
   kind: full fine-tune
@@ -1047,6 +1205,8 @@ scores:
     retrieval: 66.9
     tools: 82.6
     arts: 51.0
+  licence: apache-2.0
+  licence_classe: libre
 - benchmark: jev-decision-index
   name: allec-oavg (Gemma 4 31B)
   engine: allec-oavg
@@ -1164,6 +1324,24 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
+  name: Jev 1.16
+  engine: jev
+  kind: hosted API
+  base_model: null
+  params_b: null
+  weights_url: null
+  code_url: null
+  score: 66.25
+  public: 64.57
+  tie_band: 9
+  coverage: 1
+  domains:
+    knowledge: 60.5
+    language: 63.3
+    retrieval: 65.8
+    tools: 79.9
+    arts: 47.9
+- benchmark: jev-decision-index
   name: Sloth-27B v1
   engine: sloth-27b-v1
   kind: full fine-tune
@@ -1259,24 +1437,6 @@ scores:
     retrieval: 65.1
     tools: 81.9
     arts: 54.2
-- benchmark: jev-decision-index
-  name: Celia 27B v1
-  engine: celia-27b-v1
-  kind: full fine-tune
-  base_model: Qwen/Qwen3.8-27B
-  params_b: 27.4
-  weights_url: https://huggingface.co/jun-axi-2024/Celia-27B-v1
-  code_url: null
-  score: 65.44
-  public: 70.24
-  tie_band: 10
-  coverage: 1
-  domains:
-    knowledge: 55.0
-    language: 73.3
-    retrieval: 76.1
-    tools: 84.6
-    arts: 63.7
 - benchmark: jev-decision-index
   name: Valen-Decision 1.5 27B
   engine: valen-1.5-27b
@@ -1425,7 +1585,7 @@ scores:
   code_url: null
   score: 64.4
   public: 60.46
-  tie_band: 11
+  tie_band: 10
   coverage: 1
   domains:
     knowledge: 48.2
@@ -1610,6 +1770,26 @@ scores:
     tools: 75.0
     arts: 41.4
 - benchmark: jev-decision-index
+  name: z3-flash weekly (2026-w51)
+  engine: z3-flash-weekly-w51
+  kind: LoRA
+  base_model: vllm-sr/d3-flash
+  params_b: 8.4
+  weights_url: https://huggingface.co/zils-ai/z3-flash-weekly
+  code_url: null
+  score: 62.6
+  public: 70.15
+  tie_band: 12
+  coverage: 1
+  domains:
+    knowledge: 55.2
+    language: 73.6
+    retrieval: 73.0
+    tools: 88.2
+    arts: 61.0
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
   name: GLiDE 9B
   engine: glide-9b
   kind: full fine-tune
@@ -1647,6 +1827,46 @@ scores:
     retrieval: 74.6
     tools: 87.9
     arts: 63.0
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
+  name: Starlord 9B v2.1 EVoD Preview
+  engine: starlord-9b-v2.1-evod-preview
+  kind: full fine-tune
+  base_model: Qwen/Qwen3.5-9B
+  params_b: 9.4
+  weights_url: https://huggingface.co/vincentjinchuan/Starlord-9B-v2.1-EVoD-preview
+  code_url: null
+  score: 62.23
+  public: 80.02
+  tie_band: 12
+  coverage: 1
+  domains:
+    knowledge: 81.4
+    language: 74.2
+    retrieval: 78.4
+    tools: 91.1
+    arts: 74.4
+  licence: cc-by-nc-nd-4.0
+  licence_classe: non_commercial
+- benchmark: jev-decision-index
+  name: Saif 9B r3
+  engine: saif-9b-r3
+  kind: inference technique
+  base_model: Qwen/Qwen3.5-9B
+  params_b: 9.0
+  weights_url: https://huggingface.co/GyrTech/saif-9b-r3
+  code_url: null
+  score: 62.18
+  public: 72.04
+  tie_band: 12
+  coverage: 1
+  domains:
+    knowledge: 57.1
+    language: 74.9
+    retrieval: 76.7
+    tools: 88.8
+    arts: 63.5
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
@@ -1788,26 +2008,6 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
-  name: Saif 9B r2
-  engine: saif-9b-r2
-  kind: full fine-tune
-  base_model: Qwen/Qwen3.5-9B
-  params_b: 9.0
-  weights_url: https://huggingface.co/GyrTech/saif-9b-r2
-  code_url: null
-  score: 61.29
-  public: 69.48
-  tie_band: 13
-  coverage: 1
-  domains:
-    knowledge: 52.2
-    language: 73.4
-    retrieval: 73.7
-    tools: 87.7
-    arts: 62.1
-  licence: apache-2.0
-  licence_classe: libre
-- benchmark: jev-decision-index
   name: Qwen Decision 27B noncausal LoRA
   engine: qwen-decision-27b-noncausal
   kind: LoRA + head
@@ -1889,7 +2089,7 @@ scores:
   licence_classe: null
 - benchmark: jev-decision-index
   name: Jev 1.14
-  engine: jev
+  engine: jev-1.14.0
   kind: hosted API
   base_model: null
   params_b: null
@@ -2142,6 +2342,26 @@ scores:
     tools: 75.1
     arts: 39.1
 - benchmark: jev-decision-index
+  name: Jina Decision v1 (26B-A4B)
+  engine: jina-decision-v1
+  kind: full fine-tune
+  base_model: google/gemma-4-26B-A4B-it
+  params_b: 25.8
+  weights_url: https://huggingface.co/jinaai/jina-decision-v1
+  code_url: null
+  score: 59.22
+  public: 69.74
+  tie_band: 15
+  coverage: 1
+  domains:
+    knowledge: 54.9
+    language: 71.8
+    retrieval: 76.2
+    tools: 85.9
+    arts: 60.6
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
+- benchmark: jev-decision-index
   name: Adjudex-9B v5
   engine: adjudex-9b-v5
   kind: full fine-tune
@@ -2297,6 +2517,46 @@ scores:
     retrieval: 69.1
     tools: 81.2
     arts: 57.3
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
+  name: z3-mini weekly (2026-w51)
+  engine: z3-mini-weekly-w51
+  kind: LoRA
+  base_model: vllm-sr/d3-mini
+  params_b: 4.5
+  weights_url: https://huggingface.co/zils-ai/z3-mini-weekly
+  code_url: null
+  score: 58.55
+  public: 65.95
+  tie_band: 16
+  coverage: 1
+  domains:
+    knowledge: 48.9
+    language: 71.5
+    retrieval: 69.3
+    tools: 83.3
+    arts: 57.3
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
+  name: Saif 4B r3
+  engine: saif-4b-r3
+  kind: inference technique
+  base_model: Qwen/Qwen3.5-4B
+  params_b: 4.2
+  weights_url: https://huggingface.co/GyrTech/saif-4b-r3
+  code_url: null
+  score: 58.48
+  public: 72.93
+  tie_band: 16
+  coverage: 1
+  domains:
+    knowledge: 57.5
+    language: 75.9
+    retrieval: 77.7
+    tools: 88.8
+    arts: 66.6
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
@@ -2715,8 +2975,6 @@ scores:
     retrieval: 74.7
     tools: 86.8
     arts: 58.7
-  licence: cc-by-nc-4.0
-  licence_classe: non_commercial
 - benchmark: jev-decision-index
   name: Valen-Decision 1.5 9B
   engine: valen-1.5-9b
@@ -2735,6 +2993,26 @@ scores:
     retrieval: 75.8
     tools: 88.3
     arts: 66.2
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
+  name: Boole 4B
+  engine: boole-4b
+  kind: full fine-tune
+  base_model: Qwen/Qwen3.5-4B
+  params_b: 4.2
+  weights_url: https://huggingface.co/wshobson/Boole-4B
+  code_url: null
+  score: 55.7
+  public: 66.27
+  tie_band: 19
+  coverage: 1
+  domains:
+    knowledge: 49.4
+    language: 66.1
+    retrieval: 75.5
+    tools: 86.1
+    arts: 55.4
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
@@ -2925,7 +3203,7 @@ scores:
   code_url: https://github.com/Mapika/decider
   score: 54.67
   public: 51.57
-  tie_band: 19
+  tie_band: 20
   coverage: 0.76
   domains:
     knowledge: 38.3
@@ -2994,6 +3272,26 @@ scores:
   licence: cc-by-nc-4.0
   licence_classe: non_commercial
 - benchmark: jev-decision-index
+  name: Verdin-4B v1.3
+  engine: verdin-4b-v1.3
+  kind: LoRA + head
+  base_model: Qwen/Qwen3.5-4B
+  params_b: 4.2
+  weights_url: https://huggingface.co/victorbennett/Verdin-4B-v1.3
+  code_url: null
+  score: 53.99
+  public: 73.6
+  tie_band: 20
+  coverage: 1
+  domains:
+    knowledge: 61.5
+    language: 75.0
+    retrieval: 75.1
+    tools: 88.4
+    arts: 71.2
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
+- benchmark: jev-decision-index
   name: chinese-decision-pointer-4b
   engine: chinese-decision-pointer-4b
   kind: LoRA + head
@@ -3043,7 +3341,7 @@ scores:
   code_url: null
   score: 53.68
   public: 64.78
-  tie_band: 20
+  tie_band: 21
   coverage: 0.9999
   domains:
     knowledge: 45.4
@@ -3063,7 +3361,7 @@ scores:
   code_url: null
   score: 53.62
   public: 52.28
-  tie_band: 20
+  tie_band: 21
   coverage: 1
   domains:
     knowledge: 35.5
@@ -3083,7 +3381,7 @@ scores:
   code_url: null
   score: 53.5
   public: 58.03
-  tie_band: 20
+  tie_band: 21
   coverage: 1
   domains:
     knowledge: 43.7
@@ -3091,46 +3389,6 @@ scores:
     retrieval: 67.9
     tools: 69.7
     arts: 45.6
-  licence: apache-2.0
-  licence_classe: libre
-- benchmark: jev-decision-index
-  name: Saif 4B v2.1
-  engine: saif-4b-v2.1
-  kind: full fine-tune
-  base_model: Qwen/Qwen3.5-4B
-  params_b: 4.2
-  weights_url: https://huggingface.co/GyrTechnology/saif-4b
-  code_url: null
-  score: 53.35
-  public: 62.94
-  tie_band: 21
-  coverage: 1
-  domains:
-    knowledge: 41.4
-    language: 68.1
-    retrieval: 68.6
-    tools: 83.7
-    arts: 56.0
-  licence: cc-by-nc-4.0
-  licence_classe: non_commercial
-- benchmark: jev-decision-index
-  name: Verdin-4B v1.2
-  engine: verdin-4b-v1.2
-  kind: full fine-tune
-  base_model: Qwen/Qwen3.5-4B
-  params_b: 4.2
-  weights_url: https://huggingface.co/victorbennett/Verdin-4B-v1.2
-  code_url: null
-  score: 53.12
-  public: 61.84
-  tie_band: 21
-  coverage: 1
-  domains:
-    knowledge: 43.6
-    language: 63.4
-    retrieval: 66.8
-    tools: 85.0
-    arts: 52.8
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
@@ -3243,7 +3501,7 @@ scores:
   code_url: null
   score: 52.76
   public: 61.25
-  tie_band: 21
+  tie_band: 22
   coverage: 1
   domains:
     knowledge: 47.9
@@ -3263,7 +3521,7 @@ scores:
   code_url: null
   score: 52.6
   public: 57.37
-  tie_band: 21
+  tie_band: 22
   coverage: 1
   domains:
     knowledge: 38.0
@@ -3283,7 +3541,7 @@ scores:
   code_url: null
   score: 52.55
   public: 51.4
-  tie_band: 21
+  tie_band: 22
   coverage: 1
   domains:
     knowledge: 31.4
@@ -3293,6 +3551,26 @@ scores:
     arts: 39.1
   licence: apache-2.0
   licence_classe: libre
+- benchmark: jev-decision-index
+  name: FlyAI-Decision-4B-Loop
+  engine: flyai-decision-4b-loop
+  kind: full fine-tune
+  base_model: Qwen/Qwen3.5-4B
+  params_b: 5.9
+  weights_url: https://huggingface.co/FlyaiLab/FlyAI-Decision-4B-Loop
+  code_url: null
+  score: 52.38
+  public: 65.03
+  tie_band: 22
+  coverage: 1
+  domains:
+    knowledge: 42.8
+    language: 69.0
+    retrieval: 74.7
+    tools: 85.3
+    arts: 55.7
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
 - benchmark: jev-decision-index
   name: Jeffan-4B-2010
   engine: jeffan-4b-2010
@@ -3331,6 +3609,26 @@ scores:
     retrieval: 73.0
     tools: 80.1
     arts: 58.5
+- benchmark: jev-decision-index
+  name: Piccolo 4B VL
+  engine: piccolo-4b-t1216
+  kind: full fine-tune
+  base_model: null
+  params_b: 4.7
+  weights_url: https://huggingface.co/agentscope-ai/Piccolo-4B-VL
+  code_url: null
+  score: 52.07
+  public: 57.36
+  tie_band: 22
+  coverage: 0.9999
+  domains:
+    knowledge: 40.3
+    language: 63.7
+    retrieval: 62.5
+    tools: 75.9
+    arts: 40.9
+  licence: apache-2.0
+  licence_classe: libre
 - benchmark: jev-decision-index
   name: LatentMesh Blitz 4B v1
   engine: latentmesh-blitz-4b-v1
@@ -3447,26 +3745,6 @@ scores:
     retrieval: 75.5
     tools: 87.5
     arts: 59.3
-  licence: apache-2.0
-  licence_classe: libre
-- benchmark: jev-decision-index
-  name: Piccolo 4B
-  engine: piccolo-4b
-  kind: full fine-tune
-  base_model: Qwen/Qwen3.5-4B
-  params_b: 4.7
-  weights_url: https://huggingface.co/agentscope-ai/Piccolo-4B
-  code_url: null
-  score: 50
-  public: 57.14
-  tie_band: 24
-  coverage: 1
-  domains:
-    knowledge: 40.0
-    language: 63.2
-    retrieval: 63.0
-    tools: 73.8
-    arts: 43.8
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
@@ -3743,6 +4021,26 @@ scores:
     retrieval: 61.7
     tools: 80.9
     arts: 40.8
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
+  name: Saif 2B r3
+  engine: saif-2b-r3
+  kind: inference technique
+  base_model: Qwen/Qwen3.5-2B
+  params_b: 1.9
+  weights_url: https://huggingface.co/GyrTech/saif-2b-r3
+  code_url: null
+  score: 47.69
+  public: 65.33
+  tie_band: 26
+  coverage: 1
+  domains:
+    knowledge: 44.1
+    language: 66.3
+    retrieval: 74.6
+    tools: 87.1
+    arts: 59.2
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
@@ -4956,6 +5254,26 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
+  name: Colibri-4B
+  engine: colibri-4b
+  kind: LoRA + head
+  base_model: Qwen/Qwen3.5-4B
+  params_b: 4.7
+  weights_url: https://huggingface.co/artinos/Colibri-4B
+  code_url: null
+  score: 36.53
+  public: 43.4
+  tie_band: 37
+  coverage: 0.9176
+  domains:
+    knowledge: 28.9
+    language: 43.3
+    retrieval: 56.5
+    tools: 65.0
+    arts: 15.5
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
   name: Decider 4B
   engine: decider-4b
   kind: full fine-tune
@@ -5056,6 +5374,46 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
+  name: Piccolo 2B VL
+  engine: piccolo-2b-t1216
+  kind: full fine-tune
+  base_model: null
+  params_b: 2.3
+  weights_url: https://huggingface.co/agentscope-ai/Piccolo-2B-VL
+  code_url: null
+  score: 35.29
+  public: 44.78
+  tie_band: 38
+  coverage: 0.9999
+  domains:
+    knowledge: 23.9
+    language: 50.3
+    retrieval: 53.1
+    tools: 65.9
+    arts: 29.1
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
+  name: z3-lite weekly (2026-w51)
+  engine: z3-lite-weekly-w51
+  kind: LoRA
+  base_model: vllm-sr/d3-lite
+  params_b: 0.9
+  weights_url: https://huggingface.co/zils-ai/z3-lite-weekly
+  code_url: null
+  score: 35.25
+  public: 52.75
+  tie_band: 38
+  coverage: 1
+  domains:
+    knowledge: 28.8
+    language: 56.0
+    retrieval: 65.2
+    tools: 72.8
+    arts: 44.6
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
   name: Jev-Style 2B v4.2
   engine: jev-style-2b-v4.2
   kind: full fine-tune
@@ -5093,6 +5451,26 @@ scores:
     retrieval: 42.5
     tools: 55.0
     arts: 17.9
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
+  name: Saif 0.8B r3
+  engine: saif-0.8b-r3
+  kind: inference technique
+  base_model: Qwen/Qwen3.5-0.8B
+  params_b: 0.8
+  weights_url: https://huggingface.co/GyrTech/saif-0.8b-r3
+  code_url: null
+  score: 34.71
+  public: 57.38
+  tie_band: 39
+  coverage: 1
+  domains:
+    knowledge: 31.3
+    language: 57.0
+    retrieval: 71.9
+    tools: 81.5
+    arts: 52.4
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
@@ -5608,26 +5986,6 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
-  name: Saif 0.8B Lightning v2
-  engine: saif-0.8b-lightning-v2
-  kind: full fine-tune
-  base_model: Qwen/Qwen3.5-0.8B
-  params_b: 0.8
-  weights_url: https://huggingface.co/GyrTechnology/saif-0.8b-lightning
-  code_url: null
-  score: 30.57
-  public: 53.65
-  tie_band: 43
-  coverage: 1
-  domains:
-    knowledge: 25.8
-    language: 53.7
-    retrieval: 67.6
-    tools: 78.7
-    arts: 51.9
-  licence: cc-by-nc-4.0
-  licence_classe: non_commercial
-- benchmark: jev-decision-index
   name: Crivo-Prumo 1B
   engine: crivo-prumo-1b
   kind: inference technique
@@ -5904,6 +6262,46 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
+  name: Herb-R 150M
+  engine: herb-r-150m
+  kind: full fine-tune
+  base_model: vllm-sr/vela3.1-pico-150m
+  params_b: 0.2
+  weights_url: https://huggingface.co/ericlewis/herb-r-150m
+  code_url: null
+  score: 28.14
+  public: 49.17
+  tie_band: 45
+  coverage: 1
+  domains:
+    knowledge: 23.3
+    language: 47.4
+    retrieval: 63.7
+    tools: 74.3
+    arts: 45.6
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
+  name: Kestrel 150M
+  engine: kestrel-150m
+  kind: full fine-tune
+  base_model: vllm-sr/vela3.1-pico-150m
+  params_b: 0.2
+  weights_url: https://huggingface.co/ericlewis/kestrel-150m
+  code_url: null
+  score: 27.81
+  public: 49.2
+  tie_band: 45
+  coverage: 1
+  domains:
+    knowledge: 22.9
+    language: 47.8
+    retrieval: 63.2
+    tools: 74.8
+    arts: 45.9
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
   name: Amber 0.4B v2
   engine: amber-0.4b-v2
   kind: full fine-tune
@@ -6082,6 +6480,26 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
+  name: Piccolo 0.8B VL
+  engine: piccolo-0.8b-t1216
+  kind: full fine-tune
+  base_model: null
+  params_b: 0.9
+  weights_url: https://huggingface.co/agentscope-ai/Piccolo-0.8B-VL
+  code_url: null
+  score: 25.81
+  public: 37.69
+  tie_band: 47
+  coverage: 0.9999
+  domains:
+    knowledge: 18.1
+    language: 41.0
+    retrieval: 48.9
+    tools: 57.3
+    arts: 21.4
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
   name: Saina Helm 2.0 v2
   engine: saina-helm-2-v2
   kind: LoRA + head
@@ -6142,23 +6560,23 @@ scores:
   licence: mit
   licence_classe: libre
 - benchmark: jev-decision-index
-  name: Herb 150M
-  engine: herb-150m
-  kind: full fine-tune
-  base_model: dmis-lab/UltraBERT-150M
-  params_b: 0.2
-  weights_url: https://huggingface.co/ericlewis/herb-150m
+  name: Colibri-2B
+  engine: colibri-2b
+  kind: LoRA
+  base_model: Qwen/Qwen3.5-2B
+  params_b: 2.3
+  weights_url: https://huggingface.co/artinos/Colibri-2B
   code_url: null
-  score: 24.8
-  public: 42.94
+  score: 24.79
+  public: 29.49
   tie_band: 48
   coverage: 1
   domains:
-    knowledge: 14.2
-    language: 45.4
-    retrieval: 65.5
-    tools: 61.7
-    arts: 31.3
+    knowledge: 13.4
+    language: 29.8
+    retrieval: 42.2
+    tools: 47.7
+    arts: 11.4
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
@@ -6301,6 +6719,26 @@ scores:
     arts: 16.8
   licence: cc-by-nc-4.0
   licence_classe: non_commercial
+- benchmark: jev-decision-index
+  name: SysOne-Micro v1
+  engine: sysone-micro-v1-e2
+  kind: full fine-tune
+  base_model: jhu-clsp/ettin-encoder-68m
+  params_b: 0.1
+  weights_url: https://huggingface.co/sulabhkatiyar/SysOne-Micro-v1
+  code_url: null
+  score: 22.82
+  public: 41.98
+  tie_band: 50
+  coverage: 0.9994
+  domains:
+    knowledge: 27.5
+    language: 32.9
+    retrieval: 54.0
+    tools: 61.3
+    arts: 43.3
+  licence: mit
+  licence_classe: libre
 - benchmark: jev-decision-index
   name: mini-jev
   engine: mini-jev
@@ -6851,6 +7289,26 @@ scores:
     retrieval: 22.1
     tools: 35.5
     arts: 3.8
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jev-decision-index
+  name: AFM Juri Lite 32M
+  engine: afm-juri-lite-32m
+  kind: full fine-tune
+  base_model: cross-encoder/ettin-reranker-32m-v1
+  params_b: 0.0
+  weights_url: https://huggingface.co/Aneurologic/afm-juri-lite-32m
+  code_url: null
+  score: 16.03
+  public: 34.48
+  tie_band: 56
+  coverage: 0.9995
+  domains:
+    knowledge: 6.8
+    language: 29.8
+    retrieval: 62.4
+    tools: 53.7
+    arts: 27.1
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jev-decision-index
@@ -7596,6 +8054,114 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
+  name: H2O-Lightning-27B v2.0 (JevBench mode)
+  engine: h2o-lightning-27b-v2.0-jevbench
+  board: open
+  weights_url: https://huggingface.co/h2oai/h2o-lightning-27b
+  score: 91.34
+  composite: 78.87
+  axes:
+    intelligence: 85.2
+    calibration: 97.5
+    speed: 90.8
+    cost: 56.5
+  usd_per_1000: 0.0456
+  price_estimated: true
+  p50_s: 0.319
+  measured_on: '2026-12-19'
+  licence: other
+  licence_classe: null
+- benchmark: jevbench
+  name: Qoder Decision 1 (formerly Starlord-27B-v2.4)
+  engine: starlord-27b-v2.4
+  board: open
+  weights_url: https://huggingface.co/xsdfasfgsa/Qoder-Decision-1
+  score: 91.33
+  composite: 77.63
+  axes:
+    intelligence: 84.2
+    calibration: 98.5
+    speed: 87.0
+    cost: 55.5
+  usd_per_1000: 0.049
+  price_estimated: true
+  p50_s: 0.373
+  measured_on: '2026-12-14'
+  licence: cc-by-nc-nd-4.0
+  licence_classe: non_commercial
+- benchmark: jevbench
+  name: Starlord-27B-v2.5
+  engine: starlord-27b-v2.5
+  board: open
+  weights_url: https://huggingface.co/xsdfasfgsa/Starlord-27B-v2.5
+  score: 91.16
+  composite: 77.76
+  axes:
+    intelligence: 83.3
+    calibration: 99.0
+    speed: 87.6
+    cost: 55.8
+  usd_per_1000: 0.048
+  price_estimated: true
+  p50_s: 0.371
+  measured_on: '2026-12-22'
+  licence: cc-by-nc-nd-4.0
+  licence_classe: non_commercial
+- benchmark: jevbench
+  name: Starlord-27B-v2.6.1-EVoD-preview
+  engine: starlord-27b-v2.6.1-evod-preview
+  board: open
+  weights_url: https://huggingface.co/vincentjinchuan/Starlord-27B-v2.6.1-EVoD-preview
+  score: 90.57
+  composite: 75.27
+  axes:
+    intelligence: 84.1
+    calibration: 97.0
+    speed: 84.8
+    cost: 52.2
+  usd_per_1000: 0.0632
+  price_estimated: true
+  p50_s: 0.391
+  measured_on: '2026-12-22'
+  licence: cc-by-nc-nd-4.0
+  licence_classe: non_commercial
+- benchmark: jevbench
+  name: Strands Decider v2 31B
+  engine: strands-decider-31b-gemma4-v2-2611
+  board: open
+  weights_url: https://huggingface.co/StrandsAgents/strands-decider-31B-gemma4-v2-2611
+  score: 90.43
+  composite: 78.56
+  axes:
+    intelligence: 85.3
+    calibration: 95.6
+    speed: 86.8
+    cost: 58.1
+  usd_per_1000: 0.0249
+  price_estimated: true
+  p50_s: 0.372
+  measured_on: null
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: UbiAgent Meteor v1.0 27B
+  engine: ubiagent-meteor-v1.0-27b
+  board: open
+  weights_url: https://huggingface.co/chiranko/UbiAgent-Meteor-v1.0-27B
+  score: 90.04
+  composite: 77.58
+  axes:
+    intelligence: 83.1
+    calibration: 97.0
+    speed: 87.8
+    cost: 56.1
+  usd_per_1000: 0.0469
+  price_estimated: true
+  p50_s: 0.401
+  measured_on: '2026-12-21'
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
+- benchmark: jevbench
   name: Torchcast Decision 31B v1.0
   engine: torchcast-decision-31b-v1.0
   board: open
@@ -7613,6 +8179,58 @@ scores:
   measured_on: '2026-10-27'
   licence: apache-2.0
   licence_classe: libre
+- benchmark: jevbench
+  name: Jev 1.16.0 (TypeSafe AI)
+  engine: jev-1.16.0
+  board: api
+  weights_url: https://docs.typesafe.ai/models
+  score: 89.37
+  composite: 79.41
+  axes:
+    intelligence: 79.3
+    calibration: 99.5
+    speed: 98.9
+    cost: 56.9
+  usd_per_1000: 0.0443
+  price_estimated: false
+  p50_s: 0.156
+  measured_on: '2026-12-17'
+- benchmark: jevbench
+  name: Starlord-27B-v2.2-preview
+  engine: starlord-27b-v2-2-preview
+  board: open
+  weights_url: https://huggingface.co/xsdfasfgsa/Starlord-27B-v2.2-preview
+  score: 89.32
+  composite: 76.16
+  axes:
+    intelligence: 85.1
+    calibration: 93.5
+    speed: 87.9
+    cost: 53.5
+  usd_per_1000: 0.0355
+  price_estimated: true
+  p50_s: 0.333
+  measured_on: null
+  licence: cc-by-nc-nd-4.0
+  licence_classe: non_commercial
+- benchmark: jevbench
+  name: IF-YFXJ-27B-v4
+  engine: if-yfxj-27b-v4
+  board: open
+  weights_url: https://huggingface.co/peng12345/IF-YFXJ-27B-v4
+  score: 88.54
+  composite: 78.02
+  axes:
+    intelligence: 77.1
+    calibration: 100
+    speed: 88.9
+    cost: 58.7
+  usd_per_1000: 0.0385
+  price_estimated: true
+  p50_s: 0.365
+  measured_on: '2026-12-23'
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
 - benchmark: jevbench
   name: MetaDecision-31B-Rain
   engine: metadecision-31b-rain
@@ -7650,6 +8268,42 @@ scores:
   licence: other
   licence_classe: null
 - benchmark: jevbench
+  name: PKU-KCL-Meteor-v1.5-27B
+  engine: pku-kcl-meteor-v1.5-27b
+  board: open
+  weights_url: https://huggingface.co/chiranko/PKU-KCL-Meteor-v1.5-27B
+  score: 87.44
+  composite: 76.26
+  axes:
+    intelligence: 78.1
+    calibration: 96.8
+    speed: 87.4
+    cost: 55.9
+  usd_per_1000: 0.0475
+  price_estimated: true
+  p50_s: 0.399
+  measured_on: '2026-12-23'
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
+- benchmark: jevbench
+  name: APUS-Reflex-2.2-Loop
+  engine: apus-reflex-2.2-loop
+  board: open
+  weights_url: https://huggingface.co/gump2049/APUS-Reflex-2.2-Loop
+  score: 87.17
+  composite: 75.23
+  axes:
+    intelligence: 77.9
+    calibration: 96.5
+    speed: 85.8
+    cost: 54.6
+  usd_per_1000: 0.0526
+  price_estimated: true
+  p50_s: 0.422
+  measured_on: '2026-12-23'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
   name: Karpo-Decision-31B
   engine: karpo_decision_31b
   board: open
@@ -7665,6 +8319,78 @@ scores:
   price_estimated: true
   p50_s: 0.314
   measured_on: '2026-11-10'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: GLiDE-27B
+  engine: glide-27b
+  board: open
+  weights_url: https://huggingface.co/fastino/GLiDE-27B
+  score: 87.11
+  composite: 76.05
+  axes:
+    intelligence: 76.6
+    calibration: 97.6
+    speed: 85.5
+    cost: 56.8
+  usd_per_1000: 0.0444
+  price_estimated: true
+  p50_s: 0.486
+  measured_on: '2026-12-23'
+  licence: other
+  licence_classe: null
+- benchmark: jevbench
+  name: IF-YFXJ-32B-v2
+  engine: if-yfxj-32b-v2
+  board: open
+  weights_url: https://huggingface.co/peng12345/IF-YFXJ-32B-v2
+  score: 87.08
+  composite: 75.58
+  axes:
+    intelligence: 76.5
+    calibration: 97.7
+    speed: 86.6
+    cost: 55.3
+  usd_per_1000: 0.0497
+  price_estimated: true
+  p50_s: 0.439
+  measured_on: '2026-12-23'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: APUS-Reflex-v2.3
+  engine: apus-reflex-v2.3
+  board: open
+  weights_url: https://huggingface.co/gump2049/APUS-Reflex-v2.3
+  score: 86.5
+  composite: 74.47
+  axes:
+    intelligence: 76.5
+    calibration: 96.5
+    speed: 87.6
+    cost: 53.0
+  usd_per_1000: 0.0595
+  price_estimated: true
+  p50_s: 0.381
+  measured_on: null
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: Vera Large 3o
+  engine: vera-large-3o
+  board: open
+  weights_url: https://huggingface.co/scar-ai/vera-large-3o
+  score: 86.38
+  composite: 75.42
+  axes:
+    intelligence: 76.3
+    calibration: 96.4
+    speed: 84.7
+    cost: 56.3
+  usd_per_1000: 0.0461
+  price_estimated: true
+  p50_s: 0.579
+  measured_on: null
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
@@ -7684,6 +8410,78 @@ scores:
   p50_s: 0.202
   measured_on: '2026-10-16'
 - benchmark: jevbench
+  name: WeMM-JEV (Rover00)
+  engine: wemm-jev
+  board: open
+  weights_url: https://huggingface.co/Rover00/WeMM-JEV
+  score: 86.29
+  composite: 78.35
+  axes:
+    intelligence: 78.3
+    calibration: 94.3
+    speed: 88.1
+    cost: 61.3
+  usd_per_1000: 0.0196
+  price_estimated: true
+  p50_s: 0.323
+  measured_on: '2026-10-29'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: Starlord-27B-v2.7
+  engine: starlord-27b-v2.7
+  board: open
+  weights_url: https://huggingface.co/xsdfasfgsa/Starlord-27B-v2.7
+  score: 86.26
+  composite: 76.69
+  axes:
+    intelligence: 79.9
+    calibration: 92.6
+    speed: 88.7
+    cost: 56.9
+  usd_per_1000: 0.0442
+  price_estimated: true
+  p50_s: 0.338
+  measured_on: '2026-12-23'
+  licence: cc-by-nc-nd-4.0
+  licence_classe: non_commercial
+- benchmark: jevbench
+  name: kudhab
+  engine: kudhab
+  board: open
+  weights_url: https://huggingface.co/plantwaterer/kudhab
+  score: 85.97
+  composite: 75.22
+  axes:
+    intelligence: 72.5
+    calibration: 99.4
+    speed: 88.1
+    cost: 55.6
+  usd_per_1000: 0.0487
+  price_estimated: true
+  p50_s: 0.383
+  measured_on: '2026-12-18'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: Jeff-1.1-Large (jgeuter)
+  engine: jeff_1_1_large
+  board: open
+  weights_url: https://huggingface.co/jgeuter/Jeff-1.1-Large
+  score: 85.85
+  composite: 73.59
+  axes:
+    intelligence: 81.6
+    calibration: 90.1
+    speed: 72.2
+    cost: 58.3
+  usd_per_1000: 0.0245
+  price_estimated: true
+  p50_s: 0.361
+  measured_on: '2026-10-27'
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
+- benchmark: jevbench
   name: Super Decider (thinking)
   engine: singularity-super-decider-thinking
   board: api
@@ -7699,6 +8497,60 @@ scores:
   price_estimated: false
   p50_s: 0.888
   measured_on: '2026-10-21'
+- benchmark: jevbench
+  name: Starlord-27B-v2.8
+  engine: starlord-27b-v2.8
+  board: open
+  weights_url: https://huggingface.co/xsdfasfgsa/Starlord-27B-v2.8
+  score: 85.6
+  composite: 75.82
+  axes:
+    intelligence: 78.8
+    calibration: 92.4
+    speed: 88.1
+    cost: 55.9
+  usd_per_1000: 0.0477
+  price_estimated: true
+  p50_s: 0.356
+  measured_on: '2026-12-23'
+  licence: cc-by-nc-nd-4.0
+  licence_classe: non_commercial
+- benchmark: jevbench
+  name: bison-1
+  engine: bison-1
+  board: api
+  weights_url: https://huggingface.co/baselabs/bison-1
+  score: 85.55
+  composite: 74.55
+  axes:
+    intelligence: 78.1
+    calibration: 93.0
+    speed: 90.6
+    cost: 52.5
+  usd_per_1000: 0.0384
+  price_estimated: true
+  p50_s: 0.251
+  measured_on: '2026-11-21'
+  licence: other
+  licence_classe: null
+- benchmark: jevbench
+  name: MetaDecision-31B-Rain-v3.2
+  engine: metadecision-31b-rain-v3.2
+  board: open
+  weights_url: https://huggingface.co/MeTask-Rain/MetaDecision-31B-Rain-v3.2
+  score: 85.48
+  composite: 75.07
+  axes:
+    intelligence: 74.4
+    calibration: 96.6
+    speed: 85.6
+    cost: 56.2
+  usd_per_1000: 0.0467
+  price_estimated: true
+  p50_s: 0.463
+  measured_on: '2026-12-23'
+  licence: apache-2.0
+  licence_classe: libre
 - benchmark: jevbench
   name: baselabs mammoth-1 (27B)
   engine: mammoth-1
@@ -7718,6 +8570,24 @@ scores:
   licence: other
   licence_classe: null
 - benchmark: jevbench
+  name: Sage-Decision-1.5-27B
+  engine: sage-decision-1.5-27b
+  board: open
+  weights_url: https://huggingface.co/internlm/Sage-Decision-1.5-27B
+  score: 85.22
+  composite: 75.03
+  axes:
+    intelligence: 70.4
+    calibration: 100
+    speed: 87.3
+    cost: 56.6
+  usd_per_1000: 0.0452
+  price_estimated: true
+  p50_s: 0.406
+  measured_on: '2026-12-16'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
   name: KnowLine 31B-Gen1
   engine: knowline-31b-gen1
   board: open
@@ -7735,6 +8605,58 @@ scores:
   measured_on: '2026-10-24'
   licence: apache-2.0
   licence_classe: libre
+- benchmark: jevbench
+  name: T-Decision-1-27B
+  engine: t-decision-1-27b
+  board: open
+  weights_url: https://huggingface.co/t-tech/T-Decision-1-27B
+  score: 85.06
+  composite: 77.16
+  axes:
+    intelligence: 75.9
+    calibration: 94.2
+    speed: 89.7
+    cost: 59.2
+  usd_per_1000: 0.0371
+  price_estimated: true
+  p50_s: 0.32
+  measured_on: '2026-12-18'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: SubQ Snap 1.3
+  engine: subq-snap-1.3
+  board: api
+  weights_url: https://subq.ai
+  score: 85.05
+  composite: 77.81
+  axes:
+    intelligence: 75.5
+    calibration: 94.6
+    speed: 93.8
+    cost: 59.1
+  usd_per_1000: 0.0374
+  price_estimated: false
+  p50_s: 0.263
+  measured_on: '2026-12-08'
+- benchmark: jevbench
+  name: Starlord-27B-v2.6
+  engine: starlord-27b-v2.6
+  board: open
+  weights_url: https://huggingface.co/xsdfasfgsa/Starlord-27B-v2.6
+  score: 84.94
+  composite: 75.52
+  axes:
+    intelligence: 78.2
+    calibration: 91.7
+    speed: 87.9
+    cost: 55.9
+  usd_per_1000: 0.0477
+  price_estimated: true
+  p50_s: 0.333
+  measured_on: '2026-12-23'
+  licence: cc-by-nc-nd-4.0
+  licence_classe: non_commercial
 - benchmark: jevbench
   name: Sieve-31B-v3
   engine: sieve-31b-v3
@@ -7822,6 +8744,24 @@ scores:
   p50_s: 0.357
   measured_on: '2026-10-22'
 - benchmark: jevbench
+  name: pplx-decider-v1.3
+  engine: pplx-decider-v1.3
+  board: open
+  weights_url: https://huggingface.co/perplexity-ai/pplx-decider-v1.3
+  score: 84.42
+  composite: 75.94
+  axes:
+    intelligence: 74.3
+    calibration: 94.5
+    speed: 85.7
+    cost: 58.9
+  usd_per_1000: 0.0378
+  price_estimated: true
+  p50_s: 0.486
+  measured_on: '2026-12-18'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
   name: H2O-Lightning-31B v1.0.7 (H2O.ai, Gemma-4-31B-it fine-tune, vLLM + h2oai overlay, one-engine FP8
     profile, self-hosted)
   engine: h2o-lightning-31b
@@ -7857,6 +8797,40 @@ scores:
   p50_s: 0.254
   measured_on: '2026-10-21'
 - benchmark: jevbench
+  name: VisionJEV 1.0.0
+  engine: visionjev-1.0.0-27b
+  board: open
+  weights_url: https://huggingface.co/taoszhang/VisionJEV
+  score: 84.18
+  composite: 76.83
+  axes:
+    intelligence: 75.9
+    calibration: 92.5
+    speed: 84.8
+    cost: 61.4
+  usd_per_1000: 0.0193
+  price_estimated: true
+  p50_s: 0.453
+  measured_on: '2026-10-29'
+- benchmark: jevbench
+  name: SingVL S1 27B
+  engine: singvl-s1-27b
+  board: open
+  weights_url: https://huggingface.co/inclusionAI/SingVL_S1_27B
+  score: 84.18
+  composite: 76.03
+  axes:
+    intelligence: 71.2
+    calibration: 97.1
+    speed: 88.2
+    cost: 59.0
+  usd_per_1000: 0.0375
+  price_estimated: true
+  p50_s: 0.359
+  measured_on: '2026-12-24'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
   name: SubQ Snap 1.2
   engine: subq-snap-1.2
   board: api
@@ -7873,6 +8847,24 @@ scores:
   p50_s: 0.436
   measured_on: '2026-11-12'
 - benchmark: jevbench
+  name: Stealth-Sheep-27B
+  engine: stealth-sheep-27b
+  board: open
+  weights_url: https://huggingface.co/yabel/stealth-sheep-27b
+  score: 83.65
+  composite: 74.48
+  axes:
+    intelligence: 71.7
+    calibration: 95.6
+    speed: 87.6
+    cost: 55.9
+  usd_per_1000: 0.0475
+  price_estimated: true
+  p50_s: 0.39
+  measured_on: '2026-12-23'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
   name: Piccolo 27B (agentscope-ai)
   engine: piccolo-27b
   board: open
@@ -7888,6 +8880,24 @@ scores:
   price_estimated: true
   p50_s: 0.604
   measured_on: '2026-10-30'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: AutoTrust Decider Pro Vision 27B v1.1
+  engine: autotrust-decider-pro-vision-27b-v1.1
+  board: open
+  weights_url: https://huggingface.co/autotrust/AutoTrust-Decider-Pro-Vision-27B-v1.1
+  score: 83.54
+  composite: 77.67
+  axes:
+    intelligence: 75.1
+    calibration: 92.0
+    speed: 88.8
+    cost: 62.3
+  usd_per_1000: 0.0291
+  price_estimated: true
+  p50_s: 0.356
+  measured_on: '2026-12-24'
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
@@ -8033,6 +9043,24 @@ scores:
   p50_s: 0.469
   measured_on: '2026-10-22'
 - benchmark: jevbench
+  name: MetaDecision-12B-Rain
+  engine: metadecision-12b-rain
+  board: open
+  weights_url: https://huggingface.co/MeTask-Rain/MetaDecision-12B-Rain
+  score: 81.91
+  composite: 74.35
+  axes:
+    intelligence: 64.7
+    calibration: 99.1
+    speed: 79.9
+    cost: 63.5
+  usd_per_1000: 0.0266
+  price_estimated: true
+  p50_s: 0.302
+  measured_on: '2026-12-23'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
   name: Jeff-1.1-Medium (jgeuter)
   engine: jeff_1_1_medium
   board: open
@@ -8051,6 +9079,24 @@ scores:
   licence: cc-by-nc-4.0
   licence_classe: non_commercial
 - benchmark: jevbench
+  name: Valen-Decision-1.5-27B
+  engine: valen-decision-1.5-27b
+  board: open
+  weights_url: https://huggingface.co/Valen-Team/Valen-Decision-1.5-27B
+  score: 81.8
+  composite: 73.96
+  axes:
+    intelligence: 68.8
+    calibration: 94.8
+    speed: 84.0
+    cost: 58.5
+  usd_per_1000: 0.0391
+  price_estimated: true
+  p50_s: 0.619
+  measured_on: '2026-12-18'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
   name: Arcbright Elf 1 31B
   engine: arcbright-elf-1-31b
   board: open
@@ -8066,6 +9112,24 @@ scores:
   price_estimated: true
   p50_s: 0.273
   measured_on: '2026-10-22'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: Strands Decider v2 26B-A4B
+  engine: strands-decider-26b-a4b-gemma4-v2-2611
+  board: open
+  weights_url: https://huggingface.co/StrandsAgents/strands-decider-26B-A4B-gemma4-v2-2611
+  score: 81.75
+  composite: 80.74
+  axes:
+    intelligence: 72.8
+    calibration: 90.7
+    speed: 88.5
+    cost: 74.2
+  usd_per_1000: 0.0073
+  price_estimated: true
+  p50_s: 0.351
+  measured_on: null
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
@@ -8175,6 +9239,24 @@ scores:
   licence: cc-by-nc-4.0
   licence_classe: non_commercial
 - benchmark: jevbench
+  name: Starlord-4B-v2.6-EVoD-preview
+  engine: starlord-4b-v2.6-evod-preview
+  board: open
+  weights_url: https://huggingface.co/vincentjinchuan/Starlord-4B-v2.6-EVoD-preview
+  score: 81.5
+  composite: 73.21
+  axes:
+    intelligence: 71.6
+    calibration: 91.4
+    speed: 78.2
+    cost: 59.0
+  usd_per_1000: 0.0376
+  price_estimated: true
+  p50_s: 0.264
+  measured_on: '2026-12-20'
+  licence: cc-by-nc-nd-4.0
+  licence_classe: non_commercial
+- benchmark: jevbench
   name: SubQ Snap (preview, SubQ)
   engine: subq-snap-preview
   board: api
@@ -8227,6 +9309,60 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
+  name: VLX-Decide-1.0-27B
+  engine: vlx-decide-1.0-27b
+  board: open
+  weights_url: https://huggingface.co/omlab/VLX-Decide-1.0-27B
+  score: 81.05
+  composite: 73.15
+  axes:
+    intelligence: 73.0
+    calibration: 89.1
+    speed: 84.8
+    cost: 55.7
+  usd_per_1000: 0.0485
+  price_estimated: true
+  p50_s: 0.517
+  measured_on: null
+  licence: other
+  licence_classe: null
+- benchmark: jevbench
+  name: Qoder Decision Lite 1 (formerly Starlord-4B-v2.4)
+  engine: starlord-4b-v2.4
+  board: open
+  weights_url: https://huggingface.co/xsdfasfgsa/Qoder-Decision-Lite-1
+  score: 81.01
+  composite: 82.06
+  axes:
+    intelligence: 70.3
+    calibration: 91.8
+    speed: 93.9
+    cost: 77.1
+  usd_per_1000: 0.0094
+  price_estimated: true
+  p50_s: 0.22
+  measured_on: '2026-12-15'
+  licence: cc-by-nc-nd-4.0
+  licence_classe: non_commercial
+- benchmark: jevbench
+  name: groundhog-1
+  engine: groundhog-1
+  board: api
+  weights_url: https://huggingface.co/baselabs/groundhog-1
+  score: 80.94
+  composite: 72.79
+  axes:
+    intelligence: 68.5
+    calibration: 93.3
+    speed: 90.5
+    cost: 53.7
+  usd_per_1000: 0.0348
+  price_estimated: true
+  p50_s: 0.25
+  measured_on: '2026-11-21'
+  licence: other
+  licence_classe: null
+- benchmark: jevbench
   name: Turion Jev 31B
   engine: turion-jev-31b
   board: open
@@ -8263,6 +9399,24 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
+  name: KnowLine 12B-Gen1
+  engine: knowline-12b-gen1
+  board: open
+  weights_url: https://huggingface.co/PelaAI/KnowLine-12B-Gen1
+  score: 80.82
+  composite: 74.36
+  axes:
+    intelligence: 64.7
+    calibration: 96.9
+    speed: 88.5
+    cost: 59.8
+  usd_per_1000: 0.0354
+  price_estimated: true
+  p50_s: 0.381
+  measured_on: '2026-12-18'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
   name: allec-oavg (plantwaterer; commercially restricted)
   engine: allec-oavg
   board: open
@@ -8281,6 +9435,60 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
+  name: H2O-Lightning-4B v2.0
+  engine: h2o-lightning-4b-v2.0
+  board: open
+  weights_url: https://huggingface.co/h2oai/h2o-lightning-4b
+  score: 80.8
+  composite: 80.32
+  axes:
+    intelligence: 68.2
+    calibration: 93.4
+    speed: 93.3
+    cost: 72.9
+  usd_per_1000: 0.0129
+  price_estimated: true
+  p50_s: 0.255
+  measured_on: '2026-12-17'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: Jeffan-27B-1211
+  engine: jeffan-27b-1211
+  board: open
+  weights_url: https://huggingface.co/tattrongvu/Jeffan-27B-1211
+  score: 80.72
+  composite: 73.72
+  axes:
+    intelligence: 66.3
+    calibration: 95.2
+    speed: 86.9
+    cost: 58.3
+  usd_per_1000: 0.0397
+  price_estimated: true
+  p50_s: 0.445
+  measured_on: '2026-12-23'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: Kai-Decider-31B-Gemma4
+  engine: kai-decider-31b-gemma4
+  board: open
+  weights_url: https://huggingface.co/kroonen-ai/kai-decider-31b-gemma4
+  score: 80.51
+  composite: 72.72
+  axes:
+    intelligence: 65.1
+    calibration: 95.9
+    speed: 87.5
+    cost: 56.2
+  usd_per_1000: 0.0466
+  price_estimated: true
+  p50_s: 0.357
+  measured_on: '2026-12-07'
+  licence: other
+  licence_classe: null
+- benchmark: jevbench
   name: d1-ultra (Liquid AI)
   engine: liquid-d1-ultra
   board: api
@@ -8296,6 +9504,24 @@ scores:
   price_estimated: true
   p50_s: 0.231
   measured_on: '2026-10-15'
+- benchmark: jevbench
+  name: FlyAI Decision 27B
+  engine: flyai-decision-27b
+  board: open
+  weights_url: https://huggingface.co/FlyaiLab/FlyAI-Decision-27B
+  score: 80.44
+  composite: 76.05
+  axes:
+    intelligence: 68.2
+    calibration: 92.7
+    speed: 89.6
+    cost: 62.5
+  usd_per_1000: 0.0286
+  price_estimated: true
+  p50_s: 0.335
+  measured_on: '2026-12-24'
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
 - benchmark: jevbench
   name: torchcast-decision-27b (Torchcast AI, Qwen3.8-27B fine-tune)
   engine: torchcast-decision-27b
@@ -8314,6 +9540,96 @@ scores:
   measured_on: null
   licence: cc-by-nc-4.0
   licence_classe: non_commercial
+- benchmark: jevbench
+  name: H2O-Lightning-4B v2.0 (JevBench mode)
+  engine: h2o-lightning-4b-v2.0-jevbench
+  board: open
+  weights_url: https://huggingface.co/h2oai/h2o-lightning-4b
+  score: 80.21
+  composite: 81.77
+  axes:
+    intelligence: 66.8
+    calibration: 93.6
+    speed: 95.7
+    cost: 78.0
+  usd_per_1000: 0.0087
+  price_estimated: true
+  p50_s: 0.208
+  measured_on: '2026-12-17'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: SearchJev-27B
+  engine: searchjev-27b
+  board: open
+  weights_url: https://huggingface.co/SearchJev/SearchJev-27B
+  score: 80.21
+  composite: 72.58
+  axes:
+    intelligence: 66.3
+    calibration: 94.1
+    speed: 87.6
+    cost: 55.6
+  usd_per_1000: 0.0488
+  price_estimated: true
+  p50_s: 0.406
+  measured_on: '2026-12-20'
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
+- benchmark: jevbench
+  name: Drex Max v1 (open weights)
+  engine: drex-max-v1-open
+  board: open
+  weights_url: https://huggingface.co/nace-ai/drex-max-v1
+  score: 79.98
+  composite: 73.5
+  axes:
+    intelligence: 74.3
+    calibration: 85.6
+    speed: 87.4
+    cost: 56.0
+  usd_per_1000: 0.0473
+  price_estimated: true
+  p50_s: 0.399
+  measured_on: '2026-12-24'
+  licence: other
+  licence_classe: null
+- benchmark: jevbench
+  name: Starlord-4B-v2.6.1-EVoD-preview
+  engine: starlord-4b-v2.6.1-evod-preview
+  board: open
+  weights_url: https://huggingface.co/vincentjinchuan/Starlord-4B-v2.6.1-EVoD-preview
+  score: 79.95
+  composite: 72.79
+  axes:
+    intelligence: 68.7
+    calibration: 91.2
+    speed: 79.7
+    cost: 59.2
+  usd_per_1000: 0.0369
+  price_estimated: true
+  p50_s: 0.248
+  measured_on: '2026-12-22'
+  licence: cc-by-nc-nd-4.0
+  licence_classe: non_commercial
+- benchmark: jevbench
+  name: Saif 27B r3
+  engine: saif-27b-r3
+  board: open
+  weights_url: https://huggingface.co/GyrTech/saif-27b-r3
+  score: 79.9
+  composite: 75.15
+  axes:
+    intelligence: 75.3
+    calibration: 84.5
+    speed: 88.8
+    cost: 59.4
+  usd_per_1000: 0.0366
+  price_estimated: true
+  p50_s: 0.358
+  measured_on: '2026-12-24'
+  licence: apache-2.0
+  licence_classe: libre
 - benchmark: jevbench
   name: Decision-King v1.1 (xsdfasfgsa)
   engine: decision-king-v1.1
@@ -8419,6 +9735,42 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
+  name: Nirnaya Turbo 1.0
+  engine: nirnaya-turbo-1.0
+  board: open
+  weights_url: https://huggingface.co/Darkrider/nirnaya-turbo-1.0
+  score: 79.44
+  composite: 76.12
+  axes:
+    intelligence: 62.6
+    calibration: 96.2
+    speed: 91.9
+    cost: 65.3
+  usd_per_1000: 0.0232
+  price_estimated: true
+  p50_s: 0.276
+  measured_on: '2026-12-23'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: Starlord-4B-v2.5
+  engine: starlord-4b-v2.5
+  board: open
+  weights_url: https://huggingface.co/xsdfasfgsa/Starlord-4B-v2.5
+  score: 79.37
+  composite: 81.79
+  axes:
+    intelligence: 67.5
+    calibration: 91.2
+    speed: 96.4
+    cost: 78.4
+  usd_per_1000: 0.0085
+  price_estimated: true
+  p50_s: 0.185
+  measured_on: '2026-12-23'
+  licence: cc-by-nc-nd-4.0
+  licence_classe: non_commercial
+- benchmark: jevbench
   name: Kev 27B (Kev 1.0, Qwen3.8-27B)
   engine: kev-27b
   board: open
@@ -8455,6 +9807,24 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
+  name: PKU-KCL-Meteor-v1.5-9B
+  engine: pku-kcl-meteor-v1.5-9b
+  board: open
+  weights_url: https://huggingface.co/chiranko/PKU-KCL-Meteor-v1.5-9B
+  score: 78.86
+  composite: 76.85
+  axes:
+    intelligence: 63.2
+    calibration: 94.5
+    speed: 93.4
+    cost: 66.9
+  usd_per_1000: 0.0205
+  price_estimated: true
+  p50_s: 0.235
+  measured_on: '2026-12-23'
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
+- benchmark: jevbench
   name: Myles-G 31B (Launchables)
   engine: launchables-myles-g-31b
   board: api
@@ -8489,6 +9859,24 @@ scores:
   licence: cc-by-nc-4.0
   licence_classe: non_commercial
 - benchmark: jevbench
+  name: Sage-Decision-1.5-9B
+  engine: sage-decision-1.5-9b
+  board: open
+  weights_url: https://huggingface.co/internlm/Sage-Decision-1.5-9B
+  score: 78.77
+  composite: 76.65
+  axes:
+    intelligence: 61.5
+    calibration: 96.0
+    speed: 93.3
+    cost: 67.6
+  usd_per_1000: 0.0194
+  price_estimated: true
+  p50_s: 0.251
+  measured_on: '2026-12-16'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
   name: Sage 1.3.0 (Levanto Labs)
   engine: sage-1.3.0
   board: api
@@ -8505,6 +9893,24 @@ scores:
   p50_s: 0.171
   measured_on: null
 - benchmark: jevbench
+  name: GLiDE-9B
+  engine: glide-9b
+  board: open
+  weights_url: https://huggingface.co/fastino/GLiDE-9B
+  score: 78.57
+  composite: 75.66
+  axes:
+    intelligence: 61.1
+    calibration: 96.1
+    speed: 92.1
+    cost: 65.7
+  usd_per_1000: 0.0225
+  price_estimated: true
+  p50_s: 0.263
+  measured_on: '2026-12-23'
+  licence: other
+  licence_classe: null
+- benchmark: jevbench
   name: Gemini Decision 1
   engine: gemini-decision-1
   board: api
@@ -8520,6 +9926,24 @@ scores:
   price_estimated: false
   p50_s: 0.234
   measured_on: '2026-11-11'
+- benchmark: jevbench
+  name: Strands Decider v2 12B
+  engine: strands-decider-12b-gemma4-v2-2611
+  board: open
+  weights_url: https://huggingface.co/StrandsAgents/strands-decider-12B-gemma4-v2-2611
+  score: 78.41
+  composite: 78.03
+  axes:
+    intelligence: 66.3
+    calibration: 90.5
+    speed: 90.8
+    cost: 70.9
+  usd_per_1000: 0.0094
+  price_estimated: true
+  p50_s: 0.251
+  measured_on: null
+  licence: apache-2.0
+  licence_classe: libre
 - benchmark: jevbench
   name: Bobcat 1.3 (Gemma 4 31B)
   engine: bobcat-1.3
@@ -8539,6 +9963,42 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
+  name: OneJev1.6-27B
+  engine: onejev1.6-27b
+  board: open
+  weights_url: https://huggingface.co/OmniJev/OneJev1.6-27B
+  score: 77.65
+  composite: 71.68
+  axes:
+    intelligence: 58.8
+    calibration: 96.5
+    speed: 88.8
+    cost: 58.2
+  usd_per_1000: 0.0399
+  price_estimated: true
+  p50_s: 0.353
+  measured_on: '2026-12-24'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: Darwin-27B-RSI-Decision
+  engine: darwin-27b-rsi-decision
+  board: open
+  weights_url: https://huggingface.co/FINAL-Bench/Darwin-27B-RSI-Decision
+  score: 77.64
+  composite: 72.39
+  axes:
+    intelligence: 62.8
+    calibration: 92.5
+    speed: 87.7
+    cost: 58.4
+  usd_per_1000: 0.0393
+  price_estimated: true
+  p50_s: 0.388
+  measured_on: '2026-12-23'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
   name: deck-31B (krishna765, frozen Gemma-4-31B-it, TorchAO FP8 dynamic)
   engine: deck31b
   board: open
@@ -8554,6 +10014,24 @@ scores:
   price_estimated: true
   p50_s: 0.411
   measured_on: null
+- benchmark: jevbench
+  name: Diorite G4 31B v1.0
+  engine: diorite-g4-31b-v1.0
+  board: open
+  weights_url: https://huggingface.co/Leucodiorite/Diorite-G4-31B-v1.0
+  score: 77.54
+  composite: 70.94
+  axes:
+    intelligence: 58.9
+    calibration: 96.2
+    speed: 87.0
+    cost: 57.1
+  usd_per_1000: 0.0435
+  price_estimated: true
+  p50_s: 0.378
+  measured_on: '2026-12-24'
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
 - benchmark: jevbench
   name: Torchcast Decision 4B (v1.3)
   engine: torchcast-decision-4b-v1.3
@@ -8591,6 +10069,42 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
+  name: T-Decision-1-9B
+  engine: t-decision-1-9b
+  board: open
+  weights_url: https://huggingface.co/t-tech/T-Decision-1-9B
+  score: 77.48
+  composite: 77.6
+  axes:
+    intelligence: 63.0
+    calibration: 91.9
+    speed: 94.8
+    cost: 70.2
+  usd_per_1000: 0.0159
+  price_estimated: true
+  p50_s: 0.219
+  measured_on: '2026-12-18'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: UbiAgent Meteor v1.0 9B
+  engine: ubiagent-meteor-v1.0-9b
+  board: open
+  weights_url: https://huggingface.co/chiranko/UbiAgent-Meteor-v1.0-9B
+  score: 77.46
+  composite: 76.24
+  axes:
+    intelligence: 62.0
+    calibration: 92.9
+    speed: 93.8
+    cost: 67.1
+  usd_per_1000: 0.0202
+  price_estimated: true
+  p50_s: 0.236
+  measured_on: '2026-12-21'
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
+- benchmark: jevbench
   name: Microsoft-Decision-1 (updated weights, Oct 2026)
   engine: microsoft-decision-1-r2
   board: api
@@ -8606,6 +10120,24 @@ scores:
   price_estimated: false
   p50_s: 0.319
   measured_on: '2026-10-28'
+- benchmark: jevbench
+  name: Jeffan-9B-1211
+  engine: jeffan-9b-1211
+  board: open
+  weights_url: https://huggingface.co/tattrongvu/Jeffan-9B-1211
+  score: 77.44
+  composite: 74.87
+  axes:
+    intelligence: 60.3
+    calibration: 94.5
+    speed: 91.6
+    cost: 65.1
+  usd_per_1000: 0.0235
+  price_estimated: true
+  p50_s: 0.292
+  measured_on: '2026-12-23'
+  licence: apache-2.0
+  licence_classe: libre
 - benchmark: jevbench
   name: KnowLine 26B-A4B-Gen2.5
   engine: knowline-26b-a4b-gen2.5
@@ -8677,6 +10209,24 @@ scores:
   p50_s: 0.243
   measured_on: null
 - benchmark: jevbench
+  name: blink-27b
+  engine: blink-27b
+  board: open
+  weights_url: https://huggingface.co/thegovind/blink-27b
+  score: 76.93
+  composite: 70.72
+  axes:
+    intelligence: 61.4
+    calibration: 92.4
+    speed: 87.4
+    cost: 55.5
+  usd_per_1000: 0.0491
+  price_estimated: true
+  p50_s: 0.398
+  measured_on: '2026-12-24'
+  licence: other
+  licence_classe: null
+- benchmark: jevbench
   name: metask-jev-rain-12B-trained
   engine: metask_jev_rain_12b_trained
   board: open
@@ -8692,6 +10242,24 @@ scores:
   price_estimated: true
   p50_s: 0.407
   measured_on: '2026-10-12'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: Matilda-Decision-v1
+  engine: matilda-decision-v1
+  board: open
+  weights_url: https://huggingface.co/Maincode/Matilda-Decision-v1
+  score: 76.88
+  composite: 71.91
+  axes:
+    intelligence: 68.6
+    calibration: 85.2
+    speed: 87.4
+    cost: 56.0
+  usd_per_1000: 0.0473
+  price_estimated: true
+  p50_s: 0.401
+  measured_on: '2026-12-23'
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
@@ -8713,6 +10281,24 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
+  name: Blink v0.5 26B-A4B (BF16)
+  engine: blink-v0-5-26b-a4b-bf16
+  board: open
+  weights_url: https://huggingface.co/PixilabAI/Blink-v0.5-26B-A4B
+  score: 76.69
+  composite: 76.86
+  axes:
+    intelligence: 59.2
+    calibration: 94.2
+    speed: 94.5
+    cost: 71.6
+  usd_per_1000: 0.0142
+  price_estimated: true
+  p50_s: 0.234
+  measured_on: '2026-12-14'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
   name: KnowLine 35B-A3B-Gen1.5
   engine: knowline-35b-a3b-gen1.5
   board: open
@@ -8731,6 +10317,42 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
+  name: Blink v0.5 26B-A4B (NVFP4)
+  engine: blink-v0-5-26b-a4b-nvfp4
+  board: open
+  weights_url: https://huggingface.co/PixilabAI/Blink-v0.5-26B-A4B-NVFP4
+  score: 76.61
+  composite: 77.16
+  axes:
+    intelligence: 59.6
+    calibration: 93.7
+    speed: 96.0
+    cost: 71.6
+  usd_per_1000: 0.0142
+  price_estimated: true
+  p50_s: 0.198
+  measured_on: '2026-12-14'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: Starlord-4B-v2.2-preview
+  engine: starlord-4b-v2.2-preview
+  board: open
+  weights_url: https://huggingface.co/xsdfasfgsa/Starlord-4B-v2.2-preview
+  score: 76.59
+  composite: 79.17
+  axes:
+    intelligence: 67.0
+    calibration: 86.2
+    speed: 93.7
+    cost: 75.0
+  usd_per_1000: 0.0068
+  price_estimated: true
+  p50_s: 0.192
+  measured_on: null
+  licence: cc-by-nc-nd-4.0
+  licence_classe: non_commercial
+- benchmark: jevbench
   name: Decisio 12B tuned commit-think (variant of the Decisio family)
   engine: decisio-gemma-4-12b-tuned-commit-think
   board: open
@@ -8746,6 +10368,24 @@ scores:
   price_estimated: true
   p50_s: 0.254
   measured_on: '2026-10-27'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: Adjudex 9B v6
+  engine: adjudex-9b-v6
+  board: open
+  weights_url: https://huggingface.co/newsbang/adjudex-9b-v6
+  score: 75.99
+  composite: 75.98
+  axes:
+    intelligence: 59.5
+    calibration: 92.5
+    speed: 93.7
+    cost: 69.6
+  usd_per_1000: 0.0166
+  price_estimated: true
+  p50_s: 0.236
+  measured_on: '2026-12-19'
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
@@ -8767,6 +10407,24 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
+  name: StartLux-Decision v1.1 9B Instant
+  engine: startlux-decision-v1.1-9b-instant
+  board: open
+  weights_url: https://huggingface.co/startlux-models/StartLux-Decision-v1.1-9B-Instant
+  score: 75.78
+  composite: 74.34
+  axes:
+    intelligence: 56.1
+    calibration: 95.5
+    speed: 94.1
+    cost: 67.2
+  usd_per_1000: 0.02
+  price_estimated: true
+  p50_s: 0.229
+  measured_on: '2026-12-24'
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
+- benchmark: jevbench
   name: Decisio 12B tuned commit (variant of the Decisio family)
   engine: decisio-gemma-4-12b-tuned-commit
   board: open
@@ -8782,6 +10440,24 @@ scores:
   price_estimated: true
   p50_s: 0.267
   measured_on: '2026-10-25'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: Cerno 9B v1.2
+  engine: cerno-9b-v1.2
+  board: open
+  weights_url: https://huggingface.co/apertixai/cerno-9b-v1.2
+  score: 75.59
+  composite: 71.89
+  axes:
+    intelligence: 57.2
+    calibration: 94.0
+    speed: 90.2
+    cost: 60.9
+  usd_per_1000: 0.0325
+  price_estimated: true
+  p50_s: 0.288
+  measured_on: '2026-12-24'
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
@@ -8853,6 +10529,78 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
+  name: StartLux-Decision v1.1 4B Instant
+  engine: startlux-decision-v1.1-4b-instant
+  board: open
+  weights_url: https://huggingface.co/startlux-models/StartLux-Decision-v1.1-4B-Instant
+  score: 74.9
+  composite: 76.02
+  axes:
+    intelligence: 52.6
+    calibration: 97.2
+    speed: 95.6
+    cost: 77.8
+  usd_per_1000: 0.0089
+  price_estimated: true
+  p50_s: 0.207
+  measured_on: '2026-12-24'
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
+- benchmark: jevbench
+  name: H2O-Lightning-4B v1.4.1
+  engine: h2o-lightning-4b-v1.4.1
+  board: open
+  weights_url: https://huggingface.co/h2oai/h2o-lightning-4b
+  score: 74.67
+  composite: 79.51
+  axes:
+    intelligence: 61.5
+    calibration: 87.8
+    speed: 93.9
+    cost: 83.2
+  usd_per_1000: 0.0036
+  price_estimated: true
+  p50_s: 0.19
+  measured_on: '2026-10-27'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: Starlord-4B-v2.0-preview
+  engine: starlord-4b-v2.0-preview
+  board: open
+  weights_url: https://huggingface.co/xsdfasfgsa/Starlord-4B-v2.0-preview
+  score: 74.66
+  composite: 78.22
+  axes:
+    intelligence: 66.1
+    calibration: 83.2
+    speed: 93.7
+    cost: 75.0
+  usd_per_1000: 0.0068
+  price_estimated: true
+  p50_s: 0.189
+  measured_on: '2026-11-22'
+  licence: cc-by-nc-nd-4.0
+  licence_classe: non_commercial
+- benchmark: jevbench
+  name: StandardOne-35B-SH
+  engine: standardone-35b-sh
+  board: open
+  weights_url: https://huggingface.co/StandardThinking/StandardOne-35B-SH
+  score: 74.47
+  composite: 74.52
+  axes:
+    intelligence: 57.7
+    calibration: 91.2
+    speed: 85.0
+    cost: 73.4
+  usd_per_1000: 0.0124
+  price_estimated: true
+  p50_s: 0.683
+  measured_on: '2026-12-24'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
   name: d1 (Liquid AI)
   engine: liquid-d1
   board: api
@@ -8921,6 +10669,42 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
+  name: Cerno 4B v1.3
+  engine: cerno-4b-v1.3
+  board: open
+  weights_url: https://huggingface.co/apertixai/cerno-4b-v1.3
+  score: 74.06
+  composite: 71.66
+  axes:
+    intelligence: 54.1
+    calibration: 94.0
+    speed: 89.0
+    cost: 64.6
+  usd_per_1000: 0.0244
+  price_estimated: true
+  p50_s: 0.28
+  measured_on: '2026-12-24'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: PKU-KCL-Meteor-v1.5-4B
+  engine: pku-kcl-meteor-v1.5-4b
+  board: open
+  weights_url: https://huggingface.co/chiranko/PKU-KCL-Meteor-v1.5-4B
+  score: 74.0
+  composite: 76.95
+  axes:
+    intelligence: 57.0
+    calibration: 91.0
+    speed: 94.9
+    cost: 77.5
+  usd_per_1000: 0.0091
+  price_estimated: true
+  p50_s: 0.211
+  measured_on: '2026-12-23'
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
+- benchmark: jevbench
   name: AutoTrust-Decider-Pro-27B (AutoTrust, Qwen3.8-27B)
   engine: jev-27b-autotrust
   board: open
@@ -8936,6 +10720,42 @@ scores:
   price_estimated: true
   p50_s: 0.376
   measured_on: null
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: Cloudflare Clef-2
+  engine: clef-2
+  board: open
+  weights_url: https://huggingface.co/Cloudflare/clef-2
+  score: 73.85
+  composite: 74.96
+  axes:
+    intelligence: 63.2
+    calibration: 84.5
+    speed: 84.7
+    cost: 72.0
+  usd_per_1000: 0.0139
+  price_estimated: true
+  p50_s: 0.671
+  measured_on: '2026-12-14'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: Sage-Decision-1.5-4B
+  engine: sage-decision-1.5-4b
+  board: open
+  weights_url: https://huggingface.co/internlm/Sage-Decision-1.5-4B
+  score: 73.82
+  composite: 76.13
+  axes:
+    intelligence: 53.9
+    calibration: 93.8
+    speed: 95.1
+    cost: 78.2
+  usd_per_1000: 0.0086
+  price_estimated: true
+  p50_s: 0.219
+  measured_on: '2026-12-16'
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
@@ -8989,6 +10809,24 @@ scores:
   p50_s: 0.433
   measured_on: '2026-10-16'
 - benchmark: jevbench
+  name: Nirnaya Flash 1.0
+  engine: nirnaya-flash-1.0
+  board: open
+  weights_url: https://huggingface.co/Darkrider/nirnaya-flash-1.0
+  score: 73.51
+  composite: 74.22
+  axes:
+    intelligence: 50.8
+    calibration: 96.2
+    speed: 93.3
+    cost: 76.3
+  usd_per_1000: 0.01
+  price_estimated: true
+  p50_s: 0.235
+  measured_on: '2026-12-24'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
   name: OpenAI Decisions (gpt-6-luna)
   engine: openai-decisions
   board: api
@@ -9041,6 +10879,24 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
+  name: Saif 9B r3
+  engine: saif-9b-r3
+  board: open
+  weights_url: https://huggingface.co/GyrTech/saif-9b-r3
+  score: 73.36
+  composite: 75.91
+  axes:
+    intelligence: 62.6
+    calibration: 84.1
+    speed: 94.2
+    cost: 70.3
+  usd_per_1000: 0.0157
+  price_estimated: true
+  p50_s: 0.228
+  measured_on: '2026-12-24'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
   name: kettei-chub (Sqwish)
   engine: kettei-chub
   board: api
@@ -9076,6 +10932,24 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
+  name: LP-Decision-4B
+  engine: lp-decision-4b
+  board: open
+  weights_url: https://huggingface.co/listeningpost/LP-Decision-4B
+  score: 72.85
+  composite: 75.38
+  axes:
+    intelligence: 58.9
+    calibration: 86.8
+    speed: 94.4
+    cost: 71.6
+  usd_per_1000: 0.0143
+  price_estimated: true
+  p50_s: 0.212
+  measured_on: '2026-12-24'
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
+- benchmark: jevbench
   name: Torchcast Decision 4B (v1.2)
   engine: torchcast-decision-4b-v1.2
   board: open
@@ -9093,6 +10967,78 @@ scores:
   measured_on: '2026-10-18'
   licence: apache-2.0
   licence_classe: libre
+- benchmark: jevbench
+  name: Strands Decider v2 E4B
+  engine: strands-decider-e4b-gemma4-v2-2611
+  board: open
+  weights_url: https://huggingface.co/StrandsAgents/strands-decider-E4B-gemma4-v2-2611
+  score: 72.46
+  composite: 77.55
+  axes:
+    intelligence: 56.3
+    calibration: 88.6
+    speed: 92.6
+    cost: 85.2
+  usd_per_1000: 0.0031
+  price_estimated: true
+  p50_s: 0.217
+  measured_on: null
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: Valen-Decision-1.5-9B
+  engine: valen-decision-1.5-9b
+  board: open
+  weights_url: https://huggingface.co/Valen-Team/Valen-Decision-1.5-9B
+  score: 72.44
+  composite: 73.32
+  axes:
+    intelligence: 55.5
+    calibration: 89.4
+    speed: 90.1
+    cost: 70.2
+  usd_per_1000: 0.0159
+  price_estimated: true
+  p50_s: 0.351
+  measured_on: '2026-12-18'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: KnowLine 9B-Gen2
+  engine: knowline-9b-gen2
+  board: open
+  weights_url: https://huggingface.co/PelaAI/KnowLine-9B-Gen2
+  score: 72.41
+  composite: 69.81
+  axes:
+    intelligence: 53.2
+    calibration: 91.6
+    speed: 91.8
+    cost: 59.9
+  usd_per_1000: 0.0351
+  price_estimated: true
+  p50_s: 0.293
+  measured_on: '2026-12-18'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: OpenJev 2 (FP8)
+  engine: openjev-2-fp8
+  board: open
+  weights_url: https://huggingface.co/openjev/OpenJev-2-FP8
+  score: 72.41
+  composite: 73.09
+  axes:
+    intelligence: 59.2
+    calibration: 85.6
+    speed: 92.3
+    cost: 65.3
+  usd_per_1000: 0.0232
+  price_estimated: true
+  p50_s: 0.257
+  measured_on: '2026-12-24'
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
 - benchmark: jevbench
   name: swanOne (blockbrain, Qwen3.8-Flash-Next NVFP4)
   engine: swanone
@@ -9125,6 +11071,42 @@ scores:
   price_estimated: true
   p50_s: 0.434
   measured_on: '2026-10-22'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: Starlord-4B-v2.3-preview
+  engine: starlord-4b-v2.3-preview
+  board: open
+  weights_url: https://huggingface.co/xsdfasfgsa/Starlord-4B-v2.3-preview
+  score: 72.24
+  composite: 77.84
+  axes:
+    intelligence: 65.4
+    calibration: 79.1
+    speed: 95.2
+    cost: 77.2
+  usd_per_1000: 0.0093
+  price_estimated: true
+  p50_s: 0.214
+  measured_on: null
+  licence: cc-by-nc-nd-4.0
+  licence_classe: non_commercial
+- benchmark: jevbench
+  name: Synaps-Decision-1.0-27B-Preview (Synaptivo, LoRA on Qwen3.8-27B merged into the base, self-hosted)
+  engine: synaps-decision-1.0-27b-preview
+  board: open
+  weights_url: https://huggingface.co/Synaptivo/Synaps-Decision-1.0-27B-Preview
+  score: 72.23
+  composite: 68.59
+  axes:
+    intelligence: 60.5
+    calibration: 84.0
+    speed: 87.9
+    cost: 54.0
+  usd_per_1000: 0.034
+  price_estimated: true
+  p50_s: 0.301
+  measured_on: null
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
@@ -9161,6 +11143,26 @@ scores:
   price_estimated: true
   p50_s: 0.202
   measured_on: '2026-10-31'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: Qwen4-35B-A3B-Decision
+  engine: qwen4-35b-a3b-decision
+  board: open
+  weights_url: https://huggingface.co/colesmcintosh/Qwen4-35B-A3B-Decision
+  score: 71.83
+  composite: 73.65
+  axes:
+    intelligence: 55.0
+    calibration: 88.6
+    speed: 87.7
+    cost: 74.3
+  usd_per_1000: 0.0116
+  price_estimated: true
+  p50_s: 0.521
+  measured_on: '2026-12-24'
+  licence: apache-2.0
+  licence_classe: libre
 - benchmark: jevbench
   name: torchcast-decision-12b (Torchcast AI, Gemma-4-12B fine-tune, option-letter logprob readout)
   engine: torchcast-decision-12b
@@ -9324,6 +11326,24 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
+  name: Drex v2.0 (open weights)
+  engine: drex-v2.0-open
+  board: open
+  weights_url: https://huggingface.co/nace-ai/drex-v2.0
+  score: 71.16
+  composite: 64.73
+  axes:
+    intelligence: 48.0
+    calibration: 94.4
+    speed: 86.1
+    cost: 72.3
+  usd_per_1000: 0.0136
+  price_estimated: true
+  p50_s: 0.621
+  measured_on: '2026-12-24'
+  licence: other
+  licence_classe: null
+- benchmark: jevbench
   name: decider-12b v1, stock Gemma-4-12B-it (Mapika)
   engine: decider-12b-v1
   board: open
@@ -9357,6 +11377,42 @@ scores:
   price_estimated: true
   p50_s: 0.239
   measured_on: null
+- benchmark: jevbench
+  name: Forge 3.31B v1.0
+  engine: forge-3-31b-v1-0
+  board: open
+  weights_url: https://huggingface.co/devabuilds/forge-3.31B-fast
+  score: 70.9
+  composite: 76.02
+  axes:
+    intelligence: 59.9
+    calibration: 81.9
+    speed: 95.8
+    cost: 75.3
+  usd_per_1000: 0.0108
+  price_estimated: true
+  p50_s: 0.19
+  measured_on: '2026-12-15'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: Valen-Decision-1.5-4B
+  engine: valen-decision-1.5-4b
+  board: open
+  weights_url: https://huggingface.co/Valen-Team/Valen-Decision-1.5-4B
+  score: 70.88
+  composite: 73.95
+  axes:
+    intelligence: 50.8
+    calibration: 91.0
+    speed: 90.7
+    cost: 80.8
+  usd_per_1000: 0.0071
+  price_estimated: true
+  p50_s: 0.345
+  measured_on: '2026-12-18'
+  licence: apache-2.0
+  licence_classe: libre
 - benchmark: jevbench
   name: Microsoft-Decision-1 (Azure Foundry)
   engine: microsoft-decision-1
@@ -9456,6 +11512,24 @@ scores:
   p50_s: 0.402
   measured_on: null
 - benchmark: jevbench
+  name: ColdSnow-Qwen3.6-35B-A3B
+  engine: coldsnow-qwen3.6-35b-a3b
+  board: open
+  weights_url: https://huggingface.co/EduardoMora/ColdSnow-Qwen3.6-35B-A3B
+  score: 70.37
+  composite: 62.84
+  axes:
+    intelligence: 47.2
+    calibration: 93.6
+    speed: 92.9
+    cost: 71.6
+  usd_per_1000: 0.0142
+  price_estimated: true
+  p50_s: 0.268
+  measured_on: '2026-12-23'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
   name: baselabs elephant-1 (9B)
   engine: elephant-1
   board: open
@@ -9489,6 +11563,42 @@ scores:
   price_estimated: true
   p50_s: 0.464
   measured_on: null
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: Saif 4B r3
+  engine: saif-4b-r3
+  board: open
+  weights_url: https://huggingface.co/GyrTech/saif-4b-r3
+  score: 70.21
+  composite: 77.17
+  axes:
+    intelligence: 60.8
+    calibration: 79.6
+    speed: 95.5
+    cost: 80.9
+  usd_per_1000: 0.007
+  price_estimated: true
+  p50_s: 0.206
+  measured_on: '2026-12-24'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: OneJev1.6-9B
+  engine: onejev1.6-9b
+  board: open
+  weights_url: https://huggingface.co/OmniJev/OneJev1.6-9B
+  score: 70.11
+  composite: 53.05
+  axes:
+    intelligence: 43.9
+    calibration: 96.3
+    speed: 94.5
+    cost: 69.2
+  usd_per_1000: 0.0172
+  price_estimated: true
+  p50_s: 0.219
+  measured_on: '2026-12-24'
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
@@ -9562,6 +11672,24 @@ scores:
   p50_s: 0.437
   measured_on: null
 - benchmark: jevbench
+  name: SenseNova Decision 4B
+  engine: sensenova-decision-4b
+  board: open
+  weights_url: https://huggingface.co/sensenova/SenseNova-Decision-4B
+  score: 69.82
+  composite: 73.97
+  axes:
+    intelligence: 55.4
+    calibration: 84.2
+    speed: 90.6
+    cost: 76.2
+  usd_per_1000: 0.01
+  price_estimated: true
+  p50_s: 0.351
+  measured_on: '2026-12-24'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
   name: NInfer Qwen3.8-Flash-Next mixed
   engine: ninfer-qwen3.8-flash-next
   board: open
@@ -9577,6 +11705,24 @@ scores:
   price_estimated: true
   p50_s: 0.319
   measured_on: null
+- benchmark: jevbench
+  name: Boole-4B
+  engine: boole-4b
+  board: open
+  weights_url: https://huggingface.co/wshobson/Boole-4B
+  score: 69.62
+  composite: 72.44
+  axes:
+    intelligence: 49.6
+    calibration: 89.6
+    speed: 95.0
+    cost: 79.9
+  usd_per_1000: 0.0076
+  price_estimated: true
+  p50_s: 0.21
+  measured_on: '2026-12-24'
+  licence: apache-2.0
+  licence_classe: libre
 - benchmark: jevbench
   name: attest-31B-v1.0
   engine: attest-31b-v1.0
@@ -9647,6 +11793,60 @@ scores:
   measured_on: '2026-10-10'
   licence: apache-2.0
   licence_classe: libre
+- benchmark: jevbench
+  name: StartLux-Decision v1.1 2B Instant
+  engine: startlux-decision-v1.1-2b-instant
+  board: open
+  weights_url: https://huggingface.co/startlux-models/StartLux-Decision-v1.1-2B-Instant
+  score: 69.13
+  composite: 46.85
+  axes:
+    intelligence: 40.8
+    calibration: 97.4
+    speed: 97.3
+    cost: 84.1
+  usd_per_1000: 0.0055
+  price_estimated: true
+  p50_s: 0.184
+  measured_on: '2026-12-24'
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
+- benchmark: jevbench
+  name: basal-omni-2.0-mini-preview (Remek Kinas, Gemma-4-E4B-it, typed-decision readout, self-hosted)
+  engine: basal-omni-2.0-mini-preview
+  board: open
+  weights_url: https://huggingface.co/Remek/basal-omni-2.0-mini-preview
+  score: 68.99
+  composite: 74.48
+  axes:
+    intelligence: 55.9
+    calibration: 82.1
+    speed: 91.0
+    cost: 79.1
+  usd_per_1000: 0.005
+  price_estimated: true
+  p50_s: 0.278
+  measured_on: null
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: FlyAI Decision 4B (1223)
+  engine: flyai-decision-4b
+  board: open
+  weights_url: https://huggingface.co/FlyaiLab/FlyAI-Decision-4B
+  score: 68.89
+  composite: 75.27
+  axes:
+    intelligence: 52.3
+    calibration: 85.5
+    speed: 96.1
+    cost: 83.9
+  usd_per_1000: 0.0055
+  price_estimated: true
+  p50_s: 0.201
+  measured_on: '2026-12-24'
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
 - benchmark: jevbench
   name: JevOne
   engine: jevone
@@ -9756,6 +11956,60 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
+  name: pplx-decider-flash-v1.3
+  engine: pplx-decider-flash-v1.3
+  board: open
+  weights_url: https://huggingface.co/perplexity-ai/pplx-decider-flash-v1.3
+  score: 68.48
+  composite: 74.66
+  axes:
+    intelligence: 54.9
+    calibration: 82.1
+    speed: 93.1
+    cost: 80.5
+  usd_per_1000: 0.0072
+  price_estimated: true
+  p50_s: 0.247
+  measured_on: '2026-12-18'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: GS1-4B
+  engine: gs1-4b
+  board: open
+  weights_url: https://huggingface.co/bigai/GS1-4B
+  score: 68.46
+  composite: 72.42
+  axes:
+    intelligence: 50.6
+    calibration: 86.3
+    speed: 87.0
+    cost: 80.7
+  usd_per_1000: 0.0071
+  price_estimated: true
+  p50_s: 0.514
+  measured_on: '2026-12-24'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: CueReflex-E4B v0.4
+  engine: cue-reflex-4b-v0.4
+  board: open
+  weights_url: https://huggingface.co/oidlabs/cue-reflex-4B
+  score: 68.4
+  composite: 75.18
+  axes:
+    intelligence: 54.7
+    calibration: 82.1
+    speed: 92.7
+    cost: 83.7
+  usd_per_1000: 0.0056
+  price_estimated: true
+  p50_s: 0.257
+  measured_on: '2026-12-24'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
   name: Hopper 12B trained (gemma-4-12B-it frozen + LoRA r32 unmerged, one forward pass, self-hosted)
   engine: hopper-12b-trained
   board: open
@@ -9792,6 +12046,24 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
+  name: APUS-Reflex4-10M
+  engine: apus-reflex4-10m
+  board: open
+  weights_url: https://huggingface.co/apus-ailab/APUS-Reflex4-10M
+  score: 68.12
+  composite: 63.44
+  axes:
+    intelligence: 48.0
+    calibration: 88.3
+    speed: 86.5
+    cost: 69.9
+  usd_per_1000: 0.0163
+  price_estimated: true
+  p50_s: 0.598
+  measured_on: '2026-12-23'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
   name: NInfer Qwen3.8-27B NVFP4
   engine: ninfer-qwen3.8-27b
   board: open
@@ -9807,6 +12079,78 @@ scores:
   price_estimated: true
   p50_s: 0.265
   measured_on: null
+- benchmark: jevbench
+  name: LP-Decision-2B
+  engine: lp-decision-2b
+  board: open
+  weights_url: https://huggingface.co/listeningpost/LP-Decision-2B
+  score: 67.82
+  composite: 69.62
+  axes:
+    intelligence: 49.0
+    calibration: 86.6
+    speed: 96.6
+    cost: 77.0
+  usd_per_1000: 0.0094
+  price_estimated: true
+  p50_s: 0.191
+  measured_on: '2026-12-24'
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
+- benchmark: jevbench
+  name: GS1-9B
+  engine: gs1-9b
+  board: open
+  weights_url: https://huggingface.co/bigai/GS1-9B
+  score: 67.51
+  composite: 69.65
+  axes:
+    intelligence: 51.1
+    calibration: 84.0
+    speed: 85.6
+    cost: 70.2
+  usd_per_1000: 0.0159
+  price_estimated: true
+  p50_s: 0.592
+  measured_on: '2026-12-24'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: FlyAI Decision 4B Loop
+  engine: flyai-decision-4b-loop
+  board: open
+  weights_url: https://huggingface.co/FlyaiLab/FlyAI-Decision-4B-Loop
+  score: 67.5
+  composite: 73.74
+  axes:
+    intelligence: 52.3
+    calibration: 82.7
+    speed: 95.2
+    cost: 79.8
+  usd_per_1000: 0.0076
+  price_estimated: true
+  p50_s: 0.217
+  measured_on: '2026-12-24'
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
+- benchmark: jevbench
+  name: Saif 2B r3
+  engine: saif-2b-r3
+  board: open
+  weights_url: https://huggingface.co/GyrTech/saif-2b-r3
+  score: 67.41
+  composite: 71.95
+  axes:
+    intelligence: 49.2
+    calibration: 85.7
+    speed: 97.2
+    cost: 87.2
+  usd_per_1000: 0.0043
+  price_estimated: true
+  p50_s: 0.189
+  measured_on: '2026-12-24'
+  licence: apache-2.0
+  licence_classe: libre
 - benchmark: jevbench
   name: Aplomb 1 (5.3B decision model on Qwen3.5-4B, trained readout head, self-hosted)
   engine: aplomb-1
@@ -9825,6 +12169,24 @@ scores:
   measured_on: null
   licence: other
   licence_classe: null
+- benchmark: jevbench
+  name: Granite Switch 4.1 8B (revision 4.1.2)
+  engine: granite-switch-4.1.2-8b
+  board: open
+  weights_url: https://huggingface.co/ibm-granite/granite-switch-4.1-8b
+  score: 66.89
+  composite: 57.44
+  axes:
+    intelligence: 47.0
+    calibration: 86.8
+    speed: 94.4
+    cost: 55.0
+  usd_per_1000: 0.0511
+  price_estimated: true
+  p50_s: 0.219
+  measured_on: '2026-12-21'
+  licence: apache-2.0
+  licence_classe: libre
 - benchmark: jevbench
   name: Bespoke Nimble 9B v3 (Qwen3.5-9B LoRA)
   engine: bespoke-nimble-9b-v3
@@ -9859,6 +12221,24 @@ scores:
   price_estimated: true
   p50_s: 0.371
   measured_on: '2026-10-24'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: OneJev1.6-4B
+  engine: onejev1.6-4b
+  board: open
+  weights_url: https://huggingface.co/OmniJev/OneJev1.6-4B
+  score: 66.42
+  composite: 46.72
+  axes:
+    intelligence: 41.2
+    calibration: 91.6
+    speed: 95.9
+    cost: 79.8
+  usd_per_1000: 0.0076
+  price_estimated: true
+  p50_s: 0.196
+  measured_on: '2026-12-24'
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
@@ -9916,6 +12296,24 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
+  name: PurpleMIST-Mini-2.0
+  engine: purplemist-mini-2.0
+  board: api
+  weights_url: https://huggingface.co/olaverse/PurpleMIST-Mini-2.0
+  score: 66.0
+  composite: 43.6
+  axes:
+    intelligence: 41.1
+    calibration: 90.9
+    speed: 86.8
+    cost: 65.8
+  usd_per_1000: 0.0223
+  price_estimated: true
+  p50_s: 0.562
+  measured_on: '2026-12-08'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
   name: Metask rain 4B
   engine: metask-jev-rain-4b
   board: open
@@ -9949,6 +12347,42 @@ scores:
   price_estimated: true
   p50_s: 0.475
   measured_on: '2026-10-28'
+- benchmark: jevbench
+  name: Tractus-decision-4B
+  engine: tractus-decision-4b
+  board: open
+  weights_url: https://huggingface.co/Ethan33X/Tractus-decision-4B
+  score: 65.92
+  composite: 31.4
+  axes:
+    intelligence: 35.0
+    calibration: 96.9
+    speed: 95.0
+    cost: 77.6
+  usd_per_1000: 0.009
+  price_estimated: true
+  p50_s: 0.211
+  measured_on: '2026-12-24'
+  licence: other
+  licence_classe: null
+- benchmark: jevbench
+  name: LightDecision-1 4B
+  engine: lightdecision-1-4b
+  board: open
+  weights_url: https://huggingface.co/shenjunhao/lightdecision-1-4b
+  score: 65.68
+  composite: 55.92
+  axes:
+    intelligence: 45.5
+    calibration: 85.9
+    speed: 92.1
+    cost: 68.2
+  usd_per_1000: 0.0186
+  price_estimated: true
+  p50_s: 0.282
+  measured_on: '2026-12-24'
+  licence: mit
+  licence_classe: libre
 - benchmark: jevbench
   name: shisa-de-1 (shisa-ai, Gemma-4-26B-A4B)
   engine: shisa-de-1
@@ -10022,6 +12456,24 @@ scores:
   licence: cc-by-nc-nd-4.0
   licence_classe: non_commercial
 - benchmark: jevbench
+  name: Decision 4B v1.6 (FlyMyJev, rank-16 LoRA on Qwen3.5-4B, in-process adapter, self-hosted)
+  engine: decision-4b-v16
+  board: open
+  weights_url: https://huggingface.co/flymy-ai/decision-4b-v1.6
+  score: 64.93
+  composite: 63.83
+  axes:
+    intelligence: 47.8
+    calibration: 82.1
+    speed: 93.3
+    cost: 74.7
+  usd_per_1000: 0.0069
+  price_estimated: true
+  p50_s: 0.198
+  measured_on: null
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
   name: decider-4b v2 (Mapika)
   engine: decider-4b-v2
   board: open
@@ -10037,6 +12489,24 @@ scores:
   price_estimated: true
   p50_s: 0.207
   measured_on: null
+- benchmark: jevbench
+  name: Tractus-decision-9B
+  engine: tractus-decision-9b
+  board: open
+  weights_url: https://huggingface.co/Ethan33X/Tractus-decision-9B
+  score: 64.83
+  composite: 47.02
+  axes:
+    intelligence: 42.2
+    calibration: 87.4
+    speed: 93.5
+    cost: 67.1
+  usd_per_1000: 0.0202
+  price_estimated: true
+  p50_s: 0.235
+  measured_on: '2026-12-24'
+  licence: other
+  licence_classe: null
 - benchmark: jevbench
   name: Seb-9B-v2 (ironbcc, Qwen3.5-9B fine-tune, one forward pass, stock vLLM, self-hosted)
   engine: seb-9b-v2
@@ -10089,6 +12559,24 @@ scores:
   price_estimated: true
   p50_s: 0.199
   measured_on: '2026-10-21'
+- benchmark: jevbench
+  name: StartLux-Decision v1.1 0.8B Instant
+  engine: startlux-decision-v1.1-0.8b-instant
+  board: open
+  weights_url: https://huggingface.co/startlux-models/StartLux-Decision-v1.1-0.8B-Instant
+  score: 64.25
+  composite: 27.98
+  axes:
+    intelligence: 33.1
+    calibration: 95.4
+    speed: 97.7
+    cost: 84.1
+  usd_per_1000: 0.0055
+  price_estimated: true
+  p50_s: 0.184
+  measured_on: '2026-12-24'
+  licence: cc-by-nc-4.0
+  licence_classe: non_commercial
 - benchmark: jevbench
   name: JevK5 v0.3 (4B)
   engine: jevk5-v0.3-4b
@@ -10197,11 +12685,29 @@ scores:
   licence: cc-by-nc-4.0
   licence_classe: non_commercial
 - benchmark: jevbench
+  name: Drex v1.5 (open weights)
+  engine: drex-v1.5-open
+  board: open
+  weights_url: https://huggingface.co/nace-ai/drex-v1.5
+  score: 63.71
+  composite: 68.23
+  axes:
+    intelligence: 50.0
+    calibration: 77.5
+    speed: 91.9
+    cost: 68.0
+  usd_per_1000: 0.0188
+  price_estimated: true
+  p50_s: 0.258
+  measured_on: '2026-12-24'
+  licence: other
+  licence_classe: null
+- benchmark: jevbench
   name: Vansa-3.4 (Vansa, hosted System One API)
   engine: vansa-3.4
   board: api
   weights_url: https://vansa.org
-  score: 63.69
+  score: 63.68
   composite: 42.57
   axes:
     intelligence: 40.9
@@ -10229,6 +12735,24 @@ scores:
   p50_s: 0.304
   measured_on: null
 - benchmark: jevbench
+  name: Turion-JEV-4B (turion-ai, Qwen3.5-4B fine-tune, self-hosted)
+  engine: turion-jev-4b
+  board: open
+  weights_url: https://huggingface.co/turion-ai/turion-jev-4b
+  score: 63.5
+  composite: 43.8
+  axes:
+    intelligence: 41.2
+    calibration: 85.7
+    speed: 86.2
+    cost: 68.2
+  usd_per_1000: 0.0115
+  price_estimated: true
+  p50_s: 0.355
+  measured_on: null
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
   name: cribl-decision-1.0-9B (Cribl)
   engine: cribl-decision-1.0-9b
   board: open
@@ -10244,6 +12768,24 @@ scores:
   price_estimated: true
   p50_s: 0.239
   measured_on: '2026-10-30'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: WePocketModel1.0-4B (Tencent WeChat AI, Qwen3.5-4B based, learned decision slot, self-hosted)
+  engine: wepocketmodel1.0-4b
+  board: open
+  weights_url: https://huggingface.co/tencent/WePocketModel1.0-4B
+  score: 63.45
+  composite: 50.79
+  axes:
+    intelligence: 43.4
+    calibration: 83.5
+    speed: 82.6
+    cost: 82.6
+  usd_per_1000: 0.0038
+  price_estimated: true
+  p50_s: 0.672
+  measured_on: null
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
@@ -10300,6 +12842,58 @@ scores:
   measured_on: '2026-10-20'
   licence: apache-2.0
   licence_classe: libre
+- benchmark: jevbench
+  name: Cue-Reflex-4B v0.3
+  engine: cue-reflex-4b-v0.3
+  board: open
+  weights_url: https://huggingface.co/oidlabs/cue-reflex-4B
+  score: 63.09
+  composite: 71.4
+  axes:
+    intelligence: 51.1
+    calibration: 75.1
+    speed: 89.7
+    cost: 83.5
+  usd_per_1000: 0.0057
+  price_estimated: true
+  p50_s: 0.395
+  measured_on: null
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: Fovea v0.2 (2.6B)
+  engine: fovea-2.6b-v0.2
+  board: open
+  weights_url: https://huggingface.co/hectormh/fovea-2.6b
+  score: 63.03
+  composite: 58.82
+  axes:
+    intelligence: 47.5
+    calibration: 78.6
+    speed: 86.5
+    cost: 62.4
+  usd_per_1000: 0.0289
+  price_estimated: true
+  p50_s: 0.508
+  measured_on: '2026-12-23'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: wity-1 (Wity, reasoning off)
+  engine: wity-1-off
+  board: api
+  weights_url: https://wity.alphanimble.com/
+  score: 62.97
+  composite: 49.18
+  axes:
+    intelligence: 44.1
+    calibration: 81.8
+    speed: 87.6
+    cost: 58.8
+  usd_per_1000: 0.0236
+  price_estimated: false
+  p50_s: 0.345
+  measured_on: null
 - benchmark: jevbench
   name: Amos 1 medium (Scira)
   engine: amos-1-medium
@@ -10404,6 +12998,24 @@ scores:
   price_estimated: true
   p50_s: 0.932
   measured_on: '2026-10-16'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: Mica v0.1 4B (akivet, LoRA on Qwen3.5-4B, BF16 GGUF via llama.cpp, self-hosted)
+  engine: mica-v01-4b
+  board: open
+  weights_url: https://huggingface.co/sky7350/Mica-v0.1-4B
+  score: 62.28
+  composite: 30.49
+  axes:
+    intelligence: 34.7
+    calibration: 89.8
+    speed: 91.3
+    cost: 80.8
+  usd_per_1000: 0.0044
+  price_estimated: true
+  p50_s: 0.226
+  measured_on: null
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
@@ -10528,6 +13140,22 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
+  name: Forge 1.99B v1.0
+  engine: forge-1-99b-v1-0
+  board: open
+  weights_url: https://github.com/deva670/forge-1.99B
+  score: 61.7
+  composite: 58.35
+  axes:
+    intelligence: 46.0
+    calibration: 77.4
+    speed: 96.8
+    cost: 76.3
+  usd_per_1000: 0.0099
+  price_estimated: true
+  p50_s: 0.186
+  measured_on: '2026-12-15'
+- benchmark: jevbench
   name: Decision 2.0 Lux 9B (vLLM-SR, Qwen3.5-9B lineage)
   engine: decision2-lux-9b
   board: open
@@ -10632,6 +13260,24 @@ scores:
   p50_s: 0.301
   measured_on: null
 - benchmark: jevbench
+  name: Cogent-Large
+  engine: cogent-large
+  board: open
+  weights_url: https://huggingface.co/eyed-labs/cogent-large
+  score: 60.92
+  composite: 12.28
+  axes:
+    intelligence: 24.3
+    calibration: 97.5
+    speed: 76.3
+    cost: 80.0
+  usd_per_1000: 0.0075
+  price_estimated: true
+  p50_s: 1.026
+  measured_on: '2026-12-23'
+  licence: gpl-3.0
+  licence_classe: null
+- benchmark: jevbench
   name: Qwen3.5-9B Jev-like data-mix v2
   engine: qwen35-9b-jev-data-mix-v2
   board: open
@@ -10649,6 +13295,40 @@ scores:
   measured_on: null
   licence: apache-2.0
   licence_classe: libre
+- benchmark: jevbench
+  name: Strands Decider E2B (Gemma 4) v2
+  engine: strands-decider-e2b-gemma4-v2-2611
+  board: open
+  weights_url: null
+  score: 60.74
+  composite: 38.51
+  axes:
+    intelligence: 38.1
+    calibration: 83.4
+    speed: 93.9
+    cost: 88.0
+  usd_per_1000: 0.0025
+  price_estimated: true
+  p50_s: 0.192
+  measured_on: null
+- benchmark: jevbench
+  name: Tractus-decision-2B
+  engine: tractus-decision-2b
+  board: open
+  weights_url: https://huggingface.co/Ethan33X/Tractus-decision-2B
+  score: 60.51
+  composite: 16.66
+  axes:
+    intelligence: 27.0
+    calibration: 94.0
+    speed: 96.8
+    cost: 83.9
+  usd_per_1000: 0.0056
+  price_estimated: true
+  p50_s: 0.19
+  measured_on: '2026-12-24'
+  licence: other
+  licence_classe: null
 - benchmark: jevbench
   name: Decision 4B v1.2 (FlyMyJev, Qwen3.5-4B + LoRA)
   engine: decision-4b-v12
@@ -10827,6 +13507,24 @@ scores:
   licence: cc-by-nc-4.0
   licence_classe: non_commercial
 - benchmark: jevbench
+  name: TrieDecision-4B
+  engine: triedecision-4b
+  board: open
+  weights_url: https://huggingface.co/TrieDecision/TrieDecision-4B
+  score: 58.12
+  composite: 57.09
+  axes:
+    intelligence: 46.1
+    calibration: 70.2
+    speed: 93.9
+    cost: 77.8
+  usd_per_1000: 0.0089
+  price_estimated: true
+  p50_s: 0.257
+  measured_on: '2026-12-21'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
   name: Diffusion Jev (DiffusionGemma 26B-A4B on patched SGLang, 48-step diffusion readout, self-hosted)
   engine: diffusion-jev
   board: open
@@ -10961,6 +13659,24 @@ scores:
   p50_s: 0.368
   measured_on: '2026-10-12'
 - benchmark: jevbench
+  name: GS1-2B
+  engine: gs1-2b
+  board: open
+  weights_url: https://huggingface.co/bigai/GS1-2B
+  score: 57.01
+  composite: 27.89
+  axes:
+    intelligence: 33.6
+    calibration: 80.4
+    speed: 89.4
+    cost: 87.1
+  usd_per_1000: 0.0044
+  price_estimated: true
+  p50_s: 0.417
+  measured_on: '2026-12-24'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
   name: Jebadiah 9B v2 (Frontier Infra, Qwen3.5-9B LoRA)
   engine: jebadiah-9b-v2
   board: open
@@ -11049,6 +13765,24 @@ scores:
   price_estimated: true
   p50_s: 0.197
   measured_on: '2026-11-16'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: ClassOne Qwen 3.5 4B v1.1 (Nov 2026 weights)
+  engine: classone-qwen3.5-4b-r2
+  board: open
+  weights_url: https://huggingface.co/devops-thiago/classone-qwen3.5-4b
+  score: 56.55
+  composite: 49.11
+  axes:
+    intelligence: 43.3
+    calibration: 69.9
+    speed: 93.1
+    cost: 78.2
+  usd_per_1000: 0.0086
+  price_estimated: true
+  p50_s: 0.245
+  measured_on: '2026-12-23'
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
@@ -11344,6 +14078,24 @@ scores:
   p50_s: 0.409
   measured_on: null
 - benchmark: jevbench
+  name: Vektor-D1
+  engine: vektor-d1
+  board: open
+  weights_url: https://huggingface.co/Uddipan242/Vektor-D1
+  score: 54.0
+  composite: 7.84
+  axes:
+    intelligence: 20.1
+    calibration: 87.9
+    speed: 97.8
+    cost: 89.2
+  usd_per_1000: 0.0037
+  price_estimated: true
+  p50_s: 0.172
+  measured_on: '2026-12-23'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
   name: Imajev-2B (mohit67890, Qwen3.5-2B LoRA)
   engine: imajev-2b
   board: open
@@ -11397,6 +14149,60 @@ scores:
   measured_on: '2026-10-30'
   licence: cc-by-nc-4.0
   licence_classe: non_commercial
+- benchmark: jevbench
+  name: ClassOne Qwen 3.5 9B (Nov 2026 weights)
+  engine: classone-qwen3.5-9b-r2
+  board: open
+  weights_url: https://huggingface.co/devops-thiago/classone-qwen3.5-9b
+  score: 52.69
+  composite: 47.96
+  axes:
+    intelligence: 44.1
+    calibration: 61.3
+    speed: 91.7
+    cost: 66.7
+  usd_per_1000: 0.0209
+  price_estimated: true
+  p50_s: 0.276
+  measured_on: '2026-12-23'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: lg-decision-4B
+  engine: lg-decision-4b
+  board: open
+  weights_url: https://huggingface.co/dream-only/lg-decision-4B
+  score: 52.59
+  composite: 43.11
+  axes:
+    intelligence: 41.6
+    calibration: 63.5
+    speed: 90.2
+    cost: 74.0
+  usd_per_1000: 0.0119
+  price_estimated: true
+  p50_s: 0.364
+  measured_on: '2026-12-18'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: hs-decide-1-flash
+  engine: hs-decide-1-flash
+  board: open
+  weights_url: https://huggingface.co/hindsight-ai/hs-decide-1-flash
+  score: 52.57
+  composite: 16.55
+  axes:
+    intelligence: 27.3
+    calibration: 77.9
+    speed: 96.5
+    cost: 84.2
+  usd_per_1000: 0.0054
+  price_estimated: true
+  p50_s: 0.205
+  measured_on: null
+  licence: apache-2.0
+  licence_classe: libre
 - benchmark: jevbench
   name: RYOTIDE-Qwen9
   engine: ryotide_qwen9
@@ -11537,6 +14343,24 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
+  name: ClassOne Gemma 4 E4B (Nov 2026 weights)
+  engine: classone-gemma4-e4b-r2
+  board: open
+  weights_url: https://huggingface.co/devops-thiago/classone-gemma4-e4b
+  score: 50.03
+  composite: 38.46
+  axes:
+    intelligence: 39.5
+    calibration: 60.6
+    speed: 93.8
+    cost: 80.3
+  usd_per_1000: 0.0073
+  price_estimated: true
+  p50_s: 0.24
+  measured_on: '2026-12-23'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
   name: kev 8B (research preview)
   engine: kev-8b
   board: open
@@ -11586,6 +14410,8 @@ scores:
   price_estimated: true
   p50_s: 0.519
   measured_on: null
+  licence: apache-2.0
+  licence_classe: libre
 - benchmark: jevbench
   name: JADE (Qwen3.8-27B LoRA)
   engine: jade
@@ -11722,6 +14548,22 @@ scores:
   p50_s: 0.198
   measured_on: null
 - benchmark: jevbench
+  name: Polyphonic v9
+  engine: polyphonic-v9
+  board: open
+  weights_url: https://huggingface.co/loopsrage/Polyphonic
+  score: 47.26
+  composite: 4.43
+  axes:
+    intelligence: 16.4
+    calibration: 78.1
+    speed: 93.5
+    cost: 77.4
+  usd_per_1000: 0.0091
+  price_estimated: true
+  p50_s: 0.226
+  measured_on: '2026-12-24'
+- benchmark: jevbench
   name: jiwo 0.8b (Qwen3.5-0.8B backbone with a trained decision head, one forward pass, native probabilities,
     self-hosted)
   engine: jiwo-0.8b
@@ -11826,6 +14668,24 @@ scores:
   price_estimated: true
   p50_s: 0.182
   measured_on: null
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: ClassOne Qwen 3.5 2B (Nov 2026 weights)
+  engine: classone-qwen3.5-2b-r2
+  board: open
+  weights_url: https://huggingface.co/devops-thiago/classone-qwen3.5-2b
+  score: 44.17
+  composite: 21.01
+  axes:
+    intelligence: 30.8
+    calibration: 57.5
+    speed: 94.9
+    cost: 83.6
+  usd_per_1000: 0.0057
+  price_estimated: true
+  p50_s: 0.227
+  measured_on: '2026-12-23'
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
@@ -12040,6 +14900,60 @@ scores:
   licence: apache-2.0
   licence_classe: libre
 - benchmark: jevbench
+  name: ClassOne Gemma 4 E2B v1.1 (Nov 2026 weights)
+  engine: classone-gemma4-e2b-r2
+  board: open
+  weights_url: https://huggingface.co/devops-thiago/classone-gemma4-e2b
+  score: 42.33
+  composite: 14.68
+  axes:
+    intelligence: 26.6
+    calibration: 58.1
+    speed: 95.9
+    cost: 84.6
+  usd_per_1000: 0.0053
+  price_estimated: true
+  p50_s: 0.2
+  measured_on: '2026-12-23'
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
+  name: Tractus-decision-0.8B
+  engine: tractus-decision-0.8b
+  board: open
+  weights_url: https://huggingface.co/Ethan33X/Tractus-decision-0.8B
+  score: 42.02
+  composite: 10.89
+  axes:
+    intelligence: 23.5
+    calibration: 60.5
+    speed: 97.4
+    cost: 84.0
+  usd_per_1000: 0.0055
+  price_estimated: true
+  p50_s: 0.188
+  measured_on: '2026-12-24'
+  licence: other
+  licence_classe: null
+- benchmark: jevbench
+  name: Herb-150M v1.1.3
+  engine: herb-150m-v1.1.3
+  board: open
+  weights_url: https://huggingface.co/ericlewis/herb-150m
+  score: 41.78
+  composite: 6.52
+  axes:
+    intelligence: 19.1
+    calibration: 64.4
+    speed: 96.9
+    cost: 85.4
+  usd_per_1000: 0.0049
+  price_estimated: true
+  p50_s: 0.208
+  measured_on: null
+  licence: apache-2.0
+  licence_classe: libre
+- benchmark: jevbench
   name: Alibaba GTE Reranker ModernBERT-base
   engine: gte-reranker-modernbert-base
   board: open
@@ -12092,6 +15006,8 @@ scores:
   price_estimated: false
   p50_s: 1.131
   measured_on: null
+  licence: apache-2.0
+  licence_classe: libre
 - benchmark: jevbench
   name: Decision Fast (FlyMy.AI, v53a)
   engine: decision-fast
@@ -12593,6 +15509,8 @@ scores:
   price_estimated: true
   p50_s: 0.954
   measured_on: null
+  licence: apache-2.0
+  licence_classe: libre
 - benchmark: jevbench
   name: ClassOne Gemma 4 E2B (Gemma-4-E2B backbone with ClassOne decision heads, schema-constrained single
     forward pass, self-hosted)

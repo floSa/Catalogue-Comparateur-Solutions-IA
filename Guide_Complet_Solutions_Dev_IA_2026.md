@@ -1,6 +1,6 @@
 # Tandem — guide de référence
 
-**Édition Novembre 2026** · document généré le 2026-12-19 depuis `catalog/` · prochaine révision prévue le 2027-03-15
+**Édition Décembre 2026** · benchmarks relevés le 2026-12-24, document généré depuis `catalog/` · prochaine révision prévue le 2027-03-15
 
 > [!NOTE]
 > Ce document est **généré**. Toute correction se fait dans `catalog/`, puis `python3 pipeline/build_guide.py`.
@@ -10,10 +10,10 @@
 
 | Couche | Couverture |
 | :-- | :-- |
-| Mesures de benchmark | 992 sur 13 benchmarks |
-| Modèles au catalogue | 174 |
-| Tarifs API relevés sur page officielle | 133 / 174 |
-| Forfaits d'abonnement relevés | 49 |
+| Mesures de benchmark | 1 014 sur 13 benchmarks |
+| Modèles au catalogue | 179 |
+| Tarifs API relevés sur page officielle | 134 / 179 |
+| Forfaits d'abonnement relevés | 50 |
 | Harnais re-vérifiés | 100 / 100 |
 | Taux de change USD→EUR | 0.9342 — vérifié |
 
@@ -91,7 +91,7 @@ L'interface développeur : le logiciel avec lequel on travaille, et qui exécute
 | Outil | Éditeur | Capacités | Forfaits |
 | :-- | :-- | :-- | :-- |
 | [ChatGPT Desktop](https://learn.chatgpt.com/docs/app) | OpenAI | MCP, gratuit | — |
-| [Claude Desktop](https://claude.com/download) | Anthropic, PBC | BYOK, MCP, gratuit | Free, Pro, Max |
+| [Claude Desktop](https://claude.com/download) | Anthropic, PBC | BYOK, MCP, gratuit | Free, Pro, Max, Ultra |
 | [Cline](https://cline.bot) | Cline Bot Inc. | BYOK, modèles locaux, MCP, gratuit | — |
 | [Conductor](https://www.conductor.build) | Melty Labs | BYOK, MCP, gratuit | — |
 | [DeepSeek Harness](https://deepseek.com/harness) | DeepSeek | BYOK, modèles locaux, MCP, gratuit | — |
@@ -113,7 +113,7 @@ L'interface développeur : le logiciel avec lequel on travaille, et qui exécute
 | [Qwen Studio](https://chat.qwen.ai) | Alibaba | gratuit | — |
 | [Reasonix](https://reasonix.io) | Reasonix (communauté) | BYOK, modèles locaux, MCP, gratuit | — |
 | [Superset](https://superset.sh) | Superset | BYOK, gratuit | — |
-| [Vibe Desktop](https://docs.mistral.ai/vibe/code/desktop) | Mistral AI | — | Free, Pro, Team, Enterprise |
+| [Vibe Desktop](https://docs.mistral.ai/vibe/code/desktop) | Mistral AI | — | Free, Pro, Max, Team, Enterprise |
 | [Warp](https://www.warp.dev) | Warp | BYOK, modèles locaux, MCP, gratuit | — |
 | [ZCode](https://zcode.z.ai/en) | Z.ai (Zhipu AI) | BYOK, MCP, gratuit | Lite, Pro, Max |
 | [Zenflow (Zencoder)](https://zencoder.ai) | Zencoder | BYOK, MCP | Pro, Pro Plus, Pro Max |
@@ -143,7 +143,7 @@ L'interface développeur : le logiciel avec lequel on travaille, et qui exécute
 | [Devin Desktop (ex-Windsurf)](https://devin.ai/desktop) | Cognition AI | BYOK, MCP, gratuit | — |
 | [IBM Bob](https://www.ibm.com/products/ai-coding-agent) | IBM | MCP | Pro, Pro+, Ultra |
 | [Kiro](https://kiro.dev) | Amazon Web Services | MCP, gratuit | — |
-| [TraeCode (Trae)](https://trae.ai) | ByteDance | BYOK, MCP, gratuit | Free, Lite, Pro, Pro+, Ultra |
+| [TraeCode (Trae)](https://trae.ai) | ByteDance | BYOK, MCP, gratuit | Free, Pro, Pro+, Ultra |
 | [Void IDE](https://voideditor.com) *(retired)* | Communauté open-source | BYOK, modèles locaux | — |
 | [Zed](https://zed.dev) | Zed Industries, Inc. | BYOK, modèles locaux, MCP, gratuit | Personal, Pro, Business |
 
@@ -154,7 +154,7 @@ L'interface développeur : le logiciel avec lequel on travaille, et qui exécute
 | [Aider](https://aider.chat) *(maintenance)* | Aider-AI (open-source) | BYOK, modèles locaux, gratuit | — |
 | [Amp](https://ampcode.com) | Amp Frontier Corporation | BYOK, MCP, gratuit | — |
 | [Antigravity CLI](https://antigravity.google/) | Google | MCP, gratuit | Individuel |
-| [Claude Code](https://code.claude.com/docs) | Anthropic, PBC | BYOK, MCP, gratuit | Pro, Max |
+| [Claude Code](https://code.claude.com/docs) | Anthropic, PBC | BYOK, MCP, gratuit | Pro, Max, Ultra |
 | [Claurst](https://claurst.kuber.studio) | Claurst (open-source) | BYOK, modèles locaux, MCP, gratuit | — |
 | [Codewhale](https://codewhale.net) | Codewhale | BYOK, modèles locaux, MCP, gratuit | — |
 | [Codex CLI](https://learn.chatgpt.com/docs/codex/cli) | OpenAI | BYOK, modèles locaux, MCP, gratuit | — |
@@ -172,7 +172,7 @@ L'interface développeur : le logiciel avec lequel on travaille, et qui exécute
 | [Kiro CLI](https://kiro.dev/cli/) | Amazon Web Services | MCP, gratuit | — |
 | [MiMo Code](https://mimo.xiaomi.com/mimocode) | Xiaomi | BYOK, MCP, gratuit | — |
 | MiniMax Code | MiniMax | BYOK, modèles locaux, MCP, gratuit | — |
-| [Mistral Vibe Code](https://mistral.ai/products/vibe) | Mistral AI | BYOK, modèles locaux, MCP, gratuit | Free, Pro, Team, Enterprise |
+| [Mistral Vibe Code](https://mistral.ai/products/vibe) | Mistral AI | BYOK, modèles locaux, MCP, gratuit | Free, Pro, Max, Team, Enterprise |
 | [Muse Code](https://dev.meta.ai/products/muse-code) | Meta | MCP | Everyday Usage, High Usage, Power Usage, Maximum Usage |
 | [Oh My Pi (omp)](https://omp.sh) | Stencil Labs | BYOK, modèles locaux, MCP, gratuit | — |
 | [Open Interpreter](https://openinterpreter.com) | Open Interpreter | BYOK, modèles locaux, MCP, gratuit | — |
@@ -232,17 +232,17 @@ Montants calculés au taux de 0.9342 $/€ et à une TVA de 20%. La colonne **�
 | :-- | :-- | :-- | --: | --: | --: | :-- | :-- |
 | Anthropic | Claude | **Free** | gratuit | 0,00 € | 0,00 € | Chat web, iOS, Android et desktop. Claude Code non inclus. | [page](https://claude.com/pricing) |
 | Anthropic | Claude | **Pro** | $20 | 18,68 € | 22,42 € | Usage étendu, accès Opus, projets étendus, Claude for Microsoft 365. Inclut Claude Code. | [page](https://claude.com/pricing) |
-| Anthropic | Claude | **Max** | $100 | 93,42 € | 112,10 € | 5x ou 20x l'usage de Pro, limites de sortie supérieures, accès prioritaire. | [page](https://claude.com/pricing) |
+| Anthropic | Claude | **Max** | $100 | 93,42 € | 112,10 € | 5× l'usage de Pro, 100 $/mois de crédits API, accès prioritaire. | [page](https://claude.com/pricing) |
+| Anthropic | Claude | **Ultra** | $200 | 186,84 € | 224,21 € | 10× l'usage hebdomadaire de Pro, sans limite sur 5 heures (compte vérifié), 200 $/mois de crédits API. | [page](https://claude.com/pricing) |
 | Anysphere | Cursor | **Hobby (hérité)** | gratuit | 0,00 € | 0,00 € | Palier hérité de Cursor, conservé pour les clients existants. Gratuit. | [page](https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans) |
 | Anysphere | Cursor | **Pro (hérité)** | $20 | 18,68 € | 22,42 € | Palier hérité de Cursor (ex-Individual), conservé pour les clients existants. Deux pools mensuels (modèles inclus, autres modèles) et usage à la demande. | [page](https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans) |
 | Anysphere | Cursor | **Teams Standard (hérité)** | $40/u | 37,37 € | 44,84 € | Palier hérité de Cursor, par utilisateur, conservé pour les clients existants. Le palier Teams Premium coûte 120 $ par utilisateur. | [page](https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans) |
 | Anysphere | Cursor | **Pro+ (hérité)** | $60 | 56,05 € | 67,26 € | Palier hérité de Cursor, conservé pour les clients existants. | [page](https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans) |
 | Anysphere | Cursor | **Ultra (hérité)** | $200 | 186,84 € | 224,21 € | Palier hérité de Cursor, conservé pour les clients existants. | [page](https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans) |
-| ByteDance | Trae | **Free** | gratuit | 0,00 € | 0,00 € | 5 000 autocomplétions/mois, 2 tâches cloud simultanées. | [page](https://trae.ai/pricing) |
-| ByteDance | Trae | **Lite** | $3 | 2,80 € | 3,36 € | Autocomplétion illimitée, 5 $ d'usage, 2 tâches simultanées. | [page](https://trae.ai/pricing) |
-| ByteDance | Trae | **Pro** | $10 | 9,34 € | 11,21 € | 20 $ d'usage, 10 tâches simultanées, essai de 7 jours. | [page](https://trae.ai/pricing) |
-| ByteDance | Trae | **Pro+** | $30 | 28,03 € | 33,63 € | 3,5× l'usage de Pro, 15 tâches simultanées. | [page](https://trae.ai/pricing) |
-| ByteDance | Trae | **Ultra** | $100 | 93,42 € | 112,10 € | 20× l'usage de Pro, accès anticipé aux modèles, 20 tâches simultanées. | [page](https://trae.ai/pricing) |
+| ByteDance | Trae | **Free** | gratuit | 0,00 € | 0,00 € | 5 000 autocomplétions/mois, 2 tâches cloud simultanées, mode Auto seul. | [page](https://trae.ai/pricing) |
+| ByteDance | Trae | **Pro** | $20 | 18,68 € | 22,42 € | 20 $ d'usage, autocomplétion illimitée, 10 tâches cloud simultanées. | [page](https://trae.ai/pricing) |
+| ByteDance | Trae | **Pro+** | $60 | 56,05 € | 67,26 € | 60 $ d'usage (3× Pro), 15 tâches cloud simultanées. | [page](https://trae.ai/pricing) |
+| ByteDance | Trae | **Ultra** | $200 | 186,84 € | 224,21 € | 200 $ d'usage (10× Pro), accès anticipé aux modèles, 20 tâches cloud simultanées. | [page](https://trae.ai/pricing) |
 | Factory | Droid | **Pro** | $20 | 18,68 € | 22,42 € | Agents Desktop, CLI et SDK, tous les modèles. Facturé par personne ; crédits en dollars non publiés. | [page](https://factory.com/pricing) |
 | Factory | Droid | **Teams** | $40/u | 37,37 € | 44,84 € | Tout Pro pour l'équipe, facturation centralisée, jusqu'à 10 sièges. 60 $/mois par équipe en plus des 40 $ par personne. | [page](https://factory.com/pricing) |
 | Factory | Droid | **Plus** | $100 | 93,42 € | 112,10 € | Tout Pro, environ 5 fois l'usage de Pro. Facturé par personne. | [page](https://factory.com/pricing) |
@@ -258,21 +258,22 @@ Montants calculés au taux de 0.9342 $/€ et à une TVA de 20%. La colonne **�
 | IBM | IBM Bob | **Pro** | $20 | 18,68 € | 22,42 € | 50 Bobcoins par mois, IDE et CLI (Bob-Shell). « À partir de » 20 $ par instance ; l'abonnement annuel éligible est annoncé à -20 % (offre jusqu'au 31/12/2026), prix non lisible. | [page](https://www.ibm.com/products/ai-coding-agent/pricing) |
 | IBM | IBM Bob | **Pro+** | $60 | 56,05 € | 67,26 € | 180 Bobcoins par mois, mêmes fonctions que Pro. « À partir de » 60 $ par instance. | [page](https://www.ibm.com/products/ai-coding-agent/pricing) |
 | IBM | IBM Bob | **Ultra** | $200 | 186,84 € | 224,21 € | 1 000 Bobcoins par mois, mêmes fonctions que Pro. « À partir de » 200 $ par instance. | [page](https://www.ibm.com/products/ai-coding-agent/pricing) |
-| Meta | Muse Code | **Everyday Usage** | $5 | 4,67 € | 5,61 € | 10 à 50 requêtes par tranche de 5 heures, mode vocal, recherche web. | [page](https://developer.meta.com/ai/products/muse-code/) |
-| Meta | Muse Code | **High Usage** | $15 | 14,01 € | 16,82 € | 5x l'usage de l'offre de base. | [page](https://developer.meta.com/ai/products/muse-code/) |
-| Meta | Muse Code | **Power Usage** | $50 | 46,71 € | 56,05 € | 20x l'usage de l'offre de base, accès anticipé aux nouveautés, quotas de fichiers supérieurs. | [page](https://developer.meta.com/ai/products/muse-code/) |
+| Meta | Muse Code | **Everyday Usage** | $5 | 4,67 € | 5,61 € | 10 à 50 requêtes par tranche de 5 heures, mode vocal, recherche web. | [page](https://dev.meta.ai/products/muse-code) |
+| Meta | Muse Code | **High Usage** | $15 | 14,01 € | 16,82 € | 5x l'usage de l'offre de base. | [page](https://dev.meta.ai/products/muse-code) |
+| Meta | Muse Code | **Power Usage** | $50 | 46,71 € | 56,05 € | 20x l'usage de l'offre de base, accès anticipé aux nouveautés, quotas de fichiers supérieurs. | [page](https://dev.meta.ai/products/muse-code) |
 | Meta | Muse Code | **Maximum Usage** | $200 | 186,84 € | 224,21 € | 80x l'usage de l'offre de base, accès à Muse Wonder Full. | [page](https://dev.meta.ai/products/muse-code) |
-| Mistral AI | Mistral Vibe | **Free** | gratuit | 0,00 € | 0,00 € | Messages et recherches limités, 10 $/mois de crédits API. | [page](https://mistral.ai/pricing) |
+| Mistral AI | Mistral Vibe | **Free** | gratuit | 0,00 € | 0,00 € | Messages, recherches et sessions de code limités. | [page](https://mistral.ai/pricing) |
 | Mistral AI | Vibe | **Enterprise** | — | — | — | Tarif sur devis. Modèles et agents personnalisés, journaux d'audit, SSO SAML, marque blanche. | [page](https://mistral.ai/pricing) |
-| Mistral AI | Mistral Vibe | **Pro** | $14.99 | 14,00 € | 16,80 € | Capacité de code étendue, 15 $/mois de crédits API. 5,99 $ pour les étudiants vérifiés. | [page](https://mistral.ai/pricing) |
-| Mistral AI | Mistral Vibe | **Team** | $24.99/u | 23,35 € | 28,01 € | Minimum 50 $/mois, 30 Go de stockage par utilisateur, vérification de domaine. | [page](https://mistral.ai/pricing) |
+| Mistral AI | Mistral Vibe | **Pro** | $14.99 | 14,00 € | 16,80 € | Usage étendu de Vibe (web, CLI, IDE). Hors taxes. | [page](https://mistral.ai/pricing) |
+| Mistral AI | Mistral Vibe | **Team** | $24.99/u | 23,35 € | 28,01 € | 30 Go de stockage par utilisateur, vérification de domaine. Hors taxes. | [page](https://mistral.ai/pricing) |
+| Mistral AI | Mistral Vibe | **Max** | $74.99 | 70,06 € | 84,07 € | 5× l'usage de Pro, priorité aux heures de pointe. Hors taxes. | [page](https://mistral.ai/pricing) |
 | SpaceXAI (xAI) | Grok Build (ex-Cursor) | **Plus** | $8 | 7,47 € | 8,97 € | Pool d'usage partagé entre Grok Build, Grok Chat et API. 80 $/an. Ni agents cloud, ni automatisations, ni Bugbot. | [page](https://grok.com/pricing) |
 | SpaceXAI (xAI) | Grok Build (ex-Cursor) | **Premium** | $30 | 28,03 € | 33,63 € | Usage 4 fois celui de Plus ; agents cloud, automatisations, Bugbot, revue de code IA. 300 $/an. Modèles tiers facturés au tarif API sur crédit prépayé. | [page](https://grok.com/pricing) |
 | SpaceXAI (xAI) | Grok Build (ex-Cursor) | **Super** | $100 | 93,42 € | 112,10 € | Usage 15 fois celui de Plus, accès prioritaire aux heures de pointe. 1 000 $/an. | [page](https://grok.com/pricing) |
 | SpaceXAI (xAI) | Grok Build (ex-Cursor) | **Ultra** | $200 | 186,84 € | 224,21 € | Usage 50 fois celui de Plus, accès le plus précoce aux nouveautés. 2 000 $/an. | [page](https://grok.com/pricing) |
-| Z.ai (Zhipu AI) | ZCode | **Lite** | $12.6 | 11,77 € | 14,13 € | 10 000 crédits hebdomadaires. GLM-5.3 et GLM-5.3-Flash. | [page](https://zcode.z.ai/en) |
-| Z.ai (Zhipu AI) | ZCode | **Pro** | $56 | 52,32 € | 62,78 € | 6× l'usage de Lite. | [page](https://zcode.z.ai/en) |
-| Z.ai (Zhipu AI) | ZCode | **Max** | $117.6 | 109,86 € | 131,83 € | 14× l'usage de Lite. | [page](https://zcode.z.ai/en) |
+| Z.ai (Zhipu AI) | ZCode | **Lite** | $12.6 | 11,77 € | 14,13 € | 10 000 crédits hebdomadaires, derniers modèles phares. Prix remisé (18 $ barré). | [page](https://zcode.z.ai/en) |
+| Z.ai (Zhipu AI) | ZCode | **Pro** | $56 | 52,32 € | 62,78 € | 6× l'usage de Lite. Prix remisé (80 $ barré). | [page](https://zcode.z.ai/en) |
+| Z.ai (Zhipu AI) | ZCode | **Max** | $117.6 | 109,86 € | 131,83 € | 14× l'usage de Lite. Prix remisé (168 $ barré). | [page](https://zcode.z.ai/en) |
 | Zed Industries | Zed | **Personal** | gratuit | 0,00 € | 0,00 € | 2 000 prédictions d'édition acceptées. BYOK et agents externes illimités. | [page](https://zed.dev/pricing) |
 | Zed Industries | Zed | **Pro** | $10 | 9,34 € | 11,21 € | Prédictions illimitées, 5 $ de tokens inclus, facturation à l'usage au-delà. | [page](https://zed.dev/pricing) |
 | Zed Industries | Zed | **Business** | $30/u | 28,03 € | 33,63 € | Politiques de modèles à l'échelle de l'organisation, gouvernance des données, RBAC. | [page](https://zed.dev/pricing) |
@@ -371,6 +372,7 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 | Alibaba | **Qwen3.8 Max (0902) (unknown)** | Flagship | 1000k | $2 | — | $6 | 1,87 € | 5,61 € | 2026-11-12 |
 | Anthropic | **Claude Sonnet 5** | Référence ingénierie logicielle | 1000k | $2 | $0.2 | $10 | 1,87 € | 9,34 € | 2026-11-12 |
 | Anthropic | **Claude Sonnet 5.5** | Référence ingénierie logicielle | 1000k | $2 | $0.1 | $10 | 1,87 € | 9,34 € | 2026-11-12 |
+| Anthropic | **Claude Sonnet 5.6** | Compromis vitesse et intelligence | — | $2 | $0.1 | $10 | 1,87 € | 9,34 € | 2026-12-24 |
 | Google DeepMind | **Gemini 3.1 Pro** | Flagship raisonnement | 1000k | $2 | $0.2 | $12 | 1,87 € | 11,21 € | 2026-11-12 |
 | Google DeepMind | **Gemini 4 Argon** | Flagship raisonnement long-horizon | 1048k | $2 | $0.1 | $10 | 1,87 € | 9,34 € | 2026-11-12 |
 | Google DeepMind | **Gemini 4 Carbon** | Flagship | 1048k | $2 | $0.1 | $10 | 1,87 € | 9,34 € | 2026-11-12 |
@@ -394,13 +396,13 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 | Google DeepMind | **Gemini 4 Neon** | Flagship | 1048k | $3 | $0.15 | $15 | 2,80 € | 14,01 € | 2026-11-18 |
 | Moonshot | **Kimi K3** | Flagship multimodal | 1048k | $3 | $0.3 | $15 | 2,80 € | 14,01 € | 2026-11-12 |
 | Anthropic | **Claude Opus 5.5** | Agentique et travail d'entreprise au quotidien | 1000k | $4 | $0.2 | $20 | 3,74 € | 18,68 € | 2026-11-12 |
+| Anthropic | **Claude Opus 5.6** | Agentique de longue durée et travail de fond | — | $4 | $0.2 | $20 | 3,74 € | 18,68 € | 2026-12-24 |
 | Meta AI | **Muse Wonder 1.0** | Flagship (sorti le 12/10/2026) | 1048k | $4 | $0.2 | $20 | 3,74 € | 18,68 € | 2026-11-12 |
 | Moonshot | **Kimi K3.1 Pro Highspeed** | Variante rapide | 1048k | $4 | $0.2 | $20 | 3,74 € | 18,68 € | 2026-11-12 |
 | OpenAI | **GPT-5.6 Sol** | Haute capacité multimodal | 1050k | $4 | $0.4 | $20 | 3,74 € | 18,68 € | 2026-11-12 |
 | OpenAI | **GPT-5.6 Sol (none)** | Haute capacité multimodal | 1050k | $4 | $0.4 | $20 | 3,74 € | 18,68 € | 2026-11-12 |
 | OpenAI | **GPT-5.6 Sol (pro, max)** | Haute capacité multimodal | 1050k | $4 | $0.4 | $20 | 3,74 € | 18,68 € | 2026-11-12 |
 | Anthropic | **Claude Opus 4.6** | — | — | $5 | $0.5 | $25 | 4,67 € | 23,36 € | 2026-11-12 |
-| Anthropic | **Claude Opus 4.6 (120k thinking)** | — | — | $5 | $0.5 | $25 | 4,67 € | 23,36 € | 2026-11-12 |
 | Anthropic | **Claude Opus 4.6 (32k thinking)** | — | — | $5 | $0.5 | $25 | 4,67 € | 23,36 € | 2026-11-12 |
 | Anthropic | **Claude Opus 4.6 (64k thinking)** | — | — | $5 | $0.5 | $25 | 4,67 € | 23,36 € | 2026-11-12 |
 | Anthropic | **Claude Opus 4.7** | — | — | $5 | $0.5 | $25 | 4,67 € | 23,36 € | 2026-11-12 |
@@ -504,7 +506,7 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 | **CursorBench** | Demandes réelles de développeurs tirées des sessions Cursor, notées par de | 67.7% | `gpt-6.3-astra_max` | Cursor |
 | **GPQA diamond** | Questions scientifiques de niveau doctorat, hors de portée d'une recherche | 96.8% | `gpt-6.2-astra_max` | — |
 | **HLE** | Humanity's Last Exam : questions expertes volontairement très difficiles. | 54.8% | `gpt-6-astra_unknown` | — |
-| **Terminal-Bench 4.1** | Tâches multi-étapes en ligne de commande : navigation, exécution, vérifica | 68.2% | `gpt-6.3-astra_max` | Codex |
+| **Terminal-Bench 4.1** | Tâches multi-étapes en ligne de commande : navigation, exécution, vérifica | 70.3% | `claude-opus-5-6_max` | Claude Code |
 | **APEX-Agents** | Tâches de banque d'affaires, de conseil et de droit dans un environnement  | 84.2% | `gemini-4-carbon_unknown` | — |
 | **ARC-AGI-2** | Raisonnement abstrait sur grilles, résistant à la mémorisation. | 95.8% | `gpt-6.2-astra_xhigh` | — |
 | **FrontierCode** | Modifications de code sur de vrais dépôts, notées sur leur acceptabilité p | 54.6% | `claude-opus-5-5_medium` | claude-code |
@@ -521,7 +523,7 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 > - **GPQA diamond** — `gpt-6.2-astra_max` et `gemini-4-hydrogen_xhigh` (écart 0.001, intervalle 0.033)
 > - **MirrorCode** — `claude-fable-5-2_max` et `claude-sonnet-5-5_max` (écart 0.011, intervalle 0.037)
 > - **WeirdML v3** — `claude-fable-5-2_xhigh` et `gpt-6-astra_xhigh` (écart 0.009, intervalle 0.024)
-> - **Terminal-Bench 4.1** — `gpt-6.3-astra_max` et `claude-opus-5-5_max` (écart 0.024, intervalle 0.038)
+> - **Terminal-Bench 4.1** — `claude-opus-5-6_max` et `claude-sonnet-5-6_max` (écart 0.009, intervalle 0.035)
 
 ### 7.2 Coût mesuré et effort de raisonnement
 
@@ -533,9 +535,11 @@ Benchmark de référence sur cet axe : **CursorBench**, mesuré sous un harnais 
 | :-- | :-- | :-- | --: | --: |
 | `gpt-6.3-astra` | low — 44.5% à $0.71 | max — 67.7% à $11.36 | +23.2 pts | ×16.0 |
 | `gemini-4-neon` | low — 45.5% à $1.26 | xhigh — 65.4% à $10.67 | +19.9 pts | ×8.5 |
+| `claude-opus-5-6` | low — 58.9% à $2.27 | max — 63.9% à $15.62 | +5.0 pts | ×6.9 |
 | `gemini-4-carbon` | low — 55.0% à $8.64 | high — 61.5% à $8.52 | +6.5 pts | ×1.0 |
 | `gemini-4-hydrogen` | low — 23.9% à $0.28 | xhigh — 61.4% à $8.09 | +37.5 pts | ×28.9 |
 | `claude-fable-5-2` | low — 53.4% à $4.26 | max — 61.3% à $48.11 | +7.9 pts | ×11.3 |
+| `claude-sonnet-5-6` | low — 48.5% à $0.72 | max — 58.9% à $6.24 | +10.4 pts | ×8.7 |
 | `claude-opus-5-5` | low — 42.7% à $1.43 | max — 58.1% à $11.88 | +15.4 pts | ×8.3 |
 | `gemini-4-argon` | low — 47.9% à $7.96 | high — 56.5% à $9.14 | +8.6 pts | ×1.1 |
 | `claude-sonnet-5-5` | low — 31.8% à $0.44 | max — 54.4% à $8.63 | +22.6 pts | ×19.6 |

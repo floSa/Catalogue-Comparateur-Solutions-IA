@@ -3,14 +3,14 @@
 
 # Fournisseurs de modèles
 
-12 laboratoires suivis. Généré le 2026-12-19 depuis `catalog/`.
+12 laboratoires suivis. Relevé du 2026-12-24, généré depuis `catalog/`.
 
 ## Anthropic
 
 - **Pays :** US
 - **Tarifs :** [https://claude.com/pricing](https://claude.com/pricing)
 - **Documentation :** [https://docs.claude.com/en/docs/about-claude/models](https://docs.claude.com/en/docs/about-claude/models)
-- **Modèles au catalogue :** 22 · **tarifés :** 19
+- **Modèles au catalogue :** 23 · **tarifés :** 20
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
@@ -18,12 +18,13 @@
 | Claude Haiku 4.5 | $1 | $0.1 | $5 | 200k | 2026-11-12 |
 | Claude Sonnet 5 | $2 | $0.2 | $10 | 1000k | 2026-11-12 |
 | Claude Sonnet 5.5 | $2 | $0.1 | $10 | 1000k | 2026-11-12 |
+| Claude Sonnet 5.6 | $2 | $0.1 | $10 | — | 2026-12-24 |
 | Claude Sonnet 4.5 | $3 | $0.3 | $15 | — | 2026-11-12 |
 | Claude Sonnet 4.6 | $3 | $0.3 | $15 | — | 2026-11-12 |
 | Claude Sonnet 4.6 (32k thinking) | $3 | $0.3 | $15 | — | 2026-11-12 |
 | Claude Opus 5.5 | $4 | $0.2 | $20 | 1000k | 2026-11-12 |
+| Claude Opus 5.6 | $4 | $0.2 | $20 | — | 2026-12-24 |
 | Claude Opus 4.6 | $5 | $0.5 | $25 | — | 2026-11-12 |
-| Claude Opus 4.6 (120k thinking) | $5 | $0.5 | $25 | — | 2026-11-12 |
 | Claude Opus 4.6 (32k thinking) | $5 | $0.5 | $25 | — | 2026-11-12 |
 | Claude Opus 4.6 (64k thinking) | $5 | $0.5 | $25 | — | 2026-11-12 |
 | Claude Opus 4.7 | $5 | $0.5 | $25 | — | 2026-11-12 |
@@ -48,7 +49,7 @@
 - **Pays :** US
 - **Tarifs :** [https://developers.openai.com/api/docs/pricing](https://developers.openai.com/api/docs/pricing)
 - **Documentation :** [https://platform.openai.com/docs/models](https://platform.openai.com/docs/models)
-- **Modèles au catalogue :** 40 · **tarifés :** 37
+- **Modèles au catalogue :** 41 · **tarifés :** 37
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
@@ -124,8 +125,8 @@
 - `gemini-4-argon` — GPQA diamond 96.4% · ARC-AGI-2 91.2% · APEX-Agents 82.4%
 - `gemini-3.7-flash` — GPQA diamond 94.8% · ARC-AGI-2 84.6% · APEX-Agents 67.8%
 - `gemini-4-carbon` — GPQA diamond 96.5% · ARC-AGI-2 94.2% · APEX-Agents 84.2%
-- `gemini-4-neon` — GPQA diamond 96.3% · ARC-AGI-2 93.8% · APEX-Agents 82.9%
 - `gemini-4-hydrogen` — GPQA diamond 96.8% · ARC-AGI-2 92.5% · APEX-Agents 78.0%
+- `gemini-4-neon` — GPQA diamond 96.3% · ARC-AGI-2 93.8% · APEX-Agents 82.9%
 
 ## DeepSeek
 
@@ -220,7 +221,7 @@
 - **Pays :** CN
 - **Tarifs :** [https://platform.kimi.ai/docs/pricing](https://platform.kimi.ai/docs/pricing)
 - **Documentation :** [https://platform.moonshot.ai/docs](https://platform.moonshot.ai/docs)
-- **Modèles au catalogue :** 9 · **tarifés :** 6
+- **Modèles au catalogue :** 10 · **tarifés :** 6
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
@@ -267,7 +268,7 @@
 - `glm-5.2` — GPQA diamond 91.9% · SciCode 51.2% · APEX-Agents 45.2%
 - `glm-5.1` — GPQA diamond 89.9% · SciCode 44.8% · APEX-Agents 40.9%
 - `glm-5.4` — GPQA diamond 90.5% · APEX-Agents 62.0% · Terminal-Bench 4.1 44.2%
-- `glm-4.7` — GPQA diamond 83.3% · SciCode 45.1%
+- `glm-5` — GPQA diamond 87.8% · ARC-AGI-2 4.9%
 
 ## xAI
 
@@ -299,7 +300,7 @@
 - **Pays :** US
 - **Tarifs :** [https://developer.meta.com/ai/models/muse-spark/](https://developer.meta.com/ai/models/muse-spark/)
 - **Documentation :** [https://llama.developer.meta.com/docs](https://llama.developer.meta.com/docs)
-- **Modèles au catalogue :** 9 · **tarifés :** 6
+- **Modèles au catalogue :** 11 · **tarifés :** 6
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |

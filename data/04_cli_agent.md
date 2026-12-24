@@ -3,7 +3,7 @@
 
 # Agents CLI
 
-31 outils au catalogue. Généré le 2026-12-19 depuis `catalog/tools.yaml`.
+31 outils au catalogue. Relevé du 2026-12-24, généré depuis `catalog/tools.yaml`.
 
 ## Aider
 
@@ -44,6 +44,7 @@ Agent de terminal écrit en Go, orchestrant plusieurs agents en arrière-plan. R
 - **Capacités :** BYOK, MCP, gratuit
 - **Forfait Pro :** $20 — 18,68 € HT · 22,42 € TTC
 - **Forfait Max :** $100 — 93,42 € HT · 112,10 € TTC
+- **Forfait Ultra :** $200 — 186,84 € HT · 224,21 € TTC
 
 Agent en terminal d'abord, aussi dans VS Code, Cursor, JetBrains, l'application Claude, le web et Slack. Inclus dans Claude Pro, Max, Team et Enterprise, ou facturé à l'usage via clé API.
 
@@ -240,6 +241,7 @@ Agent de code en terminal de MiniMax (commande `mcode`), open-source sous MIT. F
 - **Capacités :** BYOK, modèles locaux, MCP, gratuit
 - **Forfait Free :** gratuit — 0,00 € HT · 0,00 € TTC
 - **Forfait Pro :** $14.99 — 14,00 € HT · 16,80 € TTC
+- **Forfait Max :** $74.99 — 70,06 € HT · 84,07 € TTC
 - **Forfait Team :** $24.99/u — 23,35 € HT · 28,01 € TTC
 - **Forfait Enterprise :** — — — HT · — TTC
 

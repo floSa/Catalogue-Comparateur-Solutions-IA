@@ -3,7 +3,7 @@
 
 # Serveurs locaux
 
-12 outils au catalogue. Généré le 2026-12-19 depuis `catalog/tools.yaml`.
+12 outils au catalogue. Relevé du 2026-12-24, généré depuis `catalog/tools.yaml`.
 
 ## Docker Model Runner
 
