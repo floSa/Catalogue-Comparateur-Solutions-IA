@@ -11,8 +11,8 @@
 | Couche | Couverture |
 | :-- | :-- |
 | Mesures de benchmark | 1 014 sur 13 benchmarks |
-| Modèles au catalogue | 179 |
-| Tarifs API relevés sur page officielle | 134 / 179 |
+| Modèles au catalogue | 178 |
+| Tarifs API relevés sur page officielle | 131 / 178 |
 | Forfaits d'abonnement relevés | 50 |
 | Harnais re-vérifiés | 100 / 100 |
 | Taux de change USD→EUR | 0.9342 — vérifié |
@@ -320,7 +320,6 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 | DeepSeek | **DeepSeek V4.1 Flash 1017 (none)** | Flash ultra-économique | 1000k | $0.3 | $0.006 | $1.2 | 0,28 € | 1,12 € | 2026-12-19 |
 | DeepSeek | **DeepSeek V4.1 Flash (none)** | Flash ultra-économique | 1000k | $0.3 | $0.006 | $1.2 | 0,28 € | 1,12 € | 2026-12-19 |
 | Google DeepMind | **Gemini 3.5 Flash-Lite** | Ultra-économique | 1000k | $0.3 | $0.03 | $2.5 | 0,28 € | 2,34 € | 2026-11-12 |
-| MiniMax | **MiniMax-M2.7** | — | — | $0.3 | $0.06 | $1.2 | 0,28 € | 1,12 € | 2026-09-15 |
 | MiniMax | **MiniMax-M3** | Flagship agentique | 1000k | $0.3 | $0.06 | $1.2 | 0,28 € | 1,12 € | 2026-11-12 |
 | MiniMax | **MiniMax-M3_none** | Flagship agentique | 1000k | $0.3 | $0.06 | $1.2 | 0,28 € | 1,12 € | 2026-11-12 |
 | Mistral AI | **Codestral** | Dédié développement logiciel | — | $0.3 | — | $0.9 | 0,28 € | 0,84 € | 2026-11-12 |
@@ -346,14 +345,12 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 | OpenAI | **GPT-6.1 Terra (none)** | Intermédiaire génération courante | 1050k | $1 | $0.05 | $5 | 0,93 € | 4,67 € | 2026-11-12 |
 | xAI | **Grok Build 0.1** | Dédié développement logiciel | 256k | $1 | — | $2 | 0,93 € | 1,87 € | 2026-11-12 |
 | Z.ai (Zhipu AI) | **GLM-5** | — | 200k | $1 | $0.2 | $3.2 | 0,93 € | 2,99 € | 2026-11-12 |
-| Alibaba | **Qwen3-Max** | — | — | $1.2 | — | $6 | 1,12 € | 5,61 € | 2026-09-15 |
 | Meta AI | **Muse Spark 1.1** | — | 1000k | $1.25 | $0.15 | $4.25 | 1,17 € | 3,97 € | 2026-10-23 |
 | Meta AI | **Muse Spark 1.2** | — | 1000k | $1.25 | $0.15 | $4.25 | 1,17 € | 3,97 € | 2026-10-23 |
 | Meta AI | **Muse Spark 1.3** | Flagship | 1000k | $1.25 | $0.15 | $4.25 | 1,17 € | 3,97 € | 2026-11-12 |
 | OpenAI | **GPT-5.1** | — | — | $1.25 | $0.125 | $10 | 1,17 € | 9,34 € | 2026-11-12 |
 | xAI | **Grok 4.20 (raisonnement)** | — | 1000k | $1.25 | — | $2.5 | 1,17 € | 2,34 € | 2026-11-12 |
 | xAI | **Grok 4.3** | — | 1000k | $1.25 | — | $2.5 | 1,17 € | 2,34 € | 2026-11-12 |
-| Alibaba | **Qwen3.6-Max (preview)** | — | — | $1.3 | — | $7.8 | 1,21 € | 7,29 € | 2026-09-15 |
 | DeepSeek | **DeepSeek V4-Pro** | Flagship raisonnement | 1000k | $1.32 | $0.044 | $3.96 | 1,23 € | 3,70 € | 2026-11-12 |
 | DeepSeek | **DeepSeek V4 Pro 0813 (high)** | Flagship raisonnement | 1000k | $1.32 | $0.044 | $3.96 | 1,23 € | 3,70 € | 2026-11-12 |
 | DeepSeek | **DeepSeek V4 Pro 0813 (none)** | Flagship raisonnement | 1000k | $1.32 | $0.044 | $3.96 | 1,23 € | 3,70 € | 2026-11-12 |
@@ -426,10 +423,8 @@ Une ligne par modèle, triée par coût d'entrée croissant. Seuls figurent les 
 
 **Particularités tarifaires**
 
-- **Qwen3-Max** — Tarif 0-32k tokens. 32k-128k : 2,40 / 12,00. 128k-256k : 3,00 / 15,00.
 - **Qwen3.5-Plus** — Tarif 0-256k tokens. 256k-1M : 0,50 / 3,00.
 - **Qwen3.6-Flash** — Tarif 0-256k tokens. 256k-1M : 1,00 / 4,00.
-- **Qwen3.6-Max (preview)** — Tarif 0-128k tokens. 128k-256k : 2,00 / 12,00.
 - **Qwen3.6-Plus** — Tarif 0-256k tokens. 256k-1M : 2,00 / 6,00.
 - **Qwen3.7-Flash** — Tarif 0-32k tokens. 32k-256k : 0,10 / 0,40. 256k-1M : 0,20 / 0,80.
 - **Qwen3.7 Flash** — Tarif 0-32k tokens. 32k-256k : 0,10 / 0,40. 256k-1M : 0,20 / 0,80.

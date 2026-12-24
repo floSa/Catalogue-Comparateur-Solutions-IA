@@ -161,7 +161,7 @@
 - **Pays :** CN
 - **Tarifs :** [https://www.alibabacloud.com/help/en/model-studio/model-pricing](https://www.alibabacloud.com/help/en/model-studio/model-pricing)
 - **Documentation :** [https://www.alibabacloud.com/help/en/model-studio](https://www.alibabacloud.com/help/en/model-studio)
-- **Modèles au catalogue :** 30 · **tarifés :** 16
+- **Modèles au catalogue :** 29 · **tarifés :** 14
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
@@ -175,8 +175,6 @@
 | Qwen3.7-Plus | $0.4 | — | $1.6 | 1000k | 2026-11-12 |
 | Qwen3.7 Plus | $0.4 | — | $1.6 | 1000k | 2026-11-12 |
 | Qwen3.6-Plus | $0.5 | — | $3 | 1000k | 2026-11-12 |
-| Qwen3-Max | $1.2 | — | $6 | — | 2026-09-15 |
-| Qwen3.6-Max (preview) | $1.3 | — | $7.8 | — | 2026-09-15 |
 | Qwen4-Max | $1.5 | — | $4.5 | 1000k | 2026-11-25 |
 | Qwen3.8-Max | $2 | — | $6 | 1000k | 2026-11-12 |
 | Qwen3.8 Max (0902) (unknown) | $2 | — | $6 | 1000k | 2026-11-12 |
@@ -340,12 +338,11 @@
 - **Pays :** CN
 - **Tarifs :** [https://platform.minimax.io/docs/guides/pricing-paygo](https://platform.minimax.io/docs/guides/pricing-paygo)
 - **Documentation :** [https://platform.minimax.io/docs](https://platform.minimax.io/docs)
-- **Modèles au catalogue :** 6 · **tarifés :** 5
+- **Modèles au catalogue :** 6 · **tarifés :** 4
 
 | Modèle | Entrée $ | Cache $ | Sortie $ | Contexte | Relevé le |
 | :-- | --: | --: | --: | --: | :-- |
 | MiniMax-M3.1-Flash | $0.15 | $0.015 | $0.6 | 1000k | 2026-11-12 |
-| MiniMax-M2.7 | $0.3 | $0.06 | $1.2 | — | 2026-09-15 |
 | MiniMax-M3 | $0.3 | $0.06 | $1.2 | 1000k | 2026-11-12 |
 | MiniMax-M3_none | $0.3 | $0.06 | $1.2 | 1000k | 2026-11-12 |
 | MiniMax-M4 | $0.8 | $0.05 | $3.1 | 1000k | 2026-12-07 |
