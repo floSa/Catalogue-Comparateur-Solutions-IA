@@ -20,6 +20,8 @@ freshness:
   warn_after_days: 90
   stale_after_days: 180
   benchmark_dormant_after_days: 90
+  # Au-delà, veille.py demande de relire le prix : des tarifs relevés depuis 42 jours étaient faux.
+  price_review_after_days: 35
 scope:
   model_window_months: 12
 provenance_ranking:

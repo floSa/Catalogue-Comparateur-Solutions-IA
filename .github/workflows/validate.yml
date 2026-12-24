@@ -5,6 +5,7 @@ on:
   pull_request:
   schedule:
     - cron: '0 6 1 * *'   # veille mensuelle : détecte les données périmées
+  workflow_dispatch:
 
 jobs:
   validate:
@@ -27,3 +28,17 @@ jobs:
             echo "::error::Sorties générées obsolètes — lancer build_guide.py et build_site.py, puis commiter"
             exit 1
           }
+
+  # Une fois par mois : ce qui a bougé hors du dépôt ou vieilli dedans. Signale, ne corrige rien.
+  # Rouge = il y a quelque chose à traiter (le détail est dans le résumé du run).
+  veille:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pyyaml
+      - name: Veille
+        run: python3 pipeline/veille.py
