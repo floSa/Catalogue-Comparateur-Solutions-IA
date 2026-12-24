@@ -109,6 +109,11 @@ Relire ce que la veille et le plan de travail listent : **les prix déjà saisis
 cases vides**. Saisie dans `catalog/pricing_verified.yaml` et nulle part ailleurs, en **USD par
 million de jetons** (entrée, entrée en cache, écriture en cache, sortie). Jamais d'euros.
 
+Arrêts annoncés, à lire pour chaque éditeur relu :
+<https://developers.openai.com/api/docs/deprecations>, <https://docs.mistral.ai/models/overview>
+(bas de page), <https://platform.claude.com/docs/en/about-claude/model-deprecations>,
+<https://ai.google.dev/gemini-api/docs/deprecations> ; les autres l'écrivent sur leur grille.
+
 | Éditeur | Grille | Geste |
 |---|---|---|
 | Anthropic | <https://platform.claude.com/docs/en/about-claude/pricing> | Ajouter `.md` pour le texte |
@@ -120,7 +125,7 @@ million de jetons** (entrée, entrée en cache, écriture en cache, sortie). Jam
 | Moonshot | <https://platform.kimi.ai/docs/pricing/chat> | Navigateur (tableaux en JavaScript) |
 | Z.ai | <https://docs.z.ai/guides/overview/pricing> | |
 | xAI | <https://docs.grok.com/developers/models> | Code source : `promptTextTokenPrice`, `cachedPromptTokenPrice`, en 1e-4 $ par million ; ignorer les lignes régionales |
-| Meta | <https://dev.meta.ai/models/muse-spark> (et `muse-ember`, `muse-wonder`) | Navigateur, une page par modèle |
+| Meta | <https://dev.meta.ai/docs/pricing-rate-limits> | Navigateur ; une seule page pour tous les modèles, retraits de variantes compris |
 | Amazon | <https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html> | Profil Global |
 | MiniMax | <https://platform.minimax.io/docs/pricing/overview> | Ajouter `.md` pour le texte et les remises |
 
@@ -135,7 +140,9 @@ Pour chaque ligne lue :
 | Tarif de lancement ou remise datée | `promo_until` **et** `promo_note` avec le prix d'après |
 | Remise sans date | `promo_note` qui dit quel prix est affiché |
 | Paliers de contexte, heures creuses | `tier_note`, `offpeak` |
-| Modèle absent de la grille | ouvrir sa fiche. Dit « déprécié » ou « retiré » : `no_public_price` avec le motif et la date. Sinon le noter et attendre la passe suivante avant de le classer |
+| Modèle absent de la grille | ouvrir sa fiche et la page des arrêts. Déprécié ou arrêté : retirer le bloc `pricing`. Modèle mesuré : le mettre dans `no_public_price` avec le motif et la date. Modèle jamais mesuré : supprimer son entrée, il quitte le catalogue et le changelog le dit (`apply_pricing.py` avertit si on l'a mis dans `no_public_price`). Sinon le noter et attendre la passe suivante avant de le classer |
+| Arrêt annoncé, prix encore affiché | garder le prix, ajouter `retrait_le` ; la veille le signale le jour venu |
+| Marqué « retiré » mais encore chiffré (plateforme tierce) | garder le prix, `tier_note` qui dit où il reste vendu |
 | Modèle remplacé mais toujours vendu | `superseded` avec la date ; son prix reste affiché, donc relu |
 
 - Plusieurs identifiants pour **le même** modèle facturé : `applies_to`. Jamais un modèle
@@ -229,7 +236,8 @@ uv run python pipeline/changelog.py --snapshot  # en dernier
 ```
 
 Un changelog refait le jour même se comparerait à l'instantané du jour : déplacer d'abord
-`snapshots/<date>.json` hors du dépôt.
+`snapshots/<date>.json` hors du dépôt. Il écrase aussi le changelog : recopier ensuite les
+paragraphes ajoutés à la main.
 
 Commiter catalogue, sorties, changelog et instantané ensemble. La publication part au push sur
 `main` si les tests et `validate.py` passent.
@@ -251,6 +259,8 @@ Dire ce qui a été relu, ce qui a changé, ce qui **n'a pas** été relu et pou
 | La nouvelle page ne porte plus les prix (autre page, vide sans JavaScript) | Aucun montant trouvé | Navigateur ; sinon ne rien re-dater |
 | Plusieurs barèmes sur une page | La fiche du modèle contredit la grille | La fiche et le barème Standard font foi |
 | Classement passé à une nouvelle version | Veille, « la source publie la version » | Étape 3 ; ne pas mélanger deux versions |
+| Modèle arrêté, prix toujours affiché sur sa fiche | Page des arrêts de l'éditeur ; veille si `retrait_le` | La page des arrêts fait foi |
+| Variante retirée, encore citée dans une note | Relire la grille en entier, pas la seule ligne | Corriger `tier_note` |
 | Tarif de lancement resté affiché | `validate.py` et veille, si `promo_until` est saisi | Toujours saisir la date de fin |
 | Date de publication prise pour date du relevé | Un test compare les sorties à la date du jour | Ne pas toucher à `verified_on` sans lecture |
 | Panne ou quota pendant une ingestion | `✗` et arrêt | Relancer, sans `--force-download` après un 429 |

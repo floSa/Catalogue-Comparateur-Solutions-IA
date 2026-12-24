@@ -30,6 +30,12 @@ class TestDates(unittest.TestCase):
         self.assertIn("sans date de fin",
                       veille.promotions(prix(promo_note="Remise temporaire de 20 %"), JOUR)[1][0])
 
+    def test_arret_annonce(self):
+        passes, proches = veille.retraits(prix(retrait_le="2026-12-11"), JOUR)
+        self.assertIn("2026-12-11", passes[0])
+        self.assertEqual(veille.retraits(prix(retrait_le="2026-12-31"), JOUR), ([], ["m : arrêt annoncé le 2026-12-31"]))
+        self.assertEqual(veille.retraits(prix(retrait_le="2027-04-01"), JOUR), ([], []))
+
 
 class TestAdresses(unittest.TestCase):
     def juge(self, url, final=None, code=200, corps="", strict=False):

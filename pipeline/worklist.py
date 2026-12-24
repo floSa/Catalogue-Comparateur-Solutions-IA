@@ -49,7 +49,7 @@ GOTCHAS = {
                "donne le prix normal et la remise.",
     "minimax": "La grille est sur platform.minimax.io/docs/pricing/overview (« .md » pour le texte, "
                "qui contient aussi les prix barrés des remises).",
-    "meta": "Une page par modèle : dev.meta.ai/models/muse-spark, muse-ember, muse-wonder.",
+    "meta": "Grille complète et retraits : dev.meta.ai/docs/pricing-rate-limits.",
     "xai": "docs.x.ai/docs/models redirige vers docs.grok.com/developers/models. Le tableau affiché "
            "ne montre que le dernier modèle ; les autres, et le prix du cache, sont dans le code "
            "source (`promptTextTokenPrice`, unité : 1e-4 $ par million). Ignorer les lignes "
@@ -141,8 +141,10 @@ def main() -> int:
                           f"prioritaires (les plus mesurés) : {lead}"
                           + (f"\n    ⓘ {g}" if g else "")))
         if st["warn"]:
+            ids = ", ".join(f"`{i}`" for _, i, _ in sorted(st["warn"], reverse=True))
             tasks.append((2, "TARIFS", f"{name} — {len(st['warn'])} tarifs à rafraîchir", url,
-                          f"vérifiés il y a plus de {revoir} jours"))
+                          f"vérifiés il y a plus de {revoir} jours : {ids}"
+                          + (f"\n    ⓘ {g}" if g else "")))
 
     if a.pricing:
         emit(tasks, a.markdown)

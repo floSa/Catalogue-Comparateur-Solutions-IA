@@ -5,7 +5,7 @@ Contrôle de veille : ce qui a bougé hors du dépôt, ou vieilli dedans.
 Signale, ne corrige rien : aucun fichier n'est écrit dans catalog/.
 
   - tarifs et forfaits relevés depuis plus de `freshness.price_review_after_days` ;
-  - promotions expirées, bientôt expirées, ou sans date de fin ;
+  - promotions expirées, bientôt expirées, ou sans date de fin ; arrêts de modèles annoncés ;
   - adresses mortes ou redirigées, dépôts GitHub archivés ou renommés ;
   - nouvelle version d'un classement relevé à la main (Decision Index, Terminal-Bench).
 
@@ -83,6 +83,21 @@ def promotions(doc: dict, today: date, horizon: int = 35) -> tuple[list[str], li
         elif fin is None and MOTS_PROMO.search(note):
             infos.append(f"{m['id']} : promotion sans date de fin (`{note[:60]}…`), à relire")
     return out, infos
+
+
+def retraits(doc: dict, today: date, horizon: int = 35) -> tuple[list[str], list[str]]:
+    """Modèles tarifés dont l'arrêt annoncé (`retrait_le`) est passé, ou approche."""
+    passes, proches = [], []
+    for m in doc.get("models", []):
+        j = jours(m.get("retrait_le"), today)
+        if not m.get("pricing") or j is None:
+            continue
+        if j > 0:
+            passes.append(f"{m['id']} : arrêt annoncé au {m['retrait_le']}, passé : classer "
+                          "en `no_public_price`")
+        elif -j <= horizon:
+            proches.append(f"{m['id']} : arrêt annoncé le {m['retrait_le']}")
+    return passes, proches
 
 
 def forfaits_anciens(doc: dict, seuil: int, today: date) -> list[str]:
@@ -214,8 +229,11 @@ def main() -> int:
     seuil = load("_meta.yaml")["freshness"]["price_review_after_days"]
     prix = load("pricing_verified.yaml")
     expirees, infos = promotions(prix, today)
+    arretes, proches = retraits(prix, today)
+    infos += proches
     rubriques = [
         ("Promotions expirées", expirees),
+        ("Modèles arrêtés", arretes),
         (f"Tarifs relevés depuis plus de {seuil} jours", tarifs_anciens(prix, seuil, today)),
         (f"Forfaits relevés depuis plus de {seuil} jours",
          forfaits_anciens(load("plans.yaml"), seuil, today)),
