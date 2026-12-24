@@ -1262,7 +1262,7 @@ benchmarks:
   evalue: 'Une suite publique de 37 jeux de données en cinq domaines : Knowledge & Reasoning (11), Language
     Understanding (9), Retrieval & Classification (6), Tools & Automation (5) et Arts & Human Taste (6).
     Il s''y ajoute des tests privés des mêmes compétences et des tâches privées de domaines nouveaux,
-    jamais publiés. Les reproductions sont rejouées sur 1 × NVIDIA RTX PRO 6000 ; Jev 1.14 est mesuré
+    jamais publiés. Les reproductions sont rejouées sur 1 × NVIDIA RTX PRO 6000 ; Jev est mesuré
     par son API.'
   comment: 'Full score (depuis la 0.4 du 2026-10-19) = 0,60 × tests privés « same-skill » + 0,40 × tâches
     privées « new-domain ». Chaque partie est ramenée sur l''échelle de l''index public grâce à 21 modèles
@@ -1273,7 +1273,7 @@ benchmarks:
     son rang (affiché « =n ») ; le groupe suivant prend le numéro suivant, donc les rangs comptent des
     groupes et non des modèles. Selon la méthodologie, 0,9 point est l''écart qu''un nouvel échantillon
     de questions pourrait produire, 95 fois sur 100, entre deux modèles voisins.'
-  pourquoi: 'C''est le plus large classement des modèles de décision ouverts (243 entrées au 2026-10-28)
+  pourquoi: 'C''est le plus large classement des modèles de décision ouverts
     : tous mesurés sur la même machine, sur des tests sur lesquels personne n''a pu s''entraîner, avec
     des égalités déclarées. Il ne dit pas : il ne donne aucun coût ; la latence de Jev (aller-retour HTTP)
     n''est pas comparable à celle des reproductions (temps GPU en processus) ; les tâches privées ne peuvent
